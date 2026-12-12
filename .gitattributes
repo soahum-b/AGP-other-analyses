@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.py text diff=python
+*.R text
+*.sh text
+*.md text
+*.csv text
+*.tsv text
+*.png binary
+*.svg text

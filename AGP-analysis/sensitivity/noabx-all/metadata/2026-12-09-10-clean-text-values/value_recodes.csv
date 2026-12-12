@@ -1,0 +1,24 @@
+rule,column,old_value,new_value,n_rows
+strip brackets,host_subject_id,['<hash>'],<hash>,15826
+merge case variant,bowel_movement_quality,I tend to have normal formed stool - type 3 and 4,I tend to have normal formed stool - Type 3 and 4,2
+lowercase boolean,dna_extracted,TRUE,true,15828
+merge case variant,drinking_water_source,well,Well,1
+merge case variant,drinking_water_source,city,City,1
+merge case variant,geo_loc_name,SG:singapore,SG:Singapore,2
+merge case variant,geo_loc_name,SG:SIngapore,SG:Singapore,1
+merge case variant,geo_loc_name,NZ:AUCKLAND,NZ:Auckland,1
+merge case variant,level_of_education,Graduate or professional degree,Graduate or Professional degree,1
+merge case variant,physical_specimen_location,ucsdmi,UCSDMI,2
+lowercase boolean,public,TRUE,true,15828
+merge case variant,state,singapore,Singapore,2
+merge case variant,state,SIngapore,Singapore,1
+merge case variant,state,ag,AG,1
+merge case variant,state,AUCKLAND,Auckland,1
+lowercase boolean,sequenced,True,true,15828
+lowercase boolean,is_control,False,false,15828
+lowercase boolean,has_ffq,False,false,11550
+lowercase boolean,has_ffq,True,true,4278
+lowercase boolean,ffq_nov2022,False,false,12184
+lowercase boolean,ffq_nov2022,True,true,3644
+lowercase boolean,in_hei2010_nov2022,False,false,12185
+lowercase boolean,in_hei2010_nov2022,True,true,3643

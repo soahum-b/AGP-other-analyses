@@ -1,0 +1,1 @@
+../../../../scp/2026-12-10-21-genus-table/main.py

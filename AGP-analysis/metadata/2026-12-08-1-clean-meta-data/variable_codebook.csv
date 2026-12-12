@@ -1,0 +1,2655 @@
+variable,response,n,n_sequenced_non-control
+sample_name,10317.000001000,1,1
+sample_name,10317.000148417,1,0
+sample_name,10317.000148419,1,1
+sample_name,10317.000148420,1,0
+sample_name,10317.000148421,1,1
+sample_name,10317.000148422,1,1
+sample_name,10317.000148423,1,0
+sample_name,10317.000148424,1,1
+sample_name,10317.000148425,1,1
+sample_name,10317.000148426,1,0
+acid_reflux,I do not have this condition,18485,16212
+acid_reflux,"Diagnosed by a medical professional (doctor, physician assistant)",4023,3275
+acid_reflux,Self-diagnosed,1086,938
+acid_reflux,Diagnosed by an alternative medicine practitioner,60,59
+acne_medication,No,33203,29699
+acne_medication,Yes,783,663
+add_adhd,I do not have this condition,26967,23012
+add_adhd,Self-diagnosed,1424,1233
+add_adhd,"Diagnosed by a medical professional (doctor, physician assistant)",1417,1186
+add_adhd,Diagnosed by an alternative medicine practitioner,110,90
+age_cat,50s,6801,5774
+age_cat,40s,6548,5703
+age_cat,30s,6378,5870
+age_cat,60s,5753,5335
+age_cat,20s,4079,3568
+age_cat,70+,3187,1985
+age_cat,child,1152,1095
+age_cat,teen,754,715
+age_cat,baby,346,340
+age_years,43,1,0
+age_years,47,1,1
+age_years,69,1,0
+age_years,59,1,1
+alcohol_consumption,Yes,26516,23129
+alcohol_consumption,No,8960,7670
+alcohol_frequency,Rarely (a few times/month),9922,8256
+alcohol_frequency,Never,8960,7670
+alcohol_frequency,Occasionally (1-2 times/week),7647,6740
+alcohol_frequency,Regularly (3-5 times/week),5948,5406
+alcohol_frequency,Daily,2999,2727
+alcohol_types,['Unspecified'],101,75
+alcohol_types,"['Beer/Cider', 'Red wine']",55,23
+alcohol_types,"['Red wine', 'White wine']",30,19
+alcohol_types,['Beer/Cider'],29,18
+alcohol_types,['Red wine'],26,21
+alcohol_types,"['Beer/Cider', 'Red wine', 'Spirits/hard alcohol', 'White wine']",19,17
+alcohol_types,"['Beer/Cider', 'Red wine', 'Spirits/hard alcohol']",19,9
+alcohol_types,"['Beer/Cider', 'Red wine', 'White wine']",18,18
+alcohol_types,['White wine'],15,5
+alcohol_types,"['Beer/Cider', 'White wine']",15,8
+alcohol_types,"['Beer/Cider', 'Spirits/hard alcohol']",14,8
+alcohol_types,['Spirits/hard alcohol'],13,11
+alcohol_types,"['Beer/Cider', 'Red wine', 'Sour beers', 'Spirits/hard alcohol', 'White wine']",12,11
+alcohol_types,"['Red wine', 'Spirits/hard alcohol']",8,8
+alcohol_types,"['Spirits/hard alcohol', 'White wine']",7,7
+alcohol_types,"['Red wine', 'Spirits/hard alcohol', 'White wine']",7,7
+alcohol_types,"['Beer/Cider', 'Spirits/hard alcohol', 'White wine']",4,2
+alcohol_types,"['Beer/Cider', 'Red wine', 'Sour beers', 'White wine']",2,2
+alcohol_types,"['Beer/Cider', 'Sour beers', 'Spirits/hard alcohol']",2,2
+alcohol_types,"['Beer/Cider', 'Red wine', 'Sour beers']",2,2
+alcohol_types,"['Beer/Cider', 'Red wine', 'Sour beers', 'Spirits/hard alcohol']",2,2
+alcohol_types,"['Red wine', 'Sour beers', 'Spirits/hard alcohol', 'White wine']",1,1
+alcohol_types,"['Beer/Cider', 'Sour beers']",1,1
+alcohol_types_beercider,false,23097,20371
+alcohol_types_beercider,true,11508,10552
+alcohol_types_beercider,FALSE,1,1
+alcohol_types_red_wine,false,20972,18537
+alcohol_types_red_wine,true,13633,12386
+alcohol_types_red_wine,FALSE,1,1
+alcohol_types_sour_beers,false,32912,29391
+alcohol_types_sour_beers,true,1693,1532
+alcohol_types_sour_beers,FALSE,1,1
+alcohol_types_spiritshard_alcohol,false,25347,22593
+alcohol_types_spiritshard_alcohol,true,9258,8330
+alcohol_types_spiritshard_alcohol,FALSE,1,1
+alcohol_types_unspecified,false,22841,19878
+alcohol_types_unspecified,true,11764,11045
+alcohol_types_unspecified,TRUE,1,1
+alcohol_types_v2_beer,false,1495,539
+alcohol_types_v2_beer,true,851,294
+alcohol_types_v2_beer,FALSE,48,48
+alcohol_types_v2_beer,TRUE,26,26
+alcohol_types_v2_fortified_wine,false,2338,827
+alcohol_types_v2_fortified_wine,FALSE,74,74
+alcohol_types_v2_fortified_wine,true,8,6
+alcohol_types_v2_hard_cider,false,2117,759
+alcohol_types_v2_hard_cider,true,229,74
+alcohol_types_v2_hard_cider,FALSE,68,68
+alcohol_types_v2_hard_cider,TRUE,6,6
+alcohol_types_v2_hard_kombucha,false,2167,792
+alcohol_types_v2_hard_kombucha,true,179,41
+alcohol_types_v2_hard_kombucha,FALSE,72,72
+alcohol_types_v2_hard_kombucha,TRUE,2,2
+alcohol_types_v2_hard_seltzer,false,2143,779
+alcohol_types_v2_hard_seltzer,true,203,54
+alcohol_types_v2_hard_seltzer,FALSE,72,72
+alcohol_types_v2_hard_seltzer,TRUE,2,2
+alcohol_types_v2_hard_tea,false,2323,825
+alcohol_types_v2_hard_tea,FALSE,74,74
+alcohol_types_v2_hard_tea,true,23,8
+alcohol_types_v2_malt_liquor,false,2320,830
+alcohol_types_v2_malt_liquor,FALSE,74,74
+alcohol_types_v2_malt_liquor,true,26,3
+alcohol_types_v2_mead,false,2324,822
+alcohol_types_v2_mead,FALSE,74,74
+alcohol_types_v2_mead,true,22,11
+alcohol_types_v2_red_wine,false,1419,454
+alcohol_types_v2_red_wine,true,927,379
+alcohol_types_v2_red_wine,FALSE,38,38
+alcohol_types_v2_red_wine,TRUE,36,36
+alcohol_types_v2_rose_wine,false,2089,749
+alcohol_types_v2_rose_wine,true,257,84
+alcohol_types_v2_rose_wine,FALSE,71,71
+alcohol_types_v2_rose_wine,TRUE,3,3
+alcohol_types_v2_sake,false,2213,793
+alcohol_types_v2_sake,true,133,40
+alcohol_types_v2_sake,FALSE,71,71
+alcohol_types_v2_sake,TRUE,3,3
+alcohol_types_v2_sour_beer,false,2274,791
+alcohol_types_v2_sour_beer,FALSE,72,72
+alcohol_types_v2_sour_beer,true,72,42
+alcohol_types_v2_sour_beer,TRUE,2,2
+alcohol_types_v2_sparkling_wine,false,1922,722
+alcohol_types_v2_sparkling_wine,true,424,111
+alcohol_types_v2_sparkling_wine,FALSE,69,69
+alcohol_types_v2_sparkling_wine,TRUE,5,5
+alcohol_types_v2_spiritsliquorshard_alcohol,false,1517,551
+alcohol_types_v2_spiritsliquorshard_alcohol,true,829,282
+alcohol_types_v2_spiritsliquorshard_alcohol,FALSE,55,55
+alcohol_types_v2_spiritsliquorshard_alcohol,TRUE,19,19
+alcohol_types_v2_unspecified,false,2345,832
+alcohol_types_v2_unspecified,FALSE,74,74
+alcohol_types_v2_unspecified,true,1,1
+alcohol_types_v2_white_wine,false,1658,589
+alcohol_types_v2_white_wine,true,688,244
+alcohol_types_v2_white_wine,FALSE,51,51
+alcohol_types_v2_white_wine,TRUE,23,23
+alcohol_types_white_wine,false,24569,21881
+alcohol_types_white_wine,true,10036,9042
+alcohol_types_white_wine,FALSE,1,1
+allergic_to_i_have_no_food_allergies_that_i_know_of,true,20555,17327
+allergic_to_i_have_no_food_allergies_that_i_know_of,false,16437,14446
+allergic_to_i_have_no_food_allergies_that_i_know_of,TRUE,60,60
+allergic_to_i_have_no_food_allergies_that_i_know_of,FALSE,15,15
+allergic_to_peanuts,false,36449,31260
+allergic_to_peanuts,true,543,513
+allergic_to_peanuts,FALSE,73,73
+allergic_to_peanuts,TRUE,2,2
+allergic_to_shellfish,false,36247,31142
+allergic_to_shellfish,true,745,631
+allergic_to_shellfish,FALSE,71,71
+allergic_to_shellfish,TRUE,4,4
+allergic_to_tree_nuts,false,36477,31292
+allergic_to_tree_nuts,true,515,481
+allergic_to_tree_nuts,FALSE,73,73
+allergic_to_tree_nuts,TRUE,2,2
+allergic_to_unspecified,false,26739,22180
+allergic_to_unspecified,true,10253,9593
+allergic_to_unspecified,FALSE,75,75
+alzheimers,I do not have this condition,29904,25719
+alzheimers,"Diagnosed by a medical professional (doctor, physician assistant)",334,80
+alzheimers,Self-diagnosed,26,16
+alzheimers,Diagnosed by an alternative medicine practitioner,7,6
+animal_gender,male,37,9
+animal_gender,female,26,9
+animal_origin,shelter,21,7
+animal_origin,breeder,19,4
+animal_origin,home,19,6
+animal_origin,wild,4,1
+animal_type,dog,54,16
+animal_type,cat,6,2
+animal_type,large mammal,2,0
+animal_type,bird,2,0
+animal_type,small mammal,1,0
+animal_type,reptile,1,1
+anonymized_name,BLANK1.1A.AG59,72,0
+anonymized_name,BLANK236.4A,32,0
+anonymized_name,BLANK245.1A,8,0
+anonymized_name,blank275.2F,4,0
+anonymized_name,BLANK2.2C,3,0
+anonymized_name,BLANK2.2E,3,0
+anonymized_name,BLANK2.2D,3,0
+anonymized_name,BLANK2.2F,3,0
+anonymized_name,BLANK2.2G,3,0
+anonymized_name,BLANK2.2H,3,0
+antibiotic_history,I have not taken antibiotics in the past year.,23056,20099
+antibiotic_history,Year,5142,4522
+antibiotic_history,6 months,4606,3970
+antibiotic_history,Month,1605,1373
+antibiotic_history,Week,862,687
+app_tracker_activityexercise,true,1189,446
+app_tracker_activityexercise,false,1180,393
+app_tracker_activityexercise,FALSE,46,46
+app_tracker_activityexercise,TRUE,28,28
+app_tracker_diet,false,2066,711
+app_tracker_diet,true,303,128
+app_tracker_diet,FALSE,62,62
+app_tracker_diet,TRUE,12,12
+app_tracker_i_do_not_track_any_of_my_activities,false,1524,559
+app_tracker_i_do_not_track_any_of_my_activities,true,845,280
+app_tracker_i_do_not_track_any_of_my_activities,FALSE,41,41
+app_tracker_i_do_not_track_any_of_my_activities,TRUE,33,33
+app_tracker_sleep,false,1584,514
+app_tracker_sleep,true,785,325
+app_tracker_sleep,FALSE,51,51
+app_tracker_sleep,TRUE,23,23
+app_tracker_unspecified,false,2357,835
+app_tracker_unspecified,FALSE,74,74
+app_tracker_unspecified,true,12,4
+appendix_removed,No,31463,27530
+appendix_removed,Yes,3586,3020
+appendix_removed,Not sure,291,142
+artificial_beverage_consumption,8-12 fl oz (237-355 ml),346,108
+artificial_beverage_consumption,4-8 fl oz (118-237 ml),220,74
+artificial_beverage_consumption,<4 fl oz (<118 ml),101,44
+artificial_beverage_consumption,12-16 fl oz (355-473 ml),96,44
+artificial_beverage_consumption,16-20 fl oz (473-591 ml),31,10
+artificial_beverage_consumption,>20 fl oz (>591 ml),17,8
+artificial_gi_disorder_types_constipation,false,3419,2264
+artificial_gi_disorder_types_constipation,FALSE,74,74
+artificial_gi_disorder_types_constipation,true,17,7
+artificial_gi_disorder_types_diarrhea,false,3398,2257
+artificial_gi_disorder_types_diarrhea,FALSE,74,74
+artificial_gi_disorder_types_diarrhea,true,38,14
+artificial_gi_disorder_types_soft_stools,false,3384,2245
+artificial_gi_disorder_types_soft_stools,FALSE,73,73
+artificial_gi_disorder_types_soft_stools,true,52,26
+artificial_gi_disorder_types_soft_stools,TRUE,1,1
+artificial_gi_disorder_types_stomachache,false,3378,2246
+artificial_gi_disorder_types_stomachache,FALSE,71,71
+artificial_gi_disorder_types_stomachache,true,58,25
+artificial_gi_disorder_types_stomachache,TRUE,3,3
+artificial_gi_disorder_types_unspecified,false,3435,2270
+artificial_gi_disorder_types_unspecified,FALSE,74,74
+artificial_gi_disorder_types_unspecified,true,1,1
+artificial_gi_disorders,No,1041,539
+artificial_gi_disorders,Yes,154,70
+artificial_sweetener_types_acesulfame_potassium,false,2200,777
+artificial_sweetener_types_acesulfame_potassium,FALSE,73,73
+artificial_sweetener_types_acesulfame_potassium,true,53,19
+artificial_sweetener_types_acesulfame_potassium,TRUE,1,1
+artificial_sweetener_types_aspartame,false,1994,707
+artificial_sweetener_types_aspartame,true,259,89
+artificial_sweetener_types_aspartame,FALSE,65,65
+artificial_sweetener_types_aspartame,TRUE,9,9
+artificial_sweetener_types_monk_fruit,false,1988,708
+artificial_sweetener_types_monk_fruit,true,265,88
+artificial_sweetener_types_monk_fruit,FALSE,65,65
+artificial_sweetener_types_monk_fruit,TRUE,9,9
+artificial_sweetener_types_saccharin,false,2196,783
+artificial_sweetener_types_saccharin,FALSE,73,73
+artificial_sweetener_types_saccharin,true,57,13
+artificial_sweetener_types_saccharin,TRUE,1,1
+artificial_sweetener_types_stevia,false,1878,639
+artificial_sweetener_types_stevia,true,375,157
+artificial_sweetener_types_stevia,FALSE,67,67
+artificial_sweetener_types_stevia,TRUE,7,7
+artificial_sweetener_types_sucralose,false,2069,718
+artificial_sweetener_types_sucralose,true,184,78
+artificial_sweetener_types_sucralose,FALSE,72,72
+artificial_sweetener_types_sucralose,TRUE,2,2
+artificial_sweetener_types_sugar_alcohols_sorbitol_xylitol_lactitol_mannitol_erythritol_and_maltitol,false,2015,698
+artificial_sweetener_types_sugar_alcohols_sorbitol_xylitol_lactitol_mannitol_erythritol_and_maltitol,true,238,98
+artificial_sweetener_types_sugar_alcohols_sorbitol_xylitol_lactitol_mannitol_erythritol_and_maltitol,FALSE,65,65
+artificial_sweetener_types_sugar_alcohols_sorbitol_xylitol_lactitol_mannitol_erythritol_and_maltitol,TRUE,9,9
+artificial_sweetener_types_unspecified,false,2215,786
+artificial_sweetener_types_unspecified,FALSE,74,74
+artificial_sweetener_types_unspecified,true,38,10
+artificial_sweeteners,Never,17681,15077
+artificial_sweeteners,Rarely (a few times/month),3995,3207
+artificial_sweeteners,Occasionally (1-2 times/week),1674,1302
+artificial_sweeteners,Regularly (3-5 times/week),1224,897
+artificial_sweeteners,Daily,1222,933
+artificial_sweeteners_food,Never,1562,745
+artificial_sweeteners_food,Rarely (a few times/month),685,336
+artificial_sweeteners_food,Occasionally (1-2 times/week),222,128
+artificial_sweeteners_food,Regularly (3-5 times/week),103,65
+artificial_sweeteners_food,Daily,58,50
+asd,I do not have this condition,29242,24889
+asd,"Diagnosed by a medical professional (doctor, physician assistant)",580,537
+asd,Self-diagnosed,288,246
+asd,Diagnosed by an alternative medicine practitioner,32,31
+atypical_sleep_time,No,2612,1276
+atypical_sleep_time,Yes,118,79
+atypical_sleep_time_how_long,More than 1 year,36,6
+atypical_sleep_time_how_long,Less than 1 year,2,2
+autoimmune,I do not have this condition,26031,22211
+autoimmune,"Diagnosed by a medical professional (doctor, physician assistant)",3633,3033
+autoimmune,Self-diagnosed,237,218
+autoimmune,Diagnosed by an alternative medicine practitioner,140,132
+beet_frequency,Never,4585,2998
+beet_frequency,Rarely (less than once/week),3250,1949
+beet_frequency,Occasionally (1-2 times/week),771,442
+beet_frequency,Regularly (3-5 times/week),175,100
+beet_frequency,Daily,53,30
+bmi_cat,Normal,18205,16339
+bmi_cat,Overweight,8791,7419
+bmi_cat,Obese,4625,3565
+bmi_cat,Underweight,2317,2220
+body_site,UBERON:feces,28395,26643
+body_site,UBERON:tongue,2580,2270
+body_site,UBERON:blood,1166,5
+body_site,UBERON:skin of head,832,578
+body_site,UBERON:skin of hand,719,599
+body_site,UBERON:nostril,300,298
+body_site,UBERON:vaginal introitus,149,145
+body_site,UBERON:skin of trunk,126,122
+body_site,UBERON:skin of leg,62,57
+body_site,UBERON:external auditory meatus,59,56
+body_site,UBERON:skin of axilla,59,59
+body_site,UBERON:eye,54,54
+body_site,UBERON:hair,21,19
+bowel_movement_frequency,One,14159,11886
+bowel_movement_frequency,Two,8103,7013
+bowel_movement_frequency,Less than one,3058,2584
+bowel_movement_frequency,Three,2169,1838
+bowel_movement_frequency,Four,579,466
+bowel_movement_frequency,Five or more,365,283
+bowel_movement_quality,I tend to have normal formed stool - Type 3 and 4,21451,18288
+bowel_movement_quality,"I tend to have diarrhea (watery stool) - Type 5, 6 and 7",4540,3880
+bowel_movement_quality,I tend to be constipated (have difficulty passing stool) - Type 1 and 2,3424,2888
+bowel_movement_quality,"I don't know, I do not have a point of reference",620,544
+bowel_movement_quality,I tend to have normal formed stool - type 3 and 4,4,2
+bowel_movement_quality,"I tend to have diarrhea (watery stool) - type 5, 6 and 7",1,0
+breastmilk_formula_ensure,No,27047,23980
+breastmilk_formula_ensure,Yes,442,387
+breastmilk_formula_ensure,I eat both solid food and formula/breast milk,287,253
+breastmilk_formula_ensure_v2,No,2097,808
+breastmilk_formula_ensure_v2,Yes,12,11
+cancer,I do not have this condition,21803,19074
+cancer,"Diagnosed by a medical professional (doctor, physician assistant)",1914,1475
+cancer,Diagnosed by an alternative medicine practitioner,11,4
+cancer,Self-diagnosed,2,1
+cancer_treatment,Surgery only,1182,895
+cancer_treatment,Chemotherapy,334,274
+cancer_treatment,Radiation therapy,264,180
+cancer_treatment,No treatment,117,96
+cancer_treatments_chemotherapy,false,1741,642
+cancer_treatments_chemotherapy,true,94,19
+cancer_treatments_chemotherapy,FALSE,71,71
+cancer_treatments_chemotherapy,TRUE,3,3
+cancer_treatments_homeopathic_medicines,false,1832,658
+cancer_treatments_homeopathic_medicines,FALSE,73,73
+cancer_treatments_homeopathic_medicines,true,3,3
+cancer_treatments_homeopathic_medicines,TRUE,1,1
+cancer_treatments_hormone_therapy,false,1817,653
+cancer_treatments_hormone_therapy,FALSE,72,72
+cancer_treatments_hormone_therapy,true,18,8
+cancer_treatments_hormone_therapy,TRUE,2,2
+cancer_treatments_hyperthermia,false,1835,661
+cancer_treatments_hyperthermia,FALSE,73,73
+cancer_treatments_hyperthermia,TRUE,1,1
+cancer_treatments_immunotherapy,false,1826,652
+cancer_treatments_immunotherapy,FALSE,73,73
+cancer_treatments_immunotherapy,true,9,9
+cancer_treatments_immunotherapy,TRUE,1,1
+cancer_treatments_none,false,1831,657
+cancer_treatments_none,FALSE,73,73
+cancer_treatments_none,true,4,4
+cancer_treatments_none,TRUE,1,1
+cancer_treatments_photodynamic_therapy,false,1835,661
+cancer_treatments_photodynamic_therapy,FALSE,74,74
+cancer_treatments_radiotherapy,false,1799,636
+cancer_treatments_radiotherapy,FALSE,70,70
+cancer_treatments_radiotherapy,true,36,25
+cancer_treatments_radiotherapy,TRUE,4,4
+cancer_treatments_stem_cell_transplant,false,1834,660
+cancer_treatments_stem_cell_transplant,FALSE,74,74
+cancer_treatments_stem_cell_transplant,true,1,1
+cancer_treatments_surgery,false,1665,571
+cancer_treatments_surgery,true,170,90
+cancer_treatments_surgery,FALSE,66,66
+cancer_treatments_surgery,TRUE,8,8
+cancer_treatments_targeted_medication_therapy,false,1804,651
+cancer_treatments_targeted_medication_therapy,FALSE,74,74
+cancer_treatments_targeted_medication_therapy,true,31,10
+cancer_treatments_unspecified,false,1835,661
+cancer_treatments_unspecified,FALSE,74,74
+cancer_types_adrenal_cancer,false,1838,661
+cancer_types_adrenal_cancer,FALSE,74,74
+cancer_types_bladder_cancer,false,1834,657
+cancer_types_bladder_cancer,FALSE,73,73
+cancer_types_bladder_cancer,true,4,4
+cancer_types_bladder_cancer,TRUE,1,1
+cancer_types_brain_cancer_includes_gliomas_and_glioblastomas,false,1838,661
+cancer_types_brain_cancer_includes_gliomas_and_glioblastomas,FALSE,74,74
+cancer_types_breast_cancer,false,1794,641
+cancer_types_breast_cancer,FALSE,70,70
+cancer_types_breast_cancer,true,44,20
+cancer_types_breast_cancer,TRUE,4,4
+cancer_types_cervical_cancer,false,1837,660
+cancer_types_cervical_cancer,FALSE,74,74
+cancer_types_cervical_cancer,true,1,1
+cancer_types_cholangiocarcinoma,false,1838,661
+cancer_types_cholangiocarcinoma,FALSE,74,74
+cancer_types_colon_cancer,false,1824,654
+cancer_types_colon_cancer,FALSE,74,74
+cancer_types_colon_cancer,true,14,7
+cancer_types_esophageal_cancer,false,1837,660
+cancer_types_esophageal_cancer,FALSE,74,74
+cancer_types_esophageal_cancer,true,1,1
+cancer_types_head_and_neck_cancer,false,1834,657
+cancer_types_head_and_neck_cancer,FALSE,74,74
+cancer_types_head_and_neck_cancer,true,4,4
+cancer_types_kidney_cancer,false,1834,657
+cancer_types_kidney_cancer,FALSE,74,74
+cancer_types_kidney_cancer,true,4,4
+cancer_types_leukemia,false,1770,660
+cancer_types_leukemia,FALSE,74,74
+cancer_types_leukemia,true,68,1
+cancer_types_liver_cancer,false,1836,659
+cancer_types_liver_cancer,FALSE,74,74
+cancer_types_liver_cancer,true,2,2
+cancer_types_lung_cancer,false,1837,660
+cancer_types_lung_cancer,FALSE,74,74
+cancer_types_lung_cancer,true,1,1
+cancer_types_lymphoma,false,1828,658
+cancer_types_lymphoma,FALSE,74,74
+cancer_types_lymphoma,true,10,3
+cancer_types_melanoma_skin,false,1795,635
+cancer_types_melanoma_skin,FALSE,73,73
+cancer_types_melanoma_skin,true,43,26
+cancer_types_melanoma_skin,TRUE,1,1
+cancer_types_ovarian_cancer,false,1837,661
+cancer_types_ovarian_cancer,FALSE,74,74
+cancer_types_ovarian_cancer,true,1,0
+cancer_types_pancreatic_cancer,false,1837,660
+cancer_types_pancreatic_cancer,FALSE,74,74
+cancer_types_pancreatic_cancer,true,1,1
+cancer_types_pheochromocytoma_and_paraganglioma_cancer,false,1838,661
+cancer_types_pheochromocytoma_and_paraganglioma_cancer,FALSE,74,74
+cancer_types_prostate_cancer,false,1805,644
+cancer_types_prostate_cancer,FALSE,72,72
+cancer_types_prostate_cancer,true,33,17
+cancer_types_prostate_cancer,TRUE,2,2
+cancer_types_rectal_cancer,false,1836,659
+cancer_types_rectal_cancer,FALSE,74,74
+cancer_types_rectal_cancer,true,2,2
+cancer_types_sarcoma,false,1831,660
+cancer_types_sarcoma,FALSE,73,73
+cancer_types_sarcoma,true,7,1
+cancer_types_sarcoma,TRUE,1,1
+cancer_types_stomach_cancer,false,1838,661
+cancer_types_stomach_cancer,FALSE,74,74
+cancer_types_testicular_germ_cell_cancer,false,1836,659
+cancer_types_testicular_germ_cell_cancer,FALSE,74,74
+cancer_types_testicular_germ_cell_cancer,true,2,2
+cancer_types_thyroid_cancer,false,1833,657
+cancer_types_thyroid_cancer,FALSE,74,74
+cancer_types_thyroid_cancer,true,5,4
+cancer_types_unspecified,false,1838,661
+cancer_types_unspecified,FALSE,74,74
+cancer_types_uterine_cancer,false,1836,659
+cancer_types_uterine_cancer,FALSE,74,74
+cancer_types_uterine_cancer,true,2,2
+cancer_types_uveal_melanoma,false,1838,661
+cancer_types_uveal_melanoma,FALSE,74,74
+cancer_v2,"No, I do not have this condition",1857,709
+cancer_v2,"Yes, diagnosed by a medical professional (doctor, physician assistant)",283,126
+cardiovascular_disease,I do not have this condition,28554,24507
+cardiovascular_disease,"Diagnosed by a medical professional (doctor, physician assistant)",1544,1151
+cardiovascular_disease,Self-diagnosed,39,33
+cardiovascular_disease,Diagnosed by an alternative medicine practitioner,7,7
+cat,No,26563,22995
+cat,Yes,8865,7742
+cat_location_v2,Indoors,410,175
+cat_location_v2,Both equally,115,49
+cat_location_v2,Outdoors,16,6
+cdiff,I do not have this condition,29147,24827
+cdiff,"Diagnosed by a medical professional (doctor, physician assistant)",548,427
+cdiff,Diagnosed by an alternative medicine practitioner,84,84
+cdiff,Self-diagnosed,48,46
+census_region,usa,15,0
+census_region,west,1,0
+chickenpox,Yes,27338,23966
+chickenpox,No,5745,4858
+chickenpox,Not sure,2178,1784
+clinical_condition,I do not have this condition,21667,19185
+clinical_condition,"Diagnosed by a medical professional (doctor, physician assistant)",5275,4696
+clinical_condition,Self-diagnosed,232,216
+clinical_condition,Diagnosed by an alternative medicine practitioner,110,110
+clinical_condition_v2,No,1699,578
+clinical_condition_v2,Yes,425,256
+collection_date,missing: control sample,146,0
+collection_date,2017-01-25T09:00:00,130,130
+collection_date,2020-24-7,120,0
+collection_date,2026-01-02,92,0
+collection_date,2017-02-07T09:00:00,87,87
+collection_date,2016-11-21T20:00:00,82,82
+collection_date,2020-24-5,77,0
+collection_date,8/23/21,70,0
+collection_date,2016-12-17T20:00:00,70,70
+collection_date,7/7/21,60,0
+collection_timestamp,2020-23-5,146,0
+collection_timestamp,2017-01-25T09:00:00,130,130
+collection_timestamp,2020-24-7,120,0
+collection_timestamp,2026-01-02,92,0
+collection_timestamp,2017-02-07T09:00:00,87,87
+collection_timestamp,2016-11-21T20:00:00,82,82
+collection_timestamp,2020-24-5,77,0
+collection_timestamp,2016-12-17T20:00:00,70,70
+collection_timestamp,8/23/21,70,0
+collection_timestamp,7/7/21,60,0
+condition_diagnosis,"Diagnosed by a medical professional (doctor, physician assistant)",412,243
+condition_diagnosis,Self-diagnosed,7,7
+condition_diagnosis,Diagnosed by an alternative medicine practitioner,5,5
+consume_animal_products_abx,Not sure,11822,9764
+consume_animal_products_abx,Yes,10731,9220
+consume_animal_products_abx,No,7655,6828
+contraceptive,No,27625,24487
+contraceptive,"""Yes, I am taking the """"pill""",1523,1398
+contraceptive,"Yes, I use a hormonal IUD (Mirena)",899,829
+contraceptive,"Yes, I use the NuvaRing",114,106
+contraceptive,"Yes, I use an injected contraceptive (DMPA)",104,88
+contraceptive,"Yes, I use a contraceptive patch (Ortho-Evra)",29,25
+contraceptive,"""Yes, I am taking the """"pill""""""",16,6
+contraceptive,"Yes, I use a hormonal iud (mirena)",1,0
+contraceptive_v2,No,1935,749
+contraceptive_v2,"Yes, I use a hormonal IUD/implant",114,36
+contraceptive_v2,"""Yes, I am taking the """"pill""""""",82,26
+contraceptive_v2,"No, I use a copper IUD",14,9
+contraceptive_v2,"Yes, I use a contraceptive vaginal ring",3,3
+contraceptive_v2,"Yes, I use an injected contraceptive",2,2
+contraceptive_v2,"Yes, I use a contraceptive patch",1,0
+coprophage,never,32,9
+coprophage,low,25,8
+coprophage,moderate,3,1
+coprophage,high,2,0
+cosmetics_frequency,Never,17553,15940
+cosmetics_frequency,Daily,7384,6112
+cosmetics_frequency,Rarely (a few times/month),3873,3132
+cosmetics_frequency,Regularly (3-5 times/week),3760,3112
+cosmetics_frequency,Occasionally (1-2 times/week),2721,2306
+country,usa,55,0
+country,United Kingdom,2,1
+country,USA,2,0
+country,Switzerland,1,1
+country_of_birth,United States,21588,17754
+country_of_birth,United Kingdom,6023,5945
+country_of_birth,Mexico,984,737
+country_of_birth,Canada,658,630
+country_of_birth,Japan,591,570
+country_of_birth,Australia,560,553
+country_of_birth,Spain,550,536
+country_of_birth,Germany,501,469
+country_of_birth,India,280,250
+country_of_birth,Ireland,249,245
+country_residence,United States,16397,12200
+country_residence,United Kingdom,5521,5437
+country_residence,Mexico,814,643
+country_residence,Spain,533,527
+country_residence,Japan,532,532
+country_residence,Canada,294,291
+country_residence,Australia,287,283
+country_residence,Germany,213,212
+country_residence,Ireland,183,182
+country_residence,Philippines,97,97
+covid_anxious,Not at all,3371,1907
+covid_anxious,One or two days,3161,2079
+covid_anxious,Several days per week,1395,918
+covid_anxious,Nearly every day,522,383
+covid_anxious,More than half the days,441,307
+covid_chronic_conditions,"['Immune disorder', 'Seasonal allergies']",10,2
+covid_chronic_conditions,"['Any autoimmune disease', 'Arthritis', 'Frequent or very bad headaches', 'Immune disorder']",8,0
+covid_chronic_conditions,"['Asthma or other lung problems', 'Seasonal allergies']",4,4
+covid_chronic_conditions,['Unspecified'],4,4
+covid_chronic_conditions,['Any autoimmune disease'],4,3
+covid_chronic_conditions,['Seasonal allergies'],4,4
+covid_chronic_conditions,['Hypertension'],3,1
+covid_chronic_conditions,"['Arthritis', 'Atrial Fibrillation or Atrial Flutter', 'Cancer', 'Deep vein thrombosis', 'Heart problems', 'Hypertension', 'Pulmonary embolism']",2,0
+covid_chronic_conditions,['Diabetes or high blood sugar'],2,2
+covid_chronic_conditions,['Serious acne or skin problems'],2,0
+covid_chronic_conditions,"['Diabetes or high blood sugar', 'Heart problems', 'Seasonal allergies']",2,1
+covid_chronic_conditions,['Asthma or other lung problems'],2,2
+covid_chronic_conditions,"['Arthritis', 'Asthma or other lung problems', 'Chronic Obstructive Pulmonary Disease (COPD)', 'Hypertension']",2,2
+covid_chronic_conditions,"['Asthma or other lung problems', 'Hypertension', 'Seasonal allergies']",1,1
+covid_chronic_conditions,"['Any autoimmune disease', 'Atrial Fibrillation or Atrial Flutter']",1,1
+covid_chronic_conditions,"['Diabetes or high blood sugar', 'Hypertension']",1,1
+covid_chronic_conditions,"['Arthritis', 'Diabetes or high blood sugar', 'Serious stomach or bowel problems']",1,1
+covid_chronic_conditions,['Frequent or very bad headaches'],1,0
+covid_chronic_conditions,"['Any autoimmune disease', 'Seasonal allergies']",1,1
+covid_chronic_conditions,"['Frequent or very bad headaches', 'Seasonal allergies', 'Serious stomach or bowel problems']",1,1
+covid_chronic_conditions,"['Any autoimmune disease', 'Arthritis', 'Asthma or other lung problems', 'Seasonal allergies']",1,1
+covid_chronic_conditions,['Atrial Fibrillation or Atrial Flutter'],1,1
+covid_chronic_conditions,['Serious stomach or bowel problems'],1,1
+covid_chronic_conditions,"['Any autoimmune disease', 'Asthma or other lung problems', 'Epilepsy or seizures', 'Seasonal allergies']",1,0
+covid_chronic_conditions,"['Kidney problems', 'Serious acne or skin problems']",1,1
+covid_chronic_conditions,"['Asthma or other lung problems', 'Cancer', 'Congestive Heart Failure', 'Frequent or very bad headaches', 'Kidney problems', 'Seasonal allergies', 'Serious stomach or bowel problems']",1,1
+covid_chronic_conditions_any_autoimmune_disease,false,34177,30622
+covid_chronic_conditions_any_autoimmune_disease,true,407,299
+covid_chronic_conditions_any_autoimmune_disease,No,2,0
+covid_chronic_conditions_any_autoimmune_disease,FALSE,1,1
+covid_chronic_conditions_arthritis,false,33849,30593
+covid_chronic_conditions_arthritis,true,737,328
+covid_chronic_conditions_arthritis,FALSE,1,1
+covid_chronic_conditions_asthma_or_other_lung_problems,false,33901,30464
+covid_chronic_conditions_asthma_or_other_lung_problems,true,685,457
+covid_chronic_conditions_asthma_or_other_lung_problems,FALSE,1,1
+covid_chronic_conditions_atrial_fibrillation_or_atrial_flutter,false,34431,30881
+covid_chronic_conditions_atrial_fibrillation_or_atrial_flutter,true,155,40
+covid_chronic_conditions_atrial_fibrillation_or_atrial_flutter,FALSE,1,1
+covid_chronic_conditions_cancer,false,34459,30859
+covid_chronic_conditions_cancer,true,127,62
+covid_chronic_conditions_cancer,FALSE,1,1
+covid_chronic_conditions_chronic_obstructive_pulmonary_disease_copd,false,34521,30896
+covid_chronic_conditions_chronic_obstructive_pulmonary_disease_copd,true,65,25
+covid_chronic_conditions_chronic_obstructive_pulmonary_disease_copd,FALSE,1,1
+covid_chronic_conditions_congestive_heart_failure,false,34563,30916
+covid_chronic_conditions_congestive_heart_failure,true,23,5
+covid_chronic_conditions_congestive_heart_failure,FALSE,1,1
+covid_chronic_conditions_deep_vein_thrombosis,false,34548,30897
+covid_chronic_conditions_deep_vein_thrombosis,true,38,24
+covid_chronic_conditions_deep_vein_thrombosis,FALSE,1,1
+covid_chronic_conditions_diabetes_or_high_blood_sugar,false,34095,30690
+covid_chronic_conditions_diabetes_or_high_blood_sugar,true,491,231
+covid_chronic_conditions_diabetes_or_high_blood_sugar,FALSE,1,1
+covid_chronic_conditions_epilepsy_or_seizures,false,34550,30904
+covid_chronic_conditions_epilepsy_or_seizures,true,36,17
+covid_chronic_conditions_epilepsy_or_seizures,FALSE,1,1
+covid_chronic_conditions_frequent_or_very_bad_headaches,false,34094,30551
+covid_chronic_conditions_frequent_or_very_bad_headaches,true,492,370
+covid_chronic_conditions_frequent_or_very_bad_headaches,FALSE,1,1
+covid_chronic_conditions_heart_disease__myocardial_infarction,false,34509,30895
+covid_chronic_conditions_heart_disease__myocardial_infarction,true,77,26
+covid_chronic_conditions_heart_disease__myocardial_infarction,FALSE,1,1
+covid_chronic_conditions_heart_problems,false,34299,30811
+covid_chronic_conditions_heart_problems,true,287,110
+covid_chronic_conditions_heart_problems,FALSE,1,1
+covid_chronic_conditions_hiv,false,34576,30913
+covid_chronic_conditions_hiv,true,10,8
+covid_chronic_conditions_hiv,FALSE,1,1
+covid_chronic_conditions_hypertension,false,33777,30542
+covid_chronic_conditions_hypertension,true,809,379
+covid_chronic_conditions_hypertension,FALSE,1,1
+covid_chronic_conditions_immune_disorder,false,34361,30766
+covid_chronic_conditions_immune_disorder,true,225,155
+covid_chronic_conditions_immune_disorder,FALSE,1,1
+covid_chronic_conditions_kidney_problems,false,34444,30861
+covid_chronic_conditions_kidney_problems,true,142,60
+covid_chronic_conditions_kidney_problems,FALSE,1,1
+covid_chronic_conditions_pulmonary_embolism,false,34562,30908
+covid_chronic_conditions_pulmonary_embolism,true,24,13
+covid_chronic_conditions_pulmonary_embolism,FALSE,1,1
+covid_chronic_conditions_seasonal_allergies,false,31869,29000
+covid_chronic_conditions_seasonal_allergies,true,2717,1921
+covid_chronic_conditions_seasonal_allergies,FALSE,1,1
+covid_chronic_conditions_serious_acne_or_skin_problems,false,34392,30807
+covid_chronic_conditions_serious_acne_or_skin_problems,true,194,114
+covid_chronic_conditions_serious_acne_or_skin_problems,FALSE,1,1
+covid_chronic_conditions_serious_stomach_or_bowel_problems,false,34276,30699
+covid_chronic_conditions_serious_stomach_or_bowel_problems,true,310,222
+covid_chronic_conditions_serious_stomach_or_bowel_problems,FALSE,1,1
+covid_chronic_conditions_stroke,false,34524,30901
+covid_chronic_conditions_stroke,true,62,20
+covid_chronic_conditions_stroke,FALSE,1,1
+covid_chronic_conditions_unspecified,false,34182,30573
+covid_chronic_conditions_unspecified,true,404,348
+covid_chronic_conditions_unspecified,FALSE,1,1
+covid_depressed,Not at all,5015,3056
+covid_depressed,One or two days,2490,1603
+covid_depressed,Several days per week,814,528
+covid_depressed,More than half the days,314,220
+covid_depressed,Nearly every day,246,180
+covid_difficulty_falling_asleep,Mild,2868,1780
+covid_difficulty_falling_asleep,Moderate,1306,836
+covid_difficulty_falling_asleep,Severe,321,207
+covid_difficulty_falling_asleep,Very Severe,67,52
+covid_difficulty_staying_asleep,Mild,3057,2031
+covid_difficulty_staying_asleep,Moderate,1622,1003
+covid_difficulty_staying_asleep,Severe,441,273
+covid_difficulty_staying_asleep,Very Severe,82,56
+covid_family_members,['None of the above'],41,31
+covid_family_members,"['Put into self-quarantine without symptoms (e.g. due to possible exposure)', 'Put into self-quarantine with symptoms']",13,0
+covid_family_members,['Fallen ill physically'],9,1
+covid_family_members,"['None of the above', 'Put into self-quarantine without symptoms (e.g. due to possible exposure)']",8,0
+covid_family_members,['Put into self-quarantine with symptoms'],7,5
+covid_family_members,"['Fallen ill physically', 'Put into self-quarantine with symptoms']",5,5
+covid_family_members,['Put into self-quarantine without symptoms (e.g. due to possible exposure)'],4,2
+covid_family_members,['Unspecified'],3,3
+covid_family_members,"['Hospitalized', 'Passed away', 'Put into self-quarantine with symptoms']",2,0
+covid_family_members,"['Put into self-quarantine without symptoms (e.g. due to possible exposure)', 'Put into self-quarantine with symptoms', 'Reduced ability to earn money']",1,1
+covid_family_members,"['Fallen ill physically', 'Passed away', 'Put into self-quarantine with symptoms']",1,1
+covid_family_members,"['Fallen ill physically', 'Put into self-quarantine without symptoms (e.g. due to possible exposure)', 'Put into self-quarantine with symptoms']",1,1
+covid_family_members_fallen_ill_physically,false,33780,30283
+covid_family_members_fallen_ill_physically,true,820,638
+covid_family_members_fallen_ill_physically,FALSE,1,1
+covid_family_members_hospitalized,false,34359,30739
+covid_family_members_hospitalized,true,241,182
+covid_family_members_hospitalized,FALSE,1,1
+covid_family_members_lost_job,false,34116,30588
+covid_family_members_lost_job,true,484,333
+covid_family_members_lost_job,FALSE,1,1
+covid_family_members_none_of_the_above,false,31504,28823
+covid_family_members_none_of_the_above,true,3096,2098
+covid_family_members_none_of_the_above,FALSE,1,1
+covid_family_members_passed_away,false,34394,30772
+covid_family_members_passed_away,true,206,149
+covid_family_members_passed_away,FALSE,1,1
+covid_family_members_put_into_self_quarantine_with_symptoms,false,33372,30038
+covid_family_members_put_into_self_quarantine_with_symptoms,true,1228,883
+covid_family_members_put_into_self_quarantine_with_symptoms,FALSE,1,1
+covid_family_members_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure,false,33671,30272
+covid_family_members_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure,true,929,649
+covid_family_members_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure,FALSE,1,1
+covid_family_members_reduced_ability_to_earn_money,false,33729,30308
+covid_family_members_reduced_ability_to_earn_money,true,871,613
+covid_family_members_reduced_ability_to_earn_money,FALSE,1,1
+covid_family_members_unspecified,false,34433,30779
+covid_family_members_unspecified,true,167,142
+covid_family_members_unspecified,FALSE,1,1
+covid_happened_to_you,['None of the above'],50,31
+covid_happened_to_you,"['Fallen ill physically', 'Put into self-quarantine without symptoms (e.g. due to possible exposure)', 'Put into self-quarantine with symptoms']",12,1
+covid_happened_to_you,['Put into self-quarantine without symptoms (e.g. due to possible exposure)'],10,5
+covid_happened_to_you,"['Put into self-quarantine without symptoms (e.g. due to possible exposure)', 'Put into self-quarantine with symptoms']",9,1
+covid_happened_to_you,['Put into self-quarantine with symptoms'],4,1
+covid_happened_to_you,"['Fallen ill physically', 'Put into self-quarantine with symptoms']",2,2
+covid_happened_to_you,['Unspecified'],2,2
+covid_happened_to_you,['Fallen ill physically'],1,1
+covid_happened_to_you_fallen_ill_physically,false,33993,30405
+covid_happened_to_you_fallen_ill_physically,true,607,516
+covid_happened_to_you_fallen_ill_physically,FALSE,1,1
+covid_happened_to_you_hospitalized,false,34581,30909
+covid_happened_to_you_hospitalized,true,19,12
+covid_happened_to_you_hospitalized,FALSE,1,1
+covid_happened_to_you_lost_job,false,34351,30751
+covid_happened_to_you_lost_job,true,249,170
+covid_happened_to_you_lost_job,FALSE,1,1
+covid_happened_to_you_none_of_the_above,false,31125,28632
+covid_happened_to_you_none_of_the_above,true,3475,2289
+covid_happened_to_you_none_of_the_above,FALSE,1,1
+covid_happened_to_you_put_into_self_quarantine_with_symptoms,false,33783,30291
+covid_happened_to_you_put_into_self_quarantine_with_symptoms,true,817,630
+covid_happened_to_you_put_into_self_quarantine_with_symptoms,FALSE,1,1
+covid_happened_to_you_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure,false,33956,30461
+covid_happened_to_you_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure,true,644,460
+covid_happened_to_you_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure,FALSE,1,1
+covid_happened_to_you_reduced_ability_to_earn_money,false,33913,30429
+covid_happened_to_you_reduced_ability_to_earn_money,true,687,492
+covid_happened_to_you_reduced_ability_to_earn_money,FALSE,1,1
+covid_happened_to_you_unspecified,false,34437,30785
+covid_happened_to_you_unspecified,true,163,136
+covid_happened_to_you_unspecified,FALSE,1,1
+covid_interest_pleasure,Not at all,4983,3050
+covid_interest_pleasure,One or two days,2358,1499
+covid_interest_pleasure,Several days per week,892,622
+covid_interest_pleasure,More than half the days,309,202
+covid_interest_pleasure,Nearly every day,299,203
+covid_left_home,Every day,2364,1652
+covid_left_home,1-2 days per week,1489,988
+covid_left_home,Several days per week,1396,998
+covid_left_home,A few days per week,966,667
+covid_left_home,Not at all,479,400
+covid_level_of_wellbeing,Very good,3093,1854
+covid_level_of_wellbeing,Good,2980,1937
+covid_level_of_wellbeing,Fair,1331,924
+covid_level_of_wellbeing,Excellent,1137,616
+covid_level_of_wellbeing,Poor,318,239
+covid_level_of_wellbeing,Very poor,33,27
+covid_likely_exposure_no,false,30399,27890
+covid_likely_exposure_no,true,6591,3882
+covid_likely_exposure_no,TRUE,55,55
+covid_likely_exposure_no,FALSE,20,20
+covid_likely_exposure_unspecified,false,36753,31591
+covid_likely_exposure_unspecified,true,237,181
+covid_likely_exposure_unspecified,FALSE,75,75
+covid_likely_exposure_yes_someone_with_medical_diagnosis_but_no_test,false,36851,31666
+covid_likely_exposure_yes_someone_with_medical_diagnosis_but_no_test,true,139,106
+covid_likely_exposure_yes_someone_with_medical_diagnosis_but_no_test,FALSE,74,74
+covid_likely_exposure_yes_someone_with_medical_diagnosis_but_no_test,TRUE,1,1
+covid_likely_exposure_yes_someone_with_positive_test,false,35614,30736
+covid_likely_exposure_yes_someone_with_positive_test,true,1376,1036
+covid_likely_exposure_yes_someone_with_positive_test,FALSE,69,69
+covid_likely_exposure_yes_someone_with_positive_test,TRUE,6,6
+covid_likely_exposure_yes_someone_with_possible_symptoms_but_no_diagnosis_by_doctor,false,36388,31335
+covid_likely_exposure_yes_someone_with_possible_symptoms_but_no_diagnosis_by_doctor,true,602,437
+covid_likely_exposure_yes_someone_with_possible_symptoms_but_no_diagnosis_by_doctor,FALSE,67,67
+covid_likely_exposure_yes_someone_with_possible_symptoms_but_no_diagnosis_by_doctor,TRUE,8,8
+covid_patient_care,No,7953,4932
+covid_patient_care,Yes,1009,690
+covid_patient_care_ppe,"Always, as recommended",228,165
+covid_patient_care_ppe,Most of the time,35,25
+covid_patient_care_ppe,Rarely,24,14
+covid_patient_care_seven_days,No,1151,819
+covid_patient_care_seven_days,Yes,341,240
+covid_patient_care_seven_days_confirmed,No,1180,853
+covid_patient_care_seven_days_confirmed,Yes,55,41
+covid_quality_of_life,Not at all,3830,2441
+covid_quality_of_life,Barely noticeable,2203,1488
+covid_quality_of_life,Somewhat noticeable,1272,866
+covid_quality_of_life,Quite Noticeable,318,231
+covid_quality_of_life,Very noticeable,148,103
+covid_quality_of_life,Quite noticeable,1,0
+covid_rideshare,No,6035,4171
+covid_rideshare,Yes,2842,1383
+covid_sleep_interference,Not at all,4193,2708
+covid_sleep_interference,Interfering,1546,1052
+covid_sleep_interference,Somewhat interfering,1434,966
+covid_sleep_interference,Quite interfering,450,294
+covid_sleep_interference,Very interfering,201,144
+covid_sleep_pattern,Moderately satisfied,2689,1787
+covid_sleep_pattern,Satisfied,2653,1640
+covid_sleep_pattern,Dissatisfied,1754,1117
+covid_sleep_pattern,Very satisfied,1382,775
+covid_sleep_pattern,Very dissatisfied,452,304
+covid_suspected_positive,No symptoms or signs,7126,4208
+covid_suspected_positive,"Yes, with a positive test",644,482
+covid_suspected_positive,"Yes, have had some possible symptoms but tested negative",510,408
+covid_suspected_positive,"Yes, have had some possible symptoms, but no diagnosis by doctor",385,303
+covid_suspected_positive,"Yes, medical diagnosis, but no test",44,32
+covid_symptoms_chest_pain_or_tightness_in_chest,false,36630,31521
+covid_symptoms_chest_pain_or_tightness_in_chest,true,346,251
+covid_symptoms_chest_pain_or_tightness_in_chest,FALSE,70,70
+covid_symptoms_chest_pain_or_tightness_in_chest,TRUE,5,5
+covid_symptoms_cough,false,35587,30823
+covid_symptoms_cough,true,1389,949
+covid_symptoms_cough,FALSE,60,60
+covid_symptoms_cough,TRUE,15,15
+covid_symptoms_diarrhea,false,35978,31165
+covid_symptoms_diarrhea,true,998,607
+covid_symptoms_diarrhea,FALSE,64,64
+covid_symptoms_diarrhea,TRUE,11,11
+covid_symptoms_fatigue,false,34831,30389
+covid_symptoms_fatigue,true,2145,1383
+covid_symptoms_fatigue,FALSE,53,53
+covid_symptoms_fatigue,TRUE,22,22
+covid_symptoms_fever,false,36036,31089
+covid_symptoms_fever,true,940,683
+covid_symptoms_fever,FALSE,71,71
+covid_symptoms_fever,TRUE,4,4
+covid_symptoms_headaches,false,1827,673
+covid_symptoms_headaches,true,562,178
+covid_symptoms_headaches,FALSE,63,63
+covid_symptoms_headaches,TRUE,11,11
+covid_symptoms_lack_of_appetitie,false,36353,31358
+covid_symptoms_lack_of_appetitie,true,623,414
+covid_symptoms_lack_of_appetitie,FALSE,73,73
+covid_symptoms_lack_of_appetitie,TRUE,2,2
+covid_symptoms_loss_of_taste_or_smell,false,36606,31475
+covid_symptoms_loss_of_taste_or_smell,true,370,297
+covid_symptoms_loss_of_taste_or_smell,FALSE,75,75
+covid_symptoms_muscle_aches,false,1986,695
+covid_symptoms_muscle_aches,true,403,156
+covid_symptoms_muscle_aches,FALSE,63,63
+covid_symptoms_muscle_aches,TRUE,11,11
+covid_symptoms_nausea,false,36431,31426
+covid_symptoms_nausea,true,545,346
+covid_symptoms_nausea,FALSE,67,67
+covid_symptoms_nausea,TRUE,8,8
+covid_symptoms_none_of_the_above,false,1641,596
+covid_symptoms_none_of_the_above,true,748,255
+covid_symptoms_none_of_the_above,FALSE,50,50
+covid_symptoms_none_of_the_above,TRUE,24,24
+covid_symptoms_runny_or_stuffy_nose,false,1876,602
+covid_symptoms_runny_or_stuffy_nose,true,513,249
+covid_symptoms_runny_or_stuffy_nose,FALSE,54,54
+covid_symptoms_runny_or_stuffy_nose,TRUE,20,20
+covid_symptoms_shortness_of_breath,false,36468,31428
+covid_symptoms_shortness_of_breath,true,508,344
+covid_symptoms_shortness_of_breath,FALSE,72,72
+covid_symptoms_shortness_of_breath,TRUE,3,3
+covid_symptoms_shortness_of_breath_or_difficulty_breathing,false,2333,832
+covid_symptoms_shortness_of_breath_or_difficulty_breathing,FALSE,72,72
+covid_symptoms_shortness_of_breath_or_difficulty_breathing,true,56,19
+covid_symptoms_shortness_of_breath_or_difficulty_breathing,TRUE,2,2
+covid_symptoms_sore_throat,false,35619,30790
+covid_symptoms_sore_throat,true,1357,982
+covid_symptoms_sore_throat,FALSE,64,64
+covid_symptoms_sore_throat,TRUE,11,11
+covid_symptoms_stay_home,Yes,1838,1435
+covid_symptoms_stay_home,No,1035,735
+covid_symptoms_unspecified,false,36370,31316
+covid_symptoms_unspecified,true,606,456
+covid_symptoms_unspecified,FALSE,74,74
+covid_symptoms_unspecified,TRUE,1,1
+covid_symptoms_wheezing,false,2335,831
+covid_symptoms_wheezing,FALSE,74,74
+covid_symptoms_wheezing,true,54,20
+covid_times_infected,1,918,374
+covid_times_infected,2,629,214
+covid_times_infected,0,419,174
+covid_times_infected,3 or more,203,77
+covid_waking_up_early,Mild,2547,1672
+covid_waking_up_early,Moderate,1219,799
+covid_waking_up_early,Severe,383,261
+covid_waking_up_early,Very Severe,90,66
+covid_worried_sleep,Not at all,4330,2859
+covid_worried_sleep,A little worried,2275,1495
+covid_worried_sleep,Somewhat worried,852,548
+covid_worried_sleep,Quite worried,310,215
+covid_worried_sleep,Very worried,104,76
+covid_worrying,Not at all,5483,3345
+covid_worrying,One or two days,1990,1290
+covid_worrying,Several days per week,800,499
+covid_worrying,Nearly every day,319,231
+covid_worrying,More than half the days,283,212
+csection,No,30016,26088
+csection,Yes,3799,3396
+csection,Not sure,1482,1162
+dark_mode_on,Yes,1417,662
+dark_mode_on,No,907,487
+dark_mode_on,I do not use these devices before bed,396,197
+deodorant_use,I use deodorant,13985,11931
+deodorant_use,I do not use deodorant or an antiperspirant,8651,7854
+deodorant_use,I use an antiperspirant,7369,6583
+deodorant_use,"Not sure, but I use some form of deodorant/antiperspirant",5158,4277
+deodorant_use,I use both,197,54
+depression_bipolar_schizophrenia,I do not have this condition,3655,3628
+depression_bipolar_schizophrenia,"Diagnosed by a medical professional (doctor, physician assistant)",664,660
+depression_bipolar_schizophrenia,Self-diagnosed,204,204
+depression_bipolar_schizophrenia,Diagnosed by an alternative medicine practitioner,23,23
+description,American Gut Project Stool sample,29018,26962
+description,american gut control,4563,0
+description,American Gut Project Mouth sample,2586,2269
+description,Microsetta Initiative Stool sample,1573,243
+description,American Gut Project blood skin prick sample,1166,5
+description,American Gut Project Forehead sample,833,578
+description,Microsetta Initiative cheek skin sample,401,350
+description,American Gut Project Left Hand sample,397,295
+description,American Gut Project Right Hand sample,322,304
+description,American Gut Project Nares sample,202,202
+diabetes,I do not have this condition,33881,29631
+diabetes,"Diagnosed by a medical professional (doctor, physician assistant)",1153,771
+diabetes,Self-diagnosed,35,33
+diabetes,Diagnosed by an alternative medicine practitioner,13,13
+diabetes_type,Type II diabetes,720,451
+diabetes_type,Type I diabetes,110,83
+diabetes_type,Gestational diabetes,50,40
+diabetes_type_v2,Type II diabetes,17,14
+diabetes_type_v2,Prediabetes,12,6
+diabetes_type_v2,Type I diabetes,6,6
+diabetes_type_v2,Gestational diabetes,3,2
+diet,omnivore,41,11
+diet,carnivore,18,7
+diet,herbivore,5,0
+diet_type,Omnivore,28838,24982
+diet_type,Omnivore but do not eat red meat,2231,1925
+diet_type,Vegetarian but eat seafood,1801,1624
+diet_type,Vegetarian,1404,1289
+diet_type,Vegan,829,744
+dna_extracted,TRUE,42259,31830
+dna_extracted,FALSE,124,6
+dog,No,23440,20530
+dog,Yes,12033,10254
+dog_location_v2,Indoors,769,271
+dog_location_v2,Both equally,173,70
+dog_location_v2,Outdoors,17,1
+dominant_hand,I am right handed,31250,27099
+dominant_hand,I am left handed,3178,2784
+dominant_hand,I am ambidextrous,892,754
+drinking_water_source,City,15310,14101
+drinking_water_source,Filtered,11696,10316
+drinking_water_source,Bottled,4192,3625
+drinking_water_source,Well,1910,1783
+drinking_water_source,Not sure,585,460
+drinking_water_source,filtered,3,0
+drinking_water_source,city,2,1
+drinking_water_source,well,1,1
+drinks_per_session,1-2,6979,5822
+drinks_per_session,1,4578,3643
+drinks_per_session,I don't drink,4169,3402
+drinks_per_session,2-3,2875,2496
+drinks_per_session,3-4,1086,1010
+drinks_per_session,4+,715,656
+drinks_per_session,2-Jan,19,19
+drinks_per_session,3-Feb,8,8
+economic_region,far west,1,0
+elevation,193,5078,0
+elevation,49.7,1,0
+elevation,203,1,0
+elevation,212,1,0
+elevation,211,1,0
+elevation,210,1,0
+elevation,209,1,0
+elevation,208,1,0
+elevation,207,1,0
+elevation,206,1,0
+elevation,205,1,0
+elevation,204,1,0
+elevation,202,1,0
+elevation,340,1,1
+elevation,201,1,0
+elevation,200,1,0
+elevation,199,1,0
+elevation,198,1,0
+elevation,197,1,0
+elevation,196,1,0
+elevation,195,1,0
+elevation,194,1,0
+elevation,175.9,1,0
+elevation,213,1,0
+empo_1,Host-associated,37141,31830
+empo_1,control,4566,0
+empo_1,Control,564,0
+empo_2,Animal,37141,31830
+empo_2,negative,4563,0
+empo_2,Negative,564,0
+empo_2,positive,3,0
+empo_3,Animal distal gut,30604,27218
+empo_3,sterile water blank,4563,0
+empo_3,Animal secretion,2893,2567
+empo_3,Animal surface,2478,2040
+empo_3,Animal corpus,1166,5
+empo_3,Sterile water blank,564,0
+empo_3,mock community,3,0
+empo_4,Sterile water blank,244,0
+env_biome,dense settlement biome,37141,31830
+env_biome,urban biome,5114,0
+env_feature,human-associated habitat,37141,31830
+env_feature,research facility,5114,0
+env_material,feces,30604,27218
+env_material,sterile water,5111,0
+env_material,saliva,2587,2270
+env_material,sebum,1632,1255
+env_material,blood,1166,5
+env_material,mucus,449,443
+env_material,sebum material,401,350
+env_material,ear wax,59,56
+env_material,tears,55,54
+env_material,cell culture,3,0
+env_package,human-gut,30604,27218
+env_package,misc environment,5130,0
+env_package,human-oral,2587,2270
+env_package,human-skin,2402,1967
+env_package,human-associated,1399,230
+env_package,air,193,39
+env_package,human-vaginal,149,145
+epilepsy_or_seizure_disorder,I do not have this condition,29816,25439
+epilepsy_or_seizure_disorder,"Diagnosed by a medical professional (doctor, physician assistant)",360,307
+epilepsy_or_seizure_disorder,Self-diagnosed,32,17
+epilepsy_or_seizure_disorder,Diagnosed by an alternative medicine practitioner,12,11
+exercise_frequency,Regularly (3-5 times/week),13131,11411
+exercise_frequency,Occasionally (1-2 times/week),8790,7722
+exercise_frequency,Daily,7197,6228
+exercise_frequency,Rarely (a few times/month),4859,4185
+exercise_frequency,Never,1408,1156
+exercise_intensity_low,false,1530,515
+exercise_intensity_low,true,835,324
+exercise_intensity_low,FALSE,50,50
+exercise_intensity_low,TRUE,24,24
+exercise_intensity_moderate,true,1498,539
+exercise_intensity_moderate,false,867,300
+exercise_intensity_moderate,TRUE,45,45
+exercise_intensity_moderate,FALSE,29,29
+exercise_intensity_unspecified,false,2365,839
+exercise_intensity_unspecified,FALSE,74,74
+exercise_intensity_vigorous,false,1893,651
+exercise_intensity_vigorous,true,472,188
+exercise_intensity_vigorous,FALSE,55,55
+exercise_intensity_vigorous,TRUE,19,19
+exercise_location,Both,12054,10442
+exercise_location,Outdoors,10022,8814
+exercise_location,Indoors,8134,7042
+exercise_location,Depends on the season,3524,3012
+exercise_location,None of the above,1094,928
+familiarity_with_microbiome,I was already familiar with it,592,88
+familiarity_with_microbiome,"I was already familiar with it, and I am actively trying to take care of my gut microbiome",434,230
+familiarity_with_microbiome,"I was already familiar with it, and I am actively trying to take care of all my various microbiomes",236,135
+familiarity_with_microbiome,"I had heard of it, but I didn't really know what it meant",163,15
+familiarity_with_microbiome,I was not familiar with it,152,7
+familiarity_with_microbiome,"I was already familiar with it, and I am actively trying to take care of my skin microbiome",13,3
+farm_animals,No,2138,810
+farm_animals,Yes,80,41
+fasting_type,I do not practice intermittent fasting,1561,555
+fasting_type,Daily time-restricted eating (TRE),322,203
+fasting_type,Periodic fasting,124,43
+fasting_type,Other,51,20
+fasting_type,24 hour fast (aka eat-stop-eat method),26,1
+fasting_type,Only during Ramadan,10,1
+fasting_type,Alternate day fasting,8,4
+fasting_type,5:2 method,3,2
+fed_as_infant,Primarily breast milk,14053,12273
+fed_as_infant,Primarily infant formula,7383,6115
+fed_as_infant,A mixture of breast milk and formula,4752,4128
+fed_as_infant,Not sure,4094,3309
+fermented_consumed_beer,false,35819,30867
+fermented_consumed_beer,true,722,532
+fermented_consumed_beer,FALSE,63,63
+fermented_consumed_beer,TRUE,12,12
+fermented_consumed_chicha,false,36537,31395
+fermented_consumed_chicha,FALSE,75,75
+fermented_consumed_chicha,true,4,4
+fermented_consumed_cider,false,36404,31306
+fermented_consumed_cider,true,137,93
+fermented_consumed_cider,FALSE,73,73
+fermented_consumed_cider,TRUE,2,2
+fermented_consumed_cottage_cheese,false,36015,31144
+fermented_consumed_cottage_cheese,true,526,255
+fermented_consumed_cottage_cheese,FALSE,69,69
+fermented_consumed_cottage_cheese,TRUE,6,6
+fermented_consumed_fermented_beansmisonatto,false,36063,31035
+fermented_consumed_fermented_beansmisonatto,true,478,364
+fermented_consumed_fermented_beansmisonatto,FALSE,69,69
+fermented_consumed_fermented_beansmisonatto,TRUE,6,6
+fermented_consumed_fermented_breadsourdoughinjera,false,36043,31052
+fermented_consumed_fermented_breadsourdoughinjera,true,498,347
+fermented_consumed_fermented_breadsourdoughinjera,FALSE,69,69
+fermented_consumed_fermented_breadsourdoughinjera,TRUE,6,6
+fermented_consumed_fermented_fish,false,36504,31384
+fermented_consumed_fermented_fish,FALSE,73,73
+fermented_consumed_fermented_fish,true,37,15
+fermented_consumed_fermented_fish,TRUE,2,2
+fermented_consumed_fermented_tofu,false,36465,31341
+fermented_consumed_fermented_tofu,true,76,58
+fermented_consumed_fermented_tofu,FALSE,71,71
+fermented_consumed_fermented_tofu,TRUE,4,4
+fermented_consumed_fish_sauce,false,36322,31276
+fermented_consumed_fish_sauce,true,219,123
+fermented_consumed_fish_sauce,FALSE,72,72
+fermented_consumed_fish_sauce,TRUE,3,3
+fermented_consumed_kefir_milk,false,35877,30921
+fermented_consumed_kefir_milk,true,664,478
+fermented_consumed_kefir_milk,FALSE,62,62
+fermented_consumed_kefir_milk,TRUE,13,13
+fermented_consumed_kefir_water,false,36464,31340
+fermented_consumed_kefir_water,true,77,59
+fermented_consumed_kefir_water,FALSE,75,75
+fermented_consumed_kimchi,false,35888,30926
+fermented_consumed_kimchi,true,653,473
+fermented_consumed_kimchi,FALSE,62,62
+fermented_consumed_kimchi,TRUE,13,13
+fermented_consumed_kombucha,false,35742,30855
+fermented_consumed_kombucha,true,799,544
+fermented_consumed_kombucha,FALSE,60,60
+fermented_consumed_kombucha,TRUE,15,15
+fermented_consumed_mead,false,36526,31389
+fermented_consumed_mead,FALSE,75,75
+fermented_consumed_mead,true,15,10
+fermented_consumed_other_1,false,644,450
+fermented_consumed_other_1,true,1,1
+fermented_consumed_pickled_vegetables,false,35680,30820
+fermented_consumed_pickled_vegetables,true,861,579
+fermented_consumed_pickled_vegetables,FALSE,66,66
+fermented_consumed_pickled_vegetables,TRUE,9,9
+fermented_consumed_sauerkraut,false,35727,30825
+fermented_consumed_sauerkraut,true,814,574
+fermented_consumed_sauerkraut,FALSE,60,60
+fermented_consumed_sauerkraut,TRUE,15,15
+fermented_consumed_sour_creamcreme_fraiche,false,36051,31139
+fermented_consumed_sour_creamcreme_fraiche,true,490,260
+fermented_consumed_sour_creamcreme_fraiche,FALSE,73,73
+fermented_consumed_sour_creamcreme_fraiche,TRUE,2,2
+fermented_consumed_tempeh,false,36402,31304
+fermented_consumed_tempeh,true,139,95
+fermented_consumed_tempeh,FALSE,67,67
+fermented_consumed_tempeh,TRUE,8,8
+fermented_consumed_unspecified,false,36352,31251
+fermented_consumed_unspecified,true,189,148
+fermented_consumed_unspecified,FALSE,74,74
+fermented_consumed_unspecified,TRUE,1,1
+fermented_consumed_wine,false,35665,30778
+fermented_consumed_wine,true,876,621
+fermented_consumed_wine,FALSE,60,60
+fermented_consumed_wine,TRUE,15,15
+fermented_consumed_yogurtlassi,false,34551,30153
+fermented_consumed_yogurtlassi,true,1990,1246
+fermented_consumed_yogurtlassi,FALSE,43,43
+fermented_consumed_yogurtlassi,TRUE,32,32
+fermented_foods_start,More than 10 years ago,615,270
+fermented_foods_start,Since infancy/childhood,499,203
+fermented_foods_start,I do not eat fermented foods,396,84
+fermented_foods_start,Within the last 10 years,239,110
+fermented_foods_start,Within the last 5 years,217,98
+fermented_foods_start,Within the last year,90,56
+fermented_frequency,Rarely (a few times/month),1040,558
+fermented_frequency,Occasionally (1-2 times/week),739,446
+fermented_frequency,Regularly (3-5 times/week),598,485
+fermented_frequency,Never,527,389
+fermented_frequency,Daily,389,313
+fermented_increased,I have not increased my intake,2091,1250
+fermented_increased,Year,555,409
+fermented_increased,6 months,357,284
+fermented_increased,Month,192,173
+fermented_increased,Week,49,28
+fermented_plant_frequency,Never,10629,9145
+fermented_plant_frequency,Rarely (less than once/week),9634,8523
+fermented_plant_frequency,Occasionally (1-2 times/week),3962,3617
+fermented_plant_frequency,Regularly (3-5 times/week),2288,2105
+fermented_plant_frequency,Daily,1624,1534
+fermented_produce_commercial_beer,false,36335,31213
+fermented_produce_commercial_beer,FALSE,75,75
+fermented_produce_commercial_beer,true,18,11
+fermented_produce_commercial_chicha,false,36353,31224
+fermented_produce_commercial_chicha,FALSE,75,75
+fermented_produce_commercial_cider,false,36351,31222
+fermented_produce_commercial_cider,FALSE,75,75
+fermented_produce_commercial_cider,true,2,2
+fermented_produce_commercial_cottage_cheese,false,36345,31223
+fermented_produce_commercial_cottage_cheese,FALSE,75,75
+fermented_produce_commercial_cottage_cheese,true,8,1
+fermented_produce_commercial_fermented_beansmisonatto,false,36351,31222
+fermented_produce_commercial_fermented_beansmisonatto,FALSE,75,75
+fermented_produce_commercial_fermented_beansmisonatto,true,2,2
+fermented_produce_commercial_fermented_breadsourdoughinjera,false,36348,31219
+fermented_produce_commercial_fermented_breadsourdoughinjera,FALSE,75,75
+fermented_produce_commercial_fermented_breadsourdoughinjera,true,5,5
+fermented_produce_commercial_fermented_fish,false,36351,31222
+fermented_produce_commercial_fermented_fish,FALSE,75,75
+fermented_produce_commercial_fermented_fish,true,2,2
+fermented_produce_commercial_fermented_tofu,false,36352,31223
+fermented_produce_commercial_fermented_tofu,FALSE,75,75
+fermented_produce_commercial_fermented_tofu,true,1,1
+fermented_produce_commercial_fish_sauce,false,36353,31224
+fermented_produce_commercial_fish_sauce,FALSE,75,75
+fermented_produce_commercial_i_do_not_produce_fermented_foods,true,1902,724
+fermented_produce_commercial_i_do_not_produce_fermented_foods,false,471,114
+fermented_produce_commercial_i_do_not_produce_fermented_foods,TRUE,62,62
+fermented_produce_commercial_i_do_not_produce_fermented_foods,FALSE,12,12
+fermented_produce_commercial_kefir_milk,false,36347,31220
+fermented_produce_commercial_kefir_milk,FALSE,75,75
+fermented_produce_commercial_kefir_milk,true,6,4
+fermented_produce_commercial_kefir_water,false,36353,31224
+fermented_produce_commercial_kefir_water,FALSE,75,75
+fermented_produce_commercial_kimchi,false,36332,31221
+fermented_produce_commercial_kimchi,FALSE,75,75
+fermented_produce_commercial_kimchi,true,21,3
+fermented_produce_commercial_kombucha,false,36343,31222
+fermented_produce_commercial_kombucha,FALSE,74,74
+fermented_produce_commercial_kombucha,true,10,2
+fermented_produce_commercial_kombucha,TRUE,1,1
+fermented_produce_commercial_mead,false,36352,31223
+fermented_produce_commercial_mead,FALSE,75,75
+fermented_produce_commercial_mead,true,1,1
+fermented_produce_commercial_other_1,false,645,451
+fermented_produce_commercial_pickled_vegetables,false,36339,31218
+fermented_produce_commercial_pickled_vegetables,FALSE,75,75
+fermented_produce_commercial_pickled_vegetables,true,14,6
+fermented_produce_commercial_sauerkraut,false,36339,31219
+fermented_produce_commercial_sauerkraut,FALSE,74,74
+fermented_produce_commercial_sauerkraut,true,14,5
+fermented_produce_commercial_sauerkraut,TRUE,1,1
+fermented_produce_commercial_sour_creamcreme_fraiche,false,36333,31222
+fermented_produce_commercial_sour_creamcreme_fraiche,FALSE,75,75
+fermented_produce_commercial_sour_creamcreme_fraiche,true,20,2
+fermented_produce_commercial_tempeh,false,36352,31223
+fermented_produce_commercial_tempeh,FALSE,74,74
+fermented_produce_commercial_tempeh,TRUE,1,1
+fermented_produce_commercial_tempeh,true,1,1
+fermented_produce_commercial_unspecified,false,34915,30000
+fermented_produce_commercial_unspecified,true,1438,1224
+fermented_produce_commercial_unspecified,FALSE,71,71
+fermented_produce_commercial_unspecified,TRUE,4,4
+fermented_produce_commercial_wine,false,36343,31221
+fermented_produce_commercial_wine,FALSE,75,75
+fermented_produce_commercial_wine,true,10,3
+fermented_produce_commercial_yogurtlassi,false,36312,31213
+fermented_produce_commercial_yogurtlassi,FALSE,75,75
+fermented_produce_commercial_yogurtlassi,true,41,11
+fermented_produce_personal_beer,false,36478,31343
+fermented_produce_personal_beer,true,74,58
+fermented_produce_personal_beer,FALSE,74,74
+fermented_produce_personal_beer,TRUE,1,1
+fermented_produce_personal_chicha,false,36550,31399
+fermented_produce_personal_chicha,FALSE,75,75
+fermented_produce_personal_chicha,true,2,2
+fermented_produce_personal_cider,false,36525,31380
+fermented_produce_personal_cider,FALSE,74,74
+fermented_produce_personal_cider,true,27,21
+fermented_produce_personal_cider,TRUE,1,1
+fermented_produce_personal_cottage_cheese,false,36521,31389
+fermented_produce_personal_cottage_cheese,FALSE,75,75
+fermented_produce_personal_cottage_cheese,true,31,12
+fermented_produce_personal_fermented_beansmisonatto,false,36504,31370
+fermented_produce_personal_fermented_beansmisonatto,FALSE,75,75
+fermented_produce_personal_fermented_beansmisonatto,true,48,31
+fermented_produce_personal_fermented_breadsourdoughinjera,false,36352,31264
+fermented_produce_personal_fermented_breadsourdoughinjera,true,200,137
+fermented_produce_personal_fermented_breadsourdoughinjera,FALSE,73,73
+fermented_produce_personal_fermented_breadsourdoughinjera,TRUE,2,2
+fermented_produce_personal_fermented_fish,false,36543,31400
+fermented_produce_personal_fermented_fish,FALSE,75,75
+fermented_produce_personal_fermented_fish,true,9,1
+fermented_produce_personal_fermented_tofu,false,36549,31398
+fermented_produce_personal_fermented_tofu,FALSE,75,75
+fermented_produce_personal_fermented_tofu,true,3,3
+fermented_produce_personal_fish_sauce,false,36541,31397
+fermented_produce_personal_fish_sauce,FALSE,75,75
+fermented_produce_personal_fish_sauce,true,11,4
+fermented_produce_personal_i_do_not_produce_fermented_foods,true,1464,538
+fermented_produce_personal_i_do_not_produce_fermented_foods,false,909,300
+fermented_produce_personal_i_do_not_produce_fermented_foods,TRUE,44,44
+fermented_produce_personal_i_do_not_produce_fermented_foods,FALSE,30,30
+fermented_produce_personal_kefir_milk,false,36314,31205
+fermented_produce_personal_kefir_milk,true,238,196
+fermented_produce_personal_kefir_milk,FALSE,71,71
+fermented_produce_personal_kefir_milk,TRUE,4,4
+fermented_produce_personal_kefir_water,false,36490,31362
+fermented_produce_personal_kefir_water,FALSE,75,75
+fermented_produce_personal_kefir_water,true,62,39
+fermented_produce_personal_kimchi,false,36342,31264
+fermented_produce_personal_kimchi,true,210,137
+fermented_produce_personal_kimchi,FALSE,74,74
+fermented_produce_personal_kimchi,TRUE,1,1
+fermented_produce_personal_kombucha,false,36276,31180
+fermented_produce_personal_kombucha,true,276,221
+fermented_produce_personal_kombucha,FALSE,68,68
+fermented_produce_personal_kombucha,TRUE,7,7
+fermented_produce_personal_mead,false,36538,31390
+fermented_produce_personal_mead,FALSE,75,75
+fermented_produce_personal_mead,true,14,11
+fermented_produce_personal_other_1,false,645,451
+fermented_produce_personal_pickled_vegetables,false,36139,31156
+fermented_produce_personal_pickled_vegetables,true,413,245
+fermented_produce_personal_pickled_vegetables,FALSE,73,73
+fermented_produce_personal_pickled_vegetables,TRUE,2,2
+fermented_produce_personal_sauerkraut,false,36130,31097
+fermented_produce_personal_sauerkraut,true,422,304
+fermented_produce_personal_sauerkraut,FALSE,67,67
+fermented_produce_personal_sauerkraut,TRUE,8,8
+fermented_produce_personal_sour_creamcreme_fraiche,false,36500,31378
+fermented_produce_personal_sour_creamcreme_fraiche,FALSE,75,75
+fermented_produce_personal_sour_creamcreme_fraiche,true,52,23
+fermented_produce_personal_tempeh,false,36540,31389
+fermented_produce_personal_tempeh,FALSE,75,75
+fermented_produce_personal_tempeh,true,12,12
+fermented_produce_personal_unspecified,false,35706,30687
+fermented_produce_personal_unspecified,true,846,714
+fermented_produce_personal_unspecified,FALSE,73,73
+fermented_produce_personal_unspecified,TRUE,2,2
+fermented_produce_personal_wine,false,36506,31380
+fermented_produce_personal_wine,FALSE,75,75
+fermented_produce_personal_wine,true,46,21
+fermented_produce_personal_yogurtlassi,false,36241,31199
+fermented_produce_personal_yogurtlassi,true,311,202
+fermented_produce_personal_yogurtlassi,FALSE,66,66
+fermented_produce_personal_yogurtlassi,TRUE,9,9
+fiber_supplement_types_apple_fiber,false,2338,824
+fiber_supplement_types_apple_fiber,FALSE,74,74
+fiber_supplement_types_apple_fiber,true,27,14
+fiber_supplement_types_functional_food_eg_chia_seeds_wheat_bran,false,2168,726
+fiber_supplement_types_functional_food_eg_chia_seeds_wheat_bran,true,197,112
+fiber_supplement_types_functional_food_eg_chia_seeds_wheat_bran,FALSE,63,63
+fiber_supplement_types_functional_food_eg_chia_seeds_wheat_bran,TRUE,11,11
+fiber_supplement_types_i_do_not_take_fiber_supplements,true,1507,500
+fiber_supplement_types_i_do_not_take_fiber_supplements,false,858,338
+fiber_supplement_types_i_do_not_take_fiber_supplements,TRUE,44,44
+fiber_supplement_types_i_do_not_take_fiber_supplements,FALSE,30,30
+fiber_supplement_types_i_take_a_supplement_but_do_not_know_what_kind,false,2312,819
+fiber_supplement_types_i_take_a_supplement_but_do_not_know_what_kind,FALSE,72,72
+fiber_supplement_types_i_take_a_supplement_but_do_not_know_what_kind,true,53,19
+fiber_supplement_types_i_take_a_supplement_but_do_not_know_what_kind,TRUE,2,2
+fiber_supplement_types_inulin_eg_fiber_choice,false,2313,797
+fiber_supplement_types_inulin_eg_fiber_choice,FALSE,68,68
+fiber_supplement_types_inulin_eg_fiber_choice,true,52,41
+fiber_supplement_types_inulin_eg_fiber_choice,TRUE,6,6
+fiber_supplement_types_methylcellulose_eg_citrucel,false,2319,827
+fiber_supplement_types_methylcellulose_eg_citrucel,FALSE,72,72
+fiber_supplement_types_methylcellulose_eg_citrucel,true,46,11
+fiber_supplement_types_methylcellulose_eg_citrucel,TRUE,2,2
+fiber_supplement_types_oat_fiber,false,2327,819
+fiber_supplement_types_oat_fiber,FALSE,74,74
+fiber_supplement_types_oat_fiber,true,38,19
+fiber_supplement_types_psyllium_eg_metamucil,false,2146,724
+fiber_supplement_types_psyllium_eg_metamucil,true,219,114
+fiber_supplement_types_psyllium_eg_metamucil,FALSE,67,67
+fiber_supplement_types_psyllium_eg_metamucil,TRUE,7,7
+fiber_supplement_types_unspecified,false,2358,835
+fiber_supplement_types_unspecified,FALSE,74,74
+fiber_supplement_types_unspecified,true,7,3
+fiber_supplement_types_wheat_dextrin_eg_benefiber,false,2334,820
+fiber_supplement_types_wheat_dextrin_eg_benefiber,FALSE,72,72
+fiber_supplement_types_wheat_dextrin_eg_benefiber,true,31,18
+fiber_supplement_types_wheat_dextrin_eg_benefiber,TRUE,2,2
+flossing_frequency,Daily,11989,10264
+flossing_frequency,Rarely (a few times/month),6788,6074
+flossing_frequency,Occasionally (1-2 times/week),6039,5113
+flossing_frequency,Regularly (3-5 times/week),5799,4893
+flossing_frequency,Never,4758,4353
+flu_vaccine_date,I have not gotten the flu vaccine in the past year.,18466,16954
+flu_vaccine_date,Year,7829,6163
+flu_vaccine_date,6 months,6965,5942
+flu_vaccine_date,Month,1347,1059
+flu_vaccine_date,Week,670,538
+food_source_human_food,false,5627,3470
+food_source_human_food,true,36,11
+food_source_pet_store_food,false,5608,3467
+food_source_pet_store_food,true,55,14
+food_source_unspecified,false,5661,3481
+food_source_unspecified,true,2,0
+food_source_wild_food,false,5649,3478
+food_source_wild_food,true,14,3
+food_special_grain_free,false,5642,3474
+food_special_grain_free,true,21,7
+food_special_organic,false,5647,3477
+food_special_organic,true,16,4
+food_special_unspecified,false,5623,3470
+food_special_unspecified,true,40,11
+food_type,dry,28,7
+food_type,both,22,7
+food_type,wet,14,4
+freq_abdominal_bloating,Never,1187,434
+freq_abdominal_bloating,Once per week,485,199
+freq_abdominal_bloating,2-3 days per week,295,125
+freq_abdominal_bloating,Daily,117,51
+freq_abdominal_bloating,4-6 days per week,116,39
+freq_abdominal_pain,Never,1367,523
+freq_abdominal_pain,Once per week,534,182
+freq_abdominal_pain,2-3 days per week,168,92
+freq_abdominal_pain,Daily,70,26
+freq_abdominal_pain,4-6 days per week,62,26
+freq_fiber_supplement,Daily,258,149
+freq_fiber_supplement,Occasionally (1-2 times/week),112,39
+freq_fiber_supplement,Regularly (3-5 times/week),103,67
+freq_fiber_supplement,Rarely (a few times/month),76,24
+freq_flatulence,Daily,744,296
+freq_flatulence,2-3 days per week,652,222
+freq_flatulence,Once per week,401,136
+freq_flatulence,4-6 days per week,296,135
+freq_flatulence,Never,104,58
+freq_migraines,A few times a year,250,85
+freq_migraines,Monthly,88,41
+freq_migraines,Weekly,44,16
+freq_migraines,Daily,10,1
+freq_rumbling_stomach,Never,996,381
+freq_rumbling_stomach,Once per week,580,222
+freq_rumbling_stomach,2-3 days per week,350,144
+freq_rumbling_stomach,Daily,133,52
+freq_rumbling_stomach,4-6 days per week,123,46
+frozen_dessert_frequency,Rarely (less than once/week),15348,13338
+frozen_dessert_frequency,Never,7325,6707
+frozen_dessert_frequency,Occasionally (1-2 times/week),5512,4230
+frozen_dessert_frequency,Regularly (3-5 times/week),1768,1367
+frozen_dessert_frequency,Daily,304,213
+fruit_frequency,Regularly (3-5 times/week),9244,7632
+fruit_frequency,Daily,9070,7972
+fruit_frequency,Occasionally (1-2 times/week),6414,5455
+fruit_frequency,Rarely (less than once/week),4057,3509
+fruit_frequency,Never,1459,1273
+fungal_overgrowth,I do not have this condition,26022,21871
+fungal_overgrowth,Diagnosed by an alternative medicine practitioner,1304,1210
+fungal_overgrowth,"Diagnosed by a medical professional (doctor, physician assistant)",1234,1124
+fungal_overgrowth,Self-diagnosed,1089,1015
+gardening,Rarely (a few times/month),717,261
+gardening,Never,603,182
+gardening,Occasionally (1-2 times/week),572,217
+gardening,Regularly (3-5 times/week),259,136
+gardening,Daily,54,52
+gender_v2,Female,1369,489
+gender_v2,Male,794,330
+geo_loc_name,US:CA,10184,6633
+geo_loc_name,GB:England,6261,6179
+geo_loc_name,usa:ca:san diego,4537,0
+geo_loc_name,US:CO,1619,1293
+geo_loc_name,US:OK,1556,1048
+geo_loc_name,US:NY,1114,1082
+geo_loc_name,US:MA,1051,1021
+geo_loc_name,US:TX,878,855
+geo_loc_name,US:WA,844,805
+geo_loc_name,US:AZ,689,683
+gluten,No,28047,23940
+gluten,I do not eat gluten because it makes me feel bad,4215,3872
+gluten,"I was diagnosed with gluten allergy (anti-gluten IgG), but not celiac disease",746,705
+gluten,I was diagnosed with celiac disease,412,361
+has_cancer,"No, I no longer have cancer",186,103
+has_cancer,"Yes, I currently have cancer",95,21
+high_fat_red_meat_frequency,Rarely (less than once/week),12702,10728
+high_fat_red_meat_frequency,Occasionally (1-2 times/week),7821,6577
+high_fat_red_meat_frequency,Never,6549,5843
+high_fat_red_meat_frequency,Regularly (3-5 times/week),2727,2302
+high_fat_red_meat_frequency,Daily,256,216
+home_water_source,"Filtered tap water (pitcher, faucet or under the sink water purifiers, reverse osmosis systems, water softener)",1311,490
+home_water_source,Tap water,333,197
+home_water_source,"""Bottled* purified water (does not indicate """"spring water"""" or """"natural mineral water"""" on the label)""",158,23
+home_water_source,Natural mineral or spring water bottled* locally (i.e. in your country of residence),146,46
+home_water_source,Well water,70,53
+home_water_source,Other,20,11
+home_water_source,Not sure,16,0
+home_water_source,Natural mineral or spring water bottled* in another country in the European Union or the UK,9,7
+home_water_source,"I don't drink plain, unflavored water",7,2
+home_water_source,Natural mineral or spring water bottled* in another country not in the European Union or the UK,4,4
+home_water_treatment,No,1958,784
+home_water_treatment,Yes,110,41
+homecooked_meals_frequency,Daily,15527,13913
+homecooked_meals_frequency,Regularly (3-5 times/week),10582,8884
+homecooked_meals_frequency,Occasionally (1-2 times/week),2360,1807
+homecooked_meals_frequency,Rarely (less than once/week),1057,771
+homecooked_meals_frequency,Never,644,392
+host_age_units,years,35745,29578
+host_body_habitat,UBERON:feces,30604,27218
+host_body_habitat,UBERON:oral cavity,2587,2270
+host_body_habitat,UBERON:skin,2200,1765
+host_body_habitat,UBERON:blood,1166,5
+host_body_habitat,UBERON:nose,300,298
+host_body_habitat,UBERON:vagina,149,145
+host_body_habitat,UBERON:ear,59,56
+host_body_habitat,UBERON:eye,55,54
+host_body_habitat,UBERON:hair,21,19
+host_body_product,UBERON:feces,30604,27218
+host_body_product,UBERON:sebum,3387,1789
+host_body_product,UBERON:saliva,2587,2270
+host_body_product,UBERON:mucus,449,443
+host_body_product,UBERON:cerumen,59,56
+host_body_product,UBERON:tears,55,54
+host_body_site,UBERON:feces,30604,27218
+host_body_site,UBERON:tongue,2587,2270
+host_body_site,UBERON:blood,1166,5
+host_body_site,UBERON:skin of head,833,578
+host_body_site,UBERON:skin of hand,719,599
+host_body_site,UBERON:skin of cheek,401,350
+host_body_site,UBERON:nostril,300,298
+host_body_site,UBERON:vaginal introitus,149,145
+host_body_site,UBERON:skin of trunk,126,122
+host_body_site,UBERON:skin of leg,62,57
+host_body_site,UBERON:external auditory meatus,59,56
+host_body_site,UBERON:skin of axilla,59,59
+host_body_site,UBERON:eye,55,54
+host_body_site,UBERON:hair,21,19
+host_common_name,human,37141,31830
+host_height_units,cm,41749,31855
+host_scientific_name,homo sapiens,19,16
+host_subject_id,['ce7f4f3fccf59859b9917d20935457503f1f96c318bee968f87c6e1840f7e5b0372979de866f12463b79122938a438b447967c3cf12f157758f0890033f26884'],371,307
+host_subject_id,['c49a20c842aaa9c0d3785822239c2068e7fd443c79001d3f251c898337dde811f44b2bbb4c995b3dbc78c4c0273a29070d77f358decbbb18391bccfd8913ded4'],274,274
+host_subject_id,['7fd1c48d1591d99876934570c06dff76f59e34a8d8d71b516ab3f34ecf35586e4de9829178de1b29f797fd232edf20b4c598f780ff19d1948d329b0b08f377b6'],145,0
+host_subject_id,['f0bd8f93e88af4da79a10d5834448e47ed8c0ca317e6249f0ed8f2da1e6a9e9b81bcc8f6782bf109e4eb2bfbed2e4f15bfb2a5a859bfad340c4a739d94bd435a'],143,0
+host_subject_id,['80684d087e65858c76bf175a49136aea5ae095fe7ca1ebdad4da1c3155c0cbc960942b7c12de5cf66ecc157b1a405315f787e32e17902749e7618f08a19999e0'],65,65
+host_subject_id,['0f53816f977f045511594dcfc59a86e1aa6eb1be9baf0927eed0ccfe9b372f2c4eaac9b6f21a93bb801c452c45ce517eba0608a5ca49a3a6f8a4c2b2966e3ee4'],44,44
+host_subject_id,['86828972af07b08e1cde06f9282d628575f99dd2f749695f8ab5d71f6671c5517eb7ce16124a7d13a29d32d86a57ba551ae5f0b8f45879bca8fc311a973deccd'],43,43
+host_subject_id,['97fbc4b2afc752140269adedf567d90a37536ad0010c33569571b2c573de1f4ee4cc620e661cead4a89ac75007c1dbc904b7792f11ca679ff4bde3a80be75666'],39,39
+host_subject_id,['4b46d37d6afb3517bb136e47c2dcf7b063f9f4b6c598bbaebf17729e89ba989d3a00cd6c7f57cadda08703fe7c4cd7bdb4c4bdb2e611384d74e587549a3e6817'],39,39
+host_subject_id,['4fd422ca431160419573d5a9d921b8652bbca3c752bd68930d43df2c7b53789b83d0046bc9b86d367e306807ce97784f8e28731e66c53f1f00e49afc8cc10e89'],37,37
+host_taxid,9606,37141,31830
+host_weight_units,kg,41748,31854
+hours_outside,less than 2,27,13
+hours_outside,2-4,26,2
+hours_outside,4-8,4,1
+hours_outside,8+,2,1
+ibd,I do not have this condition,32548,28254
+ibd,"Diagnosed by a medical professional (doctor, physician assistant)",1473,1160
+ibd,Self-diagnosed,262,238
+ibd,Diagnosed by an alternative medicine practitioner,50,45
+ibd_diagnosed_as_type,Ileal Crohn's disease,106,2
+ibd_diagnosed_as_type,Ileal and Colonic Crohn's disease,79,2
+ibd_diagnosed_as_type,Colonic Crohn's disease,27,4
+ibd_diagnosed_as_type,Ulcerative Colitis,14,13
+ibd_diagnosed_as_type,Microcolitis,2,2
+ibd_diagnosis,Crohn's disease,3,3
+ibd_diagnosis,crohn's disease,1,0
+ibd_diagnosis,Ulcerative colitis,1,1
+ibd_diagnosis_refined,Colonic Crohn's Disease,376,332
+ibd_diagnosis_refined,Ulcerative colitis,256,230
+ibd_diagnosis_refined,Ileal Crohn's Disease,102,88
+ibd_diagnosis_refined,Microcolitis,37,33
+ibd_diagnosis_refined,Ileal and Colonic Crohn's Disease,35,35
+ibs,I do not have this condition,24254,20428
+ibs,"Diagnosed by a medical professional (doctor, physician assistant)",3686,3218
+ibs,Self-diagnosed,1622,1485
+ibs,Diagnosed by an alternative medicine practitioner,206,192
+irregular_menstrual_cycle,No,245,62
+irregular_menstrual_cycle,Yes,138,26
+irregular_menstrual_cycle,I don't know because I don't currently have periods (e.g. due to hormonal contraceptives),58,17
+irregular_menstrual_cycle,Not sure,9,2
+is_surfer,No,2046,791
+is_surfer,Yes,155,57
+keep_sample_for_thdmi,yes,2298,2298
+keep_sample_for_thdmi,no,1005,601
+kidney_disease,I do not have this condition,29418,25159
+kidney_disease,"Diagnosed by a medical professional (doctor, physician assistant)",654,483
+kidney_disease,Self-diagnosed,41,32
+kidney_disease,Diagnosed by an alternative medicine practitioner,12,12
+lactose,No,28958,25228
+lactose,Yes,5573,4722
+last_meal_time,7:00PM,425,164
+last_meal_time,8:00PM,330,126
+last_meal_time,6:30PM,314,95
+last_meal_time,6:00PM,253,114
+last_meal_time,7:30PM,214,93
+last_meal_time,9:00PM,133,56
+last_meal_time,8:30PM,96,38
+last_meal_time,5:00PM,94,44
+last_meal_time,10:00PM,66,19
+last_meal_time,5:30PM,47,30
+last_meal_time,9:30PM,36,9
+last_meal_time,11:00PM,23,7
+last_meal_time,10:30PM,15,3
+last_meal_time,4:30PM,11,10
+last_meal_time,12:00AM,11,3
+last_meal_time,9:30AM,9,1
+last_meal_time,11:30PM,7,1
+last_meal_time,4:00PM,5,5
+last_meal_time,10:30AM,4,1
+last_meal_time,3:00PM,4,4
+last_meal_time,1:00AM,3,3
+last_meal_time,6:00AM,3,3
+last_meal_time,2:00AM,2,2
+last_meal_time,1:00PM,1,1
+last_meal_time,2:30PM,1,1
+last_meal_time,3:30PM,1,1
+last_meal_time,2:00PM,1,1
+last_meal_time,2:30AM,1,1
+last_meal_time,10:00AM,1,1
+last_move,I have lived in my current state of residence for more than a year.,28044,23808
+last_move,Within the past year,1030,891
+last_move,Within the past 6 months,586,522
+last_move,Within the past 3 months,472,417
+last_move,Within the past month,225,208
+last_travel,I have not been outside of my country of residence in the past year.,18039,14729
+last_travel,1 year,5868,5312
+last_travel,3 months,4022,3750
+last_travel,6 months,3873,3517
+last_travel,Month,3247,3060
+level_of_education,Graduate or Professional degree,12029,10875
+level_of_education,Bachelor's degree,7071,6324
+level_of_education,Some college or technical school,3263,2753
+level_of_education,Some graduate school or professional,1996,1717
+level_of_education,High School or GED equilivant,1376,1167
+level_of_education,Associate's degree,1015,778
+level_of_education,Did not complete high school,864,806
+level_of_education,Graduate or professional degree,3,1
+level_of_education_v2,"Bachelor's degree (e.g. BA, BS)",792,248
+level_of_education_v2,"Master's degree (e.g. MS, MA)",616,276
+level_of_education_v2,"Doctorate (eg. PhD, EdD)",269,146
+level_of_education_v2,"Professional degree (e.g. MD,DDS, DVM)",164,79
+level_of_education_v2,Some college or technical school,138,46
+level_of_education_v2,"Associate's degree (e.g. AA, AS))",88,32
+level_of_education_v2,High school diploma or GED equivalent,36,10
+level_of_education_v2,Currently in K-12,35,4
+level_of_education_v2,No formal education,32,1
+level_of_education_v2,Other,20,1
+level_of_education_v2,Vocational training,12,5
+lifestage,Adult,29559,26250
+lifestage,Elderly,3187,1985
+lifestage,Child,1152,1095
+lifestage,Teen,754,715
+lifestage,Infant,346,340
+liver_disease,I do not have this condition,29134,24854
+liver_disease,"Diagnosed by a medical professional (doctor, physician assistant)",566,480
+liver_disease,Diagnosed by an alternative medicine practitioner,47,34
+liver_disease,Self-diagnosed,37,27
+living_status,lives with other animals and humans,31,9
+living_status,lives alone with humans,29,9
+living_status,lives with other animals/limited humans,3,0
+living_status,lives alone no/limited humans (shelter),1,0
+livingwith,No,22617,18882
+livingwith,Yes,10771,10079
+livingwith,Not sure,1651,1436
+lowgrain_diet_type,No,5048,5013
+lowgrain_diet_type,Yes,2372,2351
+lung_disease,I do not have this condition,30845,26861
+lung_disease,"Diagnosed by a medical professional (doctor, physician assistant)",3709,3090
+lung_disease,Self-diagnosed,92,72
+lung_disease,Diagnosed by an alternative medicine practitioner,48,43
+meal_count,3,1331,517
+meal_count,2,707,279
+meal_count,1,45,25
+meal_count,4,37,14
+meal_count,More than 4,14,7
+meat_eggs_frequency,Regularly (3-5 times/week),12800,10890
+meat_eggs_frequency,Daily,9990,8591
+meat_eggs_frequency,Occasionally (1-2 times/week),4733,3961
+meat_eggs_frequency,Rarely (less than once/week),1685,1440
+meat_eggs_frequency,Never,1184,1094
+mental_illness,No,19224,16923
+mental_illness,Yes,4426,3549
+mental_illness_type,['Unspecified'],194,131
+mental_illness_type,['Depression'],27,14
+mental_illness_type,['Schizophrenia'],4,4
+mental_illness_type,"['Depression', 'Schizophrenia']",4,4
+mental_illness_type,['PTSD (post-traumatic stress disorder)'],2,2
+mental_illness_type,"['Depression', 'PTSD (post-traumatic stress disorder)']",2,1
+mental_illness_type,"['Anorexia nervosa', 'Depression']",1,1
+mental_illness_type,"['Bulimia nervosa', 'Depression']",1,1
+mental_illness_type,['Bipolar disorder'],1,0
+mental_illness_type,"['Bipolar disorder', 'Depression']",1,1
+mental_illness_type,"['Depression', 'Substance abuse']",1,1
+mental_illness_type,"['Bipolar disorder', 'Schizophrenia']",1,1
+mental_illness_type,"['Schizophrenia', 'Substance abuse']",1,1
+mental_illness_type,"['Bipolar disorder', 'Schizophrenia', 'Substance abuse']",1,1
+mental_illness_type,"['Bipolar disorder', 'Depression', 'Schizophrenia']",1,1
+mental_illness_type_anorexia_nervosa,false,34413,30762
+mental_illness_type_anorexia_nervosa,true,174,161
+mental_illness_type_anorexia_nervosa,FALSE,1,1
+mental_illness_type_bipolar_disorder,false,34178,30619
+mental_illness_type_bipolar_disorder,true,409,304
+mental_illness_type_bipolar_disorder,FALSE,1,1
+mental_illness_type_bulimia_nervosa,false,34426,30780
+mental_illness_type_bulimia_nervosa,true,161,143
+mental_illness_type_bulimia_nervosa,FALSE,1,1
+mental_illness_type_depression,false,31112,28046
+mental_illness_type_depression,true,3475,2877
+mental_illness_type_depression,FALSE,1,1
+mental_illness_type_ptsd_post_traumatic_stress_disorder,false,33920,30388
+mental_illness_type_ptsd_post_traumatic_stress_disorder,true,662,533
+mental_illness_type_ptsd_post_traumatic_stress_disorder,FALSE,1,1
+mental_illness_type_schizophrenia,false,34149,30673
+mental_illness_type_schizophrenia,true,438,250
+mental_illness_type_schizophrenia,FALSE,1,1
+mental_illness_type_substance_abuse,false,34392,30753
+mental_illness_type_substance_abuse,true,195,170
+mental_illness_type_substance_abuse,FALSE,1,1
+mental_illness_type_unspecified,false,19362,16586
+mental_illness_type_unspecified,true,15225,14337
+mental_illness_type_unspecified,TRUE,1,1
+mental_illness_type_v2_anorexia_nervosa,false,2104,748
+mental_illness_type_v2_anorexia_nervosa,FALSE,74,74
+mental_illness_type_v2_anorexia_nervosa,true,16,6
+mental_illness_type_v2_bipolar_disorder,false,2110,747
+mental_illness_type_v2_bipolar_disorder,FALSE,74,74
+mental_illness_type_v2_bipolar_disorder,true,10,7
+mental_illness_type_v2_bulimia_nervosa,false,2110,747
+mental_illness_type_v2_bulimia_nervosa,FALSE,73,73
+mental_illness_type_v2_bulimia_nervosa,true,10,7
+mental_illness_type_v2_bulimia_nervosa,TRUE,1,1
+mental_illness_type_v2_depression,false,1831,631
+mental_illness_type_v2_depression,true,289,123
+mental_illness_type_v2_depression,FALSE,65,65
+mental_illness_type_v2_depression,TRUE,9,9
+mental_illness_type_v2_generalized_anxiety_disorder,false,1889,662
+mental_illness_type_v2_generalized_anxiety_disorder,true,231,92
+mental_illness_type_v2_generalized_anxiety_disorder,FALSE,67,67
+mental_illness_type_v2_generalized_anxiety_disorder,TRUE,7,7
+mental_illness_type_v2_ptsd_post_traumatic_stress_disorder,false,2057,722
+mental_illness_type_v2_ptsd_post_traumatic_stress_disorder,FALSE,74,74
+mental_illness_type_v2_ptsd_post_traumatic_stress_disorder,true,63,32
+mental_illness_type_v2_schizophrenia,false,2118,752
+mental_illness_type_v2_schizophrenia,FALSE,74,74
+mental_illness_type_v2_schizophrenia,true,2,2
+mental_illness_type_v2_substance_abuse,false,2106,746
+mental_illness_type_v2_substance_abuse,FALSE,73,73
+mental_illness_type_v2_substance_abuse,true,14,8
+mental_illness_type_v2_substance_abuse,TRUE,1,1
+mental_illness_type_v2_unspecified,false,2118,752
+mental_illness_type_v2_unspecified,FALSE,74,74
+mental_illness_type_v2_unspecified,true,2,2
+mental_illness_v2,"No, I do not have this condition",1731,648
+mental_illness_v2,"Yes, diagnosed by a licensed mental health professional",384,162
+mental_illness_v2,Self-diagnosed,25,18
+mental_illness_v2,"Yes, diagnosed by an alternative or complementary practitioner",7,3
+migraine,I do not have this condition,28935,25143
+migraine,"Diagnosed by a medical professional (doctor, physician assistant)",3662,3063
+migraine,Self-diagnosed,1840,1625
+migraine,Diagnosed by an alternative medicine practitioner,51,36
+migraine_factors_caffeine,1,53,17
+migraine_factors_caffeine,5,32,8
+migraine_factors_caffeine,4,24,9
+migraine_factors_caffeine,7,23,6
+migraine_factors_caffeine,3,12,10
+migraine_factors_caffeine,8,12,11
+migraine_factors_caffeine,6,11,2
+migraine_factors_caffeine,2,8,8
+migraine_factors_depression,7,28,9
+migraine_factors_depression,1,23,12
+migraine_factors_depression,4,22,7
+migraine_factors_depression,8,18,6
+migraine_factors_depression,3,16,8
+migraine_factors_depression,6,8,5
+migraine_factors_depression,2,7,6
+migraine_factors_depression,5,4,3
+migraine_factors_foods,3,38,11
+migraine_factors_foods,5,33,12
+migraine_factors_foods,2,32,10
+migraine_factors_foods,1,28,15
+migraine_factors_foods,6,23,9
+migraine_factors_foods,4,20,6
+migraine_factors_foods,7,17,10
+migraine_factors_foods,8,14,8
+migraine_factors_hormones,1,54,21
+migraine_factors_hormones,2,37,2
+migraine_factors_hormones,5,28,14
+migraine_factors_hormones,4,20,9
+migraine_factors_hormones,7,20,6
+migraine_factors_hormones,3,15,6
+migraine_factors_hormones,6,11,5
+migraine_factors_hormones,8,6,6
+migraine_factors_lackofsleep,3,50,16
+migraine_factors_lackofsleep,2,46,20
+migraine_factors_lackofsleep,1,41,12
+migraine_factors_lackofsleep,7,31,12
+migraine_factors_lackofsleep,6,28,9
+migraine_factors_lackofsleep,5,27,10
+migraine_factors_lackofsleep,4,22,13
+migraine_factors_lackofsleep,8,17,9
+migraine_factors_medications,1,23,12
+migraine_factors_medications,6,15,2
+migraine_factors_medications,8,5,5
+migraine_factors_medications,7,3,3
+migraine_factors_medications,2,3,3
+migraine_factors_medications,3,1,1
+migraine_factors_medications,4,1,1
+migraine_factors_medications,5,1,0
+migraine_factors_nitrates,1,29,10
+migraine_factors_nitrates,5,16,4
+migraine_factors_nitrates,8,14,11
+migraine_factors_nitrates,3,11,6
+migraine_factors_nitrates,4,11,2
+migraine_factors_nitrates,2,9,3
+migraine_factors_nitrates,7,8,2
+migraine_factors_nitrates,6,3,3
+migraine_factors_stress,1,70,30
+migraine_factors_stress,3,44,17
+migraine_factors_stress,7,44,17
+migraine_factors_stress,2,37,12
+migraine_factors_stress,4,34,8
+migraine_factors_stress,8,31,13
+migraine_factors_stress,5,19,12
+migraine_factors_stress,6,12,4
+migraine_rx,No,266,105
+migraine_rx,Yes,119,43
+migraine_symptoms_aura,false,1825,670
+migraine_symptoms_aura,true,163,52
+migraine_symptoms_aura,FALSE,68,68
+migraine_symptoms_aura,TRUE,6,6
+migraine_symptoms_body_pain_where_it_shouldnt_exist,false,1937,695
+migraine_symptoms_body_pain_where_it_shouldnt_exist,FALSE,73,73
+migraine_symptoms_body_pain_where_it_shouldnt_exist,true,51,27
+migraine_symptoms_body_pain_where_it_shouldnt_exist,TRUE,1,1
+migraine_symptoms_irritability_or_avoidance_of_routine,false,1811,656
+migraine_symptoms_irritability_or_avoidance_of_routine,true,177,66
+migraine_symptoms_irritability_or_avoidance_of_routine,FALSE,71,71
+migraine_symptoms_irritability_or_avoidance_of_routine,TRUE,3,3
+migraine_symptoms_nausea_andor_vomiting,false,1818,658
+migraine_symptoms_nausea_andor_vomiting,true,170,64
+migraine_symptoms_nausea_andor_vomiting,FALSE,69,69
+migraine_symptoms_nausea_andor_vomiting,TRUE,5,5
+migraine_symptoms_phonophobia_sensitivity_to_sound,false,1817,651
+migraine_symptoms_phonophobia_sensitivity_to_sound,true,171,71
+migraine_symptoms_phonophobia_sensitivity_to_sound,FALSE,71,71
+migraine_symptoms_phonophobia_sensitivity_to_sound,TRUE,3,3
+migraine_symptoms_photophobia_sensitivity_to_light,false,1705,617
+migraine_symptoms_photophobia_sensitivity_to_light,true,283,105
+migraine_symptoms_photophobia_sensitivity_to_light,FALSE,67,67
+migraine_symptoms_photophobia_sensitivity_to_light,TRUE,7,7
+migraine_symptoms_unspecified,false,1979,719
+migraine_symptoms_unspecified,FALSE,73,73
+migraine_symptoms_unspecified,true,9,3
+migraine_symptoms_unspecified,TRUE,1,1
+milk_cheese_frequency,Regularly (3-5 times/week),8449,7075
+milk_cheese_frequency,Daily,6964,6055
+milk_cheese_frequency,Occasionally (1-2 times/week),6085,4997
+milk_cheese_frequency,Rarely (less than once/week),5144,4428
+milk_cheese_frequency,Never,3614,3297
+milk_substitute_frequency,Never,13147,11311
+milk_substitute_frequency,Rarely (less than once/week),5472,4717
+milk_substitute_frequency,Daily,4706,4200
+milk_substitute_frequency,Regularly (3-5 times/week),3499,2817
+milk_substitute_frequency,Occasionally (1-2 times/week),3385,2762
+multivitamin,No,22659,20039
+multivitamin,Yes,12511,10564
+nail_biter,No,27821,23920
+nail_biter,Yes,7278,6521
+non_food_allergies_beestings,false,35995,30942
+non_food_allergies_beestings,true,995,831
+non_food_allergies_beestings,FALSE,70,70
+non_food_allergies_beestings,TRUE,5,5
+non_food_allergies_drug_eg_penicillin,false,32256,27940
+non_food_allergies_drug_eg_penicillin,true,4734,3833
+non_food_allergies_drug_eg_penicillin,FALSE,61,61
+non_food_allergies_drug_eg_penicillin,TRUE,14,14
+non_food_allergies_none_of_the_above,true,1195,329
+non_food_allergies_none_of_the_above,false,1191,521
+non_food_allergies_none_of_the_above,FALSE,47,47
+non_food_allergies_none_of_the_above,TRUE,27,27
+non_food_allergies_pet_dander,false,33450,28706
+non_food_allergies_pet_dander,true,3540,3067
+non_food_allergies_pet_dander,FALSE,64,64
+non_food_allergies_pet_dander,TRUE,11,11
+non_food_allergies_poison_ivyoak,false,32331,28821
+non_food_allergies_poison_ivyoak,true,2950,2492
+non_food_allergies_poison_ivyoak,TRUE,1,1
+non_food_allergies_poison_ivyoak,FALSE,1,1
+non_food_allergies_poison_ivyoaksumac,false,1586,414
+non_food_allergies_poison_ivyoaksumac,true,182,105
+non_food_allergies_poison_ivyoaksumac,FALSE,54,54
+non_food_allergies_poison_ivyoaksumac,TRUE,19,19
+non_food_allergies_sun,false,36338,31203
+non_food_allergies_sun,true,652,570
+non_food_allergies_sun,FALSE,74,74
+non_food_allergies_sun,TRUE,1,1
+non_food_allergies_unspecified,true,21928,20719
+non_food_allergies_unspecified,false,15062,11054
+non_food_allergies_unspecified,FALSE,68,68
+non_food_allergies_unspecified,TRUE,7,7
+oils_frequency_animal,Rarely (a few times/month),592,170
+oils_frequency_animal,Never,440,169
+oils_frequency_animal,Occasionally (1-2 times/week),416,132
+oils_frequency_animal,Regularly (3-5 times/week),152,70
+oils_frequency_animal,Daily,18,16
+oils_frequency_margarine,Never,1295,490
+oils_frequency_margarine,Rarely (a few times/month),234,39
+oils_frequency_margarine,Occasionally (1-2 times/week),72,19
+oils_frequency_margarine,Regularly (3-5 times/week),15,7
+oils_frequency_margarine,Daily,2,2
+oils_frequency_other,Never,1064,349
+oils_frequency_other,Rarely (a few times/month),372,139
+oils_frequency_other,Occasionally (1-2 times/week),156,47
+oils_frequency_other,Regularly (3-5 times/week),17,16
+oils_frequency_other,Daily,5,4
+oils_frequency_oxalate,Regularly (3-5 times/week),732,390
+oils_frequency_oxalate,Occasionally (1-2 times/week),666,291
+oils_frequency_oxalate,Daily,542,332
+oils_frequency_oxalate,Rarely (a few times/month),416,148
+oils_frequency_oxalate,Never,96,26
+oils_frequency_soy,Rarely (a few times/month),927,380
+oils_frequency_soy,Never,709,318
+oils_frequency_soy,Occasionally (1-2 times/week),462,225
+oils_frequency_soy,Regularly (3-5 times/week),266,177
+oils_frequency_soy,Daily,87,86
+oils_frequency_vegetable,Regularly (3-5 times/week),403,145
+oils_frequency_vegetable,Occasionally (1-2 times/week),381,95
+oils_frequency_vegetable,Rarely (a few times/month),327,114
+oils_frequency_vegetable,Never,302,115
+oils_frequency_vegetable,Daily,183,85
+olive_oil,Regularly (3-5 times/week),11210,9552
+olive_oil,Daily,7259,6524
+olive_oil,Occasionally (1-2 times/week),5950,5135
+olive_oil,Rarely (less than once/week),3377,2754
+olive_oil,Never,2316,1778
+one_liter_of_water_a_day_frequency,Daily,15464,13436
+one_liter_of_water_a_day_frequency,Regularly (3-5 times/week),7894,6572
+one_liter_of_water_a_day_frequency,Occasionally (1-2 times/week),3812,3161
+one_liter_of_water_a_day_frequency,Rarely (less than once/week),2102,1826
+one_liter_of_water_a_day_frequency,Never,912,784
+other_supplement_frequency,No,18559,15808
+other_supplement_frequency,Yes,16452,14658
+outside_water_source,"Filtered tap water (pitcher, faucet or under the sink water purifiers, reverse osmosis systems, water softener)",637,187
+outside_water_source,"""Bottled* purified water (does not indicate """"spring water"""" or """"natural mineral water"""" on the label)""",495,129
+outside_water_source,Tap water,433,279
+outside_water_source,Natural mineral or spring water bottled* locally (i.e. in your country of residence),304,140
+outside_water_source,Not sure,145,50
+outside_water_source,Natural mineral or spring water bottled* in another country not in the European Union or the UK,26,10
+outside_water_source,Natural mineral or spring water bottled* in another country in the European Union or the UK,20,18
+outside_water_source,Other,12,5
+outside_water_source,Well water,8,8
+outside_water_source,"I don't drink plain, unflavored water",7,4
+outside_water_treatment,No,2039,817
+outside_water_treatment,Yes,24,10
+peak_consumption,In the evening,801,311
+peak_consumption,Calories are evenly distributed throughout the day,604,254
+peak_consumption,In the afternoon,568,197
+peak_consumption,In the morning,159,78
+pets_other,No,23051,18994
+pets_other,Yes,2756,2351
+physical_specimen_location,UCSDMI,37118,31814
+physical_specimen_location,ucsdmi,4337,16
+physical_specimen_location,UCSD,802,0
+physical_specimen_location,ucsd,11,0
+physical_specimen_location,aalborg university,3,0
+physical_specimen_remaining,Yes,37118,31814
+physical_specimen_remaining,FALSE,5121,0
+physical_specimen_remaining,TRUE,32,16
+pku,I do not have this condition,34815,30214
+pku,"Diagnosed by a medical professional (doctor, physician assistant)",29,18
+pku,Self-diagnosed,17,12
+pku,Diagnosed by an alternative medicine practitioner,8,8
+plant_protein_frequency,Occasionally (1-2 times/week),2768,1705
+plant_protein_frequency,Regularly (3-5 times/week),2151,1426
+plant_protein_frequency,Rarely (less than once/week),1956,1113
+plant_protein_frequency,Daily,1314,923
+plant_protein_frequency,Never,712,400
+pm_age,25-34,1,0
+pm_concern,as concerned about your health now as you were prior to receiving your results (the results didn't affect how i view my health),1,0
+pm_education,"doctoral degree (i.e. phd, edd)",1,0
+pm_email,mcdonadt@colorado.edu,1,0
+pm_ethnicity,white,1,0
+pm_experience_worth_it,yes,1,0
+pm_gastro_problems_crohns_disease_or_ulcerative_colitis,no,1,0
+pm_gastro_problems_frequent_more_than_once_a_week_constipation,no,1,0
+pm_gastro_problems_frequent_more_than_once_a_week_diarrhea,no,1,0
+pm_gastro_problems_gastrointestinal_cancer,no,1,0
+pm_gastro_problems_i_have_had_surgery_on_my_intestines,no,1,0
+pm_gastro_problems_irritable_bowel_syndrome_ibs,no,1,0
+pm_gastro_problems_other,no,1,0
+pm_gastro_problems_unspecified,yes,1,0
+pm_gender,male,1,0
+pm_health,good,1,0
+pm_lifestyle_change,no,1,0
+pm_lifestyle_change_how_change_in_alcohol_or_tobacco_use_ie_starting_stopping_or_changing_amount_consumed,no,1,0
+pm_lifestyle_change_how_change_in_diet_ie_taking_a_probiotic,no,1,0
+pm_lifestyle_change_how_change_in_exercise,no,1,0
+pm_lifestyle_change_how_change_in_physical_environment_ie_adopting_or_getting_rid_of_a_pet_cleaning_more_or_less_often,no,1,0
+pm_lifestyle_change_how_change_in_use_of_nutritional_supplements_or_vitamins,no,1,0
+pm_lifestyle_change_how_other,no,1,0
+pm_lifestyle_change_how_unspecified,yes,1,0
+pm_name,daniel mcdonald,1,0
+pm_participation_reason_desire_to_improve_my_health,no,1,0
+pm_participation_reason_general_curiosityinterest_in_learning_about_my_microbiome,yes,1,0
+pm_participation_reason_i_have_gastrointestinal_problems,no,1,0
+pm_participation_reason_i_have_other_microbiomerelevant_health_problems,no,1,0
+pm_participation_reason_interest_in_contributing_to_science,yes,1,0
+pm_participation_reason_other,no,1,0
+pm_participation_reason_people_in_my_family_or_social_network_have_done_it,yes,1,0
+pm_participation_reason_professional_interest_in_the_microbiome,yes,1,0
+pm_participation_reason_the_study_seemed_fun_and_entertaining,yes,1,0
+pm_participation_reason_unspecified,no,1,0
+pm_recontact,yes,1,0
+pm_shared,yes,1,0
+pm_shared_pcp_changes_what_change_in_behaviorallifestyle_recommendations_eg_start_probiotic,no,1,0
+pm_shared_pcp_changes_what_change_in_medication_ie_starting_stopping_or_changing_the_dose_of_a_prescription,no,1,0
+pm_shared_pcp_changes_what_ordered_additional_labs_tests_or_procedures,no,1,0
+pm_shared_pcp_changes_what_other,no,1,0
+pm_shared_pcp_changes_what_referral_to_a_specialist_eg_gastroenterologist,no,1,0
+pm_shared_pcp_changes_what_unspecified,yes,1,0
+pm_shared_who_colleagues,yes,1,0
+pm_shared_who_family_members,yes,1,0
+pm_shared_who_friends,yes,1,0
+pm_shared_who_nutritionistdietician,no,1,0
+pm_shared_who_other,yes,1,0
+pm_shared_who_other_medical_or_health_professional,no,1,0
+pm_shared_who_posteddiscussed_on_an_online_patienthealth_platform_ie_patientslikeme,yes,1,0
+pm_shared_who_posteddiscussed_on_data_sharing_platform_ie_open_humans,yes,1,0
+pm_shared_who_posteddiscussed_on_social_networking_site_ie_facebook,yes,1,0
+pm_shared_who_primary_care_physician,no,1,0
+pm_shared_who_specialty_physician_eg_gastroenterologist,no,1,0
+pm_shared_who_unspecified,no,1,0
+pm_understand_results,yes,1,0
+pm_useful,no,1,0
+pool_frequency,Never,16828,14639
+pool_frequency,Rarely (a few times/month),13898,12061
+pool_frequency,Occasionally (1-2 times/week),2939,2555
+pool_frequency,Regularly (3-5 times/week),1467,1260
+pool_frequency,Daily,203,173
+poultry_frequency,Occasionally (1-2 times/week),11573,10062
+poultry_frequency,Regularly (3-5 times/week),10744,8728
+poultry_frequency,Rarely (less than once/week),3450,3080
+poultry_frequency,Never,3357,3054
+poultry_frequency,Daily,1102,913
+pregnant,No,31176,26625
+pregnant,Yes,215,186
+pregnant,Not sure,133,115
+prepared_meals_frequency,Rarely (less than once/week),11788,10327
+prepared_meals_frequency,Occasionally (1-2 times/week),11526,9802
+prepared_meals_frequency,Regularly (3-5 times/week),3915,3259
+prepared_meals_frequency,Never,2198,1994
+prepared_meals_frequency,Daily,914,551
+probiotic_frequency,Never,13539,10876
+probiotic_frequency,Rarely (a few times/month),5890,5263
+probiotic_frequency,Daily,5235,4624
+probiotic_frequency,Occasionally (1-2 times/week),2800,2481
+probiotic_frequency,Regularly (3-5 times/week),2741,2540
+public,TRUE,41469,31830
+public,FALSE,238,0
+qiita_study_id,10317,42464,31869
+race,Caucasian,28310,25515
+race,Asian or Pacific Islander,2033,1926
+race,Hispanic,1743,1432
+race,Other,1102,1023
+race,African American,430,322
+race,Asian or pacific islander,1,0
+race_v2,White,1630,739
+race_v2,Hispanic or Latino,218,32
+race_v2,Asian,217,44
+race_v2,Multiracial,78,20
+race_v2,Other,35,7
+race_v2,Black or African American,30,7
+race_v2,Native Hawaiian or Other Pacific Islander,9,0
+race_v2,Native American or Alaska Native,3,2
+ready_to_eat_meals_frequency,Never,12143,10896
+ready_to_eat_meals_frequency,Rarely (less than once/week),10329,8702
+ready_to_eat_meals_frequency,Occasionally (1-2 times/week),5746,4668
+ready_to_eat_meals_frequency,Regularly (3-5 times/week),1723,1342
+ready_to_eat_meals_frequency,Daily,332,258
+red_meat_frequency,Occasionally (1-2 times/week),11169,9403
+red_meat_frequency,Rarely (less than once/week),7447,6335
+red_meat_frequency,Regularly (3-5 times/week),6431,5488
+red_meat_frequency,Never,4601,4113
+red_meat_frequency,Daily,572,479
+relatives_migraines,Yes,174,69
+relatives_migraines,No,126,51
+relatives_migraines,Don't know,85,28
+reproductive_stage,Reproductive maturity,618,161
+reproductive_stage,Menopause (at least 12 months have passed since the last menstrual period),479,178
+reproductive_stage,Not sure,75,10
+reproductive_stage,Puberty,19,3
+ris_is_living_with,Yes,129,79
+ris_is_living_with,No,16,15
+ris_is_living_with,Not sure,1,1
+ris_is_related,No,109,60
+ris_is_related,Yes,37,35
+ris_is_related,Not sure,1,1
+roommates,One,4718,4177
+roommates,Two,1123,996
+roommates,Three,1040,801
+roommates,More than three,760,629
+roommates_in_study,No,21350,18548
+roommates_in_study,Yes,5400,4934
+roommates_in_study,Not sure,349,316
+salted_snacks_frequency,Rarely (less than once/week),11030,9492
+salted_snacks_frequency,Occasionally (1-2 times/week),8697,7281
+salted_snacks_frequency,Regularly (3-5 times/week),4774,3971
+salted_snacks_frequency,Never,4352,3935
+salted_snacks_frequency,Daily,1335,1116
+sample_site_last_washed_date,03/07/2025,45,44
+sample_site_last_washed_date,03/09/2025,41,41
+sample_site_last_washed_date,03/08/2025,36,35
+sample_site_last_washed_date,03/10/2025,26,26
+sample_site_last_washed_date,03/11/2025,26,25
+sample_site_last_washed_date,03/19/2025,20,15
+sample_site_last_washed_date,03/16/2025,19,19
+sample_site_last_washed_date,03/15/2025,14,14
+sample_site_last_washed_date,03/20/2025,14,10
+sample_site_last_washed_date,03/12/2025,14,14
+sample_site_last_washed_product,Soap (includes bar and liquid soap),152,132
+sample_site_last_washed_product,Face cleanser,117,102
+sample_site_last_washed_product,Just water,67,58
+sample_site_last_washed_product,Foaming face wash,36,31
+sample_site_last_washed_product,"Other (e.g. shampoo, body wash, all-in-one or all-over wash)",19,18
+sample_site_last_washed_time,10:00 PM,39,33
+sample_site_last_washed_time,8:00 PM,38,35
+sample_site_last_washed_time,9:00 PM,36,32
+sample_site_last_washed_time,9:30 PM,26,22
+sample_site_last_washed_time,10:30 PM,25,23
+sample_site_last_washed_time,7:00 PM,24,24
+sample_site_last_washed_time,11:00 PM,19,16
+sample_site_last_washed_time,8:30 PM,16,16
+sample_site_last_washed_time,7:30 PM,14,10
+sample_site_last_washed_time,11:30 PM,13,9
+sample_type,Stool,30604,27218
+sample_type,control blank,5095,0
+sample_type,Mouth,2587,2270
+sample_type,Blood (skin prick),1166,5
+sample_type,Forehead,833,578
+sample_type,skin of cheek,401,350
+sample_type,Left Hand,397,295
+sample_type,Right Hand,322,304
+sample_type,Nares,202,202
+sample_type,Vaginal mucus,149,145
+sample_type,Torso,126,122
+sample_type,Mucus,98,96
+sample_type,Ear wax,59,56
+sample_type,Axilla,59,59
+sample_type,Tears,55,54
+sample_type,Left leg,53,51
+sample_type,Hair,21,19
+sample_type,Right leg,9,6
+sample_type,control positive,3,0
+scientific_name,human gut metagenome,30604,27218
+scientific_name,metagenome,5127,0
+scientific_name,human oral metagenome,2587,2270
+scientific_name,human skin metagenome,2221,1784
+scientific_name,human blood,1166,5
+scientific_name,human nasal/pharyngeal metagenome,300,298
+scientific_name,human vaginal metagenome,149,145
+scientific_name,human metagenome,59,56
+scientific_name,human eye metagenome,55,54
+scientific_name,synthetic metagenome,3,0
+seafood_frequency,Occasionally (1-2 times/week),12423,10690
+seafood_frequency,Rarely (less than once/week),9421,7921
+seafood_frequency,Regularly (3-5 times/week),4038,3449
+seafood_frequency,Never,4010,3462
+seafood_frequency,Daily,240,219
+seasonal_allergies,No,20415,18002
+seasonal_allergies,Yes,14338,12146
+setting,suburban,30,8
+setting,urban,23,7
+setting,rural,12,4
+sex,female,19439,16993
+sex,male,14124,12992
+sex,other,42,36
+sibo,I do not have this condition,27928,23605
+sibo,"Diagnosed by a medical professional (doctor, physician assistant)",703,614
+sibo,Self-diagnosed,583,569
+sibo,Diagnosed by an alternative medicine practitioner,330,310
+skin_condition,I do not have this condition,24610,22036
+skin_condition,"Diagnosed by a medical professional (doctor, physician assistant)",6807,6047
+skin_condition,Self-diagnosed,688,634
+skin_condition,Diagnosed by an alternative medicine practitioner,128,122
+skin_condition_diag,"Diagnosed by a medical professional (doctor, physician assistant)",223,136
+skin_condition_diag,Self-diagnosed,3,3
+skin_condition_diag,Diagnosed by an alternative medicine practitioner,1,1
+skin_condition_v2,No,372,230
+skin_condition_v2,Yes,227,140
+sleep_duration,7-8 hours,13876,12138
+sleep_duration,6-7 hours,11115,9734
+sleep_duration,8 or more hours,5688,4903
+sleep_duration,5-6 hours,4254,3577
+sleep_duration,Less than 5 hours,621,522
+sleep_medication_past_month,I have never taken medicine to help me sleep,801,259
+sleep_medication_past_month,Not during the past month,521,119
+sleep_medication_past_month,Less than once a week,101,23
+sleep_medication_past_month,Three or more times a week,95,46
+sleep_medication_past_month,Once or twice a week,36,19
+sleep_quality,Fair,1117,591
+sleep_quality,Good,1033,479
+sleep_quality,Poor,305,168
+sleep_quality,Very good,247,95
+sleep_quality,Very poor,59,33
+smoking_average_per_day,5 or fewer,101,21
+smoking_average_per_day,11 to 20,79,41
+smoking_average_per_day,6 to 10,54,30
+smoking_average_per_day,Not sure,10,3
+smoking_average_per_day,More than 20,8,7
+smoking_five_packs_year_ever,No,1310,355
+smoking_five_packs_year_ever,Yes,253,103
+smoking_five_packs_year_ever,Not sure,5,5
+smoking_five_packs_year_how_many,5 or fewer,98,35
+smoking_five_packs_year_how_many,6 to 10,78,28
+smoking_five_packs_year_how_many,11 to 20,49,26
+smoking_five_packs_year_how_many,More than 20,25,11
+smoking_five_packs_year_how_many,Not sure,3,3
+smoking_frequency,Never,32960,28561
+smoking_frequency,Rarely (a few times/month),1225,1154
+smoking_frequency,Daily,778,618
+smoking_frequency,Occasionally (1-2 times/week),359,325
+smoking_frequency,Regularly (3-5 times/week),194,174
+snack_count,2,898,286
+snack_count,1,729,347
+snack_count,3,243,67
+snack_count,0,179,112
+snack_count,More than 4,38,10
+snack_count,4,38,18
+softener,No,21089,19102
+softener,Yes,12157,10764
+specialized_diet_exclude_dairy,false,35020,30078
+specialized_diet_exclude_dairy,true,1969,1694
+specialized_diet_exclude_dairy,FALSE,58,58
+specialized_diet_exclude_dairy,TRUE,17,17
+specialized_diet_exclude_nightshades,false,36644,31467
+specialized_diet_exclude_nightshades,true,345,305
+specialized_diet_exclude_nightshades,FALSE,69,69
+specialized_diet_exclude_nightshades,TRUE,6,6
+specialized_diet_exclude_refined_sugars,false,34031,29121
+specialized_diet_exclude_refined_sugars,true,2958,2651
+specialized_diet_exclude_refined_sugars,FALSE,60,60
+specialized_diet_exclude_refined_sugars,TRUE,15,15
+specialized_diet_fodmap,false,36584,31391
+specialized_diet_fodmap,true,405,381
+specialized_diet_fodmap,FALSE,72,72
+specialized_diet_fodmap,TRUE,3,3
+specialized_diet_halaal,false,36920,31706
+specialized_diet_halaal,FALSE,75,75
+specialized_diet_halaal,true,69,66
+specialized_diet_i_do_not_eat_a_specialized_diet,false,23715,21498
+specialized_diet_i_do_not_eat_a_specialized_diet,true,13273,10273
+specialized_diet_i_do_not_eat_a_specialized_diet,FALSE,42,42
+specialized_diet_i_do_not_eat_a_specialized_diet,TRUE,33,33
+specialized_diet_i_do_not_eat_a_specialized_diet,Yes,1,1
+specialized_diet_kosher,false,36908,31718
+specialized_diet_kosher,true,81,54
+specialized_diet_kosher,FALSE,74,74
+specialized_diet_kosher,TRUE,1,1
+specialized_diet_modified_paleo_diet,false,35667,30538
+specialized_diet_modified_paleo_diet,true,1322,1234
+specialized_diet_modified_paleo_diet,FALSE,66,66
+specialized_diet_modified_paleo_diet,TRUE,9,9
+specialized_diet_other_restrictions_not_described_here,false,34373,29546
+specialized_diet_other_restrictions_not_described_here,true,2616,2226
+specialized_diet_other_restrictions_not_described_here,FALSE,54,54
+specialized_diet_other_restrictions_not_described_here,TRUE,21,21
+specialized_diet_paleo_diet_or_primal_diet,false,36534,31363
+specialized_diet_paleo_diet_or_primal_diet,true,451,408
+specialized_diet_paleo_diet_or_primal_diet,FALSE,72,72
+specialized_diet_paleo_diet_or_primal_diet,TRUE,3,3
+specialized_diet_raw_food_diet,false,36870,31672
+specialized_diet_raw_food_diet,true,119,100
+specialized_diet_raw_food_diet,FALSE,75,75
+specialized_diet_unspecified,false,33930,29068
+specialized_diet_unspecified,true,3059,2704
+specialized_diet_unspecified,FALSE,75,75
+specialized_diet_weston_price_or_other_low_grain_low_processed_food_diet,false,35395,30341
+specialized_diet_weston_price_or_other_low_grain_low_processed_food_diet,true,1590,1430
+specialized_diet_weston_price_or_other_low_grain_low_processed_food_diet,FALSE,65,65
+specialized_diet_weston_price_or_other_low_grain_low_processed_food_diet,TRUE,10,10
+state,CA,10183,6633
+state,England,6261,6179
+state,CO,1645,1319
+state,OK,1556,1048
+state,NY,1114,1082
+state,MA,1051,1021
+state,WA,903,864
+state,TX,878,855
+state,AZ,689,683
+state,FL,624,558
+stress_level,7,405,151
+stress_level,3,349,118
+stress_level,5,309,110
+stress_level,8,294,100
+stress_level,6,243,111
+stress_level,2,191,89
+stress_level,4,184,81
+stress_level,1,61,34
+stress_level,9,61,30
+stress_level,10,51,21
+subset_age,FALSE,55,0
+subset_age,Yes,4,2
+subset_age,No,1,0
+subset_antibiotic_history,FALSE,55,0
+subset_antibiotic_history,Yes,4,2
+subset_antibiotic_history,No,1,0
+subset_bmi,FALSE,55,0
+subset_bmi,Yes,3,2
+subset_bmi,No,2,0
+subset_diabetes,FALSE,55,0
+subset_diabetes,Yes,4,2
+subset_diabetes,No,1,0
+subset_healthy,FALSE,55,0
+subset_healthy,No,3,0
+subset_healthy,Yes,2,2
+subset_ibd,FALSE,55,0
+subset_ibd,Yes,3,2
+subset_ibd,No,2,0
+sugar_sweetened_drink_frequency,Never,19297,17023
+sugar_sweetened_drink_frequency,Rarely (less than once/week),6941,5793
+sugar_sweetened_drink_frequency,Occasionally (1-2 times/week),2276,1722
+sugar_sweetened_drink_frequency,Regularly (3-5 times/week),1012,785
+sugar_sweetened_drink_frequency,Daily,707,501
+sugary_sweets_frequency,Occasionally (1-2 times/week),8314,6972
+sugary_sweets_frequency,Rarely (less than once/week),7821,6627
+sugary_sweets_frequency,Regularly (3-5 times/week),6911,5867
+sugary_sweets_frequency,Never,3753,3409
+sugary_sweets_frequency,Daily,3414,2946
+surf_board_type,Shortboard,205,201
+surf_board_type,No preference,145,145
+surf_board_type,Longboard,123,113
+surf_board_type,Bodyboard,14,14
+surf_board_type,No Board,4,4
+surf_frequency,Multiple times a week,202,198
+surf_frequency,Once a day,144,144
+surf_frequency,Multiple times a month,74,72
+surf_frequency,Once a week,56,48
+surf_frequency,Multiple times a day,22,22
+surf_loal_break_frequency,Multiple times a week,217,213
+surf_loal_break_frequency,Once a day,108,108
+surf_loal_break_frequency,Multiple times a month,84,81
+surf_loal_break_frequency,Once a week,80,72
+surf_loal_break_frequency,Multiple times a day,11,11
+surf_local_break,Europe,132,132
+surf_local_break,"La Jolla, San Diego, California, USA",118,115
+surf_local_break,Africa,77,77
+surf_local_break,"Northern, California",63,63
+surf_local_break,"Hawaii, USA",60,60
+surf_local_break,"Southern California, USA",18,17
+surf_local_break,Other,15,15
+surf_local_break,"Point Loma/Ocean Beach, San Diego, California, USA",7,6
+surf_local_break,"Northeast, USA",5,5
+surf_local_break,Australia,4,4
+surf_local_break,"Encinitas, California, USA",3,2
+surf_local_break,"Central California, USA",2,2
+surf_local_break,"Pacific Northwest, USA",1,1
+surf_local_break,Southeast Asia,1,1
+surf_local_break,"Southeast, USA",1,1
+surf_shower_frequency,Frequently,270,266
+surf_shower_frequency,Every time I surf,116,107
+surf_shower_frequency,Rarely,67,66
+surf_shower_frequency,Never,44,44
+surf_stance,Natural,314,312
+surf_stance,Goofy Foot,177,165
+surf_sunscreen,SPF 25-50,171,157
+surf_sunscreen,SPF 50+,136,127
+surf_sunscreen,<SPF25,65,64
+surf_sunscreen,Other,57,57
+surf_sunscreen_frequency,Rarely,215,205
+surf_sunscreen_frequency,Frequently,120,108
+surf_sunscreen_frequency,Every time I surf,87,86
+surf_sunscreen_frequency,Never,80,80
+surf_travel_distance,5-10km,237,225
+surf_travel_distance,>10km,209,207
+surf_travel_distance,<1 km,39,39
+surf_travel_frequency,Multiple times a month,240,228
+surf_travel_frequency,Multiple times a week,88,88
+surf_travel_frequency,Once a week,83,83
+surf_travel_frequency,Multiple times a day,11,11
+surf_travel_frequency,Once a day,11,11
+surf_wax,Sex Wax,249,238
+surf_wax,Sticky Bumps,134,130
+surf_wax,Other,53,53
+surf_wax,Bubble Gum,34,34
+surf_wax,Mrs. Palmers,17,17
+surf_weetsuit,3-4mm,156,154
+surf_weetsuit,2-3mm,149,145
+surf_weetsuit,4-5mm,130,122
+surf_weetsuit,<1mm,34,34
+taking_allergy_meds,"Yes, I take over-the-counter medication",551,242
+taking_allergy_meds,"No, I do not take any medications for my allergies",251,114
+taking_allergy_meds,"Yes, I take prescription medication",90,32
+taking_allergy_meds,"Yes, I take homeopathic medication",19,12
+taking_allergy_meds,"Yes, I use other types of medication not listed here",5,5
+taxon_id,408170,30604,27218
+taxon_id,256318,5128,1
+taxon_id,447426,2587,2270
+taxon_id,539655,2221,1784
+taxon_id,1131769,300,298
+taxon_id,1632839,149,145
+taxon_id,646099,59,56
+taxon_id,1774142,55,54
+taxon_id,1235509,3,0
+team_activities,Never,1628,649
+team_activities,Few times/year,302,116
+team_activities,Occasionally (1-2 times/week),139,42
+team_activities,Rarely (a few times/month),91,29
+team_activities,Regularly (3-5 times/week),29,13
+team_activities,Daily,10,0
+teethbrushing_frequency,Daily,31395,28268
+teethbrushing_frequency,Regularly (3-5 times/week),1550,1388
+teethbrushing_frequency,Occasionally (1-2 times/week),445,368
+teethbrushing_frequency,Rarely (a few times/month),160,135
+teethbrushing_frequency,Never,135,98
+teethbrushing_frequency_v2,2 times a day,1439,527
+teethbrushing_frequency_v2,Once a day,535,234
+teethbrushing_frequency_v2,More than 2 times a day,238,88
+teethbrushing_frequency_v2,Never,4,4
+thdmi_cohort,Mexico,635,635
+thdmi_cohort,US,534,534
+thdmi_cohort,Japan,524,524
+thdmi_cohort,Spain,481,481
+thdmi_cohort,UK,367,367
+thdmi_cohort,unknown,358,358
+thdmi_cohort,no,14,14
+thyroid,I do not have this condition,26130,22431
+thyroid,"Diagnosed by a medical professional (doctor, physician assistant)",3375,2652
+thyroid,Self-diagnosed,398,394
+thyroid,Diagnosed by an alternative medicine practitioner,157,147
+title,American Gut Project,41371,31816
+title,TMI,449,0
+title,MIDAS,100,0
+title,THDMI_Spain,57,0
+title,t1000 u19,48,0
+title,Ornish_PMRI_FOBT_Rep_1,47,0
+title,THDMI_Spain_1-2,38,0
+title,PMRI_Ornish,37,0
+title,THDMI_Japan_1-4,32,0
+title,THDMI_Japan,19,0
+title,american gut project,14,14
+title,thdmi_iseq,11,0
+title,PMRI_Ornish_FOBT_OLD_Rep_1,8,0
+title,Embriette_Fermentation,8,0
+title,THDMI_US,7,0
+toilet_water_access,never,49,14
+toilet_water_access,regular,8,1
+toilet_water_access,sometimes,8,4
+tonsils_removed,No,26800,23597
+tonsils_removed,Yes,8021,6701
+tonsils_removed,Not sure,491,367
+types_of_plants,11 to 20,10239,8918
+types_of_plants,6 to 10,8560,7184
+types_of_plants,21 to 30,5331,4689
+types_of_plants,Less than 5,3157,2429
+types_of_plants,More than 30,3069,2763
+typical_exercise_aerobiccardio_training,true,1569,571
+typical_exercise_aerobiccardio_training,false,796,268
+typical_exercise_aerobiccardio_training,TRUE,46,46
+typical_exercise_aerobiccardio_training,FALSE,28,28
+typical_exercise_balance_training,false,1782,585
+typical_exercise_balance_training,true,583,254
+typical_exercise_balance_training,FALSE,52,52
+typical_exercise_balance_training,TRUE,22,22
+typical_exercise_flexibility_training,false,1551,498
+typical_exercise_flexibility_training,true,814,341
+typical_exercise_flexibility_training,FALSE,45,45
+typical_exercise_flexibility_training,TRUE,29,29
+typical_exercise_strength_training,true,1270,488
+typical_exercise_strength_training,false,1095,351
+typical_exercise_strength_training,TRUE,46,46
+typical_exercise_strength_training,FALSE,28,28
+typical_exercise_unspecified,false,2363,837
+typical_exercise_unspecified,FALSE,74,74
+typical_exercise_unspecified,true,2,2
+urbanization_level,Metropolis (population is more than 1 million),887,232
+urbanization_level,"City (population is more than 100,000 and less than 1 million)",792,260
+urbanization_level,"Town (population is more than 1,000 and less than 100,000)",487,319
+urbanization_level,"Small town or village (population is more than 100 and less than 1,000)",31,24
+urbanization_level,Isolated house/farm (population is less than 100),22,14
+vegetable_frequency,Daily,14002,12576
+vegetable_frequency,Regularly (3-5 times/week),10943,9192
+vegetable_frequency,Occasionally (1-2 times/week),3719,2857
+vegetable_frequency,Rarely (less than once/week),1171,912
+vegetable_frequency,Never,372,277
+vitamin_b_supplement_frequency,Never,17107,14534
+vitamin_b_supplement_frequency,Daily,5409,4531
+vitamin_b_supplement_frequency,Rarely (a few times/month),3505,3088
+vitamin_b_supplement_frequency,Regularly (3-5 times/week),2116,1837
+vitamin_b_supplement_frequency,Occasionally (1-2 times/week),1871,1624
+vitamin_d_supplement_frequency,Never,13308,11339
+vitamin_d_supplement_frequency,Daily,8304,6865
+vitamin_d_supplement_frequency,Rarely (a few times/month),3536,3109
+vitamin_d_supplement_frequency,Regularly (3-5 times/week),2784,2465
+vitamin_d_supplement_frequency,Occasionally (1-2 times/week),2208,1946
+vivid_dreams,Rarely (a few times/month),10986,9238
+vivid_dreams,Never,10521,8527
+vivid_dreams,Occasionally (1-2 times/week),2503,2050
+vivid_dreams,Regularly (3-5 times/week),1092,918
+vivid_dreams,Daily,287,245
+weekday_sleep_time,10:00PM,507,198
+weekday_sleep_time,11:00PM,406,184
+weekday_sleep_time,10:30PM,282,144
+weekday_sleep_time,12:00AM,238,137
+weekday_sleep_time,11:30PM,204,113
+weekday_sleep_time,9:00PM,167,89
+weekday_sleep_time,9:30PM,152,68
+weekday_sleep_time,1:00AM,95,63
+weekday_sleep_time,12:30AM,76,56
+weekday_sleep_time,8:30PM,64,19
+weekday_sleep_time,10:30AM,55,25
+weekday_sleep_time,10:00AM,55,11
+weekday_sleep_time,11:30AM,44,5
+weekday_sleep_time,9:30AM,38,17
+weekday_sleep_time,2:00AM,30,20
+weekday_sleep_time,1:30AM,29,29
+weekday_sleep_time,9:00AM,27,8
+weekday_sleep_time,8:00PM,24,17
+weekday_sleep_time,11:00AM,22,14
+weekday_sleep_time,12:00PM,18,11
+weekday_sleep_time,2:30AM,14,5
+weekday_sleep_time,3:00AM,11,5
+weekday_sleep_time,7:00PM,9,2
+weekday_sleep_time,5:00AM,7,0
+weekday_sleep_time,8:30AM,4,4
+weekday_sleep_time,8:00AM,3,2
+weekday_sleep_time,7:30PM,2,2
+weekday_sleep_time,4:00AM,2,2
+weekday_sleep_time,12:30PM,2,2
+weekday_sleep_time,5:00PM,1,1
+weekday_sleep_time,3:00PM,1,1
+weekday_sleep_time,6:30PM,1,0
+weekday_sleep_time,5:30AM,1,1
+weekday_sleep_time,6:00AM,1,1
+weekday_wake_time,6:00AM,612,288
+weekday_wake_time,6:30AM,520,195
+weekday_wake_time,7:00AM,404,230
+weekday_wake_time,5:30AM,285,146
+weekday_wake_time,5:00AM,195,93
+weekday_wake_time,7:30AM,194,108
+weekday_wake_time,8:00AM,121,61
+weekday_wake_time,8:30AM,68,27
+weekday_wake_time,4:30AM,54,32
+weekday_wake_time,9:00AM,35,20
+weekday_wake_time,4:00AM,27,22
+weekday_wake_time,9:30AM,21,6
+weekday_wake_time,3:30AM,13,4
+weekday_wake_time,11:00AM,11,3
+weekday_wake_time,10:30AM,8,2
+weekday_wake_time,12:00AM,6,0
+weekday_wake_time,10:00AM,6,6
+weekday_wake_time,3:00AM,5,5
+weekday_wake_time,11:30AM,4,4
+weekday_wake_time,7:30PM,3,2
+weekday_wake_time,8:00PM,1,1
+weekday_wake_time,6:30PM,1,1
+weekday_wake_time,8:30PM,1,1
+weekday_wake_time,1:30PM,1,1
+weekday_wake_time,5:00PM,1,1
+weekend_sleep_time,11:00PM,492,223
+weekend_sleep_time,10:00PM,333,156
+weekend_sleep_time,12:00AM,283,153
+weekend_sleep_time,10:30PM,282,118
+weekend_sleep_time,11:30PM,266,142
+weekend_sleep_time,1:00AM,158,85
+weekend_sleep_time,9:00PM,144,64
+weekend_sleep_time,12:30AM,107,58
+weekend_sleep_time,10:30AM,86,22
+weekend_sleep_time,2:00AM,74,46
+weekend_sleep_time,9:30PM,68,57
+weekend_sleep_time,1:30AM,64,41
+weekend_sleep_time,11:30AM,52,17
+weekend_sleep_time,10:00AM,45,18
+weekend_sleep_time,9:30AM,36,18
+weekend_sleep_time,11:00AM,32,16
+weekend_sleep_time,12:00PM,30,7
+weekend_sleep_time,9:00AM,19,11
+weekend_sleep_time,8:30PM,16,15
+weekend_sleep_time,2:30AM,16,8
+weekend_sleep_time,12:30PM,12,4
+weekend_sleep_time,3:00AM,12,9
+weekend_sleep_time,8:00PM,12,12
+weekend_sleep_time,7:00PM,9,2
+weekend_sleep_time,1:30PM,8,1
+weekend_sleep_time,8:30AM,7,1
+weekend_sleep_time,7:30AM,6,1
+weekend_sleep_time,4:00AM,5,5
+weekend_sleep_time,7:30PM,5,1
+weekend_sleep_time,1:00PM,5,5
+weekend_sleep_time,8:00AM,3,3
+weekend_sleep_time,3:30AM,3,3
+weekend_sleep_time,3:00PM,2,2
+weekend_sleep_time,2:00PM,1,1
+weekend_sleep_time,5:30AM,1,1
+weekend_sleep_time,6:00AM,1,1
+weekend_wake_time,7:00AM,502,233
+weekend_wake_time,8:00AM,370,205
+weekend_wake_time,7:30AM,343,169
+weekend_wake_time,6:30AM,315,141
+weekend_wake_time,6:00AM,272,139
+weekend_wake_time,9:00AM,220,103
+weekend_wake_time,8:30AM,184,75
+weekend_wake_time,9:30AM,133,40
+weekend_wake_time,5:30AM,107,50
+weekend_wake_time,10:00AM,59,46
+weekend_wake_time,5:00AM,58,43
+weekend_wake_time,10:30AM,29,9
+weekend_wake_time,11:00AM,25,16
+weekend_wake_time,4:30AM,23,15
+weekend_wake_time,4:00AM,14,12
+weekend_wake_time,12:00PM,9,5
+weekend_wake_time,3:00AM,4,4
+weekend_wake_time,12:30PM,3,3
+weekend_wake_time,7:30PM,3,2
+weekend_wake_time,3:30AM,3,3
+weekend_wake_time,11:30AM,3,3
+weekend_wake_time,6:30PM,2,1
+weekend_wake_time,6:00PM,2,2
+weekend_wake_time,12:00AM,2,2
+weekend_wake_time,12:30AM,1,1
+weekend_wake_time,2:00PM,1,1
+weekend_wake_time,8:30PM,1,1
+weekend_wake_time,9:00PM,1,1
+weekend_wake_time,1:00PM,1,1
+weekend_wake_time,8:00PM,1,1
+weekend_wake_time,10:30PM,1,1
+weekend_wake_time,7:00PM,1,0
+weekend_wake_time,3:00PM,1,1
+weekly_fiber_fortified_foods,Never,943,465
+weekly_fiber_fortified_foods,Rarely (a few times/month),583,173
+weekly_fiber_fortified_foods,Occasionally (1-2 times/week),340,91
+weekly_fiber_fortified_foods,Regularly (3-5 times/week),112,42
+weekly_fiber_fortified_foods,Daily,93,50
+weight_cat,normal,51,17
+weight_cat,chubby,7,1
+weight_cat,skinny,5,0
+weight_cat,underweight,2,1
+weight_change,Remained stable,28148,24781
+weight_change,Decreased more than 10 pounds,3718,3073
+weight_change,Increased more than 10 pounds,3234,2631
+whole_eggs,Occasionally (1-2 times/week),11248,9484
+whole_eggs,Regularly (3-5 times/week),7984,6856
+whole_eggs,Rarely (less than once/week),5200,4438
+whole_eggs,Daily,3159,2763
+whole_eggs,Never,2550,2232
+whole_grain_frequency,Regularly (3-5 times/week),8705,7193
+whole_grain_frequency,Occasionally (1-2 times/week),7109,6000
+whole_grain_frequency,Rarely (less than once/week),6125,5348
+whole_grain_frequency,Daily,5110,4437
+whole_grain_frequency,Never,2973,2671
+n_preps,1,28261,24282
+n_preps,0,5878,0
+n_preps,2,2454,2224
+n_preps,3,2144,2027
+n_preps,4,1193,968
+n_preps,11,511,484
+n_preps,6,448,388
+n_preps,7,437,429
+n_preps,8,324,319
+n_preps,9,256,255
+n_preps,10,192,188
+n_preps,5,126,112
+n_preps,14,79,61
+n_preps,57,42,42
+n_preps,49,38,38
+n_preps,12,35,26
+n_preps,73,8,8
+n_preps,36,7,0
+n_preps,15,6,6
+n_preps,65,5,5
+n_preps,13,5,0
+n_preps,16,3,0
+n_preps,71,2,2
+n_preps,25,2,0
+n_preps,66,2,2
+n_preps,63,1,1
+n_preps,48,1,1
+n_preps,24,1,0
+n_preps,26,1,0
+n_preps,23,1,0
+n_preps,56,1,1
+sequenced,True,36586,31869
+sequenced,False,5878,0
+is_control,False,37334,31869
+is_control,True,5130,0

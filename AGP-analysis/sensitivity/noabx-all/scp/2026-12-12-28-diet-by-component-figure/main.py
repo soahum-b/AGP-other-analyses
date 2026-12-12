@@ -1,0 +1,1 @@
+../../../../scp/2026-12-12-28-diet-by-component-figure/main.py

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "AGP-other-analyses: gut microbiotypes, diet and immunotherapy outcome (American Gut Project and melanoma cohorts)"
+type: software
+authors:
+  - family-names: Bagchi
+    given-names: Soahum
+    affiliation: University of Pittsburgh
+    # orcid: https://orcid.org/0000-0000-0000-0000   (add)
+repository-code: https://github.com/soahum-b/AGP-other-analyses
+license: MIT
+version: 0.1.0
+date-released: 2026-12-12
+keywords:
+  - American Gut Project
+  - gut microbiome
+  - ultra-processed food
+  - NOVA
+  - Healthy Eating Index
+  - microbiotypes
+  - Dirichlet multinomial mixtures
+  - melanoma immunotherapy

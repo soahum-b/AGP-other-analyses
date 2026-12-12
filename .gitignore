@@ -1,0 +1,45 @@
+# data and derived objects stay on the cluster
+*.biom
+*.qza
+*.qzv
+*.rds
+*.uwot
+*.nwk
+*.fna
+*.fastq
+*.fq
+*.gz
+*.xz
+*.bam
+*.sam
+*.pkl
+*.npy
+*.h5
+*.sqlite
+__pycache__/
+*.pyc
+.DS_Store
+
+# generated job files and logs
+run.sbatch
+gather.sbatch
+*.out
+*.err
+
+# raw downloads (only their provenance notes are tracked)
+AGP-analysis/metadata/raw/**
+!AGP-analysis/metadata/raw/**/
+!AGP-analysis/metadata/raw/**/*.md
+!AGP-analysis/metadata/raw/**/*.sh
+!AGP-analysis/metadata/raw/**/*.sha256
+!AGP-analysis/metadata/raw/**/*.txt
+AGP-other-cohort-comparison/*/metadata/raw/**
+
+# large distance matrices / alignments
+*distance_matrix.tsv
+**/alignments/**
+
+# clinical cohorts: no sample- or patient-level tables in a public repository (reports and scripts only)
+AGP-other-cohort-comparison/*/metadata/**/*.csv
+AGP-other-cohort-comparison/*/metadata/**/*.tsv
+AGP-other-cohort-comparison/*/metadata/**/*.json

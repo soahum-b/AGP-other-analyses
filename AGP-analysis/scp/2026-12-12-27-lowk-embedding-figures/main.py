@@ -1,0 +1,227 @@
+#!/usr/bin/env python3
+"""
+Step 27: the low-K question, by eye and by number - embedding maps and UPF/HEI per component for K = 2..10.
+
+Step 25 found that the UPF extremes separate the DMM components only weakly and its rule ran to K = 10. Before
+settling the number of microbiotypes, this step shows the same information in two forms the user asked for:
+  * figures: the step-26 t-UMAP embedding (uwot::tumap on log2 ppm, the JAMS ordination) coloured by the DMM
+    component at each K from 2 to 10, by the Phenograph clusters, by UPF quartile and by HEI quartile; one panel
+    per colouring, all on the same coordinates, AGP samples only
+  * tables: for every K, each component's size, its median UPF share and HEI total among respondents, the share of
+    UPF Q1 and Q4 respondents it holds, the Kruskal-Wallis p of UPF and of HEI across the components, and the
+    adjusted Rand index between consecutive K (how much the partition changes when one component is added) -
+    all of it for three UPF definitions (step 14): % of energy, % of food weight, % of food weight without beverages,
+    each quartiled among its own respondents
+Nothing is fitted here; everything is read from steps 23, 25 and 26. The decision on K is taken afterwards and
+recorded in the README.
+
+Inputs   ../../metadata/2026-12-11-26-mcculloch-ordination/mcculloch/tumap_coordinates_clusters.csv
+         ../../metadata/2026-12-11-25-diet-aligned-microbiotypes/resolve/assignments_all_K.csv
+         ../../metadata/2026-12-11-25-diet-aligned-microbiotypes/agp_metadata_cohort_microbiotype_final.tsv.gz
+Outputs  ../../metadata/<step>/tumap_components_by_K.png          3 x 3 panels, K = 2..10
+         ../../metadata/<step>/tumap_phenograph_upf_hei.png        Phenograph clusters, UPF % energy quartile, HEI quartile, UPF % energy continuous
+         ../../metadata/<step>/tumap_upf_weight.png                UPF % weight and % weight excl. beverages: quartiles and continuous
+         ../../metadata/<step>/component_diet_by_K.csv             per K, UPF definition and component: n, UPF median/IQR, HEI median, % of Q1 / Q4
+         ../../metadata/<step>/k_summary.csv                       per K and UPF definition: Kruskal-Wallis p (UPF, HEI), Cramer's V (Q1 vs Q4), ARI vs K-1
+         ../../metadata/<step>/report.md
+Run      cd AGP-analysis/scp/2026-12-12-27-lowk-embedding-figures && /ihome/ddavar/sba50/.conda/envs/redbiom_env/bin/python main.py
+"""
+
+import os
+import sys
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+from scipy.stats import kruskal, chi2_contingency
+
+STEP = os.path.basename(os.getcwd())
+COORDS = "../../metadata/2026-12-11-26-mcculloch-ordination/mcculloch/tumap_coordinates_clusters.csv"
+ASSIGN = "../../metadata/2026-12-11-25-diet-aligned-microbiotypes/resolve/assignments_all_K.csv"
+META = "../../metadata/2026-12-11-25-diet-aligned-microbiotypes/agp_metadata_cohort_microbiotype_final.tsv.gz"
+UPF_DEFS = {"energy": "upf_pct_energy", "weight": "upf_pct_grams", "weight_excl_beverages": "upf_pct_grams_excl_beverages"}
+OUT_DIR = f"../../metadata/{STEP}"
+PALETTE = ["#4477AA", "#EE6677", "#228833", "#CCBB44", "#66CCEE", "#AA3377", "#BBBBBB", "#E69F00", "#882255", "#44AA99", "#999933", "#332288"]
+QUART = {"Q1": "#2166ac", "Q2": "#92c5de", "Q3": "#f4a582", "Q4": "#b2182b"}
+
+
+def ari(a, b):
+    """Adjusted Rand index (Hubert & Arabie 1985)."""
+    from scipy.special import comb
+    ct = pd.crosstab(a, b).values
+    n = ct.sum()
+    sij = comb(ct, 2).sum(); sa = comb(ct.sum(axis=1), 2).sum(); sb = comb(ct.sum(axis=0), 2).sum()
+    e = sa * sb / comb(n, 2); m = (sa + sb) / 2
+    return 1.0 if m == e else (sij - e) / (m - e)
+
+
+def cramers_v(ct):
+    if min(ct.shape) < 2:
+        return 0.0
+    chi2 = chi2_contingency(ct, correction=False)[0]
+    return float(np.sqrt(chi2 / (ct.values.sum() * (min(ct.shape) - 1))))
+
+
+def scatter(ax, x, y, labels, palette, title, order=None, label_medians=True):
+    ax.scatter(x, y, s=1.2, c="#e6e6e6", linewidths=0, rasterized=True)   # all samples as background
+    lv = order or sorted(pd.unique(labels[labels != ""]), key=lambda s: (len(s), s))
+    for i, l in enumerate(lv):
+        m = labels == l
+        ax.scatter(x[m], y[m], s=1.2, c=palette[l] if isinstance(palette, dict) else palette[i % len(palette)], linewidths=0, rasterized=True, label=f"{l} ({m.sum():,})")
+        if not label_medians:
+            continue
+        cx, cy = np.median(x[m]), np.median(y[m])
+        ax.text(cx, cy, l.replace("MT", "").replace("PG", ""), fontsize=6, ha="center", va="center", color="black",
+                bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.7))
+    ax.set_title(title, loc="left")
+    ax.set_xticks([]); ax.set_yticks([])
+    for sp in ax.spines.values():
+        sp.set_visible(False)
+    ax.margins(0.04)
+
+
+def main():
+    for p in (COORDS, ASSIGN, META):
+        if not os.path.exists(p):
+            sys.exit(f"{p} not found - run steps 25 and 26 first")
+    os.makedirs(OUT_DIR, exist_ok=True)
+    co = pd.read_csv(COORDS, dtype={"sample_name": str})
+    asg = pd.read_csv(ASSIGN, dtype=str)
+    meta = pd.read_csv(META, sep="\t", dtype=str, keep_default_na=False, usecols=["sample_name", "ffq_protocol", "upf_pct_energy", "upf_pct_grams", "upf_pct_grams_excl_beverages", "upf_quartile", "hei_total", "hei_quartile", "has_ffq"])
+    co = co[["sample_name", "tumap1", "tumap2", "phenograph"]]          # the step-26 file also carries labels; take them from steps 25/24 instead
+    df = co.merge(asg, on="sample_name").merge(meta, on="sample_name", how="left")
+    df["hei"] = pd.to_numeric(df["hei_total"], errors="coerce")
+    # one value column and one quartile column per UPF definition (quartiles among that definition's respondents)
+    for name, col in UPF_DEFS.items():
+        v = pd.to_numeric(df[col], errors="coerce"); df[f"upf_{name}"] = v
+        has = v.notna(); q = pd.Series("", index=df.index, dtype=object)
+        for p in sorted(set(df.loc[has, "ffq_protocol"])):          # quartiles within FFQ protocol (2026-12-13; see step 14.2)
+            m = has & (df["ffq_protocol"] == p)
+            cuts = v[m].quantile([0.25, 0.5, 0.75]).values
+            q[m] = pd.cut(v[m], bins=[-np.inf, *cuts, np.inf], labels=["Q1", "Q2", "Q3", "Q4"]).astype(str)
+        df[f"upfq_{name}"] = q
+    df["upf"] = df["upf_energy"]; df["upf_quartile"] = df["upfq_energy"]    # the primary definition keeps the old names below
+    ks = sorted(int(c[1:]) for c in asg.columns if c.startswith("K") and c[1:].isdigit())
+    x, y = df["tumap1"].values, df["tumap2"].values
+
+    try:
+        apply_figure_style(sizes=(8, 7, 6))
+    except NameError:
+        plt.rcParams.update({"font.size": 7, "axes.titlesize": 8})
+
+    # figure 1: components by K
+    kk = [k for k in ks if 2 <= k <= 10]
+    fig, axes = plt.subplots(3, 3, figsize=(10, 10))
+    for ax, k in zip(axes.ravel(), kk):
+        scatter(ax, x, y, df[f"K{k}"], PALETTE, f"K = {k}")
+    for ax in axes.ravel()[len(kk):]:
+        ax.axis("off")
+    fig.suptitle(f"Dirichlet-multinomial components on the t-UMAP of log2 genus ppm (AGP, n = {len(df):,}); labels at component medians", x=0.01, ha="left")
+    fig.tight_layout()
+    f1 = os.path.join(OUT_DIR, "tumap_components_by_K.png"); fig.savefig(f1, dpi=200); plt.close(fig)
+
+    # figure 2: phenograph, UPF quartile, HEI quartile, UPF continuous
+    fig, axes = plt.subplots(1, 4, figsize=(14, 3.8))
+    scatter(axes[0], x, y, df["phenograph"].astype(str), PALETTE, "Phenograph clusters (k = 30)")
+    has = df["upf_quartile"].fillna("") != ""
+    scatter(axes[1], x, y, df["upf_quartile"].fillna(""), QUART, f"UPF quartile (FFQ respondents, n = {int(has.sum()):,})", order=["Q1", "Q2", "Q3", "Q4"], label_medians=False)
+    hh = df["hei_quartile"].fillna("") != ""
+    scatter(axes[2], x, y, df["hei_quartile"].fillna(""), QUART, f"HEI-2010 quartile (n = {int(hh.sum()):,})", order=["Q1", "Q2", "Q3", "Q4"], label_medians=False)
+    ax = axes[3]
+    ax.scatter(x, y, s=1.2, c="#e6e6e6", linewidths=0, rasterized=True)
+    m = df["upf"].notna()
+    sc = ax.scatter(x[m], y[m], s=3, c=df.loc[m, "upf"], cmap="viridis", vmin=0, vmax=60, linewidths=0, rasterized=True)
+    cb = fig.colorbar(sc, ax=ax, fraction=0.04, pad=0.02); cb.set_label("UPF, % energy (capped at 60)")
+    ax.set_title("UPF % energy, continuous", loc="left"); ax.set_xticks([]); ax.set_yticks([])
+    for sp in ax.spines.values():
+        sp.set_visible(False)
+    axes[1].legend(frameon=False, markerscale=6, loc="lower left", fontsize=6)
+    fig.tight_layout()
+    f2 = os.path.join(OUT_DIR, "tumap_phenograph_upf_hei.png"); fig.savefig(f2, dpi=200); plt.close(fig)
+
+    # figure 3: UPF by weight (with and without beverages), quartiles and continuous
+    fig, axes = plt.subplots(1, 4, figsize=(14, 3.8))
+    for i, (name, label, vmax) in enumerate([("weight", "UPF, % of food weight", 20), ("weight_excl_beverages", "UPF, % of food weight excl. beverages", 40)]):
+        qcol, vcol = f"upfq_{name}", f"upf_{name}"
+        hq = df[qcol] != ""
+        scatter(axes[2 * i], x, y, df[qcol], QUART, f"{label}: quartile (n = {int(hq.sum()):,})", order=["Q1", "Q2", "Q3", "Q4"], label_medians=False)
+        ax = axes[2 * i + 1]
+        ax.scatter(x, y, s=1.2, c="#e6e6e6", linewidths=0, rasterized=True)
+        m = df[vcol].notna()
+        sc = ax.scatter(x[m], y[m], s=3, c=df.loc[m, vcol], cmap="viridis", vmin=0, vmax=vmax, linewidths=0, rasterized=True)
+        cb = fig.colorbar(sc, ax=ax, fraction=0.04, pad=0.02); cb.set_label(f"{label} (capped at {vmax})")
+        ax.set_title(f"{label}, continuous", loc="left"); ax.set_xticks([]); ax.set_yticks([])
+        for sp in ax.spines.values():
+            sp.set_visible(False)
+    axes[0].legend(frameon=False, markerscale=6, loc="lower left", fontsize=6)
+    fig.tight_layout()
+    f3 = os.path.join(OUT_DIR, "tumap_upf_weight.png"); fig.savefig(f3, dpi=200); plt.close(fig)
+
+    # tables - one block per UPF definition
+    rows, ksum = [], []
+    hh = df[df["hei"].notna()]
+    for name in UPF_DEFS:
+        vcol, qcol = f"upf_{name}", f"upfq_{name}"
+        resp = df[df[vcol].notna()]
+        prev = None
+        for k in ks:
+            col = f"K{k}"
+            comps = sorted(df[col].unique(), key=lambda s_: int(s_[2:]))
+            q = resp[resp[qcol].isin(["Q1", "Q4"])]
+            ct = pd.crosstab(q[col], q[qcol])
+            p_upf = kruskal(*[g[vcol].values for _, g in resp.groupby(col)]).pvalue if k > 1 else np.nan
+            p_hei = kruskal(*[g["hei"].values for _, g in hh.groupby(col)]).pvalue if k > 1 else np.nan
+            ksum.append({"upf_definition": name, "K": k, "n_components": len(comps), "min_component_size": int(df[col].value_counts().min()),
+                         "n_respondents": len(resp), "kruskal_p_upf": p_upf, "kruskal_p_hei": p_hei, "cramers_v_Q1_vs_Q4": cramers_v(ct) if k > 1 else 0.0,
+                         "ari_vs_previous_K": ari(df[prev], df[col]) if prev else np.nan})
+            for comp in comps:
+                s_ = df[df[col] == comp]; r_ = resp[resp[col] == comp]
+                rows.append({"upf_definition": name, "K": k, "component": comp, "n": len(s_), "n_ffq": len(r_),
+                             "upf_median": r_[vcol].median(), "upf_q25": r_[vcol].quantile(.25), "upf_q75": r_[vcol].quantile(.75),
+                             "hei_median": s_["hei"].median(),
+                             "pct_of_Q1": 100 * (r_[qcol] == "Q1").sum() / max(1, (resp[qcol] == "Q1").sum()),
+                             "pct_of_Q4": 100 * (r_[qcol] == "Q4").sum() / max(1, (resp[qcol] == "Q4").sum()),
+                             "pct_Q4_within": 100 * (r_[qcol] == "Q4").mean() if len(r_) else np.nan,
+                             "pct_Q1_within": 100 * (r_[qcol] == "Q1").mean() if len(r_) else np.nan})
+            prev = col
+    resp = df[df["upf_energy"].notna()]
+    comp_df = pd.DataFrame(rows); ks_df = pd.DataFrame(ksum)
+    comp_df.to_csv(os.path.join(OUT_DIR, "component_diet_by_K.csv"), index=False, float_format="%.4g")
+    ks_df.to_csv(os.path.join(OUT_DIR, "k_summary.csv"), index=False, float_format="%.4g")
+
+    overall = resp["upf"].median()
+    lines = [
+        "# Step 27 - low-K check: embedding maps and diet per component, K = 2..10",
+        "",
+        f"Coordinates: step-26 t-UMAP. Components: step-23 DMM assignments at every K (step-25 `assignments_all_K.csv`). "
+        f"Respondents with UPF % energy: {len(resp):,} (cohort median {overall:.1f}%); with UPF % weight: {int(df['upf_weight'].notna().sum()):,} "
+        f"(median {df['upf_weight'].median():.1f}%; excl. beverages {df['upf_weight_excl_beverages'].median():.1f}%); with HEI: {int(df['hei'].notna().sum()):,}.",
+        "",
+        "## Per K and UPF definition (Kruskal-Wallis across components; Cramer's V of Q1 vs Q4 membership; ARI between consecutive K)",
+        "| UPF definition | K | smallest component | n respondents | Kruskal-Wallis p, UPF | Kruskal-Wallis p, HEI | Cramer's V Q1 vs Q4 | ARI vs K-1 |",
+        "|---|---|---|---|---|---|---|---|",
+    ] + [f"| {r.upf_definition} | {int(r.K)} | {int(r.min_component_size):,} | {int(r.n_respondents):,} | {'' if pd.isna(r.kruskal_p_upf) else f'{r.kruskal_p_upf:.2g}'} | {'' if pd.isna(r.kruskal_p_hei) else f'{r.kruskal_p_hei:.2g}'} | {r.cramers_v_Q1_vs_Q4:.3f} | {'' if pd.isna(r.ari_vs_previous_K) else f'{r.ari_vs_previous_K:.3f}'} |"
+         for r in ks_df[ks_df["K"] > 1].itertuples()] + [
+        "",
+        "## Components at K = 2..5: size, UPF share (median, IQR) and share of the UPF extremes, per definition",
+        "| UPF definition | K | component | n | n FFQ | UPF median (IQR) | HEI median | % of all Q1 | % of all Q4 | Q4 within | Q1 within |",
+        "|---|---|---|---|---|---|---|---|---|---|---|",
+    ] + [f"| {r.upf_definition} | {int(r.K)} | {r.component} | {int(r.n):,} | {int(r.n_ffq)} | {r.upf_median:.1f} ({r.upf_q25:.1f}-{r.upf_q75:.1f}) | {r.hei_median:.1f} | {r.pct_of_Q1:.0f} | {r.pct_of_Q4:.0f} | {r.pct_Q4_within:.0f}% | {r.pct_Q1_within:.0f}% |"
+         for r in comp_df[(comp_df["K"] >= 2) & (comp_df["K"] <= 5)].itertuples()] + [
+        "",
+        "Reading: a component that is a 'UPF type' would hold a large share of all Q4 respondents and few Q1 (or the reverse) and have a median far from the cohort median; "
+        "Kruskal-Wallis p tests whether UPF differs at all across components; ARI vs K-1 near 1 means adding a component barely changes the partition.",
+        "",
+        f"Figures: `{os.path.basename(f1)}` (components by K), `{os.path.basename(f2)}` (Phenograph, UPF % energy and HEI quartiles, UPF % energy continuous), `{os.path.basename(f3)}` (UPF by weight, with and without beverages).",
+        "",
+        "## Outputs",
+    ] + [f"- {os.path.abspath(os.path.join(OUT_DIR, f))}" for f in ["tumap_components_by_K.png", "tumap_phenograph_upf_hei.png", "tumap_upf_weight.png", "component_diet_by_K.csv", "k_summary.csv"]]
+    with open(os.path.join(OUT_DIR, "report.md"), "w") as fh:
+        fh.write("\n".join(lines) + "\n")
+    print(f"K={ks[0]}..{ks[-1]} respondents={len(resp)} -> {OUT_DIR}/report.md")
+
+
+if __name__ == "__main__":
+    main()

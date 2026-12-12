@@ -1,0 +1,13 @@
+Description of Vioscreen files associated with "A posteriori dietary patterns better explain variations of the gut microbiome than individual markers in the American Gut Project, Cotillard et al."
+
+vioscreen_dump.tsv.gz
+Compressed raw Vioscreen data file (i.e. file with the merging of all variables for all survey ids). This file will be partitioned in smaller files more easily usable.
+
+sid_bc.tsv
+File independent from Vioscreen (from American Gut Project): raw dump of the ag.source_barcodes_surveys table. It contains all available survey_id and barcodes for all types of samples.
+
+2021.6.25_Partition_vioscreen.ipynb
+Jupyter Notebook to partition and format raw Vioscreen data.
+
+start_and_stop_times.tsv
+File with start and stop date and time of Vioscreen completion for each survey id (4331 rows).

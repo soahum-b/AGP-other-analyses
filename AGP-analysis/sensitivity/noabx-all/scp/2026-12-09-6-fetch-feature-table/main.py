@@ -1,0 +1,1 @@
+../../../../scp/2026-12-09-6-fetch-feature-table/main.py

@@ -1,0 +1,1562 @@
+variable,response,n,n_FFQ_respondents
+sample_name,10317.000001011,1,0
+sample_name,10317.000001018,1,0
+sample_name,10317.000001020,1,0
+sample_name,10317.000001030,1,0
+sample_name,10317.000001038,1,0
+sample_name,10317.000001041,1,0
+sample_name,10317.000001042,1,0
+sample_name,10317.000001046,1,0
+sample_name,10317.000001048,1,0
+sample_name,10317.000001049,1,0
+acid_reflux,I do not have this condition,5463,1862
+acid_reflux,"Diagnosed by a medical professional (doctor, physician assistant)",868,288
+acid_reflux,Self-diagnosed,303,106
+acid_reflux,Diagnosed by an alternative medicine practitioner,23,9
+acne_medication,No,9467,2606
+acne_medication,Yes,152,45
+add_adhd,I do not have this condition,7685,2457
+add_adhd,"Diagnosed by a medical professional (doctor, physician assistant)",283,82
+add_adhd,Self-diagnosed,241,77
+add_adhd,Diagnosed by an alternative medicine practitioner,26,5
+age_cat,50s,2104,645
+age_cat,40s,1937,510
+age_cat,30s,1863,458
+age_cat,60s,1678,519
+age_cat,20s,1030,281
+age_cat,70+,603,195
+age_cat,teen,202,22
+age_cat,child,73,3
+age_cat,baby,37,3
+age_years,47,1,0
+age_years,59,1,1
+alcohol_consumption,Yes,7840,2157
+alcohol_consumption,No,1831,496
+alcohol_frequency,Rarely (a few times/month),2531,758
+alcohol_frequency,Occasionally (1-2 times/week),2323,657
+alcohol_frequency,Regularly (3-5 times/week),2053,512
+alcohol_frequency,Never,1831,496
+alcohol_frequency,Daily,933,230
+alcohol_types,"['Beer/Cider', 'Red wine', 'Spirits/hard alcohol', 'White wine']",1,0
+alcohol_types,"['Beer/Cider', 'Sour beers']",1,0
+alcohol_types_beercider,false,5824,1501
+alcohol_types_beercider,true,3857,1163
+alcohol_types_red_wine,false,4979,1136
+alcohol_types_red_wine,true,4702,1528
+alcohol_types_sour_beers,false,9171,2484
+alcohol_types_sour_beers,true,510,180
+alcohol_types_spiritshard_alcohol,false,6795,1725
+alcohol_types_spiritshard_alcohol,true,2886,939
+alcohol_types_unspecified,false,6833,2256
+alcohol_types_unspecified,true,2848,408
+alcohol_types_v2_beer,false,33,0
+alcohol_types_v2_beer,true,7,0
+alcohol_types_v2_fortified_wine,false,40,0
+alcohol_types_v2_hard_cider,false,37,0
+alcohol_types_v2_hard_cider,true,3,0
+alcohol_types_v2_hard_kombucha,false,38,0
+alcohol_types_v2_hard_kombucha,true,2,0
+alcohol_types_v2_hard_seltzer,false,39,0
+alcohol_types_v2_hard_seltzer,true,1,0
+alcohol_types_v2_hard_tea,false,40,0
+alcohol_types_v2_malt_liquor,false,40,0
+alcohol_types_v2_mead,false,40,0
+alcohol_types_v2_red_wine,true,22,0
+alcohol_types_v2_red_wine,false,18,0
+alcohol_types_v2_rose_wine,false,37,0
+alcohol_types_v2_rose_wine,true,3,0
+alcohol_types_v2_sake,false,37,0
+alcohol_types_v2_sake,true,3,0
+alcohol_types_v2_sour_beer,false,40,0
+alcohol_types_v2_sparkling_wine,false,37,0
+alcohol_types_v2_sparkling_wine,true,3,0
+alcohol_types_v2_spiritsliquorshard_alcohol,false,29,0
+alcohol_types_v2_spiritsliquorshard_alcohol,true,11,0
+alcohol_types_v2_unspecified,false,40,0
+alcohol_types_v2_white_wine,false,27,0
+alcohol_types_v2_white_wine,true,13,0
+alcohol_types_white_wine,false,6373,1621
+alcohol_types_white_wine,true,3308,1043
+allergic_to_i_have_no_food_allergies_that_i_know_of,true,5759,1804
+allergic_to_i_have_no_food_allergies_that_i_know_of,false,3962,860
+allergic_to_peanuts,false,9612,2632
+allergic_to_peanuts,true,109,32
+allergic_to_shellfish,false,9531,2609
+allergic_to_shellfish,true,190,55
+allergic_to_tree_nuts,false,9605,2622
+allergic_to_tree_nuts,true,116,42
+allergic_to_unspecified,false,7015,2354
+allergic_to_unspecified,true,2706,310
+alzheimers,I do not have this condition,8286,2639
+alzheimers,"Diagnosed by a medical professional (doctor, physician assistant)",9,3
+alzheimers,Self-diagnosed,3,1
+alzheimers,Diagnosed by an alternative medicine practitioner,2,1
+anonymized_name,000001011,1,0
+anonymized_name,000001018,1,0
+anonymized_name,000001020,1,0
+anonymized_name,000001030,1,0
+anonymized_name,000001038,1,0
+anonymized_name,000001041,1,0
+anonymized_name,000001042,1,0
+anonymized_name,000001046,1,0
+anonymized_name,000001048,1,0
+anonymized_name,000001049,1,0
+antibiotic_history,I have not taken antibiotics in the past year.,9721,2664
+app_tracker_activityexercise,true,24,0
+app_tracker_activityexercise,false,16,0
+app_tracker_diet,false,33,0
+app_tracker_diet,true,7,0
+app_tracker_i_do_not_track_any_of_my_activities,false,28,0
+app_tracker_i_do_not_track_any_of_my_activities,true,12,0
+app_tracker_sleep,true,23,0
+app_tracker_sleep,false,17,0
+app_tracker_unspecified,false,40,0
+appendix_removed,No,8686,2386
+appendix_removed,Yes,956,260
+appendix_removed,Not sure,32,10
+artificial_beverage_consumption,8-12 fl oz (237-355 ml),3,0
+artificial_beverage_consumption,12-16 fl oz (355-473 ml),2,0
+artificial_beverage_consumption,>20 fl oz (>591 ml),1,0
+artificial_beverage_consumption,4-8 fl oz (118-237 ml),1,0
+artificial_beverage_consumption,<4 fl oz (<118 ml),1,0
+artificial_gi_disorder_types_constipation,false,559,139
+artificial_gi_disorder_types_diarrhea,false,559,139
+artificial_gi_disorder_types_soft_stools,false,558,139
+artificial_gi_disorder_types_soft_stools,true,1,0
+artificial_gi_disorder_types_stomachache,false,558,139
+artificial_gi_disorder_types_stomachache,true,1,0
+artificial_gi_disorder_types_unspecified,false,559,139
+artificial_gi_disorders,No,10,0
+artificial_gi_disorders,Yes,2,0
+artificial_sweetener_types_acesulfame_potassium,false,38,0
+artificial_sweetener_types_acesulfame_potassium,true,1,0
+artificial_sweetener_types_aspartame,false,35,0
+artificial_sweetener_types_aspartame,true,4,0
+artificial_sweetener_types_monk_fruit,false,36,0
+artificial_sweetener_types_monk_fruit,true,3,0
+artificial_sweetener_types_saccharin,false,39,0
+artificial_sweetener_types_stevia,false,33,0
+artificial_sweetener_types_stevia,true,6,0
+artificial_sweetener_types_sucralose,false,36,0
+artificial_sweetener_types_sucralose,true,3,0
+artificial_sweetener_types_sugar_alcohols_sorbitol_xylitol_lactitol_mannitol_erythritol_and_maltitol,false,35,0
+artificial_sweetener_types_sugar_alcohols_sorbitol_xylitol_lactitol_mannitol_erythritol_and_maltitol,true,4,0
+artificial_sweetener_types_unspecified,false,39,0
+artificial_sweeteners,Never,4935,1699
+artificial_sweeteners,Rarely (a few times/month),986,323
+artificial_sweeteners,Occasionally (1-2 times/week),370,120
+artificial_sweeteners,Regularly (3-5 times/week),236,84
+artificial_sweeteners,Daily,200,56
+artificial_sweeteners_food,Never,30,0
+artificial_sweeteners_food,Rarely (a few times/month),5,0
+artificial_sweeteners_food,Daily,2,0
+artificial_sweeteners_food,Occasionally (1-2 times/week),2,0
+artificial_sweeteners_food,Regularly (3-5 times/week),1,0
+asd,I do not have this condition,8105,2593
+asd,"Diagnosed by a medical professional (doctor, physician assistant)",89,15
+asd,Self-diagnosed,71,32
+asd,Diagnosed by an alternative medicine practitioner,10,2
+atypical_sleep_time,No,39,0
+atypical_sleep_time,Yes,1,0
+atypical_sleep_time_how_long,More than 1 year,1,0
+autoimmune,I do not have this condition,7437,2346
+autoimmune,"Diagnosed by a medical professional (doctor, physician assistant)",714,248
+autoimmune,Self-diagnosed,66,29
+autoimmune,Diagnosed by an alternative medicine practitioner,38,15
+beet_frequency,Never,458,310
+beet_frequency,Rarely (less than once/week),411,318
+beet_frequency,Occasionally (1-2 times/week),111,88
+beet_frequency,Regularly (3-5 times/week),22,19
+beet_frequency,Daily,7,6
+bmi_cat,Normal,6867,1890
+bmi_cat,Overweight,2854,774
+body_site,UBERON:feces,9681,2664
+bowel_movement_frequency,One,4134,1341
+bowel_movement_frequency,Two,2145,678
+bowel_movement_frequency,Less than one,707,243
+bowel_movement_frequency,Three,550,177
+bowel_movement_frequency,Four,137,45
+bowel_movement_frequency,Five or more,49,21
+bowel_movement_quality,I tend to have normal formed stool - Type 3 and 4,6335,2023
+bowel_movement_quality,"I tend to have diarrhea (watery stool) - Type 5, 6 and 7",1002,304
+bowel_movement_quality,I tend to be constipated (have difficulty passing stool) - Type 1 and 2,744,266
+bowel_movement_quality,"I don't know, I do not have a point of reference",139,32
+breastmilk_formula_ensure,No,7900,2577
+breastmilk_formula_ensure,Yes,85,11
+breastmilk_formula_ensure,I eat both solid food and formula/breast milk,60,12
+breastmilk_formula_ensure_v2,No,39,0
+cancer,I do not have this condition,6214,2094
+cancer,"Diagnosed by a medical professional (doctor, physician assistant)",460,174
+cancer,Diagnosed by an alternative medicine practitioner,1,1
+cancer_treatment,Surgery only,279,101
+cancer_treatment,Chemotherapy,74,28
+cancer_treatment,Radiation therapy,62,24
+cancer_treatment,No treatment,29,12
+cancer_treatments_chemotherapy,false,29,0
+cancer_treatments_chemotherapy,true,2,0
+cancer_treatments_homeopathic_medicines,false,31,0
+cancer_treatments_hormone_therapy,false,30,0
+cancer_treatments_hormone_therapy,true,1,0
+cancer_treatments_hyperthermia,false,31,0
+cancer_treatments_immunotherapy,false,30,0
+cancer_treatments_immunotherapy,true,1,0
+cancer_treatments_none,false,31,0
+cancer_treatments_photodynamic_therapy,false,31,0
+cancer_treatments_radiotherapy,false,30,0
+cancer_treatments_radiotherapy,true,1,0
+cancer_treatments_stem_cell_transplant,false,30,0
+cancer_treatments_stem_cell_transplant,true,1,0
+cancer_treatments_surgery,false,27,0
+cancer_treatments_surgery,true,4,0
+cancer_treatments_targeted_medication_therapy,false,30,0
+cancer_treatments_targeted_medication_therapy,true,1,0
+cancer_treatments_unspecified,false,31,0
+cancer_types_adrenal_cancer,false,31,0
+cancer_types_bladder_cancer,false,31,0
+cancer_types_brain_cancer_includes_gliomas_and_glioblastomas,false,31,0
+cancer_types_breast_cancer,false,31,0
+cancer_types_cervical_cancer,false,31,0
+cancer_types_cholangiocarcinoma,false,31,0
+cancer_types_colon_cancer,false,30,0
+cancer_types_colon_cancer,true,1,0
+cancer_types_esophageal_cancer,false,31,0
+cancer_types_head_and_neck_cancer,false,31,0
+cancer_types_kidney_cancer,false,31,0
+cancer_types_leukemia,false,31,0
+cancer_types_liver_cancer,false,31,0
+cancer_types_lung_cancer,false,31,0
+cancer_types_lymphoma,false,31,0
+cancer_types_melanoma_skin,false,29,0
+cancer_types_melanoma_skin,true,2,0
+cancer_types_ovarian_cancer,false,31,0
+cancer_types_pancreatic_cancer,false,31,0
+cancer_types_pheochromocytoma_and_paraganglioma_cancer,false,31,0
+cancer_types_prostate_cancer,false,30,0
+cancer_types_prostate_cancer,true,1,0
+cancer_types_rectal_cancer,false,30,0
+cancer_types_rectal_cancer,true,1,0
+cancer_types_sarcoma,false,31,0
+cancer_types_stomach_cancer,false,31,0
+cancer_types_testicular_germ_cell_cancer,false,31,0
+cancer_types_thyroid_cancer,false,31,0
+cancer_types_unspecified,false,31,0
+cancer_types_uterine_cancer,false,31,0
+cancer_types_uveal_melanoma,false,31,0
+cancer_v2,"No, I do not have this condition",35,0
+cancer_v2,"Yes, diagnosed by a medical professional (doctor, physician assistant)",5,0
+cardiovascular_disease,I do not have this condition,8080,2575
+cardiovascular_disease,"Diagnosed by a medical professional (doctor, physician assistant)",201,69
+cardiovascular_disease,Self-diagnosed,9,3
+cardiovascular_disease,Diagnosed by an alternative medicine practitioner,2,0
+cat,No,7166,1945
+cat,Yes,2484,711
+cat_location_v2,Indoors,8,0
+cat_location_v2,Both equally,5,0
+cdiff,I do not have this condition,8154,2606
+cdiff,"Diagnosed by a medical professional (doctor, physician assistant)",72,25
+cdiff,Diagnosed by an alternative medicine practitioner,11,3
+cdiff,Self-diagnosed,9,5
+chickenpox,Yes,7916,2205
+chickenpox,No,1188,273
+chickenpox,Not sure,556,170
+clinical_condition,I do not have this condition,6642,2072
+clinical_condition,"Diagnosed by a medical professional (doctor, physician assistant)",1312,473
+clinical_condition,Self-diagnosed,67,21
+clinical_condition,Diagnosed by an alternative medicine practitioner,44,18
+clinical_condition_v2,No,28,0
+clinical_condition_v2,Yes,12,0
+collection_date,2021-05-10T08:00:00,5,5
+collection_date,2018-08-02T12:00:00,4,0
+collection_date,2021-05-11T09:30:00,4,4
+collection_date,2013-07-18T07:10:00,3,0
+collection_date,2013-08-12T07:00:00,3,0
+collection_date,2013-05-07T16:35:00,3,1
+collection_date,2014-03-18T08:50:00,3,0
+collection_date,2016-01-05T09:00:00,3,1
+collection_date,2015-07-08T14:00:00,3,2
+collection_date,2015-09-02T08:00:00,3,1
+collection_timestamp,2021-05-10T08:00:00,5,5
+collection_timestamp,2018-08-02T12:00:00,4,0
+collection_timestamp,2021-05-11T09:30:00,4,4
+collection_timestamp,2013-07-18T07:10:00,3,0
+collection_timestamp,2013-08-12T07:00:00,3,0
+collection_timestamp,2013-05-07T16:35:00,3,1
+collection_timestamp,2014-03-18T08:50:00,3,0
+collection_timestamp,2016-01-05T09:00:00,3,1
+collection_timestamp,2015-07-08T14:00:00,3,2
+collection_timestamp,2015-09-02T08:00:00,3,1
+condition_diagnosis,"Diagnosed by a medical professional (doctor, physician assistant)",11,0
+condition_diagnosis,Self-diagnosed,1,0
+consume_animal_products_abx,Not sure,3156,1019
+consume_animal_products_abx,Yes,2903,832
+consume_animal_products_abx,No,2210,797
+contraceptive,No,8124,2393
+contraceptive,"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""Yes, I am taking the """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""pill""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""",338,94
+contraceptive,"Yes, I use a hormonal IUD (Mirena)",264,112
+contraceptive,"Yes, I use the NuvaRing",30,9
+contraceptive,"Yes, I use an injected contraceptive (DMPA)",19,7
+contraceptive,"Yes, I use a contraceptive patch (Ortho-Evra)",5,2
+contraceptive_v2,No,36,0
+contraceptive_v2,"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""Yes, I am taking the """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""pill""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""",2,0
+contraceptive_v2,"Yes, I use a hormonal IUD/implant",1,0
+cosmetics_frequency,Never,5164,1241
+cosmetics_frequency,Daily,1891,526
+cosmetics_frequency,Rarely (a few times/month),995,332
+cosmetics_frequency,Regularly (3-5 times/week),934,320
+cosmetics_frequency,Occasionally (1-2 times/week),646,215
+country,Switzerland,1,0
+country,United Kingdom,1,1
+country_of_birth,United States,4975,1196
+country_of_birth,United Kingdom,2586,794
+country_of_birth,Mexico,220,190
+country_of_birth,Canada,217,46
+country_of_birth,Germany,210,63
+country_of_birth,Australia,196,44
+country_of_birth,Ireland,79,17
+country_of_birth,India,78,10
+country_of_birth,France,72,13
+country_of_birth,Philippines,52,7
+country_residence,United States,3216,1086
+country_residence,United Kingdom,2554,813
+country_residence,Mexico,193,185
+country_residence,Canada,136,32
+country_residence,Germany,117,42
+country_residence,Australia,97,27
+country_residence,Switzerland,55,13
+country_residence,Ireland,37,5
+country_residence,Philippines,31,2
+country_residence,France,29,7
+covid_anxious,Not at all,406,292
+covid_anxious,One or two days,401,304
+covid_anxious,Several days per week,133,99
+covid_anxious,Nearly every day,47,34
+covid_anxious,More than half the days,42,30
+covid_chronic_conditions,['Any autoimmune disease'],1,0
+covid_chronic_conditions_any_autoimmune_disease,false,9621,2614
+covid_chronic_conditions_any_autoimmune_disease,true,58,49
+covid_chronic_conditions_arthritis,false,9637,2632
+covid_chronic_conditions_arthritis,true,42,31
+covid_chronic_conditions_asthma_or_other_lung_problems,false,9613,2616
+covid_chronic_conditions_asthma_or_other_lung_problems,true,66,47
+covid_chronic_conditions_atrial_fibrillation_or_atrial_flutter,false,9673,2660
+covid_chronic_conditions_atrial_fibrillation_or_atrial_flutter,true,6,3
+covid_chronic_conditions_cancer,false,9670,2655
+covid_chronic_conditions_cancer,true,9,8
+covid_chronic_conditions_chronic_obstructive_pulmonary_disease_copd,false,9676,2662
+covid_chronic_conditions_chronic_obstructive_pulmonary_disease_copd,true,3,1
+covid_chronic_conditions_congestive_heart_failure,false,9678,2662
+covid_chronic_conditions_congestive_heart_failure,true,1,1
+covid_chronic_conditions_deep_vein_thrombosis,false,9673,2659
+covid_chronic_conditions_deep_vein_thrombosis,true,6,4
+covid_chronic_conditions_diabetes_or_high_blood_sugar,false,9677,2662
+covid_chronic_conditions_diabetes_or_high_blood_sugar,true,2,1
+covid_chronic_conditions_epilepsy_or_seizures,false,9677,2661
+covid_chronic_conditions_epilepsy_or_seizures,true,2,2
+covid_chronic_conditions_frequent_or_very_bad_headaches,false,9626,2626
+covid_chronic_conditions_frequent_or_very_bad_headaches,true,53,37
+covid_chronic_conditions_heart_disease__myocardial_infarction,false,9675,2660
+covid_chronic_conditions_heart_disease__myocardial_infarction,true,4,3
+covid_chronic_conditions_heart_problems,false,9667,2653
+covid_chronic_conditions_heart_problems,true,12,10
+covid_chronic_conditions_hiv,false,9679,2663
+covid_chronic_conditions_hypertension,false,9627,2627
+covid_chronic_conditions_hypertension,true,52,36
+covid_chronic_conditions_immune_disorder,false,9659,2646
+covid_chronic_conditions_immune_disorder,true,20,17
+covid_chronic_conditions_kidney_problems,false,9670,2657
+covid_chronic_conditions_kidney_problems,true,9,6
+covid_chronic_conditions_pulmonary_embolism,false,9679,2663
+covid_chronic_conditions_seasonal_allergies,false,9356,2425
+covid_chronic_conditions_seasonal_allergies,true,323,238
+covid_chronic_conditions_serious_acne_or_skin_problems,false,9662,2649
+covid_chronic_conditions_serious_acne_or_skin_problems,true,17,14
+covid_chronic_conditions_serious_stomach_or_bowel_problems,false,9655,2645
+covid_chronic_conditions_serious_stomach_or_bowel_problems,true,24,18
+covid_chronic_conditions_stroke,false,9676,2660
+covid_chronic_conditions_stroke,true,3,3
+covid_chronic_conditions_unspecified,false,9613,2604
+covid_chronic_conditions_unspecified,true,66,59
+covid_depressed,Not at all,633,462
+covid_depressed,One or two days,285,214
+covid_depressed,Several days per week,66,49
+covid_depressed,More than half the days,29,21
+covid_depressed,Nearly every day,14,11
+covid_difficulty_falling_asleep,Mild,292,217
+covid_difficulty_falling_asleep,Moderate,139,100
+covid_difficulty_falling_asleep,Severe,19,15
+covid_difficulty_falling_asleep,Very Severe,5,4
+covid_difficulty_staying_asleep,Mild,353,249
+covid_difficulty_staying_asleep,Moderate,186,135
+covid_difficulty_staying_asleep,Severe,32,25
+covid_difficulty_staying_asleep,Very Severe,5,4
+covid_family_members,['None of the above'],1,0
+covid_family_members_fallen_ill_physically,false,9575,2575
+covid_family_members_fallen_ill_physically,true,104,88
+covid_family_members_hospitalized,false,9645,2633
+covid_family_members_hospitalized,true,34,30
+covid_family_members_lost_job,false,9626,2626
+covid_family_members_lost_job,true,53,37
+covid_family_members_none_of_the_above,false,9230,2314
+covid_family_members_none_of_the_above,true,449,349
+covid_family_members_passed_away,false,9646,2637
+covid_family_members_passed_away,true,33,26
+covid_family_members_put_into_self_quarantine_with_symptoms,false,9515,2525
+covid_family_members_put_into_self_quarantine_with_symptoms,true,164,138
+covid_family_members_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure,false,9532,2544
+covid_family_members_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure,true,147,119
+covid_family_members_reduced_ability_to_earn_money,false,9565,2576
+covid_family_members_reduced_ability_to_earn_money,true,114,87
+covid_family_members_unspecified,false,9649,2636
+covid_family_members_unspecified,true,30,27
+covid_happened_to_you,['None of the above'],1,0
+covid_happened_to_you_fallen_ill_physically,false,9628,2616
+covid_happened_to_you_fallen_ill_physically,true,51,47
+covid_happened_to_you_hospitalized,false,9678,2662
+covid_happened_to_you_hospitalized,true,1,1
+covid_happened_to_you_lost_job,false,9647,2643
+covid_happened_to_you_lost_job,true,32,20
+covid_happened_to_you_none_of_the_above,false,9166,2267
+covid_happened_to_you_none_of_the_above,true,513,396
+covid_happened_to_you_put_into_self_quarantine_with_symptoms,false,9590,2587
+covid_happened_to_you_put_into_self_quarantine_with_symptoms,true,89,76
+covid_happened_to_you_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure,false,9571,2583
+covid_happened_to_you_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure,true,108,80
+covid_happened_to_you_reduced_ability_to_earn_money,false,9581,2590
+covid_happened_to_you_reduced_ability_to_earn_money,true,98,73
+covid_happened_to_you_unspecified,false,9646,2634
+covid_happened_to_you_unspecified,true,33,29
+covid_interest_pleasure,Not at all,637,459
+covid_interest_pleasure,One or two days,267,210
+covid_interest_pleasure,Several days per week,74,50
+covid_interest_pleasure,Nearly every day,22,17
+covid_interest_pleasure,More than half the days,21,16
+covid_left_home,Every day,395,309
+covid_left_home,Several days per week,230,182
+covid_left_home,1-2 days per week,181,123
+covid_left_home,A few days per week,154,122
+covid_left_home,Not at all,24,19
+covid_level_of_wellbeing,Very good,419,313
+covid_level_of_wellbeing,Good,303,233
+covid_level_of_wellbeing,Excellent,184,123
+covid_level_of_wellbeing,Fair,92,70
+covid_level_of_wellbeing,Poor,31,22
+covid_level_of_wellbeing,Very poor,1,1
+covid_likely_exposure_no,false,8941,2088
+covid_likely_exposure_no,true,778,575
+covid_likely_exposure_unspecified,false,9702,2648
+covid_likely_exposure_unspecified,true,17,15
+covid_likely_exposure_yes_someone_with_medical_diagnosis_but_no_test,false,9703,2649
+covid_likely_exposure_yes_someone_with_medical_diagnosis_but_no_test,true,16,14
+covid_likely_exposure_yes_someone_with_positive_test,false,9561,2543
+covid_likely_exposure_yes_someone_with_positive_test,true,158,120
+covid_likely_exposure_yes_someone_with_possible_symptoms_but_no_diagnosis_by_doctor,false,9651,2616
+covid_likely_exposure_yes_someone_with_possible_symptoms_but_no_diagnosis_by_doctor,true,68,47
+covid_patient_care,No,895,655
+covid_patient_care,Yes,133,105
+covid_patient_care_ppe,"Always, as recommended",28,20
+covid_patient_care_ppe,Most of the time,5,2
+covid_patient_care_ppe,Rarely,2,1
+covid_patient_care_seven_days,No,149,104
+covid_patient_care_seven_days,Yes,63,48
+covid_patient_care_seven_days_confirmed,No,171,119
+covid_patient_care_seven_days_confirmed,Yes,10,7
+covid_quality_of_life,Not at all,582,440
+covid_quality_of_life,Barely noticeable,241,180
+covid_quality_of_life,Somewhat noticeable,135,99
+covid_quality_of_life,Quite Noticeable,21,18
+covid_quality_of_life,Very noticeable,16,13
+covid_rideshare,No,797,604
+covid_rideshare,Yes,223,150
+covid_sleep_interference,Not at all,610,456
+covid_sleep_interference,Interfering,181,135
+covid_sleep_interference,Somewhat interfering,146,114
+covid_sleep_interference,Quite interfering,38,30
+covid_sleep_interference,Very interfering,19,15
+covid_sleep_pattern,Satisfied,333,247
+covid_sleep_pattern,Moderately satisfied,295,223
+covid_sleep_pattern,Dissatisfied,205,148
+covid_sleep_pattern,Very satisfied,177,128
+covid_sleep_pattern,Very dissatisfied,26,21
+covid_suspected_positive,No symptoms or signs,817,585
+covid_suspected_positive,"Yes, have had some possible symptoms, but no diagnosis by doctor",71,59
+covid_suspected_positive,"Yes, have had some possible symptoms but tested negative",69,59
+covid_suspected_positive,"Yes, with a positive test",38,29
+covid_suspected_positive,"Yes, medical diagnosis, but no test",3,3
+covid_symptoms_chest_pain_or_tightness_in_chest,false,9679,2629
+covid_symptoms_chest_pain_or_tightness_in_chest,true,40,34
+covid_symptoms_cough,false,9598,2573
+covid_symptoms_cough,true,121,90
+covid_symptoms_diarrhea,false,9649,2611
+covid_symptoms_diarrhea,true,70,52
+covid_symptoms_fatigue,false,9536,2526
+covid_symptoms_fatigue,true,183,137
+covid_symptoms_fever,false,9646,2603
+covid_symptoms_fever,true,73,60
+covid_symptoms_headaches,false,34,0
+covid_symptoms_headaches,true,6,0
+covid_symptoms_lack_of_appetitie,false,9663,2621
+covid_symptoms_lack_of_appetitie,true,56,42
+covid_symptoms_loss_of_taste_or_smell,false,9682,2630
+covid_symptoms_loss_of_taste_or_smell,true,37,33
+covid_symptoms_muscle_aches,false,35,0
+covid_symptoms_muscle_aches,true,5,0
+covid_symptoms_nausea,false,9677,2634
+covid_symptoms_nausea,true,42,29
+covid_symptoms_none_of_the_above,false,22,0
+covid_symptoms_none_of_the_above,true,18,0
+covid_symptoms_runny_or_stuffy_nose,false,28,0
+covid_symptoms_runny_or_stuffy_nose,true,12,0
+covid_symptoms_shortness_of_breath,false,9671,2624
+covid_symptoms_shortness_of_breath,true,48,39
+covid_symptoms_shortness_of_breath_or_difficulty_breathing,false,39,0
+covid_symptoms_shortness_of_breath_or_difficulty_breathing,true,1,0
+covid_symptoms_sore_throat,false,9588,2562
+covid_symptoms_sore_throat,true,131,101
+covid_symptoms_stay_home,Yes,243,203
+covid_symptoms_stay_home,No,129,92
+covid_symptoms_unspecified,false,9626,2581
+covid_symptoms_unspecified,true,93,82
+covid_symptoms_wheezing,false,39,0
+covid_symptoms_wheezing,true,1,0
+covid_times_infected,1,15,0
+covid_times_infected,2,11,0
+covid_times_infected,0,9,0
+covid_times_infected,3 or more,5,0
+covid_waking_up_early,Mild,300,220
+covid_waking_up_early,Moderate,134,96
+covid_waking_up_early,Severe,39,28
+covid_waking_up_early,Very Severe,9,8
+covid_worried_sleep,Not at all,617,463
+covid_worried_sleep,A little worried,264,206
+covid_worried_sleep,Somewhat worried,84,58
+covid_worried_sleep,Quite worried,28,23
+covid_worried_sleep,Very worried,6,4
+covid_worrying,Not at all,674,497
+covid_worrying,One or two days,222,167
+covid_worrying,Several days per week,72,52
+covid_worrying,More than half the days,32,19
+covid_worrying,Nearly every day,26,20
+csection,No,8413,2302
+csection,Yes,907,267
+csection,Not sure,340,90
+dark_mode_on,Yes,21,0
+dark_mode_on,No,12,0
+dark_mode_on,I do not use these devices before bed,7,0
+deodorant_use,I use deodorant,3650,1000
+deodorant_use,I do not use deodorant or an antiperspirant,2516,657
+deodorant_use,I use an antiperspirant,2229,639
+deodorant_use,"Not sure, but I use some form of deodorant/antiperspirant",1277,356
+deodorant_use,I use both,4,0
+depression_bipolar_schizophrenia,I do not have this condition,1281,285
+depression_bipolar_schizophrenia,"Diagnosed by a medical professional (doctor, physician assistant)",198,61
+depression_bipolar_schizophrenia,Self-diagnosed,65,21
+depression_bipolar_schizophrenia,Diagnosed by an alternative medicine practitioner,7,1
+description,American Gut Project Stool sample,9683,2664
+description,Microsetta Initiative Stool sample,38,0
+diabetes,I do not have this condition,9721,2664
+diabetes_type,Type II diabetes,1,0
+diet_type,Omnivore,7573,1995
+diet_type,Omnivore but do not eat red meat,647,178
+diet_type,Vegetarian but eat seafood,612,186
+diet_type,Vegetarian,485,159
+diet_type,Vegan,293,108
+dna_extracted,true,9721,2664
+dog,No,6645,1810
+dog,Yes,3026,847
+dog_location_v2,Indoors,11,0
+dog_location_v2,Both equally,6,0
+dominant_hand,I am right handed,8528,2371
+dominant_hand,I am left handed,914,231
+dominant_hand,I am ambidextrous,210,51
+drinking_water_source,City,4739,1239
+drinking_water_source,Filtered,3307,955
+drinking_water_source,Bottled,848,271
+drinking_water_source,Well,596,154
+drinking_water_source,Not sure,140,26
+drinks_per_session,1-2,1971,681
+drinks_per_session,1,1136,417
+drinks_per_session,2-3,916,275
+drinks_per_session,I don't drink,797,254
+drinks_per_session,3-4,373,109
+drinks_per_session,4+,212,57
+elevation,340,1,0
+empo_1,Host-associated,9721,2664
+empo_2,Animal,9721,2664
+empo_3,Animal distal gut,9721,2664
+env_biome,dense settlement biome,9721,2664
+env_feature,human-associated habitat,9721,2664
+env_material,feces,9721,2664
+env_package,human-gut,9721,2664
+epilepsy_or_seizure_disorder,I do not have this condition,8212,2626
+epilepsy_or_seizure_disorder,"Diagnosed by a medical professional (doctor, physician assistant)",77,22
+epilepsy_or_seizure_disorder,Self-diagnosed,6,1
+epilepsy_or_seizure_disorder,Diagnosed by an alternative medicine practitioner,4,0
+exercise_frequency,Regularly (3-5 times/week),3987,1107
+exercise_frequency,Occasionally (1-2 times/week),2286,564
+exercise_frequency,Daily,2146,637
+exercise_frequency,Rarely (a few times/month),1023,270
+exercise_frequency,Never,246,77
+exercise_intensity_low,false,22,0
+exercise_intensity_low,true,18,0
+exercise_intensity_moderate,true,26,0
+exercise_intensity_moderate,false,14,0
+exercise_intensity_unspecified,false,40,0
+exercise_intensity_vigorous,false,25,0
+exercise_intensity_vigorous,true,15,0
+exercise_location,Both,3465,998
+exercise_location,Outdoors,2906,792
+exercise_location,Indoors,2045,535
+exercise_location,Depends on the season,914,246
+exercise_location,None of the above,213,60
+familiarity_with_microbiome,"I was already familiar with it, and I am actively trying to take care of my gut microbiome",17,0
+familiarity_with_microbiome,"I was already familiar with it, and I am actively trying to take care of all my various microbiomes",8,0
+familiarity_with_microbiome,I was already familiar with it,5,0
+familiarity_with_microbiome,"I had heard of it, but I didn't really know what it meant",3,0
+farm_animals,No,37,0
+farm_animals,Yes,3,0
+fasting_type,I do not practice intermittent fasting,21,0
+fasting_type,Daily time-restricted eating (TRE),12,0
+fasting_type,Periodic fasting,5,0
+fasting_type,Other,2,0
+fed_as_infant,Primarily breast milk,4012,1266
+fed_as_infant,Primarily infant formula,1899,652
+fed_as_infant,A mixture of breast milk and formula,1303,420
+fed_as_infant,Not sure,1056,309
+fermented_consumed_beer,false,9483,2579
+fermented_consumed_beer,true,121,65
+fermented_consumed_chicha,false,9602,2644
+fermented_consumed_chicha,true,2,0
+fermented_consumed_cider,false,9581,2634
+fermented_consumed_cider,true,23,10
+fermented_consumed_cottage_cheese,false,9552,2620
+fermented_consumed_cottage_cheese,true,52,24
+fermented_consumed_fermented_beansmisonatto,false,9550,2615
+fermented_consumed_fermented_beansmisonatto,true,54,29
+fermented_consumed_fermented_breadsourdoughinjera,false,9511,2602
+fermented_consumed_fermented_breadsourdoughinjera,true,93,42
+fermented_consumed_fermented_fish,false,9597,2640
+fermented_consumed_fermented_fish,true,7,4
+fermented_consumed_fermented_tofu,false,9587,2635
+fermented_consumed_fermented_tofu,true,17,9
+fermented_consumed_fish_sauce,false,9574,2629
+fermented_consumed_fish_sauce,true,30,15
+fermented_consumed_kefir_milk,false,9458,2587
+fermented_consumed_kefir_milk,true,146,57
+fermented_consumed_kefir_water,false,9590,2641
+fermented_consumed_kefir_water,true,14,3
+fermented_consumed_kimchi,false,9483,2595
+fermented_consumed_kimchi,true,121,49
+fermented_consumed_kombucha,false,9457,2576
+fermented_consumed_kombucha,true,147,68
+fermented_consumed_mead,false,9600,2642
+fermented_consumed_mead,true,4,2
+fermented_consumed_other_1,false,138,27
+fermented_consumed_other_1,true,1,0
+fermented_consumed_pickled_vegetables,false,9479,2591
+fermented_consumed_pickled_vegetables,true,125,53
+fermented_consumed_sauerkraut,false,9435,2575
+fermented_consumed_sauerkraut,true,169,69
+fermented_consumed_sour_creamcreme_fraiche,false,9549,2617
+fermented_consumed_sour_creamcreme_fraiche,true,55,27
+fermented_consumed_tempeh,false,9583,2630
+fermented_consumed_tempeh,true,21,14
+fermented_consumed_unspecified,false,9563,2622
+fermented_consumed_unspecified,true,41,22
+fermented_consumed_wine,false,9434,2561
+fermented_consumed_wine,true,170,83
+fermented_consumed_yogurtlassi,false,9356,2530
+fermented_consumed_yogurtlassi,true,248,114
+fermented_foods_start,More than 10 years ago,12,0
+fermented_foods_start,Since infancy/childhood,8,0
+fermented_foods_start,Within the last 10 years,7,0
+fermented_foods_start,Within the last 5 years,7,0
+fermented_foods_start,I do not eat fermented foods,3,0
+fermented_foods_start,Within the last year,2,0
+fermented_frequency,Regularly (3-5 times/week),119,47
+fermented_frequency,Occasionally (1-2 times/week),104,41
+fermented_frequency,Rarely (a few times/month),88,55
+fermented_frequency,Never,80,42
+fermented_frequency,Daily,79,36
+fermented_increased,I have not increased my intake,215,104
+fermented_increased,Year,104,46
+fermented_increased,6 months,81,37
+fermented_increased,Month,53,28
+fermented_increased,Week,6,3
+fermented_plant_frequency,Rarely (less than once/week),2955,946
+fermented_plant_frequency,Never,2880,900
+fermented_plant_frequency,Occasionally (1-2 times/week),1123,358
+fermented_plant_frequency,Regularly (3-5 times/week),752,257
+fermented_plant_frequency,Daily,474,172
+fermented_produce_commercial_beer,false,9543,2629
+fermented_produce_commercial_beer,true,3,1
+fermented_produce_commercial_chicha,false,9546,2630
+fermented_produce_commercial_cider,false,9545,2630
+fermented_produce_commercial_cider,true,1,0
+fermented_produce_commercial_cottage_cheese,false,9546,2630
+fermented_produce_commercial_fermented_beansmisonatto,false,9546,2630
+fermented_produce_commercial_fermented_breadsourdoughinjera,false,9544,2629
+fermented_produce_commercial_fermented_breadsourdoughinjera,true,2,1
+fermented_produce_commercial_fermented_fish,false,9546,2630
+fermented_produce_commercial_fermented_tofu,false,9546,2630
+fermented_produce_commercial_fish_sauce,false,9546,2630
+fermented_produce_commercial_i_do_not_produce_fermented_foods,true,39,0
+fermented_produce_commercial_i_do_not_produce_fermented_foods,false,1,0
+fermented_produce_commercial_kefir_milk,false,9545,2630
+fermented_produce_commercial_kefir_milk,true,1,0
+fermented_produce_commercial_kefir_water,false,9546,2630
+fermented_produce_commercial_kimchi,false,9544,2630
+fermented_produce_commercial_kimchi,true,2,0
+fermented_produce_commercial_kombucha,false,9546,2630
+fermented_produce_commercial_mead,false,9545,2630
+fermented_produce_commercial_mead,true,1,0
+fermented_produce_commercial_other_1,false,139,27
+fermented_produce_commercial_pickled_vegetables,false,9544,2630
+fermented_produce_commercial_pickled_vegetables,true,2,0
+fermented_produce_commercial_sauerkraut,false,9543,2630
+fermented_produce_commercial_sauerkraut,true,3,0
+fermented_produce_commercial_sour_creamcreme_fraiche,false,9545,2630
+fermented_produce_commercial_sour_creamcreme_fraiche,true,1,0
+fermented_produce_commercial_tempeh,false,9546,2630
+fermented_produce_commercial_unspecified,false,9116,2409
+fermented_produce_commercial_unspecified,true,430,221
+fermented_produce_commercial_wine,false,9545,2630
+fermented_produce_commercial_wine,true,1,0
+fermented_produce_commercial_yogurtlassi,false,9542,2629
+fermented_produce_commercial_yogurtlassi,true,4,1
+fermented_produce_personal_beer,false,9594,2640
+fermented_produce_personal_beer,true,10,4
+fermented_produce_personal_chicha,false,9603,2644
+fermented_produce_personal_chicha,true,1,0
+fermented_produce_personal_cider,false,9599,2640
+fermented_produce_personal_cider,true,5,4
+fermented_produce_personal_cottage_cheese,false,9601,2643
+fermented_produce_personal_cottage_cheese,true,3,1
+fermented_produce_personal_fermented_beansmisonatto,false,9600,2642
+fermented_produce_personal_fermented_beansmisonatto,true,4,2
+fermented_produce_personal_fermented_breadsourdoughinjera,false,9558,2625
+fermented_produce_personal_fermented_breadsourdoughinjera,true,46,19
+fermented_produce_personal_fermented_fish,false,9604,2644
+fermented_produce_personal_fermented_tofu,false,9602,2644
+fermented_produce_personal_fermented_tofu,true,2,0
+fermented_produce_personal_fish_sauce,false,9604,2644
+fermented_produce_personal_i_do_not_produce_fermented_foods,true,25,0
+fermented_produce_personal_i_do_not_produce_fermented_foods,false,15,0
+fermented_produce_personal_kefir_milk,false,9535,2615
+fermented_produce_personal_kefir_milk,true,69,29
+fermented_produce_personal_kefir_water,false,9593,2642
+fermented_produce_personal_kefir_water,true,11,2
+fermented_produce_personal_kimchi,false,9553,2622
+fermented_produce_personal_kimchi,true,51,22
+fermented_produce_personal_kombucha,false,9535,2613
+fermented_produce_personal_kombucha,true,69,31
+fermented_produce_personal_mead,false,9600,2643
+fermented_produce_personal_mead,true,4,1
+fermented_produce_personal_other_1,false,139,27
+fermented_produce_personal_pickled_vegetables,false,9541,2622
+fermented_produce_personal_pickled_vegetables,true,63,22
+fermented_produce_personal_sauerkraut,false,9502,2601
+fermented_produce_personal_sauerkraut,true,102,43
+fermented_produce_personal_sour_creamcreme_fraiche,false,9600,2642
+fermented_produce_personal_sour_creamcreme_fraiche,true,4,2
+fermented_produce_personal_tempeh,false,9601,2644
+fermented_produce_personal_tempeh,true,3,0
+fermented_produce_personal_unspecified,false,9370,2510
+fermented_produce_personal_unspecified,true,234,134
+fermented_produce_personal_wine,false,9596,2639
+fermented_produce_personal_wine,true,8,5
+fermented_produce_personal_yogurtlassi,false,9551,2629
+fermented_produce_personal_yogurtlassi,true,53,15
+fiber_supplement_types_apple_fiber,false,38,0
+fiber_supplement_types_apple_fiber,true,2,0
+fiber_supplement_types_functional_food_eg_chia_seeds_wheat_bran,false,31,0
+fiber_supplement_types_functional_food_eg_chia_seeds_wheat_bran,true,9,0
+fiber_supplement_types_i_do_not_take_fiber_supplements,true,25,0
+fiber_supplement_types_i_do_not_take_fiber_supplements,false,15,0
+fiber_supplement_types_i_take_a_supplement_but_do_not_know_what_kind,false,40,0
+fiber_supplement_types_inulin_eg_fiber_choice,false,36,0
+fiber_supplement_types_inulin_eg_fiber_choice,true,4,0
+fiber_supplement_types_methylcellulose_eg_citrucel,false,39,0
+fiber_supplement_types_methylcellulose_eg_citrucel,true,1,0
+fiber_supplement_types_oat_fiber,false,39,0
+fiber_supplement_types_oat_fiber,true,1,0
+fiber_supplement_types_psyllium_eg_metamucil,false,33,0
+fiber_supplement_types_psyllium_eg_metamucil,true,7,0
+fiber_supplement_types_unspecified,false,40,0
+fiber_supplement_types_wheat_dextrin_eg_benefiber,false,37,0
+fiber_supplement_types_wheat_dextrin_eg_benefiber,true,3,0
+flossing_frequency,Daily,3674,1034
+flossing_frequency,Rarely (a few times/month),1767,509
+flossing_frequency,Occasionally (1-2 times/week),1547,395
+flossing_frequency,Regularly (3-5 times/week),1539,425
+flossing_frequency,Never,1136,282
+flu_vaccine_date,I have not gotten the flu vaccine in the past year.,5779,1496
+flu_vaccine_date,6 months,1812,539
+flu_vaccine_date,Year,1660,477
+flu_vaccine_date,Month,343,119
+flu_vaccine_date,Week,77,27
+food_source_human_food,false,1110,309
+food_source_pet_store_food,false,1110,309
+food_source_unspecified,false,1110,309
+food_source_wild_food,false,1110,309
+food_special_grain_free,false,1110,309
+food_special_organic,false,1110,309
+food_special_unspecified,false,1110,309
+freq_abdominal_bloating,Never,25,0
+freq_abdominal_bloating,Once per week,6,0
+freq_abdominal_bloating,2-3 days per week,5,0
+freq_abdominal_bloating,Daily,3,0
+freq_abdominal_bloating,4-6 days per week,1,0
+freq_abdominal_pain,Never,30,0
+freq_abdominal_pain,Once per week,6,0
+freq_abdominal_pain,2-3 days per week,2,0
+freq_abdominal_pain,Daily,1,0
+freq_abdominal_pain,4-6 days per week,1,0
+freq_fiber_supplement,Daily,8,0
+freq_fiber_supplement,Regularly (3-5 times/week),3,0
+freq_fiber_supplement,Occasionally (1-2 times/week),3,0
+freq_fiber_supplement,Rarely (a few times/month),2,0
+freq_flatulence,Daily,14,0
+freq_flatulence,2-3 days per week,9,0
+freq_flatulence,Never,7,0
+freq_flatulence,Once per week,6,0
+freq_flatulence,4-6 days per week,4,0
+freq_migraines,A few times a year,1,0
+freq_rumbling_stomach,Never,23,0
+freq_rumbling_stomach,Once per week,10,0
+freq_rumbling_stomach,2-3 days per week,4,0
+freq_rumbling_stomach,Daily,2,0
+freq_rumbling_stomach,4-6 days per week,1,0
+frozen_dessert_frequency,Rarely (less than once/week),4308,1343
+frozen_dessert_frequency,Never,2524,887
+frozen_dessert_frequency,Occasionally (1-2 times/week),1139,328
+frozen_dessert_frequency,Regularly (3-5 times/week),256,77
+frozen_dessert_frequency,Daily,57,17
+fruit_frequency,Daily,2824,1013
+fruit_frequency,Regularly (3-5 times/week),2460,745
+fruit_frequency,Occasionally (1-2 times/week),1592,445
+fruit_frequency,Rarely (less than once/week),1000,305
+fruit_frequency,Never,389,138
+fungal_overgrowth,I do not have this condition,7216,2276
+fungal_overgrowth,Diagnosed by an alternative medicine practitioner,363,134
+fungal_overgrowth,Self-diagnosed,333,108
+fungal_overgrowth,"Diagnosed by a medical professional (doctor, physician assistant)",271,92
+gardening,Rarely (a few times/month),15,0
+gardening,Never,9,0
+gardening,Occasionally (1-2 times/week),8,0
+gardening,Regularly (3-5 times/week),5,0
+gardening,Daily,3,0
+gender_v2,Female,24,0
+gender_v2,Male,15,0
+geo_loc_name,GB:England,2706,837
+geo_loc_name,US:CA,1642,413
+geo_loc_name,US:MA,341,47
+geo_loc_name,US:NY,336,74
+geo_loc_name,US:CO,327,66
+geo_loc_name,US:WA,233,55
+geo_loc_name,US:TX,203,55
+geo_loc_name,US:FL,169,46
+geo_loc_name,GB:Scotland,161,47
+geo_loc_name,US:OH,153,59
+gluten,No,7802,2095
+gluten,I do not eat gluten because it makes me feel bad,1083,383
+gluten,"I was diagnosed with gluten allergy (anti-gluten IgG), but not celiac disease",192,65
+gluten,I was diagnosed with celiac disease,127,44
+has_cancer,"No, I no longer have cancer",3,0
+has_cancer,"Yes, I currently have cancer",2,0
+high_fat_red_meat_frequency,Rarely (less than once/week),3422,1056
+high_fat_red_meat_frequency,Never,2204,802
+high_fat_red_meat_frequency,Occasionally (1-2 times/week),1937,567
+high_fat_red_meat_frequency,Regularly (3-5 times/week),589,185
+high_fat_red_meat_frequency,Daily,64,21
+home_water_source,"Filtered tap water (pitcher, faucet or under the sink water purifiers, reverse osmosis systems, water softener)",25,0
+home_water_source,Tap water,10,0
+home_water_source,Well water,3,0
+home_water_source,Natural mineral or spring water bottled* locally (i.e. in your country of residence),1,0
+home_water_source,Other,1,0
+home_water_treatment,No,38,0
+home_water_treatment,Yes,2,0
+homecooked_meals_frequency,Daily,4762,1678
+homecooked_meals_frequency,Regularly (3-5 times/week),2758,800
+homecooked_meals_frequency,Occasionally (1-2 times/week),439,112
+homecooked_meals_frequency,Rarely (less than once/week),205,42
+homecooked_meals_frequency,Never,101,19
+host_age_units,years,9614,2628
+host_body_habitat,UBERON:feces,9721,2664
+host_body_product,UBERON:feces,9721,2664
+host_body_site,UBERON:feces,9721,2664
+host_common_name,human,9721,2664
+host_height_units,cm,9721,2664
+host_scientific_name,homo sapiens,2,1
+host_subject_id,d2672d370bb28793765b3dc5d924ec22ba6c4df454cc29c64b3503e3b4fa7c3b33bbca1db16a8879491f39d44872426e197f815cb47550df29686f84dcc1212b,1,0
+host_subject_id,3c414b735cbf6906743fd8cd747b370504df947c72d63d4c50b286481d09e13551312328619a75cb72d0aa041a883960469363abb210b203b218706fd7090d33,1,0
+host_subject_id,42b58df1850107426ccbe0ab7b2b02dc0cb4b7607a6761156fc6d32521760eabdb39cb70f4784895002f7e16723be695290cfe10ff5d03acb9033e4e87f2fbf1,1,0
+host_subject_id,36053a94f155379216611a3341ffc6023b43f6d6a05e4be39a4f6fe958e8be878bdfce1996edd4a5bfd40265c7f7f2318d4e7f168ac01641b456fe06231680e6,1,0
+host_subject_id,e12a28484fb4b3d26a5a1a1ba05077f72747ce31863897950cddaae7e05eb784e8624347227cf39e99b104a07e2879b5926c46db3a25f1ab86055744252a8422,1,0
+host_subject_id,eff341ddeaad3e0bafff83abb7546e73195a4450ae4c05bdad9c75dcf7121c485d9176c1905f756627c5ed61558b49779c82b536250c7e855744a13fb9ba99c5,1,0
+host_subject_id,14f0fcc07c4f7e94138081e75a7cece1629d22c496ce6a2bcdb10be4c1575153d22d41f1e43bac6468434d7b13e4481c0b968664c548987b5acab63a3c5af7a4,1,0
+host_subject_id,97ff6bb08a122772114b2bf9c352a3e7e853a42fc1e026f03661052725414f3c3f31373297e593c9f047f124d721be47e343dba93160b3c7d05454dff7330a24,1,0
+host_subject_id,eb825e2ee8c1ee84b1d3304f1c03592e1e4a5d4d596c1be1e508ac34ccb28752f1b9ee751ee904ff86b1f24c0a41d4f71ec8677d023d2f03354797340201d7a7,1,0
+host_subject_id,2535f3089d69ab6a07cab0eaabdbb31ca7d16e63d693aa003fde9a9ef0106596199e052573f338117865c95d8d65d02be4c26a45625bb88e469513deed5af176,1,0
+host_taxid,9606,9721,2664
+host_weight_units,kg,9721,2664
+ibd,I do not have this condition,9721,2664
+ibd_diagnosis_refined,Ulcerative colitis,3,0
+ibd_diagnosis_refined,Ileal Crohn's Disease,3,0
+ibd_diagnosis_refined,Microcolitis,1,0
+ibs,I do not have this condition,6767,2100
+ibs,"Diagnosed by a medical professional (doctor, physician assistant)",906,345
+ibs,Self-diagnosed,523,171
+ibs,Diagnosed by an alternative medicine practitioner,66,21
+irregular_menstrual_cycle,No,6,0
+irregular_menstrual_cycle,Yes,2,0
+is_surfer,No,33,0
+is_surfer,Yes,6,0
+keep_sample_for_thdmi,yes,564,558
+keep_sample_for_thdmi,no,147,105
+kidney_disease,I do not have this condition,8194,2619
+kidney_disease,"Diagnosed by a medical professional (doctor, physician assistant)",97,30
+kidney_disease,Self-diagnosed,6,1
+kidney_disease,Diagnosed by an alternative medicine practitioner,3,0
+lactose,No,8184,2201
+lactose,Yes,1326,390
+last_meal_time,7:00PM,9,0
+last_meal_time,8:00PM,8,0
+last_meal_time,6:00PM,7,0
+last_meal_time,6:30PM,4,0
+last_meal_time,5:00PM,3,0
+last_meal_time,7:30PM,3,0
+last_meal_time,9:00PM,3,0
+last_meal_time,9:30PM,1,0
+last_meal_time,1:00AM,1,0
+last_meal_time,4:30PM,1,0
+last_move,I have lived in my current state of residence for more than a year.,7659,2480
+last_move,Within the past year,256,75
+last_move,Within the past 6 months,181,47
+last_move,Within the past 3 months,131,34
+last_move,Within the past month,58,13
+last_travel,I have not been outside of my country of residence in the past year.,4200,1292
+last_travel,1 year,1680,456
+last_travel,3 months,1382,299
+last_travel,6 months,1237,326
+last_travel,Month,1072,255
+level_of_education,Graduate or Professional degree,3941,1309
+level_of_education,Bachelor's degree,2194,706
+level_of_education,Some college or technical school,756,211
+level_of_education,Some graduate school or professional,624,235
+level_of_education,High School or GED equilivant,328,89
+level_of_education,Associate's degree,205,74
+level_of_education,Did not complete high school,122,12
+level_of_education_v2,"Master's degree (e.g. MS, MA)",12,0
+level_of_education_v2,"Bachelor's degree (e.g. BA, BS)",11,0
+level_of_education_v2,"Professional degree (e.g. MD,DDS, DVM)",5,0
+level_of_education_v2,"Doctorate (eg. PhD, EdD)",5,0
+level_of_education_v2,Some college or technical school,4,0
+level_of_education_v2,"Associate's degree (e.g. AA, AS))",2,0
+level_of_education_v2,Other,1,0
+lifestage,Adult,8612,2413
+lifestage,Elderly,603,195
+lifestage,Teen,202,22
+lifestage,Child,73,3
+lifestage,Infant,37,3
+liver_disease,I do not have this condition,8171,2611
+liver_disease,"Diagnosed by a medical professional (doctor, physician assistant)",109,36
+liver_disease,Diagnosed by an alternative medicine practitioner,9,2
+liver_disease,Self-diagnosed,3,0
+livingwith,No,5497,1648
+livingwith,Yes,3674,864
+livingwith,Not sure,382,104
+lowgrain_diet_type,No,1810,490
+lowgrain_diet_type,Yes,815,297
+lung_disease,I do not have this condition,8662,2370
+lung_disease,"Diagnosed by a medical professional (doctor, physician assistant)",844,275
+lung_disease,Self-diagnosed,15,7
+lung_disease,Diagnosed by an alternative medicine practitioner,8,1
+meal_count,3,26,0
+meal_count,2,11,0
+meal_count,More than 4,1,0
+meal_count,4,1,0
+meal_count,1,1,0
+meat_eggs_frequency,Regularly (3-5 times/week),3413,1040
+meat_eggs_frequency,Daily,2612,830
+meat_eggs_frequency,Occasionally (1-2 times/week),1340,418
+meat_eggs_frequency,Rarely (less than once/week),521,200
+meat_eggs_frequency,Never,412,166
+mental_illness,No,5688,1918
+mental_illness,Yes,951,339
+mental_illness_type,['Unspecified'],2,0
+mental_illness_type_anorexia_nervosa,false,9633,2648
+mental_illness_type_anorexia_nervosa,true,48,16
+mental_illness_type_bipolar_disorder,false,9622,2639
+mental_illness_type_bipolar_disorder,true,59,25
+mental_illness_type_bulimia_nervosa,false,9628,2643
+mental_illness_type_bulimia_nervosa,true,53,21
+mental_illness_type_depression,false,8860,2388
+mental_illness_type_depression,true,821,276
+mental_illness_type_ptsd_post_traumatic_stress_disorder,false,9548,2619
+mental_illness_type_ptsd_post_traumatic_stress_disorder,true,131,44
+mental_illness_type_schizophrenia,false,9660,2662
+mental_illness_type_schizophrenia,true,21,2
+mental_illness_type_substance_abuse,false,9637,2650
+mental_illness_type_substance_abuse,true,44,14
+mental_illness_type_unspecified,true,5008,1346
+mental_illness_type_unspecified,false,4673,1318
+mental_illness_type_v2_anorexia_nervosa,false,30,0
+mental_illness_type_v2_bipolar_disorder,false,30,0
+mental_illness_type_v2_bulimia_nervosa,false,29,0
+mental_illness_type_v2_bulimia_nervosa,true,1,0
+mental_illness_type_v2_depression,false,25,0
+mental_illness_type_v2_depression,true,5,0
+mental_illness_type_v2_generalized_anxiety_disorder,false,26,0
+mental_illness_type_v2_generalized_anxiety_disorder,true,4,0
+mental_illness_type_v2_ptsd_post_traumatic_stress_disorder,false,29,0
+mental_illness_type_v2_ptsd_post_traumatic_stress_disorder,true,1,0
+mental_illness_type_v2_schizophrenia,false,30,0
+mental_illness_type_v2_substance_abuse,false,30,0
+mental_illness_type_v2_unspecified,false,30,0
+mental_illness_v2,"No, I do not have this condition",31,0
+mental_illness_v2,"Yes, diagnosed by a licensed mental health professional",8,0
+migraine,I do not have this condition,8143,2152
+migraine,"Diagnosed by a medical professional (doctor, physician assistant)",827,288
+migraine,Self-diagnosed,536,206
+migraine,Diagnosed by an alternative medicine practitioner,8,2
+migraine_factors_hormones,1,1,0
+migraine_rx,No,1,0
+migraine_symptoms_aura,false,34,0
+migraine_symptoms_aura,true,1,0
+migraine_symptoms_body_pain_where_it_shouldnt_exist,false,35,0
+migraine_symptoms_irritability_or_avoidance_of_routine,false,35,0
+migraine_symptoms_nausea_andor_vomiting,false,35,0
+migraine_symptoms_phonophobia_sensitivity_to_sound,false,35,0
+migraine_symptoms_photophobia_sensitivity_to_light,false,35,0
+migraine_symptoms_unspecified,false,35,0
+milk_cheese_frequency,Regularly (3-5 times/week),2290,742
+milk_cheese_frequency,Daily,2015,636
+milk_cheese_frequency,Occasionally (1-2 times/week),1623,474
+milk_cheese_frequency,Rarely (less than once/week),1260,394
+milk_cheese_frequency,Never,1081,398
+milk_substitute_frequency,Never,3776,1171
+milk_substitute_frequency,Rarely (less than once/week),1395,446
+milk_substitute_frequency,Daily,1365,488
+milk_substitute_frequency,Regularly (3-5 times/week),880,272
+milk_substitute_frequency,Occasionally (1-2 times/week),842,269
+multivitamin,No,6625,1798
+multivitamin,Yes,2984,835
+nail_biter,No,7702,2158
+nail_biter,Yes,1895,489
+non_food_allergies_beestings,false,9503,2581
+non_food_allergies_beestings,true,218,83
+non_food_allergies_drug_eg_penicillin,false,8600,2270
+non_food_allergies_drug_eg_penicillin,true,1121,394
+non_food_allergies_none_of_the_above,true,20,0
+non_food_allergies_none_of_the_above,false,20,0
+non_food_allergies_pet_dander,false,8779,2335
+non_food_allergies_pet_dander,true,942,329
+non_food_allergies_poison_ivyoak,false,8853,2402
+non_food_allergies_poison_ivyoak,true,830,262
+non_food_allergies_poison_ivyoaksumac,false,31,0
+non_food_allergies_poison_ivyoaksumac,true,7,0
+non_food_allergies_sun,false,9560,2606
+non_food_allergies_sun,true,161,58
+non_food_allergies_unspecified,true,6662,1391
+non_food_allergies_unspecified,false,3059,1273
+oils_frequency_animal,Never,16,0
+oils_frequency_animal,Rarely (a few times/month),10,0
+oils_frequency_animal,Occasionally (1-2 times/week),6,0
+oils_frequency_animal,Regularly (3-5 times/week),5,0
+oils_frequency_animal,Daily,1,0
+oils_frequency_margarine,Never,37,0
+oils_frequency_margarine,Occasionally (1-2 times/week),1,0
+oils_frequency_other,Never,24,0
+oils_frequency_other,Rarely (a few times/month),6,0
+oils_frequency_other,Occasionally (1-2 times/week),5,0
+oils_frequency_other,Regularly (3-5 times/week),2,0
+oils_frequency_other,Daily,1,0
+oils_frequency_oxalate,Regularly (3-5 times/week),17,0
+oils_frequency_oxalate,Daily,11,0
+oils_frequency_oxalate,Occasionally (1-2 times/week),11,0
+oils_frequency_oxalate,Never,1,0
+oils_frequency_soy,Rarely (a few times/month),15,0
+oils_frequency_soy,Occasionally (1-2 times/week),10,0
+oils_frequency_soy,Never,7,0
+oils_frequency_soy,Daily,4,0
+oils_frequency_soy,Regularly (3-5 times/week),4,0
+oils_frequency_vegetable,Never,10,0
+oils_frequency_vegetable,Regularly (3-5 times/week),8,0
+oils_frequency_vegetable,Rarely (a few times/month),8,0
+oils_frequency_vegetable,Daily,8,0
+oils_frequency_vegetable,Occasionally (1-2 times/week),4,0
+olive_oil,Regularly (3-5 times/week),3015,899
+olive_oil,Daily,2389,849
+olive_oil,Occasionally (1-2 times/week),1536,456
+olive_oil,Rarely (less than once/week),800,250
+olive_oil,Never,527,191
+one_liter_of_water_a_day_frequency,Daily,4528,1541
+one_liter_of_water_a_day_frequency,Regularly (3-5 times/week),2062,599
+one_liter_of_water_a_day_frequency,Occasionally (1-2 times/week),921,272
+one_liter_of_water_a_day_frequency,Rarely (less than once/week),599,187
+one_liter_of_water_a_day_frequency,Never,173,53
+other_supplement_frequency,No,5065,1340
+other_supplement_frequency,Yes,4511,1287
+outside_water_source,"Filtered tap water (pitcher, faucet or under the sink water purifiers, reverse osmosis systems, water softener)",13,0
+outside_water_source,Tap water,12,0
+outside_water_source,Natural mineral or spring water bottled* locally (i.e. in your country of residence),6,0
+outside_water_source,"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""Bottled* purified water (does not indicate """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""spring water"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""" or """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""natural mineral water"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""" on the label)""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""",3,0
+outside_water_source,Not sure,2,0
+outside_water_source,Natural mineral or spring water bottled* in another country in the European Union or the UK,2,0
+outside_water_source,Well water,1,0
+outside_water_source,Natural mineral or spring water bottled* in another country not in the European Union or the UK,1,0
+outside_water_treatment,No,40,0
+peak_consumption,In the evening,12,0
+peak_consumption,In the afternoon,10,0
+peak_consumption,Calories are evenly distributed throughout the day,9,0
+peak_consumption,In the morning,9,0
+pets_other,No,5945,1999
+pets_other,Yes,753,269
+physical_specimen_location,UCSDMI,9721,2664
+physical_specimen_remaining,Yes,9719,2663
+physical_specimen_remaining,TRUE,2,1
+pku,I do not have this condition,9614,2644
+pku,"Diagnosed by a medical professional (doctor, physician assistant)",5,2
+pku,Diagnosed by an alternative medicine practitioner,4,0
+plant_protein_frequency,Occasionally (1-2 times/week),306,214
+plant_protein_frequency,Regularly (3-5 times/week),266,199
+plant_protein_frequency,Daily,210,162
+plant_protein_frequency,Rarely (less than once/week),182,133
+plant_protein_frequency,Never,53,39
+pool_frequency,Never,4721,1406
+pool_frequency,Rarely (a few times/month),3813,946
+pool_frequency,Occasionally (1-2 times/week),772,198
+pool_frequency,Regularly (3-5 times/week),309,84
+pool_frequency,Daily,56,13
+poultry_frequency,Occasionally (1-2 times/week),3201,986
+poultry_frequency,Regularly (3-5 times/week),2463,713
+poultry_frequency,Never,1269,465
+poultry_frequency,Rarely (less than once/week),1086,404
+poultry_frequency,Daily,253,80
+pregnant,No,8488,2591
+pregnant,Yes,51,16
+pregnant,Not sure,40,15
+prepared_meals_frequency,Rarely (less than once/week),3614,1267
+prepared_meals_frequency,Occasionally (1-2 times/week),2836,830
+prepared_meals_frequency,Regularly (3-5 times/week),991,238
+prepared_meals_frequency,Never,681,285
+prepared_meals_frequency,Daily,163,28
+probiotic_frequency,Never,3830,1175
+probiotic_frequency,Rarely (a few times/month),1664,542
+probiotic_frequency,Daily,1190,415
+probiotic_frequency,Occasionally (1-2 times/week),793,251
+probiotic_frequency,Regularly (3-5 times/week),783,254
+public,true,9721,2664
+qiita_study_id,10317,9721,2664
+race,Caucasian,8398,2239
+race,Asian or Pacific Islander,475,95
+race,Hispanic,384,219
+race,Other,312,83
+race,African American,56,12
+race_v2,White,34,0
+race_v2,Asian,3,0
+race_v2,Hispanic or Latino,2,0
+race_v2,Multiracial,1,0
+ready_to_eat_meals_frequency,Never,3976,1378
+ready_to_eat_meals_frequency,Rarely (less than once/week),2782,875
+ready_to_eat_meals_frequency,Occasionally (1-2 times/week),1170,311
+ready_to_eat_meals_frequency,Regularly (3-5 times/week),307,73
+ready_to_eat_meals_frequency,Daily,48,11
+red_meat_frequency,Occasionally (1-2 times/week),2990,897
+red_meat_frequency,Rarely (less than once/week),1996,656
+red_meat_frequency,Regularly (3-5 times/week),1581,486
+red_meat_frequency,Never,1572,567
+red_meat_frequency,Daily,124,41
+relatives_migraines,No,1,0
+reproductive_stage,Menopause (at least 12 months have passed since the last menstrual period),15,0
+reproductive_stage,Reproductive maturity,12,0
+ris_is_living_with,Yes,5,0
+ris_is_living_with,No,1,0
+ris_is_related,No,4,0
+ris_is_related,Yes,2,0
+roommates,One,1412,430
+roommates,Two,252,84
+roommates,Three,186,49
+roommates,More than three,169,44
+roommates_in_study,No,5746,1887
+roommates_in_study,Yes,1884,555
+roommates_in_study,Not sure,82,23
+salted_snacks_frequency,Rarely (less than once/week),3171,1049
+salted_snacks_frequency,Occasionally (1-2 times/week),2272,664
+salted_snacks_frequency,Never,1361,535
+salted_snacks_frequency,Regularly (3-5 times/week),1149,315
+salted_snacks_frequency,Daily,313,84
+sample_type,Stool,9721,2664
+scientific_name,human gut metagenome,9721,2664
+seafood_frequency,Occasionally (1-2 times/week),3561,1140
+seafood_frequency,Rarely (less than once/week),2452,749
+seafood_frequency,Never,1106,383
+seafood_frequency,Regularly (3-5 times/week),1054,340
+seafood_frequency,Daily,66,25
+seasonal_allergies,No,5964,1623
+seasonal_allergies,Yes,3609,1002
+sex,female,5109,1690
+sex,male,4444,965
+sex,other,5,2
+sibo,I do not have this condition,7825,2467
+sibo,Self-diagnosed,162,65
+sibo,"Diagnosed by a medical professional (doctor, physician assistant)",112,47
+sibo,Diagnosed by an alternative medicine practitioner,81,25
+skin_condition,I do not have this condition,7247,1882
+skin_condition,"Diagnosed by a medical professional (doctor, physician assistant)",1899,652
+skin_condition,Self-diagnosed,227,97
+skin_condition,Diagnosed by an alternative medicine practitioner,29,10
+skin_condition_diag,"Diagnosed by a medical professional (doctor, physician assistant)",3,0
+skin_condition_v2,No,4,0
+skin_condition_v2,Yes,3,0
+sleep_duration,7-8 hours,4136,1160
+sleep_duration,6-7 hours,3183,873
+sleep_duration,8 or more hours,1342,349
+sleep_duration,5-6 hours,924,245
+sleep_duration,Less than 5 hours,103,25
+sleep_medication_past_month,I have never taken medicine to help me sleep,19,0
+sleep_medication_past_month,Not during the past month,8,0
+sleep_medication_past_month,Three or more times a week,2,0
+sleep_medication_past_month,Once or twice a week,2,0
+sleep_medication_past_month,Less than once a week,2,0
+sleep_quality,Good,21,0
+sleep_quality,Fair,10,0
+sleep_quality,Very poor,4,0
+sleep_quality,Very good,3,0
+sleep_quality,Poor,2,0
+smoking_average_per_day,11 to 20,2,0
+smoking_average_per_day,5 or fewer,1,0
+smoking_average_per_day,6 to 10,1,0
+smoking_average_per_day,Not sure,1,0
+smoking_five_packs_year_ever,No,27,0
+smoking_five_packs_year_ever,Yes,5,0
+smoking_five_packs_year_how_many,11 to 20,2,0
+smoking_five_packs_year_how_many,5 or fewer,2,0
+smoking_five_packs_year_how_many,6 to 10,1,0
+smoking_frequency,Never,9114,2510
+smoking_frequency,Rarely (a few times/month),302,82
+smoking_frequency,Daily,138,36
+smoking_frequency,Occasionally (1-2 times/week),80,13
+smoking_frequency,Regularly (3-5 times/week),55,14
+snack_count,1,15,0
+snack_count,2,12,0
+snack_count,0,9,0
+snack_count,3,3,0
+snack_count,More than 4,1,0
+softener,No,6377,1750
+softener,Yes,3186,887
+specialized_diet_exclude_dairy,false,9178,2479
+specialized_diet_exclude_dairy,true,542,185
+specialized_diet_exclude_nightshades,false,9627,2630
+specialized_diet_exclude_nightshades,true,93,34
+specialized_diet_exclude_refined_sugars,false,9023,2419
+specialized_diet_exclude_refined_sugars,true,697,245
+specialized_diet_fodmap,false,9604,2623
+specialized_diet_fodmap,true,116,41
+specialized_diet_halaal,false,9702,2662
+specialized_diet_halaal,true,18,2
+specialized_diet_i_do_not_eat_a_specialized_diet,false,6484,1634
+specialized_diet_i_do_not_eat_a_specialized_diet,true,3235,1029
+specialized_diet_i_do_not_eat_a_specialized_diet,Yes,1,1
+specialized_diet_kosher,false,9704,2661
+specialized_diet_kosher,true,16,3
+specialized_diet_modified_paleo_diet,false,9380,2555
+specialized_diet_modified_paleo_diet,true,340,109
+specialized_diet_other_restrictions_not_described_here,false,9122,2421
+specialized_diet_other_restrictions_not_described_here,true,598,243
+specialized_diet_paleo_diet_or_primal_diet,false,9584,2623
+specialized_diet_paleo_diet_or_primal_diet,true,135,40
+specialized_diet_raw_food_diet,false,9678,2647
+specialized_diet_raw_food_diet,true,42,17
+specialized_diet_unspecified,false,8995,2474
+specialized_diet_unspecified,true,725,190
+specialized_diet_weston_price_or_other_low_grain_low_processed_food_diet,false,9323,2532
+specialized_diet_weston_price_or_other_low_grain_low_processed_food_diet,true,396,131
+state,England,2706,837
+state,CA,1642,413
+state,MA,341,47
+state,NY,336,74
+state,CO,333,67
+state,WA,254,56
+state,TX,203,55
+state,FL,169,46
+state,Scotland,161,47
+state,OH,153,59
+stress_level,8,7,0
+stress_level,7,6,0
+stress_level,4,5,0
+stress_level,2,5,0
+stress_level,5,4,0
+stress_level,1,4,0
+stress_level,9,3,0
+stress_level,6,2,0
+stress_level,10,2,0
+stress_level,3,2,0
+subset_age,Yes,2,1
+subset_antibiotic_history,Yes,2,1
+subset_bmi,Yes,2,1
+subset_diabetes,Yes,2,1
+subset_healthy,Yes,2,1
+subset_ibd,Yes,2,1
+sugar_sweetened_drink_frequency,Never,6012,2056
+sugar_sweetened_drink_frequency,Rarely (less than once/week),1591,424
+sugar_sweetened_drink_frequency,Occasionally (1-2 times/week),412,86
+sugar_sweetened_drink_frequency,Regularly (3-5 times/week),163,51
+sugar_sweetened_drink_frequency,Daily,87,26
+sugary_sweets_frequency,Rarely (less than once/week),2259,733
+sugary_sweets_frequency,Occasionally (1-2 times/week),2213,661
+sugary_sweets_frequency,Regularly (3-5 times/week),1754,527
+sugary_sweets_frequency,Never,1096,408
+sugary_sweets_frequency,Daily,959,324
+surf_board_type,Shortboard,16,4
+surf_board_type,Longboard,13,2
+surf_board_type,No preference,7,0
+surf_board_type,Bodyboard,2,2
+surf_board_type,No Board,1,1
+surf_frequency,Multiple times a month,14,6
+surf_frequency,Multiple times a week,13,3
+surf_frequency,Once a week,7,1
+surf_frequency,Once a day,6,0
+surf_loal_break_frequency,Multiple times a week,15,3
+surf_loal_break_frequency,Multiple times a month,14,6
+surf_loal_break_frequency,Once a week,7,1
+surf_loal_break_frequency,Once a day,3,0
+surf_loal_break_frequency,Multiple times a day,1,0
+surf_local_break,Europe,12,1
+surf_local_break,"Southern California, USA",6,3
+surf_local_break,"Northern, California",6,1
+surf_local_break,"Hawaii, USA",5,1
+surf_local_break,"La Jolla, San Diego, California, USA",4,3
+surf_local_break,"Point Loma/Ocean Beach, San Diego, California, USA",3,2
+surf_local_break,Africa,2,0
+surf_local_break,Other,2,1
+surf_local_break,"Central California, USA",1,0
+surf_local_break,"Encinitas, California, USA",1,1
+surf_local_break,Australia,1,0
+surf_local_break,"Pacific Northwest, USA",1,0
+surf_local_break,"Northeast, USA",1,0
+surf_shower_frequency,Every time I surf,19,8
+surf_shower_frequency,Frequently,13,1
+surf_shower_frequency,Rarely,9,3
+surf_shower_frequency,Never,1,0
+surf_stance,Natural,22,6
+surf_stance,Goofy Foot,16,2
+surf_sunscreen,SPF 25-50,17,5
+surf_sunscreen,<SPF25,8,2
+surf_sunscreen,SPF 50+,7,4
+surf_sunscreen,Other,4,1
+surf_sunscreen_frequency,Rarely,14,4
+surf_sunscreen_frequency,Every time I surf,12,5
+surf_sunscreen_frequency,Frequently,10,3
+surf_sunscreen_frequency,Never,8,2
+surf_travel_distance,>10km,20,3
+surf_travel_distance,5-10km,14,5
+surf_travel_distance,<1 km,4,1
+surf_travel_frequency,Multiple times a month,20,5
+surf_travel_frequency,Multiple times a week,5,0
+surf_travel_frequency,Once a week,5,1
+surf_wax,Sex Wax,19,4
+surf_wax,Sticky Bumps,10,3
+surf_wax,Other,3,0
+surf_wax,Mrs. Palmers,3,0
+surf_wax,Bubble Gum,1,0
+surf_weetsuit,4-5mm,13,1
+surf_weetsuit,3-4mm,12,5
+surf_weetsuit,2-3mm,12,4
+surf_weetsuit,<1mm,2,1
+taking_allergy_meds,"Yes, I take over-the-counter medication",8,0
+taking_allergy_meds,"No, I do not take any medications for my allergies",5,0
+taking_allergy_meds,"Yes, I take prescription medication",2,0
+taxon_id,408170,9721,2664
+team_activities,Never,31,0
+team_activities,Few times/year,5,0
+team_activities,Occasionally (1-2 times/week),2,0
+team_activities,Regularly (3-5 times/week),1,0
+team_activities,Rarely (a few times/month),1,0
+teethbrushing_frequency,Daily,9232,2558
+teethbrushing_frequency,Regularly (3-5 times/week),323,74
+teethbrushing_frequency,Occasionally (1-2 times/week),64,17
+teethbrushing_frequency,Rarely (a few times/month),20,6
+teethbrushing_frequency,Never,14,3
+teethbrushing_frequency_v2,2 times a day,25,0
+teethbrushing_frequency_v2,Once a day,11,0
+teethbrushing_frequency_v2,More than 2 times a day,4,0
+thdmi_cohort,US,246,241
+thdmi_cohort,UK,211,210
+thdmi_cohort,Mexico,194,187
+thdmi_cohort,unknown,60,25
+thyroid,I do not have this condition,7467,2331
+thyroid,"Diagnosed by a medical professional (doctor, physician assistant)",712,258
+thyroid,Diagnosed by an alternative medicine practitioner,53,26
+thyroid,Self-diagnosed,36,16
+title,American Gut Project,9721,2664
+tonsils_removed,No,7441,2022
+tonsils_removed,Yes,2118,609
+tonsils_removed,Not sure,91,22
+types_of_plants,11 to 20,2912,785
+types_of_plants,6 to 10,1907,461
+types_of_plants,21 to 30,1811,550
+types_of_plants,More than 30,1031,360
+types_of_plants,Less than 5,487,130
+typical_exercise_aerobiccardio_training,true,34,0
+typical_exercise_aerobiccardio_training,false,6,0
+typical_exercise_balance_training,false,22,0
+typical_exercise_balance_training,true,18,0
+typical_exercise_flexibility_training,false,25,0
+typical_exercise_flexibility_training,true,15,0
+typical_exercise_strength_training,true,29,0
+typical_exercise_strength_training,false,11,0
+typical_exercise_unspecified,false,40,0
+urbanization_level,"Town (population is more than 1,000 and less than 100,000)",21,0
+urbanization_level,"City (population is more than 100,000 and less than 1 million)",10,0
+urbanization_level,Metropolis (population is more than 1 million),7,0
+urbanization_level,Isolated house/farm (population is less than 100),1,0
+urbanization_level,"Small town or village (population is more than 100 and less than 1,000)",1,0
+vegetable_frequency,Daily,4580,1637
+vegetable_frequency,Regularly (3-5 times/week),2752,757
+vegetable_frequency,Occasionally (1-2 times/week),693,187
+vegetable_frequency,Rarely (less than once/week),182,51
+vegetable_frequency,Never,62,20
+vioscreen_finished,2014-11-26T01:33:28,1,1
+vioscreen_finished,2016-05-02T21:11:25,1,1
+vioscreen_finished,2014-12-02T20:00:39,1,1
+vioscreen_finished,2017-03-27T19:13:00,1,1
+vioscreen_finished,2015-05-25T18:37:31,1,1
+vioscreen_finished,2015-01-14T18:46:51,1,1
+vioscreen_finished,2014-12-09T21:57:05,1,1
+vioscreen_finished,2014-11-21T20:43:14,1,1
+vioscreen_finished,2014-12-16T03:50:05,1,1
+vioscreen_finished,2015-02-22T00:02:45,1,1
+vioscreen_started,2014-11-26T01:11:27,1,1
+vioscreen_started,2016-05-02T20:29:13,1,1
+vioscreen_started,2014-12-02T19:33:40,1,1
+vioscreen_started,2017-03-27T18:48:24,1,1
+vioscreen_started,2015-05-25T18:21:27,1,1
+vioscreen_started,2015-01-14T18:27:04,1,1
+vioscreen_started,2014-12-09T21:34:07,1,1
+vioscreen_started,2014-11-21T20:11:07,1,1
+vioscreen_started,2014-12-16T03:25:14,1,1
+vioscreen_started,2015-02-21T23:49:18,1,1
+vitamin_b_supplement_frequency,Never,4914,1513
+vitamin_b_supplement_frequency,Daily,1201,411
+vitamin_b_supplement_frequency,Rarely (a few times/month),974,304
+vitamin_b_supplement_frequency,Regularly (3-5 times/week),607,225
+vitamin_b_supplement_frequency,Occasionally (1-2 times/week),525,178
+vitamin_d_supplement_frequency,Never,3775,1095
+vitamin_d_supplement_frequency,Daily,1941,688
+vitamin_d_supplement_frequency,Rarely (a few times/month),997,319
+vitamin_d_supplement_frequency,Regularly (3-5 times/week),894,328
+vitamin_d_supplement_frequency,Occasionally (1-2 times/week),631,205
+vivid_dreams,Never,3021,1009
+vivid_dreams,Rarely (a few times/month),2690,925
+vivid_dreams,Occasionally (1-2 times/week),619,217
+vivid_dreams,Regularly (3-5 times/week),274,101
+vivid_dreams,Daily,51,12
+weekday_sleep_time,10:00PM,9,0
+weekday_sleep_time,10:30PM,7,0
+weekday_sleep_time,9:00PM,7,0
+weekday_sleep_time,11:00PM,5,0
+weekday_sleep_time,9:30PM,3,0
+weekday_sleep_time,1:00AM,2,0
+weekday_sleep_time,9:30AM,1,0
+weekday_sleep_time,9:00AM,1,0
+weekday_sleep_time,7:30PM,1,0
+weekday_sleep_time,6:00AM,1,0
+weekday_wake_time,6:00AM,13,0
+weekday_wake_time,5:30AM,6,0
+weekday_wake_time,7:00AM,5,0
+weekday_wake_time,7:30AM,5,0
+weekday_wake_time,8:00AM,2,0
+weekday_wake_time,3:00AM,1,0
+weekday_wake_time,5:00AM,1,0
+weekday_wake_time,4:30AM,1,0
+weekday_wake_time,3:30AM,1,0
+weekday_wake_time,6:30AM,1,0
+weekday_wake_time,8:30AM,1,0
+weekend_sleep_time,10:00PM,8,0
+weekend_sleep_time,11:00PM,8,0
+weekend_sleep_time,11:30PM,5,0
+weekend_sleep_time,10:30PM,4,0
+weekend_sleep_time,9:00PM,4,0
+weekend_sleep_time,9:30PM,2,0
+weekend_sleep_time,9:30AM,2,0
+weekend_sleep_time,3:00AM,1,0
+weekend_sleep_time,8:30PM,1,0
+weekend_sleep_time,2:00AM,1,0
+weekend_sleep_time,12:30AM,1,0
+weekend_sleep_time,9:00AM,1,0
+weekend_sleep_time,8:00PM,1,0
+weekend_sleep_time,6:00AM,1,0
+weekend_wake_time,8:00AM,8,0
+weekend_wake_time,7:00AM,7,0
+weekend_wake_time,6:30AM,5,0
+weekend_wake_time,6:00AM,5,0
+weekend_wake_time,7:30AM,5,0
+weekend_wake_time,8:30AM,3,0
+weekend_wake_time,3:00AM,1,0
+weekend_wake_time,9:00AM,1,0
+weekend_wake_time,11:00AM,1,0
+weekend_wake_time,9:30AM,1,0
+weekend_wake_time,10:00AM,1,0
+weekend_wake_time,5:30AM,1,0
+weekend_wake_time,4:30AM,1,0
+weekly_fiber_fortified_foods,Never,28,0
+weekly_fiber_fortified_foods,Rarely (a few times/month),5,0
+weekly_fiber_fortified_foods,Regularly (3-5 times/week),3,0
+weekly_fiber_fortified_foods,Occasionally (1-2 times/week),3,0
+weight_change,Remained stable,8319,2246
+weight_change,Decreased more than 10 pounds,749,218
+weight_change,Increased more than 10 pounds,591,181
+whole_eggs,Occasionally (1-2 times/week),3152,947
+whole_eggs,Regularly (3-5 times/week),2115,699
+whole_eggs,Rarely (less than once/week),1451,446
+whole_eggs,Daily,855,292
+whole_eggs,Never,691,261
+whole_grain_frequency,Regularly (3-5 times/week),2417,738
+whole_grain_frequency,Occasionally (1-2 times/week),1849,561
+whole_grain_frequency,Daily,1687,589
+whole_grain_frequency,Rarely (less than once/week),1461,468
+whole_grain_frequency,Never,821,286
+n_preps,1,7675,1578
+n_preps,3,562,200
+n_preps,2,532,116
+n_preps,7,188,149
+n_preps,8,182,179
+n_preps,11,167,160
+n_preps,9,134,134
+n_preps,10,85,85
+n_preps,4,72,16
+n_preps,6,56,7
+n_preps,5,24,6
+n_preps,14,22,22
+n_preps,12,6,6
+n_preps,57,6,1
+n_preps,49,5,2
+n_preps,65,3,3
+n_preps,71,1,0
+n_preps,73,1,0
+sequenced,true,9721,2664
+is_control,false,9721,2664
+has_ffq,false,7057,0
+has_ffq,true,2664,2664
+vioscreen_survey_id,c87cd6420f0aa54f,1,1
+vioscreen_survey_id,b493b15f5b227158,1,1
+vioscreen_survey_id,744dfbc2b20daa5d,1,1
+vioscreen_survey_id,afd344de700c2e35,1,1
+vioscreen_survey_id,f83047c5ae5b3a58,1,1
+vioscreen_survey_id,8b524a085b9a9606,1,1
+vioscreen_survey_id,ed3f85d2fc705acb,1,1
+vioscreen_survey_id,4eab7d99d80a5e51,1,1
+vioscreen_survey_id,d03269082087bf43,1,1
+vioscreen_survey_id,4a7e7a08198b5cd7,1,1
+ffq_tables,scores|micromacro|foods,1705,1705
+ffq_protocol,V4,1657,1657
+ffq_protocol,V5,693,693
+ffq_protocol,mexico-V5,188,188
+ffq_nov2022,false,7183,126
+ffq_nov2022,true,2538,2538
+ffq_link_source,both,1579,1579
+ffq_link_source,nov2022,959,959
+ffq_link_source,2019-tables,126,126
+in_hei2010_nov2022,false,7184,127
+in_hei2010_nov2022,true,2537,2537

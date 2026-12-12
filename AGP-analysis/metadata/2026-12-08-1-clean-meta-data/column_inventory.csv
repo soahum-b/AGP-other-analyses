@@ -1,0 +1,1406 @@
+column,n_nonmissing,pct_complete,n_unique,top_values
+sample_name,42464,100.0,42464,10317.000001000 (1) | 10317.000148417 (1) | 10317.000148419 (1) | 10317.000148420 (1) | 10317.000148421 (1)
+env_package,42464,100.0,7,human-gut (30604) | misc environment (5130) | human-oral (2587) | human-skin (2402) | human-associated (1399)
+sequenced,42464,100.0,2,True (36586) | False (5878)
+n_preps,42464,100.0,31,1 (28261) | 0 (5878) | 2 (2454) | 3 (2144) | 4 (1193)
+qiita_study_id,42464,100.0,1,10317 (42464)
+is_control,42464,100.0,2,False (37334) | True (5130)
+dna_extracted,42383,99.81,2,TRUE (42259) | FALSE (124)
+host_subject_id,42326,99.68,30811,['ce7f4f3fccf59859b9917d20935457503f1f96c318bee968f87c6e1840f7e5b0372979de866f12463b79122938a438b447967c3cf12f157758f0890033f26884'] (371) | ['c49a20c842aaa9c0d3785822239c2068e7fd443c79001d3f251c898337dde811f44b2bbb4c995b3dbc78c4c0273a29070d77f358decbbb18391bccfd8913ded4'] (274) | ['7fd1c48d1591d998
+empo_2,42271,99.55,4,Animal (37141) | negative (4563) | Negative (564) | positive (3)
+scientific_name,42271,99.55,10,human gut metagenome (30604) | metagenome (5127) | human oral metagenome (2587) | human skin metagenome (2221) | human blood (1166)
+empo_3,42271,99.55,7,Animal distal gut (30604) | sterile water blank (4563) | Animal secretion (2893) | Animal surface (2478) | Animal corpus (1166)
+physical_specimen_location,42271,99.55,5,UCSDMI (37118) | ucsdmi (4337) | UCSD (802) | ucsd (11) | aalborg university (3)
+description,42271,99.55,586,American Gut Project Stool sample (29018) | american gut control (4563) | American Gut Project Mouth sample (2586) | Microsetta Initiative Stool sample (1573) | American Gut Project blood skin prick sample (1166)
+physical_specimen_remaining,42271,99.55,3,Yes (37118) | FALSE (5121) | TRUE (32)
+empo_1,42271,99.55,3,Host-associated (37141) | control (4566) | Control (564)
+env_biome,42255,99.51,2,dense settlement biome (37141) | urban biome (5114)
+env_feature,42255,99.51,2,human-associated habitat (37141) | research facility (5114)
+title,42246,99.49,15,American Gut Project (41371) | TMI (449) | MIDAS (100) | THDMI_Spain (57) | t1000 u19 (48)
+sample_type,42239,99.47,19,Stool (30604) | control blank (5095) | Mouth (2587) | Blood (skin prick) (1166) | Forehead (833)
+latitude,42230,99.45,87,33 (6730) | 32 (4756) | 52 (2656) | 51 (2601) | 40 (2505)
+longitude,42230,99.45,183,-117 (6463) | 117 (4574) | 0 (2900) | -122 (2266) | -96 (1603)
+geo_loc_name,42227,99.44,413,US:CA (10184) | GB:England (6261) | usa:ca:san diego (4537) | US:CO (1619) | US:OK (1556)
+env_material,42067,99.07,10,feces (30604) | sterile water (5111) | saliva (2587) | sebum (1632) | blood (1166)
+anonymized_name,41764,98.35,41519,BLANK1.1A.AG59 (72) | BLANK236.4A (32) | BLANK245.1A (8) | blank275.2F (4) | BLANK2.2C (3)
+host_height_units,41749,98.32,1,cm (41749)
+host_weight_units,41748,98.31,1,kg (41748)
+public,41707,98.22,2,TRUE (41469) | FALSE (238)
+taxon_id,41106,96.8,9,408170 (30604) | 256318 (5128) | 447426 (2587) | 539655 (2221) | 1131769 (300)
+collection_timestamp,38620,90.95,30559,2020-23-5 (146) | 2017-01-25T09:00:00 (130) | 2020-24-7 (120) | 2026-01-02 (92) | 2017-02-07T09:00:00 (87)
+collection_date,38307,90.21,30260,missing: control sample (146) | 2017-01-25T09:00:00 (130) | 2020-24-7 (120) | 2026-01-02 (92) | 2017-02-07T09:00:00 (87)
+state,37175,87.54,385,CA (10183) | England (6261) | CO (1645) | OK (1556) | NY (1114)
+host_taxid,37141,87.46,1,9606 (37141)
+host_common_name,37141,87.46,1,human (37141)
+host_body_site,37141,87.46,14,UBERON:feces (30604) | UBERON:tongue (2587) | UBERON:blood (1166) | UBERON:skin of head (833) | UBERON:skin of hand (719)
+host_body_product,37141,87.46,6,UBERON:feces (30604) | UBERON:sebum (3387) | UBERON:saliva (2587) | UBERON:mucus (449) | UBERON:cerumen (59)
+host_body_habitat,37141,87.46,9,UBERON:feces (30604) | UBERON:oral cavity (2587) | UBERON:skin (2200) | UBERON:blood (1166) | UBERON:nose (300)
+covid_likely_exposure_no,37065,87.29,4,false (30399) | true (6591) | TRUE (55) | FALSE (20)
+non_food_allergies_unspecified,37065,87.29,4,true (21928) | false (15062) | FALSE (68) | TRUE (7)
+covid_likely_exposure_yes_someone_with_possible_symptoms_but_no_diagnosis_by_doctor,37065,87.29,4,false (36388) | true (602) | FALSE (67) | TRUE (8)
+non_food_allergies_drug_eg_penicillin,37065,87.29,4,false (32256) | true (4734) | FALSE (61) | TRUE (14)
+allergic_to_peanuts,37067,87.29,4,false (36449) | true (543) | FALSE (73) | TRUE (2)
+non_food_allergies_pet_dander,37065,87.29,4,false (33450) | true (3540) | FALSE (64) | TRUE (11)
+allergic_to_shellfish,37067,87.29,4,false (36247) | true (745) | FALSE (71) | TRUE (4)
+non_food_allergies_sun,37065,87.29,4,false (36338) | true (652) | FALSE (74) | TRUE (1)
+allergic_to_i_have_no_food_allergies_that_i_know_of,37067,87.29,4,true (20555) | false (16437) | TRUE (60) | FALSE (15)
+non_food_allergies_beestings,37065,87.29,4,false (35995) | true (995) | FALSE (70) | TRUE (5)
+covid_likely_exposure_yes_someone_with_positive_test,37065,87.29,4,false (35614) | true (1376) | FALSE (69) | TRUE (6)
+covid_likely_exposure_yes_someone_with_medical_diagnosis_but_no_test,37065,87.29,4,false (36851) | true (139) | FALSE (74) | TRUE (1)
+allergic_to_tree_nuts,37067,87.29,4,false (36477) | true (515) | FALSE (73) | TRUE (2)
+covid_likely_exposure_unspecified,37065,87.29,3,false (36753) | true (237) | FALSE (75)
+allergic_to_unspecified,37067,87.29,3,false (26739) | true (10253) | FALSE (75)
+specialized_diet_kosher,37064,87.28,4,false (36908) | true (81) | FALSE (74) | TRUE (1)
+specialized_diet_modified_paleo_diet,37064,87.28,4,false (35667) | true (1322) | FALSE (66) | TRUE (9)
+specialized_diet_other_restrictions_not_described_here,37064,87.28,4,false (34373) | true (2616) | FALSE (54) | TRUE (21)
+specialized_diet_i_do_not_eat_a_specialized_diet,37064,87.28,5,false (23715) | true (13273) | FALSE (42) | TRUE (33) | Yes (1)
+specialized_diet_halaal,37064,87.28,3,false (36920) | FALSE (75) | true (69)
+specialized_diet_exclude_dairy,37064,87.28,4,false (35020) | true (1969) | FALSE (58) | TRUE (17)
+specialized_diet_fodmap,37064,87.28,4,false (36584) | true (405) | FALSE (72) | TRUE (3)
+specialized_diet_exclude_refined_sugars,37064,87.28,4,false (34031) | true (2958) | FALSE (60) | TRUE (15)
+specialized_diet_exclude_nightshades,37064,87.28,4,false (36644) | true (345) | FALSE (69) | TRUE (6)
+specialized_diet_raw_food_diet,37064,87.28,3,false (36870) | true (119) | FALSE (75)
+specialized_diet_unspecified,37064,87.28,3,false (33930) | true (3059) | FALSE (75)
+specialized_diet_weston_price_or_other_low_grain_low_processed_food_diet,37060,87.27,4,false (35395) | true (1590) | FALSE (65) | TRUE (10)
+specialized_diet_paleo_diet_or_primal_diet,37060,87.27,4,false (36534) | true (451) | FALSE (72) | TRUE (3)
+covid_symptoms_chest_pain_or_tightness_in_chest,37051,87.25,4,false (36630) | true (346) | FALSE (70) | TRUE (5)
+covid_symptoms_cough,37051,87.25,4,false (35587) | true (1389) | FALSE (60) | TRUE (15)
+covid_symptoms_sore_throat,37051,87.25,4,false (35619) | true (1357) | FALSE (64) | TRUE (11)
+covid_symptoms_fatigue,37051,87.25,4,false (34831) | true (2145) | FALSE (53) | TRUE (22)
+covid_symptoms_diarrhea,37051,87.25,4,false (35978) | true (998) | FALSE (64) | TRUE (11)
+covid_symptoms_fever,37051,87.25,4,false (36036) | true (940) | FALSE (71) | TRUE (4)
+covid_symptoms_lack_of_appetitie,37051,87.25,4,false (36353) | true (623) | FALSE (73) | TRUE (2)
+covid_symptoms_loss_of_taste_or_smell,37051,87.25,3,false (36606) | true (370) | FALSE (75)
+covid_symptoms_nausea,37051,87.25,4,false (36431) | true (545) | FALSE (67) | TRUE (8)
+covid_symptoms_shortness_of_breath,37051,87.25,4,false (36468) | true (508) | FALSE (72) | TRUE (3)
+covid_symptoms_unspecified,37051,87.25,4,false (36370) | true (606) | FALSE (74) | TRUE (1)
+fermented_produce_personal_kefir_water,36627,86.25,3,false (36490) | FALSE (75) | true (62)
+fermented_produce_personal_yogurtlassi,36627,86.25,4,false (36241) | true (311) | FALSE (66) | TRUE (9)
+fermented_produce_personal_fermented_fish,36627,86.25,3,false (36543) | FALSE (75) | true (9)
+fermented_produce_personal_fermented_tofu,36627,86.25,3,false (36549) | FALSE (75) | true (3)
+fermented_produce_personal_fish_sauce,36627,86.25,3,false (36541) | FALSE (75) | true (11)
+fermented_produce_personal_fermented_breadsourdoughinjera,36627,86.25,4,false (36352) | true (200) | FALSE (73) | TRUE (2)
+fermented_produce_personal_cottage_cheese,36627,86.25,3,false (36521) | FALSE (75) | true (31)
+fermented_produce_personal_cider,36627,86.25,4,false (36525) | FALSE (74) | true (27) | TRUE (1)
+fermented_produce_personal_kimchi,36627,86.25,4,false (36342) | true (210) | FALSE (74) | TRUE (1)
+fermented_produce_personal_wine,36627,86.25,3,false (36506) | FALSE (75) | true (46)
+fermented_produce_personal_unspecified,36627,86.25,4,false (35706) | true (846) | FALSE (73) | TRUE (2)
+fermented_produce_personal_tempeh,36627,86.25,3,false (36540) | FALSE (75) | true (12)
+fermented_produce_personal_sour_creamcreme_fraiche,36627,86.25,3,false (36500) | FALSE (75) | true (52)
+fermented_produce_personal_sauerkraut,36627,86.25,4,false (36130) | true (422) | FALSE (67) | TRUE (8)
+fermented_produce_personal_chicha,36627,86.25,3,false (36550) | FALSE (75) | true (2)
+fermented_produce_personal_pickled_vegetables,36627,86.25,4,false (36139) | true (413) | FALSE (73) | TRUE (2)
+fermented_produce_personal_fermented_beansmisonatto,36627,86.25,3,false (36504) | FALSE (75) | true (48)
+fermented_produce_personal_beer,36627,86.25,4,false (36478) | true (74) | FALSE (74) | TRUE (1)
+fermented_produce_personal_mead,36627,86.25,3,false (36538) | FALSE (75) | true (14)
+fermented_produce_personal_kombucha,36627,86.25,4,false (36276) | true (276) | FALSE (68) | TRUE (7)
+fermented_produce_personal_kefir_milk,36627,86.25,4,false (36314) | true (238) | FALSE (71) | TRUE (4)
+fermented_consumed_fermented_fish,36616,86.23,4,false (36504) | FALSE (73) | true (37) | TRUE (2)
+fermented_consumed_mead,36616,86.23,3,false (36526) | FALSE (75) | true (15)
+fermented_consumed_chicha,36616,86.23,3,false (36537) | FALSE (75) | true (4)
+fermented_consumed_fish_sauce,36616,86.23,4,false (36322) | true (219) | FALSE (72) | TRUE (3)
+fermented_consumed_kombucha,36616,86.23,4,false (35742) | true (799) | FALSE (60) | TRUE (15)
+fermented_consumed_fermented_tofu,36616,86.23,4,false (36465) | true (76) | FALSE (71) | TRUE (4)
+fermented_consumed_fermented_breadsourdoughinjera,36616,86.23,4,false (36043) | true (498) | FALSE (69) | TRUE (6)
+fermented_consumed_fermented_beansmisonatto,36616,86.23,4,false (36063) | true (478) | FALSE (69) | TRUE (6)
+fermented_consumed_wine,36616,86.23,4,false (35665) | true (876) | FALSE (60) | TRUE (15)
+fermented_consumed_unspecified,36616,86.23,4,false (36352) | true (189) | FALSE (74) | TRUE (1)
+fermented_consumed_kefir_milk,36616,86.23,4,false (35877) | true (664) | FALSE (62) | TRUE (13)
+fermented_consumed_cider,36616,86.23,4,false (36404) | true (137) | FALSE (73) | TRUE (2)
+fermented_consumed_cottage_cheese,36616,86.23,4,false (36015) | true (526) | FALSE (69) | TRUE (6)
+fermented_consumed_tempeh,36616,86.23,4,false (36402) | true (139) | FALSE (67) | TRUE (8)
+fermented_consumed_sour_creamcreme_fraiche,36616,86.23,4,false (36051) | true (490) | FALSE (73) | TRUE (2)
+fermented_consumed_kefir_water,36616,86.23,3,false (36464) | true (77) | FALSE (75)
+fermented_consumed_beer,36616,86.23,4,false (35819) | true (722) | FALSE (63) | TRUE (12)
+fermented_consumed_sauerkraut,36616,86.23,4,false (35727) | true (814) | FALSE (60) | TRUE (15)
+fermented_consumed_kimchi,36616,86.23,4,false (35888) | true (653) | FALSE (62) | TRUE (13)
+fermented_consumed_pickled_vegetables,36616,86.23,4,false (35680) | true (861) | FALSE (66) | TRUE (9)
+fermented_consumed_yogurtlassi,36616,86.23,4,false (34551) | true (1990) | FALSE (43) | TRUE (32)
+fermented_produce_commercial_sour_creamcreme_fraiche,36428,85.79,3,false (36333) | FALSE (75) | true (20)
+fermented_produce_commercial_sauerkraut,36428,85.79,4,false (36339) | FALSE (74) | true (14) | TRUE (1)
+fermented_produce_commercial_wine,36428,85.79,3,false (36343) | FALSE (75) | true (10)
+fermented_produce_commercial_tempeh,36428,85.79,4,false (36352) | FALSE (74) | TRUE (1) | true (1)
+fermented_produce_commercial_pickled_vegetables,36428,85.79,3,false (36339) | FALSE (75) | true (14)
+fermented_produce_commercial_yogurtlassi,36428,85.79,3,false (36312) | FALSE (75) | true (41)
+fermented_produce_commercial_unspecified,36428,85.79,4,false (34915) | true (1438) | FALSE (71) | TRUE (4)
+fermented_produce_commercial_beer,36428,85.79,3,false (36335) | FALSE (75) | true (18)
+fermented_produce_commercial_kefir_milk,36428,85.79,3,false (36347) | FALSE (75) | true (6)
+fermented_produce_commercial_fermented_fish,36428,85.79,3,false (36351) | FALSE (75) | true (2)
+fermented_produce_commercial_chicha,36428,85.79,2,false (36353) | FALSE (75)
+fermented_produce_commercial_cider,36428,85.79,3,false (36351) | FALSE (75) | true (2)
+fermented_produce_commercial_cottage_cheese,36428,85.79,3,false (36345) | FALSE (75) | true (8)
+fermented_produce_commercial_fermented_beansmisonatto,36428,85.79,3,false (36351) | FALSE (75) | true (2)
+fermented_produce_commercial_mead,36428,85.79,3,false (36352) | FALSE (75) | true (1)
+fermented_produce_commercial_kombucha,36428,85.79,4,false (36343) | FALSE (74) | true (10) | TRUE (1)
+fermented_produce_commercial_kimchi,36428,85.79,3,false (36332) | FALSE (75) | true (21)
+fermented_produce_commercial_kefir_water,36428,85.79,2,false (36353) | FALSE (75)
+fermented_produce_commercial_fermented_breadsourdoughinjera,36428,85.79,3,false (36348) | FALSE (75) | true (5)
+fermented_produce_commercial_fish_sauce,36428,85.79,2,false (36353) | FALSE (75)
+fermented_produce_commercial_fermented_tofu,36428,85.79,3,false (36352) | FALSE (75) | true (1)
+host_age_units,35745,84.18,1,years (35745)
+sleep_duration,35554,83.73,5,7-8 hours (13876) | 6-7 hours (11115) | 8 or more hours (5688) | 5-6 hours (4254) | Less than 5 hours (621)
+smoking_frequency,35516,83.64,5,Never (32960) | Rarely (a few times/month) (1225) | Daily (778) | Occasionally (1-2 times/week) (359) | Regularly (3-5 times/week) (194)
+alcohol_frequency,35476,83.54,5,Rarely (a few times/month) (9922) | Never (8960) | Occasionally (1-2 times/week) (7647) | Regularly (3-5 times/week) (5948) | Daily (2999)
+alcohol_consumption,35476,83.54,2,Yes (26516) | No (8960)
+dog,35473,83.54,2,No (23440) | Yes (12033)
+country_of_birth,35430,83.44,146,United States (21588) | United Kingdom (6023) | Mexico (984) | Canada (658) | Japan (591)
+cat,35428,83.43,2,No (26563) | Yes (8865)
+exercise_frequency,35385,83.33,5,Regularly (3-5 times/week) (13131) | Occasionally (1-2 times/week) (8790) | Daily (7197) | Rarely (a few times/month) (4859) | Never (1408)
+flossing_frequency,35373,83.3,5,Daily (11989) | Rarely (a few times/month) (6788) | Occasionally (1-2 times/week) (6039) | Regularly (3-5 times/week) (5799) | Never (4758)
+deodorant_use,35360,83.27,5,"I use deodorant (13985) | I do not use deodorant or an antiperspirant (8651) | I use an antiperspirant (7369) | Not sure, but I use some form of deodorant/antiperspirant (5158) | I use both (197)"
+appendix_removed,35340,83.22,3,No (31463) | Yes (3586) | Not sure (291)
+pool_frequency,35335,83.21,5,Never (16828) | Rarely (a few times/month) (13898) | Occasionally (1-2 times/week) (2939) | Regularly (3-5 times/week) (1467) | Daily (203)
+dominant_hand,35320,83.18,3,I am right handed (31250) | I am left handed (3178) | I am ambidextrous (892)
+birth_year,35311,83.16,103,1953 (842) | 1982 (832) | 1948 (823) | 1979 (784) | 1986 (780)
+tonsils_removed,35312,83.16,3,No (26800) | Yes (8021) | Not sure (491)
+csection,35297,83.12,3,No (30016) | Yes (3799) | Not sure (1482)
+cosmetics_frequency,35291,83.11,5,Never (17553) | Daily (7384) | Rarely (a few times/month) (3873) | Regularly (3-5 times/week) (3760) | Occasionally (1-2 times/week) (2721)
+non_food_allergies_poison_ivyoak,35283,83.09,4,false (32331) | true (2950) | TRUE (1) | FALSE (1)
+flu_vaccine_date,35277,83.08,5,I have not gotten the flu vaccine in the past year. (18466) | Year (7829) | 6 months (6965) | Month (1347) | Week (670)
+antibiotic_history,35271,83.06,5,I have not taken antibiotics in the past year. (23056) | Year (5142) | 6 months (4606) | Month (1605) | Week (862)
+chickenpox,35261,83.04,3,Yes (27338) | No (5745) | Not sure (2178)
+host_weight,35234,82.97,684,58.96707822663316 (700) | 63.50300732098956 (690) | 68.03893641534596 (686) | 72.57486550970236 (670) | 79.37875915123695 (580)
+multivitamin,35170,82.82,2,No (22659) | Yes (12511)
+host_height,35141,82.75,393,167.64000000000001 (1992) | 162.56 (1929) | 170.18 (1767) | 172.72 (1624) | 177.8 (1544)
+diet_type,35103,82.67,5,Omnivore (28838) | Omnivore but do not eat red meat (2231) | Vegetarian but eat seafood (1801) | Vegetarian (1404) | Vegan (829)
+weight_change,35100,82.66,3,Remained stable (28148) | Decreased more than 10 pounds (3718) | Increased more than 10 pounds (3234)
+nail_biter,35099,82.66,2,No (27821) | Yes (7278)
+diabetes,35082,82.62,4,"I do not have this condition (33881) | Diagnosed by a medical professional (doctor, physician assistant) (1153) | Self-diagnosed (35) | Diagnosed by an alternative medicine practitioner (13)"
+last_travel,35049,82.54,5,I have not been outside of my country of residence in the past year. (18039) | 1 year (5868) | 3 months (4022) | 6 months (3873) | Month (3247)
+host_age_normalized_years,35038,82.51,963,65.3 (289) | 28.7 (191) | 65.4 (102) | 56.0 (102) | 30.9 (99)
+host_age,35038,82.51,963,65.3 (289) | 28.7 (191) | 65.4 (102) | 56.0 (102) | 30.9 (99)
+livingwith,35039,82.51,3,No (22617) | Yes (10771) | Not sure (1651)
+other_supplement_frequency,35011,82.45,2,No (18559) | Yes (16452)
+age_cat,34998,82.42,9,50s (6801) | 40s (6548) | 30s (6378) | 60s (5753) | 20s (4079)
+lifestage,34998,82.42,5,Adult (29559) | Elderly (3187) | Child (1152) | Teen (754) | Infant (346)
+host_body_mass_index,34961,82.33,962,25.5 (564) | 23.7 (558) | 25.1 (544) | 24.4 (471) | 23.0 (465)
+pku,34869,82.11,4,"I do not have this condition (34815) | Diagnosed by a medical professional (doctor, physician assistant) (29) | Self-diagnosed (17) | Diagnosed by an alternative medicine practitioner (8)"
+exercise_location,34828,82.02,5,Both (12054) | Outdoors (10022) | Indoors (8134) | Depends on the season (3524) | None of the above (1094)
+seasonal_allergies,34753,81.84,2,No (20415) | Yes (14338)
+lung_disease,34694,81.7,4,"I do not have this condition (30845) | Diagnosed by a medical professional (doctor, physician assistant) (3709) | Self-diagnosed (92) | Diagnosed by an alternative medicine practitioner (48)"
+alcohol_types_white_wine,34606,81.49,3,false (24569) | true (10036) | FALSE (1)
+alcohol_types_unspecified,34606,81.49,3,false (22841) | true (11764) | TRUE (1)
+alcohol_types_spiritshard_alcohol,34606,81.49,3,false (25347) | true (9258) | FALSE (1)
+alcohol_types_sour_beers,34606,81.49,3,false (32912) | true (1693) | FALSE (1)
+alcohol_types_red_wine,34606,81.49,3,false (20972) | true (13633) | FALSE (1)
+alcohol_types_beercider,34606,81.49,3,false (23097) | true (11508) | FALSE (1)
+covid_happened_to_you_unspecified,34601,81.48,3,false (34437) | true (163) | FALSE (1)
+covid_happened_to_you_lost_job,34601,81.48,3,false (34351) | true (249) | FALSE (1)
+covid_happened_to_you_reduced_ability_to_earn_money,34601,81.48,3,false (33913) | true (687) | FALSE (1)
+covid_happened_to_you_fallen_ill_physically,34601,81.48,3,false (33993) | true (607) | FALSE (1)
+covid_family_members_passed_away,34601,81.48,3,false (34394) | true (206) | FALSE (1)
+covid_family_members_put_into_self_quarantine_with_symptoms,34601,81.48,3,false (33372) | true (1228) | FALSE (1)
+covid_family_members_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure,34601,81.48,3,false (33671) | true (929) | FALSE (1)
+covid_family_members_hospitalized,34601,81.48,3,false (34359) | true (241) | FALSE (1)
+covid_family_members_fallen_ill_physically,34601,81.48,3,false (33780) | true (820) | FALSE (1)
+covid_family_members_reduced_ability_to_earn_money,34601,81.48,3,false (33729) | true (871) | FALSE (1)
+covid_family_members_lost_job,34601,81.48,3,false (34116) | true (484) | FALSE (1)
+covid_family_members_unspecified,34601,81.48,3,false (34433) | true (167) | FALSE (1)
+covid_happened_to_you_hospitalized,34601,81.48,3,false (34581) | true (19) | FALSE (1)
+covid_happened_to_you_none_of_the_above,34601,81.48,3,false (31125) | true (3475) | FALSE (1)
+covid_happened_to_you_put_into_self_quarantine_with_symptoms,34601,81.48,3,false (33783) | true (817) | FALSE (1)
+covid_happened_to_you_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure,34601,81.48,3,false (33956) | true (644) | FALSE (1)
+covid_family_members_none_of_the_above,34601,81.48,3,false (31504) | true (3096) | FALSE (1)
+covid_chronic_conditions_immune_disorder,34587,81.45,3,false (34361) | true (225) | FALSE (1)
+covid_chronic_conditions_kidney_problems,34587,81.45,3,false (34444) | true (142) | FALSE (1)
+covid_chronic_conditions_pulmonary_embolism,34587,81.45,3,false (34562) | true (24) | FALSE (1)
+covid_chronic_conditions_hypertension,34587,81.45,3,false (33777) | true (809) | FALSE (1)
+covid_chronic_conditions_hiv,34587,81.45,3,false (34576) | true (10) | FALSE (1)
+covid_chronic_conditions_heart_problems,34587,81.45,3,false (34299) | true (287) | FALSE (1)
+covid_chronic_conditions_heart_disease__myocardial_infarction,34587,81.45,3,false (34509) | true (77) | FALSE (1)
+covid_chronic_conditions_serious_acne_or_skin_problems,34587,81.45,3,false (34392) | true (194) | FALSE (1)
+covid_chronic_conditions_serious_stomach_or_bowel_problems,34587,81.45,3,false (34276) | true (310) | FALSE (1)
+covid_chronic_conditions_epilepsy_or_seizures,34587,81.45,3,false (34550) | true (36) | FALSE (1)
+covid_chronic_conditions_frequent_or_very_bad_headaches,34587,81.45,3,false (34094) | true (492) | FALSE (1)
+covid_chronic_conditions_unspecified,34587,81.45,3,false (34182) | true (404) | FALSE (1)
+covid_chronic_conditions_diabetes_or_high_blood_sugar,34587,81.45,3,false (34095) | true (491) | FALSE (1)
+covid_chronic_conditions_deep_vein_thrombosis,34587,81.45,3,false (34548) | true (38) | FALSE (1)
+covid_chronic_conditions_congestive_heart_failure,34587,81.45,3,false (34563) | true (23) | FALSE (1)
+covid_chronic_conditions_chronic_obstructive_pulmonary_disease_copd,34587,81.45,3,false (34521) | true (65) | FALSE (1)
+covid_chronic_conditions_cancer,34587,81.45,3,false (34459) | true (127) | FALSE (1)
+covid_chronic_conditions_atrial_fibrillation_or_atrial_flutter,34587,81.45,3,false (34431) | true (155) | FALSE (1)
+covid_chronic_conditions_asthma_or_other_lung_problems,34587,81.45,3,false (33901) | true (685) | FALSE (1)
+covid_chronic_conditions_arthritis,34587,81.45,3,false (33849) | true (737) | FALSE (1)
+covid_chronic_conditions_any_autoimmune_disease,34587,81.45,4,false (34177) | true (407) | No (2) | FALSE (1)
+covid_chronic_conditions_stroke,34587,81.45,3,false (34524) | true (62) | FALSE (1)
+covid_chronic_conditions_seasonal_allergies,34587,81.45,3,false (31869) | true (2717) | FALSE (1)
+mental_illness_type_depression,34588,81.45,3,false (31112) | true (3475) | FALSE (1)
+mental_illness_type_bipolar_disorder,34588,81.45,3,false (34178) | true (409) | FALSE (1)
+mental_illness_type_substance_abuse,34588,81.45,3,false (34392) | true (195) | FALSE (1)
+mental_illness_type_schizophrenia,34588,81.45,3,false (34149) | true (438) | FALSE (1)
+mental_illness_type_bulimia_nervosa,34588,81.45,3,false (34426) | true (161) | FALSE (1)
+mental_illness_type_anorexia_nervosa,34588,81.45,3,false (34413) | true (174) | FALSE (1)
+mental_illness_type_unspecified,34588,81.45,3,false (19362) | true (15225) | TRUE (1)
+mental_illness_type_ptsd_post_traumatic_stress_disorder,34583,81.44,3,false (33920) | true (662) | FALSE (1)
+lactose,34531,81.32,2,No (28958) | Yes (5573)
+body_site,34522,81.3,13,UBERON:feces (28395) | UBERON:tongue (2580) | UBERON:blood (1166) | UBERON:skin of head (832) | UBERON:skin of hand (719)
+migraine,34488,81.22,4,"I do not have this condition (28935) | Diagnosed by a medical professional (doctor, physician assistant) (3662) | Self-diagnosed (1840) | Diagnosed by an alternative medicine practitioner (51)"
+ibd,34333,80.85,4,"I do not have this condition (32548) | Diagnosed by a medical professional (doctor, physician assistant) (1473) | Self-diagnosed (262) | Diagnosed by an alternative medicine practitioner (50)"
+acne_medication,33986,80.03,2,No (33203) | Yes (783)
+bmi_cat,33938,79.92,4,Normal (18205) | Overweight (8791) | Obese (4625) | Underweight (2317)
+drinking_water_source,33699,79.36,8,City (15310) | Filtered (11696) | Bottled (4192) | Well (1910) | Not sure (585)
+teethbrushing_frequency,33685,79.33,5,Daily (31395) | Regularly (3-5 times/week) (1550) | Occasionally (1-2 times/week) (445) | Rarely (a few times/month) (160) | Never (135)
+race,33619,79.17,6,Caucasian (28310) | Asian or Pacific Islander (2033) | Hispanic (1743) | Other (1102) | African American (430)
+sex,33605,79.14,3,female (19439) | male (14124) | other (42)
+gluten,33420,78.7,4,"No (28047) | I do not eat gluten because it makes me feel bad (4215) | I was diagnosed with gluten allergy (anti-gluten IgG), but not celiac disease (746) | I was diagnosed with celiac disease (412)"
+softener,33246,78.29,2,No (21089) | Yes (12157)
+skin_condition,32233,75.91,4,"I do not have this condition (24610) | Diagnosed by a medical professional (doctor, physician assistant) (6807) | Self-diagnosed (688) | Diagnosed by an alternative medicine practitioner (128)"
+pregnant,31524,74.24,3,No (31176) | Yes (215) | Not sure (133)
+meat_eggs_frequency,30392,71.57,5,Regularly (3-5 times/week) (12800) | Daily (9990) | Occasionally (1-2 times/week) (4733) | Rarely (less than once/week) (1685) | Never (1184)
+last_move,30357,71.49,5,I have lived in my current state of residence for more than a year. (28044) | Within the past year (1030) | Within the past 6 months (586) | Within the past 3 months (472) | Within the past month (225)
+types_of_plants,30356,71.49,5,11 to 20 (10239) | 6 to 10 (8560) | 21 to 30 (5331) | Less than 5 (3157) | More than 30 (3069)
+prepared_meals_frequency,30341,71.45,5,Rarely (less than once/week) (11788) | Occasionally (1-2 times/week) (11526) | Regularly (3-5 times/week) (3915) | Never (2198) | Daily (914)
+contraceptive,30311,71.38,8,"No (27625) | ""Yes, I am taking the """"pill"" (1523) | Yes, I use a hormonal IUD (Mirena) (899) | Yes, I use the NuvaRing (114) | Yes, I use an injected contraceptive (DMPA) (104)"
+fed_as_infant,30282,71.31,4,Primarily breast milk (14053) | Primarily infant formula (7383) | A mixture of breast milk and formula (4752) | Not sure (4094)
+alzheimers,30271,71.29,4,"I do not have this condition (29904) | Diagnosed by a medical professional (doctor, physician assistant) (334) | Self-diagnosed (26) | Diagnosed by an alternative medicine practitioner (7)"
+ready_to_eat_meals_frequency,30273,71.29,5,Never (12143) | Rarely (less than once/week) (10329) | Occasionally (1-2 times/week) (5746) | Regularly (3-5 times/week) (1723) | Daily (332)
+milk_cheese_frequency,30256,71.25,5,Regularly (3-5 times/week) (8449) | Daily (6964) | Occasionally (1-2 times/week) (6085) | Rarely (less than once/week) (5144) | Never (3614)
+frozen_dessert_frequency,30257,71.25,5,Rarely (less than once/week) (15348) | Never (7325) | Occasionally (1-2 times/week) (5512) | Regularly (3-5 times/week) (1768) | Daily (304)
+fruit_frequency,30244,71.22,5,Regularly (3-5 times/week) (9244) | Daily (9070) | Occasionally (1-2 times/week) (6414) | Rarely (less than once/week) (4057) | Never (1459)
+sugar_sweetened_drink_frequency,30233,71.2,5,Never (19297) | Rarely (less than once/week) (6941) | Occasionally (1-2 times/week) (2276) | Regularly (3-5 times/week) (1012) | Daily (707)
+poultry_frequency,30226,71.18,5,Occasionally (1-2 times/week) (11573) | Regularly (3-5 times/week) (10744) | Rarely (less than once/week) (3450) | Never (3357) | Daily (1102)
+red_meat_frequency,30220,71.17,5,Occasionally (1-2 times/week) (11169) | Rarely (less than once/week) (7447) | Regularly (3-5 times/week) (6431) | Never (4601) | Daily (572)
+epilepsy_or_seizure_disorder,30220,71.17,4,"I do not have this condition (29816) | Diagnosed by a medical professional (doctor, physician assistant) (360) | Self-diagnosed (32) | Diagnosed by an alternative medicine practitioner (12)"
+sugary_sweets_frequency,30213,71.15,5,Occasionally (1-2 times/week) (8314) | Rarely (less than once/week) (7821) | Regularly (3-5 times/week) (6911) | Never (3753) | Daily (3414)
+milk_substitute_frequency,30209,71.14,5,Never (13147) | Rarely (less than once/week) (5472) | Daily (4706) | Regularly (3-5 times/week) (3499) | Occasionally (1-2 times/week) (3385)
+vegetable_frequency,30207,71.14,5,Daily (14002) | Regularly (3-5 times/week) (10943) | Occasionally (1-2 times/week) (3719) | Rarely (less than once/week) (1171) | Never (372)
+consume_animal_products_abx,30208,71.14,3,Not sure (11822) | Yes (10731) | No (7655)
+probiotic_frequency,30205,71.13,5,Never (13539) | Rarely (a few times/month) (5890) | Daily (5235) | Occasionally (1-2 times/week) (2800) | Regularly (3-5 times/week) (2741)
+salted_snacks_frequency,30188,71.09,5,Rarely (less than once/week) (11030) | Occasionally (1-2 times/week) (8697) | Regularly (3-5 times/week) (4774) | Never (4352) | Daily (1335)
+one_liter_of_water_a_day_frequency,30184,71.08,5,Daily (15464) | Regularly (3-5 times/week) (7894) | Occasionally (1-2 times/week) (3812) | Rarely (less than once/week) (2102) | Never (912)
+homecooked_meals_frequency,30170,71.05,5,Daily (15527) | Regularly (3-5 times/week) (10582) | Occasionally (1-2 times/week) (2360) | Rarely (less than once/week) (1057) | Never (644)
+cardiovascular_disease,30144,70.99,4,"I do not have this condition (28554) | Diagnosed by a medical professional (doctor, physician assistant) (1544) | Self-diagnosed (39) | Diagnosed by an alternative medicine practitioner (7)"
+asd,30142,70.98,4,"I do not have this condition (29242) | Diagnosed by a medical professional (doctor, physician assistant) (580) | Self-diagnosed (288) | Diagnosed by an alternative medicine practitioner (32)"
+whole_eggs,30141,70.98,5,Occasionally (1-2 times/week) (11248) | Regularly (3-5 times/week) (7984) | Rarely (less than once/week) (5200) | Daily (3159) | Never (2550)
+vitamin_d_supplement_frequency,30140,70.98,5,Never (13308) | Daily (8304) | Rarely (a few times/month) (3536) | Regularly (3-5 times/week) (2784) | Occasionally (1-2 times/week) (2208)
+seafood_frequency,30132,70.96,5,Occasionally (1-2 times/week) (12423) | Rarely (less than once/week) (9421) | Regularly (3-5 times/week) (4038) | Never (4010) | Daily (240)
+kidney_disease,30125,70.94,4,"I do not have this condition (29418) | Diagnosed by a medical professional (doctor, physician assistant) (654) | Self-diagnosed (41) | Diagnosed by an alternative medicine practitioner (12)"
+olive_oil,30112,70.91,5,Regularly (3-5 times/week) (11210) | Daily (7259) | Occasionally (1-2 times/week) (5950) | Rarely (less than once/week) (3377) | Never (2316)
+thyroid,30060,70.79,4,"I do not have this condition (26130) | Diagnosed by a medical professional (doctor, physician assistant) (3375) | Self-diagnosed (398) | Diagnosed by an alternative medicine practitioner (157)"
+high_fat_red_meat_frequency,30055,70.78,5,Rarely (less than once/week) (12702) | Occasionally (1-2 times/week) (7821) | Never (6549) | Regularly (3-5 times/week) (2727) | Daily (256)
+autoimmune,30041,70.74,4,"I do not have this condition (26031) | Diagnosed by a medical professional (doctor, physician assistant) (3633) | Self-diagnosed (237) | Diagnosed by an alternative medicine practitioner (140)"
+bowel_movement_quality,30040,70.74,6,"I tend to have normal formed stool - Type 3 and 4 (21451) | I tend to have diarrhea (watery stool) - Type 5, 6 and 7 (4540) | I tend to be constipated (have difficulty passing stool) - Type 1 and 2 (3424) | I don't know, I do not have a point of reference (620) | I tend to have normal formed stool -"
+whole_grain_frequency,30022,70.7,5,Regularly (3-5 times/week) (8705) | Occasionally (1-2 times/week) (7109) | Rarely (less than once/week) (6125) | Daily (5110) | Never (2973)
+vitamin_b_supplement_frequency,30008,70.67,5,Never (17107) | Daily (5409) | Rarely (a few times/month) (3505) | Regularly (3-5 times/week) (2116) | Occasionally (1-2 times/week) (1871)
+add_adhd,29918,70.45,4,"I do not have this condition (26967) | Self-diagnosed (1424) | Diagnosed by a medical professional (doctor, physician assistant) (1417) | Diagnosed by an alternative medicine practitioner (110)"
+cdiff,29827,70.24,4,"I do not have this condition (29147) | Diagnosed by a medical professional (doctor, physician assistant) (548) | Diagnosed by an alternative medicine practitioner (84) | Self-diagnosed (48)"
+liver_disease,29784,70.14,4,"I do not have this condition (29134) | Diagnosed by a medical professional (doctor, physician assistant) (566) | Diagnosed by an alternative medicine practitioner (47) | Self-diagnosed (37)"
+ibs,29768,70.1,4,"I do not have this condition (24254) | Diagnosed by a medical professional (doctor, physician assistant) (3686) | Self-diagnosed (1622) | Diagnosed by an alternative medicine practitioner (206)"
+fungal_overgrowth,29649,69.82,4,"I do not have this condition (26022) | Diagnosed by an alternative medicine practitioner (1304) | Diagnosed by a medical professional (doctor, physician assistant) (1234) | Self-diagnosed (1089)"
+sibo,29544,69.57,4,"I do not have this condition (27928) | Diagnosed by a medical professional (doctor, physician assistant) (703) | Self-diagnosed (583) | Diagnosed by an alternative medicine practitioner (330)"
+bowel_movement_frequency,28433,66.96,6,One (14159) | Two (8103) | Less than one (3058) | Three (2169) | Four (579)
+fermented_plant_frequency,28137,66.26,5,Never (10629) | Rarely (less than once/week) (9634) | Occasionally (1-2 times/week) (3962) | Regularly (3-5 times/week) (2288) | Daily (1624)
+breastmilk_formula_ensure,27776,65.41,3,No (27047) | Yes (442) | I eat both solid food and formula/breast milk (287)
+level_of_education,27617,65.04,8,Graduate or Professional degree (12029) | Bachelor's degree (7071) | Some college or technical school (3263) | Some graduate school or professional (1996) | High School or GED equilivant (1376)
+clinical_condition,27284,64.25,4,"I do not have this condition (21667) | Diagnosed by a medical professional (doctor, physician assistant) (5275) | Self-diagnosed (232) | Diagnosed by an alternative medicine practitioner (110)"
+roommates_in_study,27099,63.82,3,No (21350) | Yes (5400) | Not sure (349)
+pets_other,25807,60.77,2,No (23051) | Yes (2756)
+artificial_sweeteners,25796,60.75,5,Never (17681) | Rarely (a few times/month) (3995) | Occasionally (1-2 times/week) (1674) | Regularly (3-5 times/week) (1224) | Daily (1222)
+country_residence,25711,60.55,84,United States (16397) | United Kingdom (5521) | Mexico (814) | Spain (533) | Japan (532)
+vivid_dreams,25389,59.79,5,Rarely (a few times/month) (10986) | Never (10521) | Occasionally (1-2 times/week) (2503) | Regularly (3-5 times/week) (1092) | Daily (287)
+cancer,23730,55.88,4,"I do not have this condition (21803) | Diagnosed by a medical professional (doctor, physician assistant) (1914) | Diagnosed by an alternative medicine practitioner (11) | Self-diagnosed (2)"
+acid_reflux,23654,55.7,4,"I do not have this condition (18485) | Diagnosed by a medical professional (doctor, physician assistant) (4023) | Self-diagnosed (1086) | Diagnosed by an alternative medicine practitioner (60)"
+mental_illness,23650,55.69,2,No (19224) | Yes (4426)
+drinks_per_session,20429,48.11,8,1-2 (6979) | 1 (4578) | I don't drink (4169) | 2-3 (2875) | 3-4 (1086)
+covid_patient_care,8962,21.1,2,No (7953) | Yes (1009)
+covid_sleep_pattern,8930,21.03,5,Moderately satisfied (2689) | Satisfied (2653) | Dissatisfied (1754) | Very satisfied (1382) | Very dissatisfied (452)
+plant_protein_frequency,8901,20.96,5,Occasionally (1-2 times/week) (2768) | Regularly (3-5 times/week) (2151) | Rarely (less than once/week) (1956) | Daily (1314) | Never (712)
+covid_anxious,8890,20.94,5,Not at all (3371) | One or two days (3161) | Several days per week (1395) | Nearly every day (522) | More than half the days (441)
+covid_level_of_wellbeing,8892,20.94,6,Very good (3093) | Good (2980) | Fair (1331) | Excellent (1137) | Poor (318)
+covid_depressed,8879,20.91,5,Not at all (5015) | One or two days (2490) | Several days per week (814) | More than half the days (314) | Nearly every day (246)
+covid_rideshare,8877,20.9,2,No (6035) | Yes (2842)
+covid_worrying,8875,20.9,5,Not at all (5483) | One or two days (1990) | Several days per week (800) | Nearly every day (319) | More than half the days (283)
+covid_interest_pleasure,8841,20.82,5,Not at all (4983) | One or two days (2358) | Several days per week (892) | More than half the days (309) | Nearly every day (299)
+beet_frequency,8834,20.8,5,Never (4585) | Rarely (less than once/week) (3250) | Occasionally (1-2 times/week) (771) | Regularly (3-5 times/week) (175) | Daily (53)
+covid_suspected_positive,8709,20.51,5,"No symptoms or signs (7126) | Yes, with a positive test (644) | Yes, have had some possible symptoms but tested negative (510) | Yes, have had some possible symptoms, but no diagnosis by doctor (385) | Yes, medical diagnosis, but no test (44)"
+covid_worried_sleep,7871,18.54,5,Not at all (4330) | A little worried (2275) | Somewhat worried (852) | Quite worried (310) | Very worried (104)
+covid_sleep_interference,7824,18.43,5,Not at all (4193) | Interfering (1546) | Somewhat interfering (1434) | Quite interfering (450) | Very interfering (201)
+covid_quality_of_life,7772,18.3,6,Not at all (3830) | Barely noticeable (2203) | Somewhat noticeable (1272) | Quite Noticeable (318) | Very noticeable (148)
+roommates,7641,17.99,4,One (4718) | Two (1123) | Three (1040) | More than three (760)
+lowgrain_diet_type,7420,17.47,2,No (5048) | Yes (2372)
+covid_left_home,6694,15.76,5,Every day (2364) | 1-2 days per week (1489) | Several days per week (1396) | A few days per week (966) | Not at all (479)
+food_source_wild_food,5663,13.34,2,false (5649) | true (14)
+food_source_pet_store_food,5663,13.34,2,false (5608) | true (55)
+food_source_human_food,5663,13.34,2,false (5627) | true (36)
+food_source_unspecified,5663,13.34,2,false (5661) | true (2)
+food_special_unspecified,5663,13.34,2,false (5623) | true (40)
+food_special_grain_free,5663,13.34,2,false (5642) | true (21)
+food_special_organic,5663,13.34,2,false (5647) | true (16)
+covid_difficulty_staying_asleep,5202,12.25,4,Mild (3057) | Moderate (1622) | Severe (441) | Very Severe (82)
+elevation,5101,12.01,24,193 (5078) | 49.7 (1) | 203 (1) | 212 (1) | 211 (1)
+covid_difficulty_falling_asleep,4562,10.74,4,Mild (2868) | Moderate (1306) | Severe (321) | Very Severe (67)
+depression_bipolar_schizophrenia,4546,10.71,4,"I do not have this condition (3655) | Diagnosed by a medical professional (doctor, physician assistant) (664) | Self-diagnosed (204) | Diagnosed by an alternative medicine practitioner (23)"
+covid_waking_up_early,4239,9.98,4,Mild (2547) | Moderate (1219) | Severe (383) | Very Severe (90)
+artificial_gi_disorder_types_stomachache,3510,8.27,4,false (3378) | FALSE (71) | true (58) | TRUE (3)
+artificial_gi_disorder_types_constipation,3510,8.27,3,false (3419) | FALSE (74) | true (17)
+artificial_gi_disorder_types_diarrhea,3510,8.27,3,false (3398) | FALSE (74) | true (38)
+artificial_gi_disorder_types_soft_stools,3510,8.27,4,false (3384) | FALSE (73) | true (52) | TRUE (1)
+artificial_gi_disorder_types_unspecified,3510,8.27,3,false (3435) | FALSE (74) | true (1)
+keep_sample_for_thdmi,3303,7.78,2,yes (2298) | no (1005)
+fermented_frequency,3293,7.75,5,Rarely (a few times/month) (1040) | Occasionally (1-2 times/week) (739) | Regularly (3-5 times/week) (598) | Never (527) | Daily (389)
+fermented_increased,3244,7.64,5,I have not increased my intake (2091) | Year (555) | 6 months (357) | Month (192) | Week (49)
+thdmi_cohort,2913,6.86,7,Mexico (635) | US (534) | Japan (524) | Spain (481) | UK (367)
+covid_symptoms_stay_home,2873,6.77,2,Yes (1838) | No (1035)
+sleep_quality,2761,6.5,5,Fair (1117) | Good (1033) | Poor (305) | Very good (247) | Very poor (59)
+atypical_sleep_time,2730,6.43,2,No (2612) | Yes (118)
+dark_mode_on,2720,6.41,3,Yes (1417) | No (907) | I do not use these devices before bed (396)
+weekend_sleep_time,2695,6.35,36,11:00PM (492) | 10:00PM (333) | 12:00AM (283) | 10:30PM (282) | 11:30PM (266)
+weekend_wake_time,2694,6.34,33,7:00AM (502) | 8:00AM (370) | 7:30AM (343) | 6:30AM (315) | 6:00AM (272)
+artificial_sweeteners_food,2630,6.19,5,Never (1562) | Rarely (a few times/month) (685) | Occasionally (1-2 times/week) (222) | Regularly (3-5 times/week) (103) | Daily (58)
+weekday_wake_time,2597,6.12,25,6:00AM (612) | 6:30AM (520) | 7:00AM (404) | 5:30AM (285) | 5:00AM (195)
+weekday_sleep_time,2592,6.1,34,10:00PM (507) | 11:00PM (406) | 10:30PM (282) | 12:00AM (238) | 11:30PM (204)
+covid_symptoms_runny_or_stuffy_nose,2463,5.8,4,false (1876) | true (513) | FALSE (54) | TRUE (20)
+covid_symptoms_shortness_of_breath_or_difficulty_breathing,2463,5.8,4,false (2333) | FALSE (72) | true (56) | TRUE (2)
+covid_symptoms_headaches,2463,5.8,4,false (1827) | true (562) | FALSE (63) | TRUE (11)
+covid_symptoms_muscle_aches,2463,5.8,4,false (1986) | true (403) | FALSE (63) | TRUE (11)
+covid_symptoms_none_of_the_above,2463,5.8,4,false (1641) | true (748) | FALSE (50) | TRUE (24)
+covid_symptoms_wheezing,2463,5.8,3,false (2335) | FALSE (74) | true (54)
+non_food_allergies_none_of_the_above,2460,5.79,4,true (1195) | false (1191) | FALSE (47) | TRUE (27)
+oils_frequency_oxalate,2452,5.77,5,Regularly (3-5 times/week) (732) | Occasionally (1-2 times/week) (666) | Daily (542) | Rarely (a few times/month) (416) | Never (96)
+oils_frequency_soy,2451,5.77,5,Rarely (a few times/month) (927) | Never (709) | Occasionally (1-2 times/week) (462) | Regularly (3-5 times/week) (266) | Daily (87)
+fermented_produce_personal_i_do_not_produce_fermented_foods,2447,5.76,4,true (1464) | false (909) | TRUE (44) | FALSE (30)
+fermented_produce_commercial_i_do_not_produce_fermented_foods,2447,5.76,4,true (1902) | false (471) | TRUE (62) | FALSE (12)
+app_tracker_diet,2443,5.75,4,false (2066) | true (303) | FALSE (62) | TRUE (12)
+app_tracker_i_do_not_track_any_of_my_activities,2443,5.75,4,false (1524) | true (845) | FALSE (41) | TRUE (33)
+app_tracker_sleep,2443,5.75,4,false (1584) | true (785) | FALSE (51) | TRUE (23)
+app_tracker_unspecified,2443,5.75,3,false (2357) | FALSE (74) | true (12)
+app_tracker_activityexercise,2443,5.75,4,true (1189) | false (1180) | FALSE (46) | TRUE (28)
+typical_exercise_strength_training,2439,5.74,4,true (1270) | false (1095) | TRUE (46) | FALSE (28)
+exercise_intensity_unspecified,2439,5.74,2,false (2365) | FALSE (74)
+typical_exercise_balance_training,2439,5.74,4,false (1782) | true (583) | FALSE (52) | TRUE (22)
+typical_exercise_flexibility_training,2439,5.74,4,false (1551) | true (814) | FALSE (45) | TRUE (29)
+typical_exercise_unspecified,2439,5.74,3,false (2363) | FALSE (74) | true (2)
+exercise_intensity_vigorous,2439,5.74,4,false (1893) | true (472) | FALSE (55) | TRUE (19)
+exercise_intensity_moderate,2439,5.74,4,true (1498) | false (867) | TRUE (45) | FALSE (29)
+exercise_intensity_low,2439,5.74,4,false (1530) | true (835) | FALSE (50) | TRUE (24)
+fiber_supplement_types_wheat_dextrin_eg_benefiber,2439,5.74,4,false (2334) | FALSE (72) | true (31) | TRUE (2)
+fiber_supplement_types_unspecified,2439,5.74,3,false (2358) | FALSE (74) | true (7)
+fiber_supplement_types_psyllium_eg_metamucil,2439,5.74,4,false (2146) | true (219) | FALSE (67) | TRUE (7)
+fiber_supplement_types_oat_fiber,2439,5.74,3,false (2327) | FALSE (74) | true (38)
+fiber_supplement_types_methylcellulose_eg_citrucel,2439,5.74,4,false (2319) | FALSE (72) | true (46) | TRUE (2)
+fiber_supplement_types_inulin_eg_fiber_choice,2439,5.74,4,false (2313) | FALSE (68) | true (52) | TRUE (6)
+fiber_supplement_types_i_take_a_supplement_but_do_not_know_what_kind,2439,5.74,4,false (2312) | FALSE (72) | true (53) | TRUE (2)
+fiber_supplement_types_i_do_not_take_fiber_supplements,2439,5.74,4,true (1507) | false (858) | TRUE (44) | FALSE (30)
+fiber_supplement_types_functional_food_eg_chia_seeds_wheat_bran,2439,5.74,4,false (2168) | true (197) | FALSE (63) | TRUE (11)
+typical_exercise_aerobiccardio_training,2439,5.74,4,true (1569) | false (796) | TRUE (46) | FALSE (28)
+fiber_supplement_types_apple_fiber,2439,5.74,3,false (2338) | FALSE (74) | true (27)
+alcohol_types_v2_unspecified,2420,5.7,3,false (2345) | FALSE (74) | true (1)
+alcohol_types_v2_hard_seltzer,2420,5.7,4,false (2143) | true (203) | FALSE (72) | TRUE (2)
+alcohol_types_v2_sour_beer,2420,5.7,4,false (2274) | FALSE (72) | true (72) | TRUE (2)
+alcohol_types_v2_sake,2420,5.7,4,false (2213) | true (133) | FALSE (71) | TRUE (3)
+alcohol_types_v2_rose_wine,2420,5.7,4,false (2089) | true (257) | FALSE (71) | TRUE (3)
+alcohol_types_v2_red_wine,2420,5.7,4,false (1419) | true (927) | FALSE (38) | TRUE (36)
+alcohol_types_v2_mead,2420,5.7,3,false (2324) | FALSE (74) | true (22)
+alcohol_types_v2_malt_liquor,2420,5.7,3,false (2320) | FALSE (74) | true (26)
+alcohol_types_v2_hard_tea,2420,5.7,3,false (2323) | FALSE (74) | true (23)
+alcohol_types_v2_hard_kombucha,2420,5.7,4,false (2167) | true (179) | FALSE (72) | TRUE (2)
+alcohol_types_v2_hard_cider,2420,5.7,4,false (2117) | true (229) | FALSE (68) | TRUE (6)
+alcohol_types_v2_fortified_wine,2420,5.7,3,false (2338) | FALSE (74) | true (8)
+alcohol_types_v2_sparkling_wine,2420,5.7,4,false (1922) | true (424) | FALSE (69) | TRUE (5)
+alcohol_types_v2_spiritsliquorshard_alcohol,2420,5.7,4,false (1517) | true (829) | FALSE (55) | TRUE (19)
+alcohol_types_v2_white_wine,2420,5.7,4,false (1658) | true (688) | FALSE (51) | TRUE (23)
+alcohol_types_v2_beer,2420,5.7,4,false (1495) | true (851) | FALSE (48) | TRUE (26)
+artificial_sweetener_types_saccharin,2327,5.48,4,false (2196) | FALSE (73) | true (57) | TRUE (1)
+artificial_sweetener_types_unspecified,2327,5.48,3,false (2215) | FALSE (74) | true (38)
+artificial_sweetener_types_sugar_alcohols_sorbitol_xylitol_lactitol_mannitol_erythritol_and_maltitol,2327,5.48,4,false (2015) | true (238) | FALSE (65) | TRUE (9)
+artificial_sweetener_types_stevia,2327,5.48,4,false (1878) | true (375) | FALSE (67) | TRUE (7)
+artificial_sweetener_types_sucralose,2327,5.48,4,false (2069) | true (184) | FALSE (72) | TRUE (2)
+artificial_sweetener_types_monk_fruit,2327,5.48,4,false (1988) | true (265) | FALSE (65) | TRUE (9)
+artificial_sweetener_types_aspartame,2327,5.48,4,false (1994) | true (259) | FALSE (65) | TRUE (9)
+artificial_sweetener_types_acesulfame_potassium,2327,5.48,4,false (2200) | FALSE (73) | true (53) | TRUE (1)
+race_v2,2220,5.23,8,White (1630) | Hispanic or Latino (218) | Asian (217) | Multiracial (78) | Other (35)
+urbanization_level,2219,5.23,5,"Metropolis (population is more than 1 million) (887) | City (population is more than 100,000 and less than 1 million) (792) | Town (population is more than 1,000 and less than 100,000) (487) | Small town or village (population is more than 100 and less than 1,000) (31) | Isolated house/farm (populat"
+teethbrushing_frequency_v2,2216,5.22,4,2 times a day (1439) | Once a day (535) | More than 2 times a day (238) | Never (4)
+farm_animals,2218,5.22,2,No (2138) | Yes (80)
+level_of_education_v2,2202,5.19,11,"Bachelor's degree (e.g. BA, BS) (792) | Master's degree (e.g. MS, MA) (616) | Doctorate (eg. PhD, EdD) (269) | Professional degree (e.g. MD,DDS, DVM) (164) | Some college or technical school (138)"
+gardening,2205,5.19,5,Rarely (a few times/month) (717) | Never (603) | Occasionally (1-2 times/week) (572) | Regularly (3-5 times/week) (259) | Daily (54)
+team_activities,2199,5.18,6,Never (1628) | Few times/year (302) | Occasionally (1-2 times/week) (139) | Rarely (a few times/month) (91) | Regularly (3-5 times/week) (29)
+freq_abdominal_bloating,2200,5.18,5,Never (1187) | Once per week (485) | 2-3 days per week (295) | Daily (117) | 4-6 days per week (116)
+freq_abdominal_pain,2201,5.18,5,Never (1367) | Once per week (534) | 2-3 days per week (168) | Daily (70) | 4-6 days per week (62)
+is_surfer,2201,5.18,2,No (2046) | Yes (155)
+freq_flatulence,2197,5.17,5,Daily (744) | 2-3 days per week (652) | Once per week (401) | 4-6 days per week (296) | Never (104)
+mental_illness_type_v2_ptsd_post_traumatic_stress_disorder,2194,5.17,3,false (2057) | FALSE (74) | true (63)
+mental_illness_type_v2_schizophrenia,2194,5.17,3,false (2118) | FALSE (74) | true (2)
+mental_illness_type_v2_generalized_anxiety_disorder,2194,5.17,4,false (1889) | true (231) | FALSE (67) | TRUE (7)
+mental_illness_type_v2_depression,2194,5.17,4,false (1831) | true (289) | FALSE (65) | TRUE (9)
+mental_illness_type_v2_bulimia_nervosa,2194,5.17,4,false (2110) | FALSE (73) | true (10) | TRUE (1)
+mental_illness_type_v2_bipolar_disorder,2194,5.17,3,false (2110) | FALSE (74) | true (10)
+mental_illness_type_v2_anorexia_nervosa,2194,5.17,3,false (2104) | FALSE (74) | true (16)
+mental_illness_type_v2_substance_abuse,2194,5.17,4,false (2106) | FALSE (73) | true (14) | TRUE (1)
+mental_illness_type_v2_unspecified,2194,5.17,3,false (2118) | FALSE (74) | true (2)
+freq_rumbling_stomach,2182,5.14,5,Never (996) | Once per week (580) | 2-3 days per week (350) | Daily (133) | 4-6 days per week (123)
+covid_times_infected,2169,5.11,4,1 (918) | 2 (629) | 0 (419) | 3 or more (203)
+gender_v2,2163,5.09,2,Female (1369) | Male (794)
+contraceptive_v2,2151,5.07,7,"No (1935) | Yes, I use a hormonal IUD/implant (114) | ""Yes, I am taking the """"pill"""""" (82) | No, I use a copper IUD (14) | Yes, I use a contraceptive vaginal ring (3)"
+stress_level,2148,5.06,10,7 (405) | 3 (349) | 5 (309) | 8 (294) | 6 (243)
+mental_illness_v2,2147,5.06,4,"No, I do not have this condition (1731) | Yes, diagnosed by a licensed mental health professional (384) | Self-diagnosed (25) | Yes, diagnosed by an alternative or complementary practitioner (7)"
+cancer_v2,2140,5.04,2,"No, I do not have this condition (1857) | Yes, diagnosed by a medical professional (doctor, physician assistant) (283)"
+meal_count,2134,5.03,5,3 (1331) | 2 (707) | 1 (45) | 4 (37) | More than 4 (14)
+peak_consumption,2132,5.02,4,In the evening (801) | Calories are evenly distributed throughout the day (604) | In the afternoon (568) | In the morning (159)
+clinical_condition_v2,2124,5.0,2,No (1699) | Yes (425)
+snack_count,2125,5.0,6,2 (898) | 1 (729) | 3 (243) | 0 (179) | More than 4 (38)
+breastmilk_formula_ensure_v2,2109,4.97,2,No (2097) | Yes (12)
+last_meal_time,2111,4.97,29,7:00PM (425) | 8:00PM (330) | 6:30PM (314) | 6:00PM (253) | 7:30PM (214)
+fasting_type,2105,4.96,8,I do not practice intermittent fasting (1561) | Daily time-restricted eating (TRE) (322) | Periodic fasting (124) | Other (51) | 24 hour fast (aka eat-stop-eat method) (26)
+outside_water_source,2087,4.91,10,"Filtered tap water (pitcher, faucet or under the sink water purifiers, reverse osmosis systems, water softener) (637) | ""Bottled* purified water (does not indicate """"spring water"""" or """"natural mineral water"""" on the label)"" (495) | Tap water (433) | Natural mineral or spring water bottled* locally "
+home_water_source,2074,4.88,10,"Filtered tap water (pitcher, faucet or under the sink water purifiers, reverse osmosis systems, water softener) (1311) | Tap water (333) | ""Bottled* purified water (does not indicate """"spring water"""" or """"natural mineral water"""" on the label)"" (158) | Natural mineral or spring water bottled* locally"
+weekly_fiber_fortified_foods,2071,4.88,5,Never (943) | Rarely (a few times/month) (583) | Occasionally (1-2 times/week) (340) | Regularly (3-5 times/week) (112) | Daily (93)
+home_water_treatment,2068,4.87,2,No (1958) | Yes (110)
+outside_water_treatment,2063,4.86,2,No (2039) | Yes (24)
+migraine_symptoms_aura,2062,4.86,4,false (1825) | true (163) | FALSE (68) | TRUE (6)
+migraine_symptoms_unspecified,2062,4.86,4,false (1979) | FALSE (73) | true (9) | TRUE (1)
+migraine_symptoms_irritability_or_avoidance_of_routine,2062,4.86,4,false (1811) | true (177) | FALSE (71) | TRUE (3)
+migraine_symptoms_nausea_andor_vomiting,2062,4.86,4,false (1818) | true (170) | FALSE (69) | TRUE (5)
+migraine_symptoms_photophobia_sensitivity_to_light,2062,4.86,4,false (1705) | true (283) | FALSE (67) | TRUE (7)
+migraine_symptoms_phonophobia_sensitivity_to_sound,2062,4.86,4,false (1817) | true (171) | FALSE (71) | TRUE (3)
+migraine_symptoms_body_pain_where_it_shouldnt_exist,2062,4.86,4,false (1937) | FALSE (73) | true (51) | TRUE (1)
+fermented_foods_start,2056,4.84,6,More than 10 years ago (615) | Since infancy/childhood (499) | I do not eat fermented foods (396) | Within the last 10 years (239) | Within the last 5 years (217)
+cancer_types_colon_cancer,1912,4.5,3,false (1824) | FALSE (74) | true (14)
+cancer_types_leukemia,1912,4.5,3,false (1770) | FALSE (74) | true (68)
+cancer_types_kidney_cancer,1912,4.5,3,false (1834) | FALSE (74) | true (4)
+cancer_treatments_photodynamic_therapy,1909,4.5,2,false (1835) | FALSE (74)
+cancer_types_head_and_neck_cancer,1912,4.5,3,false (1834) | FALSE (74) | true (4)
+cancer_types_esophageal_cancer,1912,4.5,3,false (1837) | FALSE (74) | true (1)
+cancer_treatments_unspecified,1909,4.5,2,false (1835) | FALSE (74)
+cancer_treatments_surgery,1909,4.5,4,false (1665) | true (170) | FALSE (66) | TRUE (8)
+cancer_treatments_targeted_medication_therapy,1909,4.5,3,false (1804) | FALSE (74) | true (31)
+cancer_types_cholangiocarcinoma,1912,4.5,2,false (1838) | FALSE (74)
+cancer_types_cervical_cancer,1912,4.5,3,false (1837) | FALSE (74) | true (1)
+cancer_types_breast_cancer,1912,4.5,4,false (1794) | FALSE (70) | true (44) | TRUE (4)
+cancer_types_brain_cancer_includes_gliomas_and_glioblastomas,1912,4.5,2,false (1838) | FALSE (74)
+cancer_types_bladder_cancer,1912,4.5,4,false (1834) | FALSE (73) | true (4) | TRUE (1)
+cancer_types_adrenal_cancer,1912,4.5,2,false (1838) | FALSE (74)
+cancer_types_liver_cancer,1912,4.5,3,false (1836) | FALSE (74) | true (2)
+cancer_treatments_none,1909,4.5,4,false (1831) | FALSE (73) | true (4) | TRUE (1)
+cancer_types_pancreatic_cancer,1912,4.5,3,false (1837) | FALSE (74) | true (1)
+cancer_types_lung_cancer,1912,4.5,3,false (1837) | FALSE (74) | true (1)
+cancer_types_prostate_cancer,1912,4.5,4,false (1805) | FALSE (72) | true (33) | TRUE (2)
+cancer_types_uveal_melanoma,1912,4.5,2,false (1838) | FALSE (74)
+cancer_types_uterine_cancer,1912,4.5,3,false (1836) | FALSE (74) | true (2)
+cancer_types_unspecified,1912,4.5,2,false (1838) | FALSE (74)
+cancer_types_thyroid_cancer,1912,4.5,3,false (1833) | FALSE (74) | true (5)
+cancer_types_testicular_germ_cell_cancer,1912,4.5,3,false (1836) | FALSE (74) | true (2)
+cancer_types_stomach_cancer,1912,4.5,2,false (1838) | FALSE (74)
+cancer_types_sarcoma,1912,4.5,4,false (1831) | FALSE (73) | true (7) | TRUE (1)
+cancer_types_rectal_cancer,1912,4.5,3,false (1836) | FALSE (74) | true (2)
+cancer_types_pheochromocytoma_and_paraganglioma_cancer,1912,4.5,2,false (1838) | FALSE (74)
+cancer_types_lymphoma,1912,4.5,3,false (1828) | FALSE (74) | true (10)
+cancer_treatments_radiotherapy,1909,4.5,4,false (1799) | FALSE (70) | true (36) | TRUE (4)
+cancer_types_ovarian_cancer,1912,4.5,3,false (1837) | FALSE (74) | true (1)
+cancer_types_melanoma_skin,1912,4.5,4,false (1795) | FALSE (73) | true (43) | TRUE (1)
+cancer_treatments_chemotherapy,1909,4.5,4,false (1741) | true (94) | FALSE (71) | TRUE (3)
+cancer_treatments_homeopathic_medicines,1909,4.5,4,false (1832) | FALSE (73) | true (3) | TRUE (1)
+cancer_treatments_hormone_therapy,1909,4.5,4,false (1817) | FALSE (72) | true (18) | TRUE (2)
+cancer_treatments_hyperthermia,1909,4.5,3,false (1835) | FALSE (73) | TRUE (1)
+cancer_treatments_immunotherapy,1909,4.5,4,false (1826) | FALSE (73) | true (9) | TRUE (1)
+cancer_treatments_stem_cell_transplant,1909,4.5,3,false (1834) | FALSE (74) | true (1)
+cancer_treatment,1897,4.47,4,Surgery only (1182) | Chemotherapy (334) | Radiation therapy (264) | No treatment (117)
+non_food_allergies_poison_ivyoaksumac,1841,4.34,4,false (1586) | true (182) | FALSE (54) | TRUE (19)
+oils_frequency_animal,1618,3.81,5,Rarely (a few times/month) (592) | Never (440) | Occasionally (1-2 times/week) (416) | Regularly (3-5 times/week) (152) | Daily (18)
+oils_frequency_margarine,1618,3.81,5,Never (1295) | Rarely (a few times/month) (234) | Occasionally (1-2 times/week) (72) | Regularly (3-5 times/week) (15) | Daily (2)
+oils_frequency_other,1614,3.8,5,Never (1064) | Rarely (a few times/month) (372) | Occasionally (1-2 times/week) (156) | Regularly (3-5 times/week) (17) | Daily (5)
+oils_frequency_vegetable,1596,3.76,5,Regularly (3-5 times/week) (403) | Occasionally (1-2 times/week) (381) | Rarely (a few times/month) (327) | Never (302) | Daily (183)
+familiarity_with_microbiome,1590,3.74,6,"I was already familiar with it (592) | I was already familiar with it, and I am actively trying to take care of my gut microbiome (434) | I was already familiar with it, and I am actively trying to take care of all my various microbiomes (236) | I had heard of it, but I didn't really know what it me"
+smoking_five_packs_year_ever,1568,3.69,3,No (1310) | Yes (253) | Not sure (5)
+sleep_medication_past_month,1554,3.66,5,I have never taken medicine to help me sleep (801) | Not during the past month (521) | Less than once a week (101) | Three or more times a week (95) | Once or twice a week (36)
+covid_patient_care_seven_days,1492,3.51,2,No (1151) | Yes (341)
+covid_patient_care_seven_days_confirmed,1235,2.91,2,No (1180) | Yes (55)
+artificial_gi_disorders,1195,2.81,2,No (1041) | Yes (154)
+reproductive_stage,1191,2.8,4,Reproductive maturity (618) | Menopause (at least 12 months have passed since the last menstrual period) (479) | Not sure (75) | Puberty (19)
+dog_location_v2,959,2.26,3,Indoors (769) | Both equally (173) | Outdoors (17)
+taking_allergy_meds,916,2.16,5,"Yes, I take over-the-counter medication (551) | No, I do not take any medications for my allergies (251) | Yes, I take prescription medication (90) | Yes, I take homeopathic medication (19) | Yes, I use other types of medication not listed here (5)"
+diabetes_type,880,2.07,3,Type II diabetes (720) | Type I diabetes (110) | Gestational diabetes (50)
+artificial_beverage_consumption,811,1.91,6,8-12 fl oz (237-355 ml) (346) | 4-8 fl oz (118-237 ml) (220) | <4 fl oz (<118 ml) (101) | 12-16 fl oz (355-473 ml) (96) | 16-20 fl oz (473-591 ml) (31)
+ibd_diagnosis_refined,806,1.9,5,Colonic Crohn's Disease (376) | Ulcerative colitis (256) | Ileal Crohn's Disease (102) | Microcolitis (37) | Ileal and Colonic Crohn's Disease (35)
+fermented_produce_personal_other_1,645,1.52,1,false (645)
+fermented_consumed_other_1,645,1.52,2,false (644) | true (1)
+fermented_produce_commercial_other_1,645,1.52,1,false (645)
+skin_condition_v2,599,1.41,2,No (372) | Yes (227)
+freq_fiber_supplement,549,1.29,4,Daily (258) | Occasionally (1-2 times/week) (112) | Regularly (3-5 times/week) (103) | Rarely (a few times/month) (76)
+cat_location_v2,541,1.27,3,Indoors (410) | Both equally (115) | Outdoors (16)
+surf_local_break,507,1.19,15,"Europe (132) | La Jolla, San Diego, California, USA (118) | Africa (77) | Northern, California (63) | Hawaii, USA (60)"
+surf_sunscreen_frequency,502,1.18,4,Rarely (215) | Frequently (120) | Every time I surf (87) | Never (80)
+surf_loal_break_frequency,500,1.18,5,Multiple times a week (217) | Once a day (108) | Multiple times a month (84) | Once a week (80) | Multiple times a day (11)
+surf_shower_frequency,497,1.17,4,Frequently (270) | Every time I surf (116) | Rarely (67) | Never (44)
+surf_frequency,498,1.17,5,Multiple times a week (202) | Once a day (144) | Multiple times a month (74) | Once a week (56) | Multiple times a day (22)
+surf_stance,491,1.16,2,Natural (314) | Goofy Foot (177)
+surf_board_type,491,1.16,5,Shortboard (205) | No preference (145) | Longboard (123) | Bodyboard (14) | No Board (4)
+surf_wax,487,1.15,5,Sex Wax (249) | Sticky Bumps (134) | Other (53) | Bubble Gum (34) | Mrs. Palmers (17)
+surf_travel_distance,485,1.14,3,5-10km (237) | >10km (209) | <1 km (39)
+surf_weetsuit,469,1.1,4,3-4mm (156) | 2-3mm (149) | 4-5mm (130) | <1mm (34)
+irregular_menstrual_cycle,450,1.06,4,No (245) | Yes (138) | I don't know because I don't currently have periods (e.g. due to hormonal contraceptives) (58) | Not sure (9)
+surf_travel_frequency,433,1.02,5,Multiple times a month (240) | Multiple times a week (88) | Once a week (83) | Multiple times a day (11) | Once a day (11)
+surf_sunscreen,429,1.01,4,SPF 25-50 (171) | SPF 50+ (136) | <SPF25 (65) | Other (57)
+condition_diagnosis,424,1.0,3,"Diagnosed by a medical professional (doctor, physician assistant) (412) | Self-diagnosed (7) | Diagnosed by an alternative medicine practitioner (5)"
+alcohol_types,402,0.95,23,"['Unspecified'] (101) | ['Beer/Cider', 'Red wine'] (55) | ['Red wine', 'White wine'] (30) | ['Beer/Cider'] (29) | ['Red wine'] (26)"
+sample_site_last_washed_date,393,0.93,41,03/07/2025 (45) | 03/09/2025 (41) | 03/08/2025 (36) | 03/10/2025 (26) | 03/11/2025 (26)
+freq_migraines,392,0.92,4,A few times a year (250) | Monthly (88) | Weekly (44) | Daily (10)
+sample_site_last_washed_product,391,0.92,5,"Soap (includes bar and liquid soap) (152) | Face cleanser (117) | Just water (67) | Foaming face wash (36) | Other (e.g. shampoo, body wash, all-in-one or all-over wash) (19)"
+relatives_migraines,385,0.91,3,Yes (174) | No (126) | Don't know (85)
+migraine_rx,385,0.91,2,No (266) | Yes (119)
+sample_site_last_washed_time,328,0.77,43,10:00 PM (39) | 8:00 PM (38) | 9:00 PM (36) | 9:30 PM (26) | 10:30 PM (25)
+migraine_factors_stress,291,0.69,8,1 (70) | 3 (44) | 7 (44) | 2 (37) | 4 (34)
+covid_patient_care_ppe,287,0.68,3,"Always, as recommended (228) | Most of the time (35) | Rarely (24)"
+has_cancer,281,0.66,2,"No, I no longer have cancer (186) | Yes, I currently have cancer (95)"
+migraine_factors_lackofsleep,262,0.62,8,3 (50) | 2 (46) | 1 (41) | 7 (31) | 6 (28)
+smoking_five_packs_year_how_many,253,0.6,5,5 or fewer (98) | 6 to 10 (78) | 11 to 20 (49) | More than 20 (25) | Not sure (3)
+smoking_average_per_day,252,0.59,5,5 or fewer (101) | 11 to 20 (79) | 6 to 10 (54) | Not sure (10) | More than 20 (8)
+empo_4,244,0.57,1,Sterile water blank (244)
+mental_illness_type,242,0.57,15,"['Unspecified'] (194) | ['Depression'] (27) | ['Schizophrenia'] (4) | ['Depression', 'Schizophrenia'] (4) | ['PTSD (post-traumatic stress disorder)'] (2)"
+ibd_diagnosed_as_type,228,0.54,5,Ileal Crohn's disease (106) | Ileal and Colonic Crohn's disease (79) | Colonic Crohn's disease (27) | Ulcerative Colitis (14) | Microcolitis (2)
+skin_condition_diag,227,0.53,3,"Diagnosed by a medical professional (doctor, physician assistant) (223) | Self-diagnosed (3) | Diagnosed by an alternative medicine practitioner (1)"
+migraine_factors_foods,205,0.48,8,3 (38) | 5 (33) | 2 (32) | 1 (28) | 6 (23)
+migraine_factors_hormones,191,0.45,8,1 (54) | 2 (37) | 5 (28) | 4 (20) | 7 (20)
+migraine_factors_caffeine,175,0.41,8,1 (53) | 5 (32) | 4 (24) | 7 (23) | 3 (12)
+ris_is_related,147,0.35,3,No (109) | Yes (37) | Not sure (1)
+ris_is_living_with,146,0.34,3,Yes (129) | No (16) | Not sure (1)
+migraine_factors_depression,126,0.3,8,7 (28) | 1 (23) | 4 (22) | 8 (18) | 3 (16)
+migraine_factors_nitrates,101,0.24,8,1 (29) | 5 (16) | 8 (14) | 3 (11) | 4 (11)
+covid_family_members,95,0.22,12,"['None of the above'] (41) | ['Put into self-quarantine without symptoms (e.g. due to possible exposure)', 'Put into self-quarantine with symptoms'] (13) | ['Fallen ill physically'] (9) | ['None of the above', 'Put into self-quarantine without symptoms (e.g. due to possible exposure)'] (8) | ['Put i"
+covid_happened_to_you,90,0.21,8,"['None of the above'] (50) | ['Fallen ill physically', 'Put into self-quarantine without symptoms (e.g. due to possible exposure)', 'Put into self-quarantine with symptoms'] (12) | ['Put into self-quarantine without symptoms (e.g. due to possible exposure)'] (10) | ['Put into self-quarantine without"
+animal_type,66,0.16,6,dog (54) | cat (6) | large mammal (2) | bird (2) | small mammal (1)
+coprophage,62,0.15,4,never (32) | low (25) | moderate (3) | high (2)
+covid_chronic_conditions,62,0.15,26,"['Immune disorder', 'Seasonal allergies'] (10) | ['Any autoimmune disease', 'Arthritis', 'Frequent or very bad headaches', 'Immune disorder'] (8) | ['Asthma or other lung problems', 'Seasonal allergies'] (4) | ['Unspecified'] (4) | ['Any autoimmune disease'] (4)"
+food_type,64,0.15,3,dry (28) | both (22) | wet (14)
+animal_gender,63,0.15,2,male (37) | female (26)
+animal_origin,63,0.15,4,shelter (21) | breeder (19) | home (19) | wild (4)
+toilet_water_access,65,0.15,3,never (49) | regular (8) | sometimes (8)
+living_status,64,0.15,4,lives with other animals and humans (31) | lives alone with humans (29) | lives with other animals/limited humans (3) | lives alone no/limited humans (shelter) (1)
+setting,65,0.15,3,suburban (30) | urban (23) | rural (12)
+diet,64,0.15,3,omnivore (41) | carnivore (18) | herbivore (5)
+weight_cat,65,0.15,4,normal (51) | chubby (7) | skinny (5) | underweight (2)
+subset_age,60,0.14,3,FALSE (55) | Yes (4) | No (1)
+hours_outside,59,0.14,4,less than 2 (27) | 2-4 (26) | 4-8 (4) | 8+ (2)
+subset_ibd,60,0.14,3,FALSE (55) | Yes (3) | No (2)
+subset_healthy,60,0.14,3,FALSE (55) | No (3) | Yes (2)
+subset_diabetes,60,0.14,3,FALSE (55) | Yes (4) | No (1)
+subset_bmi,60,0.14,3,FALSE (55) | Yes (3) | No (2)
+subset_antibiotic_history,60,0.14,3,FALSE (55) | Yes (4) | No (1)
+country,60,0.14,4,usa (55) | United Kingdom (2) | USA (2) | Switzerland (1)
+migraine_factors_medications,52,0.12,8,1 (23) | 6 (15) | 8 (5) | 7 (3) | 2 (3)
+atypical_sleep_time_how_long,38,0.09,2,More than 1 year (36) | Less than 1 year (2)
+diabetes_type_v2,38,0.09,4,Type II diabetes (17) | Prediabetes (12) | Type I diabetes (6) | Gestational diabetes (3)
+census_region,16,0.04,2,usa (15) | west (1)
+host_scientific_name,19,0.04,1,homo sapiens (19)
+age_years,4,0.01,4,43 (1) | 47 (1) | 69 (1) | 59 (1)
+ibd_diagnosis,5,0.01,3,Crohn's disease (3) | crohn's disease (1) | Ulcerative colitis (1)
+vioscreen_betacryp,0,0.0,0,
+vioscreen_arginine,0,0.0,0,
+vioscreen_ash,0,0.0,0,
+vioscreen_aspartam,0,0.0,0,
+vioscreen_aspartic,0,0.0,0,
+vioscreen_avcarb,0,0.0,0,
+vioscreen_bcodeid,0,0.0,0,
+vioscreen_betacar,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_prescriptions_unspecified,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_seasons_which_unspecified,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_prescriptions_no,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_onset,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_last_experienced,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_use_of_certain_skin_care_products,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_unspecified,0,0.0,0,
+vioscreen_betaine,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_stress,0,0.0,0,
+vioscreen_alphtoco,0,0.0,0,
+vioscreen_alphtoce,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_prescriptions_yes_non_antifungal_topical_treatments,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_prescriptions_yes_oral_antifungals,0,0.0,0,
+skin_conditions_recent_staph_body_sites_neck,0,0.0,0,
+skin_conditions_recent_staph_body_sites_legs,0,0.0,0,
+skin_conditions_recent_staph_body_sites_knees,0,0.0,0,
+skin_conditions_recent_staph_body_sites_hands,0,0.0,0,
+skin_conditions_recent_staph_body_sites_feet,0,0.0,0,
+skin_conditions_recent_staph_body_sites_face,0,0.0,0,
+skin_conditions_recent_staph_body_sites_elbows,0,0.0,0,
+skin_conditions_recent_staph_body_sites_chest,0,0.0,0,
+skin_conditions_recent_staph_body_sites_back,0,0.0,0,
+skin_conditions_recent_staph_body_sites_arms,0,0.0,0,
+skin_conditions_recent_staph_body_sites_armpits,0,0.0,0,
+skin_conditions_recent_staph_body_sites_abdomen,0,0.0,0,
+skin_conditions_recent_staph,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_severity,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_prescriptions_yes_topical_antifungals,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_seasons_which_winter,0,0.0,0,
+vioscreen_betatoco,0,0.0,0,
+skin_conditions_recent_staph_body_sites_unspecified,0,0.0,0,
+vioscreen_delttoco,0,0.0,0,
+vioscreen_d_cheese,0,0.0,0,
+vioscreen_d_milk,0,0.0,0,
+vioscreen_d_tot_soym,0,0.0,0,
+vioscreen_d_total,0,0.0,0,
+vioscreen_d_yogurt,0,0.0,0,
+vioscreen_daidzein,0,0.0,0,
+vioscreen_database,0,0.0,0,
+vioscreen_discfat_oil,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_seasons_which_summer,0,0.0,0,
+vioscreen_discfat_sol,0,0.0,0,
+vioscreen_dob,0,0.0,0,
+vioscreen_eer,0,0.0,0,
+vioscreen_email,0,0.0,0,
+vioscreen_erythr,0,0.0,0,
+vioscreen_f_citmlb,0,0.0,0,
+vioscreen_f_nj_citmlb,0,0.0,0,
+vioscreen_cystine,0,0.0,0,
+vioscreen_coumest,0,0.0,0,
+vioscreen_copper,0,0.0,0,
+vioscreen_clat10c12,0,0.0,0,
+vioscreen_biochana,0,0.0,0,
+vioscreen_bmi,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_seasons_which_spring,0,0.0,0,
+vioscreen_caffeine,0,0.0,0,
+vioscreen_calcium,0,0.0,0,
+vioscreen_calcium_avg,0,0.0,0,
+vioscreen_calcium_dose,0,0.0,0,
+vioscreen_calcium_freq,0,0.0,0,
+vioscreen_calcium_from_dairy_servings,0,0.0,0,
+vioscreen_calcium_servings,0,0.0,0,
+vioscreen_calories,0,0.0,0,
+vioscreen_carbo,0,0.0,0,
+vioscreen_cholest,0,0.0,0,
+vioscreen_choline,0,0.0,0,
+vioscreen_clac9t11,0,0.0,0,
+skin_conditions_recent_staph_body_sites_scalp,0,0.0,0,
+skin_conditions_recent_staph_prescriptions_no,0,0.0,0,
+vioscreen_f_nj_total,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_knees,0,0.0,0,
+skin_conditions_recent_vitiligo_factors_diet,0,0.0,0,
+skin_conditions_recent_vitiligo_diagnosed_how,0,0.0,0,
+skin_conditions_recent_vitiligo_current_symptoms,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_unspecified,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_scalp,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_neck,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_legs,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_hands,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_armpits,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_feet,0,0.0,0,
+sunscreen_over_spf_50,0,0.0,0,
+sunscreen_under_spf_50,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_face,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_elbows,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_chest,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_back,0,0.0,0,
+skin_conditions_recent_vitiligo_factors_menstruation,0,0.0,0,
+skin_conditions_recent_vitiligo_factors_season,0,0.0,0,
+skin_conditions_recent_vitiligo_factors_seasons_which_fall,0,0.0,0,
+skin_conditions_recent_vitiligo_factors_seasons_which_spring,0,0.0,0,
+skin_reaction_without_sunscreen,0,0.0,0,
+skin_conditions_recent_vitiligo_severity,0,0.0,0,
+skin_conditions_recent_vitiligo_prescriptions_yes_topical_antibiotics,0,0.0,0,
+skin_conditions_recent_vitiligo_prescriptions_yes_oral_antibiotics,0,0.0,0,
+skin_conditions_recent_vitiligo_prescriptions_yes_non_antibiotic_topical_treatments,0,0.0,0,
+skin_conditions_recent_vitiligo_prescriptions_unspecified,0,0.0,0,
+skin_conditions_recent_vitiligo_prescriptions_no,0,0.0,0,
+skin_conditions_recent_vitiligo_onset,0,0.0,0,
+skin_conditions_recent_vitiligo_last_experienced,0,0.0,0,
+skin_conditions_recent_vitiligo_factors_use_of_certain_skin_care_products,0,0.0,0,
+skin_conditions_recent_vitiligo_factors_unspecified,0,0.0,0,
+skin_conditions_recent_vitiligo_factors_stress,0,0.0,0,
+skin_conditions_recent_vitiligo_factors_seasons_which_winter,0,0.0,0,
+skin_conditions_recent_vitiligo_factors_seasons_which_unspecified,0,0.0,0,
+skin_conditions_recent_vitiligo_factors_seasons_which_summer,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_arms,0,0.0,0,
+skin_conditions_recent_vitiligo_body_sites_abdomen,0,0.0,0,
+skin_conditions_recent_staph_prescriptions_unspecified,0,0.0,0,
+vioscreen_add_sug,0,0.0,0,
+skin_conditions_recent_viral,0,0.0,0,
+skin_conditions_recent_staph_prescriptions_yes_topical_antibiotics,0,0.0,0,
+skin_conditions_recent_staph_prescriptions_yes_oral_antibiotics,0,0.0,0,
+vioscreen_a_bev,0,0.0,0,
+vioscreen_a_cal,0,0.0,0,
+vioscreen_acesupot,0,0.0,0,
+vioscreen_activity_level,0,0.0,0,
+vioscreen_addsugar,0,0.0,0,
+skin_conditions_recent_vitiligo,0,0.0,0,
+vioscreen_adsugtot,0,0.0,0,
+vioscreen_age,0,0.0,0,
+vioscreen_alanine,0,0.0,0,
+vioscreen_alcohol,0,0.0,0,
+vioscreen_alcohol_servings,0,0.0,0,
+vioscreen_alphacar,0,0.0,0,
+skin_conditions_recent_staph_prescriptions_yes_non_antibiotic_topical_treatments,0,0.0,0,
+skin_conditions_recent_viral_body_sites_abdomen,0,0.0,0,
+skin_conditions_recent_viral_body_sites_armpits,0,0.0,0,
+skin_conditions_recent_viral_body_sites_arms,0,0.0,0,
+skin_conditions_recent_viral_body_sites_back,0,0.0,0,
+skin_conditions_recent_viral_prescriptions_yes_topical_antivirals,0,0.0,0,
+skin_conditions_recent_viral_prescriptions_yes_oral_antivirals,0,0.0,0,
+skin_conditions_recent_viral_prescriptions_yes_non_antiviral_topical_treatments,0,0.0,0,
+skin_conditions_recent_viral_prescriptions_unspecified,0,0.0,0,
+skin_conditions_recent_viral_prescriptions_no,0,0.0,0,
+skin_conditions_recent_viral_body_sites_unspecified,0,0.0,0,
+skin_conditions_recent_viral_body_sites_scalp,0,0.0,0,
+skin_conditions_recent_viral_body_sites_neck,0,0.0,0,
+skin_conditions_recent_viral_body_sites_legs,0,0.0,0,
+skin_conditions_recent_viral_body_sites_knees,0,0.0,0,
+skin_conditions_recent_viral_body_sites_hands,0,0.0,0,
+skin_conditions_recent_viral_body_sites_feet,0,0.0,0,
+skin_conditions_recent_viral_body_sites_face,0,0.0,0,
+skin_conditions_recent_viral_body_sites_elbows,0,0.0,0,
+skin_conditions_recent_viral_body_sites_chest,0,0.0,0,
+vioscreen_f_nj_other,0,0.0,0,
+vioscreen_pectins,0,0.0,0,
+vioscreen_f_other,0,0.0,0,
+vioscreen_sfa160,0,0.0,0,
+vioscreen_ribofla,0,0.0,0,
+vioscreen_sacchar,0,0.0,0,
+vioscreen_salad_vegetable_servings,0,0.0,0,
+vioscreen_satoco,0,0.0,0,
+vioscreen_scf,0,0.0,0,
+vioscreen_scfv,0,0.0,0,
+vioscreen_selenium,0,0.0,0,
+vioscreen_serine,0,0.0,0,
+vioscreen_sfa100,0,0.0,0,
+vioscreen_sfa120,0,0.0,0,
+vioscreen_sfa140,0,0.0,0,
+vioscreen_sfa170,0,0.0,0,
+vioscreen_nutrient_recommendation,0,0.0,0,
+vioscreen_sfa180,0,0.0,0,
+vioscreen_sfa200,0,0.0,0,
+vioscreen_sfa220,0,0.0,0,
+vioscreen_sfa40,0,0.0,0,
+vioscreen_sfa60,0,0.0,0,
+vioscreen_sfa80,0,0.0,0,
+vioscreen_sfatot,0,0.0,0,
+vioscreen_sodium,0,0.0,0,
+vioscreen_sorbitol,0,0.0,0,
+vioscreen_srvid,0,0.0,0,
+vioscreen_starch,0,0.0,0,
+vioscreen_rgrain,0,0.0,0,
+vioscreen_retinol,0,0.0,0,
+vioscreen_recno,0,0.0,0,
+vioscreen_questionnaire,0,0.0,0,
+vioscreen_oxalic,0,0.0,0,
+vioscreen_oxalicm,0,0.0,0,
+vioscreen_pantothe,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_seasons_severity,0,0.0,0,
+vioscreen_pfa182,0,0.0,0,
+vioscreen_pfa183,0,0.0,0,
+vioscreen_pfa184,0,0.0,0,
+vioscreen_pfa204,0,0.0,0,
+vioscreen_pfa205,0,0.0,0,
+vioscreen_pfa225,0,0.0,0,
+vioscreen_pfa226,0,0.0,0,
+vioscreen_pfatot,0,0.0,0,
+vioscreen_phenylal,0,0.0,0,
+vioscreen_phosphor,0,0.0,0,
+vioscreen_phytic,0,0.0,0,
+vioscreen_pinitol,0,0.0,0,
+vioscreen_potass,0,0.0,0,
+vioscreen_procdate,0,0.0,0,
+vioscreen_proline,0,0.0,0,
+vioscreen_protanim,0,0.0,0,
+vioscreen_protein,0,0.0,0,
+vioscreen_protocol,0,0.0,0,
+vioscreen_protveg,0,0.0,0,
+vioscreen_started,0,0.0,0,
+vioscreen_subject_id,0,0.0,0,
+vioscreen_sucpoly,0,0.0,0,
+vioscreen_veg5_day,0,0.0,0,
+vioscreen_vegsumm,0,0.0,0,
+vioscreen_visit,0,0.0,0,
+vioscreen_vita_iu,0,0.0,0,
+vioscreen_vita_rae,0,0.0,0,
+vioscreen_vita_re,0,0.0,0,
+vioscreen_vitb12,0,0.0,0,
+vioscreen_vitb6,0,0.0,0,
+vioscreen_vitc,0,0.0,0,
+vioscreen_vitd,0,0.0,0,
+vioscreen_vitd2,0,0.0,0,
+vioscreen_vitd3,0,0.0,0,
+vioscreen_vitd_iu,0,0.0,0,
+vioscreen_vite_iu,0,0.0,0,
+vioscreen_vitk,0,0.0,0,
+vioscreen_water,0,0.0,0,
+vioscreen_weight,0,0.0,0,
+vioscreen_wgrain,0,0.0,0,
+vioscreen_whole_grain_servings,0,0.0,0,
+vioscreen_xylitol,0,0.0,0,
+vioscreen_zinc,0,0.0,0,
+weight_kg,0,0.0,0,
+weight_units,0,0.0,0,
+acne_medication_otc,0,0.0,0,
+vioscreen_vegetable_servings,0,0.0,0,
+vioscreen_valine,0,0.0,0,
+vioscreen_sucrlose,0,0.0,0,
+vioscreen_v_total,0,0.0,0,
+vioscreen_sucrose,0,0.0,0,
+vioscreen_sweet_servings,0,0.0,0,
+vioscreen_tagatose,0,0.0,0,
+vioscreen_tfa161t,0,0.0,0,
+vioscreen_tfa181t,0,0.0,0,
+vioscreen_tfa182t,0,0.0,0,
+vioscreen_tgrain,0,0.0,0,
+vioscreen_thiamin,0,0.0,0,
+vioscreen_threonin,0,0.0,0,
+vioscreen_time,0,0.0,0,
+vioscreen_totaltfa,0,0.0,0,
+vioscreen_totcla,0,0.0,0,
+vioscreen_totfolat,0,0.0,0,
+vioscreen_totsugar,0,0.0,0,
+vioscreen_tryptoph,0,0.0,0,
+vioscreen_tyrosine,0,0.0,0,
+vioscreen_user_id,0,0.0,0,
+vioscreen_v_drkgr,0,0.0,0,
+vioscreen_v_orange,0,0.0,0,
+vioscreen_v_other,0,0.0,0,
+vioscreen_v_potato,0,0.0,0,
+vioscreen_v_starcy,0,0.0,0,
+vioscreen_v_tomato,0,0.0,0,
+vioscreen_omega3,0,0.0,0,
+vioscreen_non_fried_fish_servings,0,0.0,0,
+vioscreen_f_total,0,0.0,0,
+vioscreen_hei2010_sea_foods_plant_protiens,0,0.0,0,
+vioscreen_glycine,0,0.0,0,
+vioscreen_glycitn,0,0.0,0,
+vioscreen_grams,0,0.0,0,
+vioscreen_hei2010_dairy,0,0.0,0,
+vioscreen_hei2010_empty_calories,0,0.0,0,
+vioscreen_hei2010_fatty_acids,0,0.0,0,
+vioscreen_hei2010_fruit,0,0.0,0,
+vioscreen_hei2010_greens_beans,0,0.0,0,
+vioscreen_hei2010_protien_foods,0,0.0,0,
+vioscreen_hei2010_refined_grains,0,0.0,0,
+vioscreen_hei2010_score,0,0.0,0,
+vioscreen_hei2010_sodium,0,0.0,0,
+vioscreen_nitrogen,0,0.0,0,
+vioscreen_hei2010_veg,0,0.0,0,
+vioscreen_hei2010_whole_fruit,0,0.0,0,
+vioscreen_hei2010_whole_grains,0,0.0,0,
+vioscreen_hei_drk_g_org_veg_leg,0,0.0,0,
+vioscreen_hei_fruit,0,0.0,0,
+vioscreen_hei_grains,0,0.0,0,
+vioscreen_hei_meat_beans,0,0.0,0,
+vioscreen_hei_milk,0,0.0,0,
+vioscreen_hei_non_juice_frt,0,0.0,0,
+vioscreen_hei_oils,0,0.0,0,
+vioscreen_hei_sat_fat,0,0.0,0,
+vioscreen_glutamic,0,0.0,0,
+vioscreen_glucose,0,0.0,0,
+vioscreen_gltc,0,0.0,0,
+vioscreen_glac,0,0.0,0,
+vioscreen_fat,0,0.0,0,
+vioscreen_fiber,0,0.0,0,
+vioscreen_fibh2o,0,0.0,0,
+vioscreen_fibinso,0,0.0,0,
+vioscreen_finished,0,0.0,0,
+vioscreen_fish_servings,0,0.0,0,
+vioscreen_fol_deqv,0,0.0,0,
+vioscreen_fol_nat,0,0.0,0,
+vioscreen_fol_syn,0,0.0,0,
+vioscreen_formontn,0,0.0,0,
+vioscreen_fried_fish_servings,0,0.0,0,
+vioscreen_fried_food_servings,0,0.0,0,
+vioscreen_frt5_day,0,0.0,0,
+vioscreen_frtsumm,0,0.0,0,
+vioscreen_fructose,0,0.0,0,
+vioscreen_fruit_servings,0,0.0,0,
+vioscreen_g_nwhl,0,0.0,0,
+vioscreen_g_total,0,0.0,0,
+vioscreen_g_whl,0,0.0,0,
+vioscreen_galactos,0,0.0,0,
+vioscreen_gammtoco,0,0.0,0,
+vioscreen_gender,0,0.0,0,
+vioscreen_genistn,0,0.0,0,
+vioscreen_hei_score,0,0.0,0,
+vioscreen_hei_sodium,0,0.0,0,
+vioscreen_hei_sol_fat_alc_add_sug,0,0.0,0,
+vioscreen_m_organ,0,0.0,0,
+vioscreen_m_soy,0,0.0,0,
+vioscreen_magnes,0,0.0,0,
+vioscreen_maltitol,0,0.0,0,
+vioscreen_maltose,0,0.0,0,
+vioscreen_mangan,0,0.0,0,
+vioscreen_mannitol,0,0.0,0,
+vioscreen_methhis3,0,0.0,0,
+vioscreen_methion,0,0.0,0,
+vioscreen_mfa141,0,0.0,0,
+vioscreen_mfa161,0,0.0,0,
+vioscreen_mfa181,0,0.0,0,
+vioscreen_mfa201,0,0.0,0,
+vioscreen_mfa221,0,0.0,0,
+vioscreen_mfatot,0,0.0,0,
+vioscreen_multi_calcium_avg,0,0.0,0,
+vioscreen_multi_calcium_dose,0,0.0,0,
+vioscreen_multivitamin,0,0.0,0,
+vioscreen_multivitamin_freq,0,0.0,0,
+vioscreen_natoco,0,0.0,0,
+vioscreen_nccglbr,0,0.0,0,
+vioscreen_nccglgr,0,0.0,0,
+vioscreen_niacin,0,0.0,0,
+vioscreen_niacineq,0,0.0,0,
+vioscreen_m_poult,0,0.0,0,
+vioscreen_m_nutsd,0,0.0,0,
+vioscreen_hei_veg,0,0.0,0,
+vioscreen_m_mpf,0,0.0,0,
+vioscreen_hei_whl_grains,0,0.0,0,
+vioscreen_height,0,0.0,0,
+vioscreen_histidin,0,0.0,0,
+vioscreen_inositol,0,0.0,0,
+vioscreen_iron,0,0.0,0,
+vioscreen_isoleuc,0,0.0,0,
+vioscreen_isomalt,0,0.0,0,
+vioscreen_joules,0,0.0,0,
+vioscreen_juice_servings,0,0.0,0,
+vioscreen_lactitol,0,0.0,0,
+vioscreen_lactose,0,0.0,0,
+vioscreen_legumes,0,0.0,0,
+vioscreen_leucine,0,0.0,0,
+vioscreen_line_gi,0,0.0,0,
+vioscreen_low_fat_dairy_serving,0,0.0,0,
+vioscreen_lutzeax,0,0.0,0,
+vioscreen_lycopene,0,0.0,0,
+vioscreen_lysine,0,0.0,0,
+vioscreen_m_egg,0,0.0,0,
+vioscreen_m_fish_hi,0,0.0,0,
+vioscreen_m_fish_lo,0,0.0,0,
+vioscreen_m_frank,0,0.0,0,
+vioscreen_m_meat,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_seasons_which_fall,0,0.0,0,
+skin_conditions_recent_acne_body_sites_back,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_season,0,0.0,0,
+pm_participation_reason_people_in_my_family_or_social_network_have_done_it,1,0.0,1,yes (1)
+pm_lifestyle_change_how_change_in_use_of_nutritional_supplements_or_vitamins,1,0.0,1,no (1)
+pm_lifestyle_change_how_other,1,0.0,1,no (1)
+pm_lifestyle_change_how_unspecified,1,0.0,1,yes (1)
+pm_name,1,0.0,1,daniel mcdonald (1)
+pm_participation_reason,0,0.0,0,
+pm_participation_reason_desire_to_improve_my_health,1,0.0,1,no (1)
+pm_participation_reason_general_curiosityinterest_in_learning_about_my_microbiome,1,0.0,1,yes (1)
+pm_participation_reason_i_have_gastrointestinal_problems,1,0.0,1,no (1)
+pm_participation_reason_i_have_other_microbiomerelevant_health_problems,1,0.0,1,no (1)
+pm_participation_reason_interest_in_contributing_to_science,1,0.0,1,yes (1)
+pm_participation_reason_other,1,0.0,1,no (1)
+pm_participation_reason_professional_interest_in_the_microbiome,1,0.0,1,yes (1)
+pm_lifestyle_change_how_change_in_exercise,1,0.0,1,no (1)
+pm_participation_reason_the_study_seemed_fun_and_entertaining,1,0.0,1,yes (1)
+pm_participation_reason_unspecified,1,0.0,1,no (1)
+pm_recontact,1,0.0,1,yes (1)
+pm_shared,1,0.0,1,yes (1)
+pm_shared_pcp,0,0.0,0,
+pm_shared_pcp_changes,0,0.0,0,
+pm_shared_pcp_changes_what,0,0.0,0,
+pm_shared_pcp_changes_what_change_in_behaviorallifestyle_recommendations_eg_start_probiotic,1,0.0,1,no (1)
+pm_shared_pcp_changes_what_change_in_medication_ie_starting_stopping_or_changing_the_dose_of_a_prescription,1,0.0,1,no (1)
+pm_shared_pcp_changes_what_ordered_additional_labs_tests_or_procedures,1,0.0,1,no (1)
+pm_shared_pcp_changes_what_other,1,0.0,1,no (1)
+pm_lifestyle_change_how_change_in_physical_environment_ie_adopting_or_getting_rid_of_a_pet_cleaning_more_or_less_often,1,0.0,1,no (1)
+pm_lifestyle_change_how_change_in_diet_ie_taking_a_probiotic,1,0.0,1,no (1)
+pm_shared_pcp_changes_what_unspecified,1,0.0,1,yes (1)
+pm_gastro_problems,0,0.0,0,
+food_special,0,0.0,0,
+height_cm,0,0.0,0,
+height_units,0,0.0,0,
+hours_per_day_outdoors_10am_2pm,0,0.0,0,
+hours_per_day_outdoors_under_18,0,0.0,0,
+pm_age,1,0.0,1,25-34 (1)
+pm_concern,1,0.0,1,as concerned about your health now as you were prior to receiving your results (the results didn't affect how i view my health) (1)
+pm_education,1,0.0,1,"doctoral degree (i.e. phd, edd) (1)"
+pm_email,1,0.0,1,mcdonadt@colorado.edu (1)
+pm_ethnicity,1,0.0,1,white (1)
+pm_experience_worth_it,1,0.0,1,yes (1)
+pm_gastro_problems_crohns_disease_or_ulcerative_colitis,1,0.0,1,no (1)
+pm_lifestyle_change_how_change_in_alcohol_or_tobacco_use_ie_starting_stopping_or_changing_amount_consumed,1,0.0,1,no (1)
+pm_gastro_problems_frequent_more_than_once_a_week_constipation,1,0.0,1,no (1)
+pm_gastro_problems_frequent_more_than_once_a_week_diarrhea,1,0.0,1,no (1)
+pm_gastro_problems_gastrointestinal_cancer,1,0.0,1,no (1)
+pm_gastro_problems_i_have_had_surgery_on_my_intestines,1,0.0,1,no (1)
+pm_gastro_problems_irritable_bowel_syndrome_ibs,1,0.0,1,no (1)
+pm_gastro_problems_other,1,0.0,1,no (1)
+pm_gastro_problems_unspecified,1,0.0,1,yes (1)
+pm_gender,1,0.0,1,male (1)
+pm_health,1,0.0,1,good (1)
+pm_lifestyle_change,1,0.0,1,no (1)
+pm_lifestyle_change_how,0,0.0,0,
+pm_shared_pcp_changes_what_referral_to_a_specialist_eg_gastroenterologist,1,0.0,1,no (1)
+pm_shared_who,0,0.0,0,
+fermented_produce_personal_other,0,0.0,0,
+skin_conditions_recent_acne_factors_diet,0,0.0,0,
+skin_conditions_recent_acne_body_sites_elbows,0,0.0,0,
+skin_conditions_recent_acne_body_sites_face,0,0.0,0,
+skin_conditions_recent_acne_body_sites_feet,0,0.0,0,
+skin_conditions_recent_acne_body_sites_hands,0,0.0,0,
+skin_conditions_recent_acne_body_sites_knees,0,0.0,0,
+skin_conditions_recent_acne_body_sites_legs,0,0.0,0,
+skin_conditions_recent_acne_body_sites_neck,0,0.0,0,
+skin_conditions_recent_acne_body_sites_scalp,0,0.0,0,
+skin_conditions_recent_acne_body_sites_unspecified,0,0.0,0,
+skin_conditions_recent_acne_current_symptoms,0,0.0,0,
+skin_conditions_recent_acne_diagnosed_how,0,0.0,0,
+skin_conditions_recent_acne_factors_menstruation,0,0.0,0,
+skin_conditions_recent_acne_body_sites_arms,0,0.0,0,
+skin_conditions_recent_acne_factors_menstruation_severity,0,0.0,0,
+skin_conditions_recent_acne_factors_menstruation_timing,0,0.0,0,
+skin_conditions_recent_acne_factors_season,0,0.0,0,
+skin_conditions_recent_acne_factors_seasons_severity,0,0.0,0,
+skin_conditions_recent_acne_factors_seasons_which_fall,0,0.0,0,
+skin_conditions_recent_acne_factors_seasons_which_spring,0,0.0,0,
+skin_conditions_recent_acne_factors_seasons_which_summer,0,0.0,0,
+skin_conditions_recent_acne_factors_seasons_which_unspecified,0,0.0,0,
+skin_conditions_recent_acne_factors_seasons_which_winter,0,0.0,0,
+skin_conditions_recent_acne_factors_stress,0,0.0,0,
+skin_conditions_recent_acne_factors_unspecified,0,0.0,0,
+skin_conditions_recent_acne_body_sites_chest,0,0.0,0,
+skin_conditions_recent_acne_body_sites_armpits,0,0.0,0,
+pm_shared_who_colleagues,1,0.0,1,yes (1)
+pm_understand_results,1,0.0,1,yes (1)
+pm_shared_who_family_members,1,0.0,1,yes (1)
+pm_shared_who_friends,1,0.0,1,yes (1)
+pm_shared_who_nutritionistdietician,1,0.0,1,no (1)
+pm_shared_who_other,1,0.0,1,yes (1)
+pm_shared_who_other_medical_or_health_professional,1,0.0,1,no (1)
+pm_shared_who_posteddiscussed_on_an_online_patienthealth_platform_ie_patientslikeme,1,0.0,1,yes (1)
+pm_shared_who_posteddiscussed_on_data_sharing_platform_ie_open_humans,1,0.0,1,yes (1)
+pm_shared_who_posteddiscussed_on_social_networking_site_ie_facebook,1,0.0,1,yes (1)
+pm_shared_who_primary_care_physician,1,0.0,1,no (1)
+pm_shared_who_specialty_physician_eg_gastroenterologist,1,0.0,1,no (1)
+pm_shared_who_unspecified,1,0.0,1,no (1)
+pm_useful,1,0.0,1,no (1)
+skin_conditions_recent_acne,0,0.0,0,
+scalp_current_conditions_dandruff_scalp_is_usually_oily_larger_flakes,0,0.0,0,
+scalp_current_conditions_dry_scalp_scalp_feels_dry_very_small_white_flakes,0,0.0,0,
+scalp_current_conditions_hair_loss,0,0.0,0,
+scalp_current_conditions_itchy_scalp,0,0.0,0,
+scalp_current_conditions_none_of_the_above,0,0.0,0,
+scalp_current_conditions_severity_dandruff,0,0.0,0,
+scalp_current_conditions_severity_dry_scalp,0,0.0,0,
+scalp_current_conditions_severity_hair_loss,0,0.0,0,
+scalp_current_conditions_severity_itchy_scalp,0,0.0,0,
+scalp_current_conditions_unspecified,0,0.0,0,
+skin_color,0,0.0,0,
+food_source,0,0.0,0,
+fermented_produce_personal,0,0.0,0,
+skin_conditions_recent_acne_last_experienced,0,0.0,0,
+facial_products_used_regularly_medicated_facial_cleanser_eg_anti_acne_cleanser_containing_salicylic_acid_or_benzyl_peroxide,0,0.0,0,
+facial_products_used_regularly_anti_aging_facial_lotion_cream_or_serum_without_uv_protection,0,0.0,0,
+facial_products_used_regularly_antibacterial_cleanser,0,0.0,0,
+facial_products_used_regularly_bar_soap,0,0.0,0,
+facial_products_used_regularly_brightening_facial_lotion_cream_or_serum_with_uv_protection,0,0.0,0,
+facial_products_used_regularly_brightening_facial_lotion_cream_or_serum_without_uv_protection,0,0.0,0,
+facial_products_used_regularly_eye_skincare_products_eg_eye_cream_balm_etc,0,0.0,0,
+facial_products_used_regularly_face_covering_makeup_foundations_powders_concealers,0,0.0,0,
+facial_products_used_regularly_facial_scrub,0,0.0,0,
+facial_products_used_regularly_facial_washcleanser_eg_foam_gel_etc,0,0.0,0,
+facial_products_used_regularly_hair_remover_for_face,0,0.0,0,
+facial_products_used_regularly_makeup_removers,0,0.0,0,
+facial_products_used_regularly_moisturizer_facial_lotion_cream_or_serum_with_uv_protection,0,0.0,0,
+facial_products_used_regularly_anti_acne_lotion,0,0.0,0,
+facial_products_used_regularly_moisturizer_facial_lotion_cream_or_serum_without_uv_protection,0,0.0,0,
+facial_products_used_regularly_none_of_the_above,0,0.0,0,
+facial_products_used_regularly_razor_or_shaver_for_face,0,0.0,0,
+facial_products_used_regularly_self_tan_products,0,0.0,0,
+facial_products_used_regularly_shampoo,0,0.0,0,
+facial_products_used_regularly_shaving_foam_or_gel_for_face,0,0.0,0,
+facial_products_used_regularly_shower_gel_or_body_wash,0,0.0,0,
+facial_products_used_regularly_soft_peeling_chemical_exfoliant_containing_aha_eg_glycolic_acid_lactic_acid_etc,0,0.0,0,
+facial_products_used_regularly_sunscreen,0,0.0,0,
+facial_products_used_regularly_tonerastringent,0,0.0,0,
+facial_products_used_regularly_unspecified,0,0.0,0,
+facial_products_used_regularly_anti_aging_facial_lotion_cream_or_serum_with_uv_protection,0,0.0,0,
+facial_procedures_last_six_months_unspecified,0,0.0,0,
+facial_skin_current_conditions_blackheadsclogged_pores,0,0.0,0,
+facial_devices_at_home_last_six_months_radiofrequencythermage,0,0.0,0,
+bmi,0,0.0,0,
+body_product,0,0.0,0,
+covid_occupation,0,0.0,0,
+covid_suspected_positive_date,0,0.0,0,
+covid_symptoms_other,0,0.0,0,
+economic_region,1,0.0,1,far west (1)
+facial_devices_at_home_last_six_months_laser,0,0.0,0,
+facial_devices_at_home_last_six_months_led_mask,0,0.0,0,
+facial_devices_at_home_last_six_months_microneedling_roller,0,0.0,0,
+facial_devices_at_home_last_six_months_none_of_the_above,0,0.0,0,
+facial_devices_at_home_last_six_months_others_not_listed,0,0.0,0,
+facial_devices_at_home_last_six_months_red_light_wand,0,0.0,0,
+facial_procedures_last_six_months_radiofrequencythermage,0,0.0,0,
+facial_devices_at_home_last_six_months_unspecified,0,0.0,0,
+facial_procedures_last_six_months_ablative_laser_no_removing_of_top_skin_layer,0,0.0,0,
+facial_procedures_last_six_months_botox,0,0.0,0,
+facial_procedures_last_six_months_dermabrasion,0,0.0,0,
+facial_procedures_last_six_months_face_lift,0,0.0,0,
+facial_procedures_last_six_months_filler,0,0.0,0,
+facial_procedures_last_six_months_micro_needling,0,0.0,0,
+facial_procedures_last_six_months_non_ablative_laser_removing_of_top_skin_layer,0,0.0,0,
+facial_procedures_last_six_months_none_of_the_above,0,0.0,0,
+facial_procedures_last_six_months_others_not_listed,0,0.0,0,
+facial_procedures_last_six_months_professional_peel,0,0.0,0,
+facial_skin_current_conditions_acne_scars_holes_or_indentation_of_the_skin,0,0.0,0,
+facial_skin_current_conditions_dark_spots,0,0.0,0,
+fermented_produce_commercial_other,0,0.0,0,
+facial_skin_current_conditions_under_eye_bags_swelling_or_puffiness,0,0.0,0,
+facial_skin_current_conditions_severity_rough_skin,0,0.0,0,
+facial_skin_current_conditions_severity_sagging,0,0.0,0,
+facial_skin_current_conditions_severity_sensitive_skin,0,0.0,0,
+facial_skin_current_conditions_severity_shiny_skin,0,0.0,0,
+facial_skin_current_conditions_severity_under_eye_bags,0,0.0,0,
+facial_skin_current_conditions_severity_under_eye_circles,0,0.0,0,
+facial_skin_current_conditions_severity_uneven_skin_tone,0,0.0,0,
+facial_skin_current_conditions_severity_unpredictable_skin,0,0.0,0,
+facial_skin_current_conditions_severity_unwanted_facial_hair,0,0.0,0,
+facial_skin_current_conditions_severity_wrinkles,0,0.0,0,
+facial_skin_current_conditions_shiny_skin,0,0.0,0,
+facial_skin_current_conditions_under_eye_dark_circles_darkening_of_under_eye_skin,0,0.0,0,
+facial_skin_current_conditions_severity_pimples_breakouts_blemishes,0,0.0,0,
+facial_skin_current_conditions_uneven_skin_tone,0,0.0,0,
+facial_skin_current_conditions_unpredictable_or_temperamental_skin,0,0.0,0,
+facial_skin_current_conditions_unspecified,0,0.0,0,
+facial_skin_current_conditions_unwanted_facial_hair,0,0.0,0,
+facial_skin_current_conditions_wrinkles,0,0.0,0,
+facial_skin_type,0,0.0,0,
+facial_skin_type_menopause_20s,0,0.0,0,
+fermented_consumed,0,0.0,0,
+fermented_consumed_other,0,0.0,0,
+fermented_other,0,0.0,0,
+fermented_produce_commercial,0,0.0,0,
+facial_skin_current_conditions_severity_redness,0,0.0,0,
+facial_skin_current_conditions_severity_pigmented_acne,0,0.0,0,
+facial_skin_current_conditions_depigmentation_vitiligo_or_spots_that_are_lighter_than_the_rest_of_the_skin,0,0.0,0,
+facial_skin_current_conditions_rough_or_uneven_skin_texture,0,0.0,0,
+facial_skin_current_conditions_dry_skinlack_of_moisture,0,0.0,0,
+facial_skin_current_conditions_dull_skinlack_of_radiance,0,0.0,0,
+facial_skin_current_conditions_fine_lines,0,0.0,0,
+facial_skin_current_conditions_hyperpigmentation_brown_black_gray_red_or_pink_spots_or_patches_also_known_as_age_spots_or_sun_spots,0,0.0,0,
+facial_skin_current_conditions_large_pores,0,0.0,0,
+facial_skin_current_conditions_moles_raised_brown_tan_or_black_spots_on_the_skin,0,0.0,0,
+facial_skin_current_conditions_none_of_the_above,0,0.0,0,
+facial_skin_current_conditions_oily_skin,0,0.0,0,
+facial_skin_current_conditions_pigmented_acne_marks_on_face,0,0.0,0,
+facial_skin_current_conditions_pimplesbreakoutsblemishes,0,0.0,0,
+facial_skin_current_conditions_redness,0,0.0,0,
+facial_skin_current_conditions_sagging_or_loss_of_firmness_loose_skin,0,0.0,0,
+facial_skin_current_conditions_severity_oily_skin,0,0.0,0,
+facial_skin_current_conditions_sensitive_skin,0,0.0,0,
+facial_skin_current_conditions_severity_acne,0,0.0,0,
+facial_skin_current_conditions_severity_blackheads,0,0.0,0,
+facial_skin_current_conditions_severity_dark_spots,0,0.0,0,
+facial_skin_current_conditions_severity_depigmentation,0,0.0,0,
+facial_skin_current_conditions_severity_dry_skin,0,0.0,0,
+facial_skin_current_conditions_severity_dull_skin,0,0.0,0,
+facial_skin_current_conditions_severity_fine_lines,0,0.0,0,
+facial_skin_current_conditions_severity_hyper_pigmentation,0,0.0,0,
+facial_skin_current_conditions_severity_large_pores,0,0.0,0,
+facial_skin_current_conditions_severity_moles,0,0.0,0,
+skin_conditions_recent_acne_factors_use_of_certain_skin_care_products,0,0.0,0,
+skin_conditions_recent_acne_onset,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_menstruation_timing,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_unspecified,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_menstruation,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_menstruation_severity,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_menstruation_timing,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_season,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_seasons_severity,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_seasons_which_fall,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_seasons_which_spring,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_seasons_which_summer,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_seasons_which_unspecified,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_seasons_which_winter,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_stress,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_use_of_certain_skin_care_products,0,0.0,0,
+skin_conditions_recent_psoriasis_diagnosed_how,0,0.0,0,
+skin_conditions_recent_psoriasis_last_experienced,0,0.0,0,
+skin_conditions_recent_psoriasis_onset,0,0.0,0,
+skin_conditions_recent_psoriasis_prescriptions_no,0,0.0,0,
+skin_conditions_recent_psoriasis_prescriptions_unspecified,0,0.0,0,
+skin_conditions_recent_psoriasis_prescriptions_yes_non_antibiotic_topical_treatments,0,0.0,0,
+skin_conditions_recent_psoriasis_prescriptions_yes_oral_antibiotics,0,0.0,0,
+skin_conditions_recent_psoriasis_prescriptions_yes_topical_antibiotics,0,0.0,0,
+skin_conditions_recent_psoriasis_severity,0,0.0,0,
+skin_conditions_recent_rosacea,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_abdomen,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_armpits,0,0.0,0,
+skin_conditions_recent_psoriasis_factors_diet,0,0.0,0,
+skin_conditions_recent_psoriasis_current_symptoms,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_back,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_abdomen,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_knees,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_legs,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_neck,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_scalp,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_unspecified,0,0.0,0,
+skin_conditions_recent_other_fungal_prescriptions_no,0,0.0,0,
+skin_conditions_recent_other_fungal_prescriptions_unspecified,0,0.0,0,
+skin_conditions_recent_other_fungal_prescriptions_yes_non_antifungal_topical_treatments,0,0.0,0,
+skin_conditions_recent_other_fungal_prescriptions_yes_oral_antifungals,0,0.0,0,
+skin_conditions_recent_other_fungal_prescriptions_yes_topical_antifungals,0,0.0,0,
+skin_conditions_recent_psoriasis,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_armpits,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_unspecified,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_arms,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_back,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_chest,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_elbows,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_face,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_feet,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_hands,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_knees,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_legs,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_neck,0,0.0,0,
+skin_conditions_recent_psoriasis_body_sites_scalp,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_arms,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_chest,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_feet,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_face,0,0.0,0,
+skin_conditions_recent_rosacea_prescriptions_yes_non_antibiotic_topical_treatments,0,0.0,0,
+skin_conditions_recent_rosacea_prescriptions_yes_oral_antibiotics,0,0.0,0,
+skin_conditions_recent_rosacea_prescriptions_yes_topical_antibiotics,0,0.0,0,
+skin_conditions_recent_rosacea_severity,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_abdomen,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_armpits,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_arms,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_back,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_chest,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_elbows,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_feet,0,0.0,0,
+skin_conditions_recent_rosacea_prescriptions_no,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_hands,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_knees,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_legs,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_neck,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_scalp,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_body_sites_unspecified,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_current_symptoms,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_diagnosed_how,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_diet,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_menstruation,0,0.0,0,
+skin_conditions_recent_seborrheic_dermatitis_factors_menstruation_severity,0,0.0,0,
+skin_conditions_recent_rosacea_prescriptions_unspecified,0,0.0,0,
+skin_conditions_recent_rosacea_onset,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_elbows,0,0.0,0,
+skin_conditions_recent_rosacea_factors_menstruation,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_face,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_feet,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_hands,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_knees,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_legs,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_neck,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_scalp,0,0.0,0,
+skin_conditions_recent_rosacea_body_sites_unspecified,0,0.0,0,
+skin_conditions_recent_rosacea_current_symptoms,0,0.0,0,
+skin_conditions_recent_rosacea_diagnosed_how,0,0.0,0,
+skin_conditions_recent_rosacea_factors_diet,0,0.0,0,
+skin_conditions_recent_rosacea_factors_menstruation_severity,0,0.0,0,
+skin_conditions_recent_rosacea_last_experienced,0,0.0,0,
+skin_conditions_recent_rosacea_factors_menstruation_timing,0,0.0,0,
+skin_conditions_recent_rosacea_factors_season,0,0.0,0,
+skin_conditions_recent_rosacea_factors_seasons_severity,0,0.0,0,
+skin_conditions_recent_rosacea_factors_seasons_which_fall,0,0.0,0,
+skin_conditions_recent_rosacea_factors_seasons_which_spring,0,0.0,0,
+skin_conditions_recent_rosacea_factors_seasons_which_summer,0,0.0,0,
+skin_conditions_recent_rosacea_factors_seasons_which_unspecified,0,0.0,0,
+skin_conditions_recent_rosacea_factors_seasons_which_winter,0,0.0,0,
+skin_conditions_recent_rosacea_factors_stress,0,0.0,0,
+skin_conditions_recent_rosacea_factors_unspecified,0,0.0,0,
+skin_conditions_recent_rosacea_factors_use_of_certain_skin_care_products,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_hands,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_face,0,0.0,0,
+skin_conditions_recent_acne_prescriptions_no,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_prescriptions_yes_oral_antibiotics,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_factors_seasons_which_summer,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_factors_seasons_which_unspecified,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_factors_seasons_which_winter,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_factors_stress,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_factors_unspecified,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_factors_use_of_certain_skin_care_products,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_last_experienced,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_onset,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_prescriptions_no,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_prescriptions_unspecified,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_prescriptions_yes_non_antibiotic_topical_treatments,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_prescriptions_yes_topical_antibiotics,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_factors_seasons_which_fall,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_severity,0,0.0,0,
+skin_conditions_recent_cellulitis,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_abdomen,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_armpits,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_arms,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_back,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_chest,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_elbows,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_face,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_feet,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_hands,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_factors_seasons_which_spring,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_factors_seasons_severity,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_legs,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_elbows,0,0.0,0,
+skin_conditions_recent_acne_prescriptions_unspecified,0,0.0,0,
+skin_conditions_recent_acne_prescriptions_yes_non_antibiotic_topical_treatments,0,0.0,0,
+skin_conditions_recent_acne_prescriptions_yes_oral_antibiotics,0,0.0,0,
+skin_conditions_recent_acne_prescriptions_yes_topical_antibiotics,0,0.0,0,
+skin_conditions_recent_acne_severity,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_abdomen,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_armpits,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_arms,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_back,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_chest,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_face,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_factors_season,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_feet,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_hands,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_knees,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_legs,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_neck,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_scalp,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_body_sites_unspecified,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_current_symptoms,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_diagnosed_how,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_factors_diet,0,0.0,0,
+skin_conditions_recent_atopic_dermatitis_factors_menstruation,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_knees,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_neck,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_elbows,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_scalp,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_armpits,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_arms,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_back,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_chest,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_elbows,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_face,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_feet,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_hands,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_knees,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_legs,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_neck,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_unspecified,0,0.0,0,
+skin_conditions_recent_other_bacterial,0,0.0,0,
+skin_conditions_recent_other_bacterial_prescriptions_no,0,0.0,0,
+skin_conditions_recent_other_bacterial_prescriptions_unspecified,0,0.0,0,
+skin_conditions_recent_other_bacterial_prescriptions_yes_non_antibiotic_topical_treatments,0,0.0,0,
+skin_conditions_recent_other_bacterial_prescriptions_yes_oral_antibiotics,0,0.0,0,
+skin_conditions_recent_other_bacterial_prescriptions_yes_topical_antibiotics,0,0.0,0,
+skin_conditions_recent_other_fungal,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_abdomen,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_armpits,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_arms,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_back,0,0.0,0,
+skin_conditions_recent_other_fungal_body_sites_chest,0,0.0,0,
+skin_conditions_recent_other_bacterial_body_sites_abdomen,0,0.0,0,
+skin_conditions_recent_impetigo_prescriptions_yes_topical_antibiotics,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_scalp,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_chest,0,0.0,0,
+skin_conditions_recent_cellulitis_body_sites_unspecified,0,0.0,0,
+skin_conditions_recent_cellulitis_prescriptions_no,0,0.0,0,
+skin_conditions_recent_cellulitis_prescriptions_unspecified,0,0.0,0,
+skin_conditions_recent_cellulitis_prescriptions_yes_non_antibiotic_topical_treatments,0,0.0,0,
+skin_conditions_recent_cellulitis_prescriptions_yes_oral_antibiotics,0,0.0,0,
+skin_conditions_recent_cellulitis_prescriptions_yes_topical_antibiotics,0,0.0,0,
+skin_conditions_recent_impetigo,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_abdomen,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_armpits,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_arms,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_back,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_elbows,0,0.0,0,
+skin_conditions_recent_impetigo_prescriptions_yes_oral_antibiotics,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_face,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_feet,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_hands,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_knees,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_legs,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_neck,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_scalp,0,0.0,0,
+skin_conditions_recent_impetigo_body_sites_unspecified,0,0.0,0,
+skin_conditions_recent_impetigo_prescriptions_no,0,0.0,0,
+skin_conditions_recent_impetigo_prescriptions_unspecified,0,0.0,0,
+skin_conditions_recent_impetigo_prescriptions_yes_non_antibiotic_topical_treatments,0,0.0,0,
+skin_conditions_recent_acne_body_sites_abdomen,0,0.0,0,

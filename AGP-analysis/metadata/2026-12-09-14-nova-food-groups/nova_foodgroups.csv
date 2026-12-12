@@ -1,0 +1,260 @@
+vioscreen_column,food_item,nova_group,nova_group_sensitivity,confidence,in_high_confidence_set,rationale,decision_2026_12_09,nova_group_july2026,is_beverage,pct_consumers,mean_g_day
+All_other_fruits,All other fruits,1,1,high,True,fresh fruit,,1,False,19.2,5.01
+All_tea,All tea,1,1,high,True,"water, tea and coffee infusions",,1,True,74.6,362.35
+Apples__applesauce_and_pears,"Apples, applesauce and pears",1,1,medium,False,bundle: fresh apples/pears (1) with applesauce (3),,1,False,78.7,43.25
+Apricots___dried,Apricots - dried,1,1,medium,False,plain dried fruit; sulphured or sweetened would be NOVA 3,,1,False,12.9,0.38
+Apricots___fresh_or_canned,Apricots - fresh or canned,1,1,medium,False,bundle: fresh apricots (1) with canned (3),,1,False,10.0,1.25
+Avocado_and_guacamole,Avocado and guacamole,1,1,medium,False,bundle: whole avocado (1) with packaged guacamole (4),,1,False,79.4,27.83
+Bananas,Bananas,1,1,high,True,fresh fruit,,1,False,73.4,32.77
+Beef__pork__ham_and_lamb___with_fat,"Beef, pork, ham and lamb - with fat",1,1,low,False,BUNDLE: fresh beef/pork/lamb (1) with cured ham (3-4),,1,False,52.4,12.36
+Beef__pork__ham_and_lamb___without_fat,"Beef, pork, ham and lamb - without fat",1,1,low,False,BUNDLE: fresh beef/pork/lamb (1) with cured ham (3-4),,1,False,54.0,10.14
+Berries_such_as_strawberries_and_blueberries,Berries such as strawberries and blueberries,1,1,high,True,fresh fruit,,1,False,76.4,37.65
+Broccoli,Broccoli,1,1,high,True,fresh/cooked vegetables,,1,False,88.2,29.46
+Cantaloupe__melon_and_mango__in_season_,"Cantaloupe, melon and mango, in season",1,1,high,True,fresh fruit,,1,False,40.2,7.76
+Carrots___cooked,Carrots - cooked,1,1,high,True,fresh/cooked vegetables,,1,False,69.1,16.83
+Carrots___raw,Carrots - raw,1,1,high,True,fresh/cooked vegetables,,1,False,74.9,17.46
+Cauliflower__cabbage_and_Brussels_sprouts,"Cauliflower, cabbage and Brussels sprouts",1,1,high,True,fresh/cooked vegetables,,1,False,73.2,13.19
+Cherries__fresh,"Cherries, fresh",1,1,high,True,fresh fruit,,1,False,26.2,2.95
+Chicken_and_turkey__roasted__stewed__grilled_or_broiled___with_skin,"Chicken and turkey, roasted, stewed, grilled or broiled - with skin",1,1,high,True,"fresh meat, poultry, fish, offal",,1,False,51.1,9.11
+Chicken_and_turkey__roasted__stewed__grilled_or_broiled___without_skin,"Chicken and turkey, roasted, stewed, grilled or broiled - without skin",1,1,high,True,"fresh meat, poultry, fish, offal",,1,False,57.7,12.16
+Coffee__not_lattes_or_mochas_,"Coffee, not lattes or mochas",1,1,high,True,"water, tea and coffee infusions",,1,True,61.0,260.93
+Cooked_greens__such_as_kale__mustard_greens_and_collards,"Cooked greens, such as kale, mustard greens and collards",1,1,high,True,fresh/cooked vegetables,,1,False,55.9,23.62
+Cooked_greens__such_as_spinach__swiss_chard_and_beet_greens,"Cooked greens, such as spinach, swiss chard and beet greens",1,1,high,True,fresh/cooked vegetables,,1,False,69.4,28.11
+Cooked_soybeans_or_edamame,Cooked soybeans or edamame,1,1,high,True,plain cooked legumes,,1,False,21.7,2.34
+Cooked_standard_grain_cereals,Cooked standard grain cereals,1,1,medium,False,plain oats/porridge; instant flavoured versions are NOVA 4,,1,False,6.5,4.04
+Cooked_whole_grain_cereals,Cooked whole grain cereals,1,1,medium,False,plain oats/porridge; instant flavoured versions are NOVA 4,,1,False,33.7,34.27
+Corn_and_hominy,Corn and hominy,1,1,medium,False,fresh/frozen corn; canned hominy would be NOVA 3,,1,False,38.7,5.76
+Dark_fish__broiled_or_baked__such_as_salmon__mackerel_and_bluefish,"Dark fish, broiled or baked, such as salmon, mackerel and bluefish",1,1,high,True,"fresh meat, poultry, fish, offal",,1,False,65.0,15.43
+Dried_fruit__other_than_apricots__such_as_raisins_and_prunes,"Dried fruit, other than apricots, such as raisins and prunes",1,1,medium,False,plain dried fruit; sulphured or sweetened would be NOVA 3,,1,False,41.8,3.48
+Egg_whites_/_substitutes,Egg whites / substitutes,1,1,low,False,BUNDLE: plain egg white (1) with liquid egg substitute (4),,1,False,9.9,1.55
+Eggs,Eggs,1,1,high,True,eggs,,1,False,83.1,35.54
+Fresh_garlic__including_in_cooking,"Fresh garlic, including in cooking",1,1,high,True,fresh/cooked vegetables,,1,False,78.6,1.73
+Fresh_tomatoes,Fresh tomatoes,1,1,high,True,fresh/cooked vegetables,,1,False,81.1,43.53
+Grapes__fresh,"Grapes, fresh",1,1,high,True,fresh fruit,,1,False,51.1,9.61
+Green_or_string_beans,Green or string beans,1,1,medium,False,fresh or plain frozen; canned versions would be NOVA 3,,1,False,66.6,14.45
+Green_peas,Green peas,1,1,medium,False,fresh or plain frozen; canned versions would be NOVA 3,,1,False,50.8,10.49
+Green_peppers_and_green_chilies__cooked,"Green peppers and green chilies, cooked",1,1,high,True,fresh/cooked vegetables,,1,False,46.4,4.48
+Green_peppers_and_green_chilies__raw,"Green peppers and green chilies, raw",1,1,high,True,fresh/cooked vegetables,,1,False,50.8,7.27
+Green_salad__Lettuce_or_spinach_,"Green salad, Lettuce or spinach",1,1,high,True,fresh/cooked vegetables,,1,False,94.2,41.83
+Ground_meat__chicken_or_turkey,"Ground meat, chicken or turkey",1,1,high,True,"fresh meat, poultry, fish, offal",,1,False,6.9,0.79
+Ground_meat__extra_lean,"Ground meat, extra lean",1,1,high,True,"fresh meat, poultry, fish, offal",,1,False,10.8,1.0
+Ground_meat__lean,"Ground meat, lean",1,1,high,True,"fresh meat, poultry, fish, offal",,1,False,17.5,2.59
+Ground_meat__regular,"Ground meat, regular",1,1,high,True,"fresh meat, poultry, fish, offal",,1,False,23.5,3.8
+Liver__chicken_liver__organ_meats,"Liver, chicken liver, organ meats",1,1,high,True,"fresh meat, poultry, fish, offal",,1,False,11.8,1.24
+Milk__1___Coffee_,"Milk, 1 - Coffee",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,1.0,0.37
+Milk__1___Milk_as_a_beverage_,"Milk, 1 - Milk as a beverage",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,2.9,5.07
+Milk__1___Milk_in_cooked_cereal_,"Milk, 1 - Milk in cooked cereal",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,1.2,0.33
+Milk__1___Milk_on_cold_cereal_,"Milk, 1 - Milk on cold cereal",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,2.6,1.88
+Milk__1___Milk_on_cooked_cereal_,"Milk, 1 - Milk on cooked cereal",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,1.3,0.37
+Milk__1___Tea_,"Milk, 1 - Tea",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,1.3,0.61
+Milk__2___Coffee_,"Milk, 2 - Coffee",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,6.2,2.06
+Milk__2___Milk_as_a_beverage_,"Milk, 2 - Milk as a beverage",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,6.4,9.11
+Milk__2___Milk_in_cooked_cereal_,"Milk, 2 - Milk in cooked cereal",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,2.7,1.91
+Milk__2___Milk_on_cold_cereal_,"Milk, 2 - Milk on cold cereal",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,7.2,5.95
+Milk__2___Milk_on_cooked_cereal_,"Milk, 2 - Milk on cooked cereal",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,3.4,1.37
+Milk__2___Tea_,"Milk, 2 - Tea",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,6.2,2.67
+Milk__skim__Coffee_,"Milk, skim, Coffee",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,2.4,0.7
+Milk__skim__Milk_as_a_beverage_,"Milk, skim, Milk as a beverage",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,4.4,9.58
+Milk__skim__Milk_in_cooked_cereal_,"Milk, skim, Milk in cooked cereal",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,1.6,1.37
+Milk__skim__Milk_on_cold_cereal_,"Milk, skim, Milk on cold cereal",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,4.6,3.84
+Milk__skim__Milk_on_cooked_cereal_,"Milk, skim, Milk on cooked cereal",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,2.1,0.88
+Milk__skim__Tea_,"Milk, skim, Tea",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,3.2,1.66
+Milk__whole__Coffee_,"Milk, whole, Coffee",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,7.2,2.06
+Milk__whole__Milk_as_a_beverage_,"Milk, whole, Milk as a beverage",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,9.2,17.49
+Milk__whole__Milk_in_cooked_cereal_,"Milk, whole, Milk in cooked cereal",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,2.3,1.37
+Milk__whole__Milk_on_cold_cereal_,"Milk, whole, Milk on cold cereal",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,5.4,4.46
+Milk__whole__Milk_on_cooked_cereal_,"Milk, whole, Milk on cooked cereal",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,3.2,1.01
+Milk__whole__Tea_,"Milk, whole, Tea",1,1,high,True,"fluid milk (all fat levels, any use)",,1,True,5.8,2.55
+Onions_and_leeks,Onions and leeks,1,1,high,True,fresh/cooked vegetables,,1,False,85.5,29.57
+Orange_juice_and_grapefruit_juice,Orange juice and grapefruit juice,1,1,medium,False,"100% juice, pasteurised — NOVA 1; the fortified versions are separate items",,1,True,22.2,15.92
+Oranges__grapefruit_and_tangerines__not_juice_,"Oranges, grapefruit and tangerines, not juice",1,1,high,True,fresh fruit,,1,True,55.2,22.91
+Other_100__fruit_juice_such_as_apple__grape_and_cranberry,"Other 100, fruit juice such as apple, grape and cranberry",1,1,medium,False,"100% juice, pasteurised — NOVA 1; the fortified versions are separate items",,1,True,15.3,12.47
+Peaches__nectarines_and_plums,"Peaches, nectarines and plums",1,1,high,True,fresh fruit,,1,False,38.6,12.44
+Peanut_butter__peanuts_and_other_nuts_and_seeds,"Peanut butter, peanuts and other nuts and seeds",1,4,low,False,BUNDLE: plain nuts/seeds (1) with sweetened peanut butter (4),Bundle of plain nuts/seeds (1) and commercial peanut butter (4). Primary = 1 (nuts predominate by weight); sensitivity = 4. Reviewed 2026-12-09.,1,False,77.0,18.98
+Pineapple__fresh_and_canned,"Pineapple, fresh and canned",1,1,high,True,fresh fruit,,1,False,33.1,4.56
+Plain_popcorn__no_butter__or_lowfat_microwave_popcorn,"Plain popcorn, no butter, or lowfat microwave popcorn",1,1,low,False,BUNDLE: plain popcorn (1) with lowfat microwave popcorn (4),,1,False,13.4,0.39
+Potatoes__boiled__baked_or_mashed_,"Potatoes, boiled, baked or mashed",1,1,high,True,plain starches/grains,,1,False,59.0,29.33
+Red_peppers_and_red_chilies__cooked,"Red peppers and red chilies, cooked",1,1,high,True,fresh/cooked vegetables,,1,False,54.2,6.18
+Red_peppers_and_red_chilies__raw,"Red peppers and red chilies, raw",1,1,high,True,fresh/cooked vegetables,,1,False,62.3,10.01
+Shellfish__not_fried__shrimp__lobster__crab_and_oysters_,"Shellfish, not fried, shrimp, lobster, crab and oysters",1,1,high,True,"fresh meat, poultry, fish, offal",,1,False,39.4,3.51
+Summer_squash_and_zucchini,Summer squash and zucchini,1,1,high,True,fresh/cooked vegetables,,1,False,59.4,20.77
+Water__tap_or_bottled_,"Water, tap or bottled",1,1,high,True,"water, tea and coffee infusions",,1,True,93.6,1232.86
+Watermelon_and_red_melon,Watermelon and red melon,1,1,high,True,fresh fruit,,1,True,28.9,5.92
+White_Rice,White Rice,1,1,high,True,plain starches/grains,,1,False,45.1,14.12
+White_fish__broiled_or_baked__such_as_sole__halibut__snapper_and_cod,"White fish, broiled or baked, such as sole, halibut, snapper and cod",1,1,high,True,"fresh meat, poultry, fish, offal",,1,False,57.0,12.33
+Whole_kernel_grains_such_as_brown_rice,Whole kernel grains such as brown rice,1,1,high,True,plain starches/grains,,1,False,52.9,21.07
+Winter_squash_such_as_acorn__butternut_and_pumpkin,"Winter squash such as acorn, butternut and pumpkin",1,1,high,True,fresh/cooked vegetables,,1,False,45.7,16.52
+Yams_and_sweet_potatoes,Yams and sweet potatoes,1,1,high,True,fresh/cooked vegetables,,1,False,59.6,16.66
+Yogurt__all_types_except_frozen,"Yogurt, all types except frozen",1,4,low,False,BUNDLE: plain yogurt (3) with sweetened/flavoured (4),"Bundle of plain (NOVA 1 per Monteiro 2019) and sweetened/flavoured (NOVA 4) yogurt. Primary = 1 (treated as plain, not processed); sensitivity = 4 (US market mostly flavoured). Reviewed 2026-12-09.",3,False,62.6,55.54
+Butter__Cereals_and_Breads_,"Butter, Cereals and Breads",2,2,high,True,butter as a culinary fat,,2,False,46.6,1.69
+Butter__Fat_used_in_cooking_,"Butter, Fat used in cooking",2,2,high,True,butter as a culinary fat,,2,False,53.7,1.74
+Butter__Fats_on_potatoes__rice__noodles_and_beans_,"Butter, Fats on potatoes, rice, noodles and beans",2,2,high,True,butter as a culinary fat,,2,False,34.1,0.78
+Butter__Fats_used_on_vegetables_,"Butter, Fats used on vegetables",2,2,high,True,butter as a culinary fat,,2,False,42.8,2.44
+Lard__bacon_fat_or_meat_drippings__Fat_used_in_cooking_,"Lard, bacon fat or meat drippings, Fat used in cooking",2,2,high,True,animal cooking fats,,2,False,13.3,0.5
+Oil__canola__Fat_used_in_cooking_,"Oil, canola, Fat used in cooking",2,2,high,True,vegetable oils,,2,False,18.0,0.39
+Oil__olive__Cereals_and_Breads_,"Oil, olive, Cereals and Breads",2,2,high,True,vegetable oils,,2,False,10.5,0.23
+Oil__olive__Fat_used_in_cooking_,"Oil, olive, Fat used in cooking",2,2,high,True,vegetable oils,,2,False,84.0,3.25
+Oil__olive__Fats_on_potatoes__rice__noodles_and_beans_,"Oil, olive, Fats on potatoes, rice, noodles and beans",2,2,high,True,vegetable oils,,2,False,28.7,0.93
+Oil__olive__Fats_used_on_vegetables_,"Oil, olive, Fats used on vegetables",2,2,high,True,vegetable oils,,2,False,63.6,4.75
+Oil__other_such_as_corn__soybean__safflower_or_peanut__Fat_used_in_cooking_,"Oil, other such as corn, soybean, safflower or peanut, Fat used in cooking",2,2,high,True,vegetable oils,,2,False,22.1,0.69
+Salt,Salt,2,2,high,True,salt,,2,False,78.3,0.66
+Sugar__Coffee_,"Sugar, Coffee",2,2,high,True,table sugar added to beverages,,2,True,8.5,0.93
+Sugar__Hot_beverages_made_with_milk__,"Sugar, Hot beverages made with milk,",2,2,high,True,table sugar added to beverages,,2,True,6.3,0.41
+Sugar__Tea_,"Sugar, Tea",2,2,high,True,table sugar added to beverages,,2,True,6.0,0.53
+All_other_beans_such_as_baked_beans__lima_beans_and_chili_without_meat,"All other beans such as baked beans, lima beans and chili without meat",3,3,low,False,BUNDLE: plain lima beans (1) with canned baked beans (4),,3,False,39.8,12.81
+All_other_cheese__such_as_American__cheddar_or_cream_cheese__including_cheese_used_in_cooking,"All other cheese, such as American, cheddar or cream cheese, including cheese used in cooking",3,4,low,False,BUNDLE: cheddar (3) with American processed cheese (4),Bundle of natural cheese (3) and American processed cheese (4). Primary = 3 (named examples mostly natural cheese); sensitivity = 4. Reviewed 2026-12-09.,3,False,73.4,15.52
+Asian_style_noodle_soup,Asian style noodle soup,3,3,low,False,noodle/rice dishes: restaurant or home (3) vs instant (4),,3,False,9.1,2.57
+Asian_style__stir_fried__noodles_and_rice__such_as_chow_mein__fried_rice_and_pad_Thai,"Asian style, stir fried, noodles and rice, such as chow mein, fried rice and pad Thai",3,3,low,False,noodle/rice dishes: restaurant or home (3) vs instant (4),,3,False,36.2,9.16
+Bean_soups_such_as_pea__lentil_and_black_bean,"Bean soups such as pea, lentil and black bean",3,3,low,False,canned soup/chili (4) vs home-made (1-3),,3,False,43.0,19.63
+Beer__all_types_,"Beer, all types",3,3,high,True,fermented alcoholic beverages,,3,True,34.6,53.29
+Burritos__tacos__tostadas_and_quesadillas,"Burritos, tacos, tostadas and quesadillas",3,4,low,False,burritos/tacos: fast-food (4) vs home-made (3),Changed from 4 to 3: the FFQ item does not specify fast food; treated like the other home-style mixed dishes. Sensitivity = 4. Reviewed 2026-12-09.,4,False,33.4,6.63
+Canned_tuna__tuna_salad_and_tuna_casserole,"Canned tuna, tuna salad and tuna casserole",3,3,medium,False,canned fish (3); mayonnaise-based salad closer to 4,,3,False,38.1,5.49
+Chili_with_meat,Chili with meat,3,3,low,False,canned soup/chili (4) vs home-made (1-3),,3,False,27.4,5.81
+Coleslaw,Coleslaw,3,3,low,False,mayonnaise-dressed salads,,3,False,28.7,3.79
+Corn_tortillas,Corn tortillas,3,3,medium,False,"corn tortillas, simple masa",,3,False,26.5,2.15
+Cottage_cheese_and_ricotta_cheese,Cottage cheese and ricotta cheese,3,3,high,True,cottage/ricotta cheese,,3,False,27.8,4.28
+Cream__half_&_half__Coffee_,"Cream, half & half, Coffee",3,3,medium,False,"dairy cream / half & half — processed dairy, not reformulated",,3,True,15.8,3.17
+Cream__half_&_half__Milk_in_cooked_cereal_,"Cream, half & half, Milk in cooked cereal",3,3,medium,False,"dairy cream / half & half — processed dairy, not reformulated",,3,True,0.3,0.19
+Cream__half_&_half__Milk_on_cold_cereal_,"Cream, half & half, Milk on cold cereal",3,3,medium,False,"dairy cream / half & half — processed dairy, not reformulated",,3,True,0.6,0.49
+Cream__half_&_half__Milk_on_cooked_cereal_,"Cream, half & half, Milk on cooked cereal",3,3,medium,False,"dairy cream / half & half — processed dairy, not reformulated",,3,True,1.1,0.31
+Cream__half_&_half__Tea_,"Cream, half & half, Tea",3,3,medium,False,"dairy cream / half & half — processed dairy, not reformulated",,3,True,1.4,0.43
+Enchiladas_and_tamales,Enchiladas and tamales,3,3,low,False,enchiladas/tamales: home-made (3) vs frozen (4),,3,False,12.1,2.99
+Flour_tortillas,Flour tortillas,3,4,low,False,flour tortillas: commercial ones carry additives (4),Fresh tortillas are 3; packaged flour tortillas with emulsifiers/preservatives are 4. Primary = 3; sensitivity = 4. Reviewed 2026-12-09.,3,False,27.2,6.67
+Jam__jelly__honey__syrup_or_sugar_on_bread__pancakes_or_waffles,"Jam, jelly, honey, syrup or sugar on bread, pancakes or waffles",3,3,low,False,"BUNDLE: honey/sugar (2), jam/syrup (3-4)",,3,False,43.5,2.2
+Japanese_Noodles,Japanese Noodles,3,3,low,False,noodle/rice dishes: restaurant or home (3) vs instant (4),,3,False,14.5,1.38
+Latte___regular_or_lowfat__NOT_fortified_soymilk___mocha_or_hot_chocolate,"Latte - regular or lowfat, NOT fortified soymilk - mocha or hot chocolate",3,3,low,False,lattes: coffee+milk (1-3) but mocha/hot chocolate is 4,,3,True,0.3,0.27
+Latte___regular_or_lowfat__fortified_soymilk___mocha_or_hot_chocolate,"Latte - regular or lowfat, fortified soymilk - mocha or hot chocolate",3,3,low,False,lattes: coffee+milk (1-3) but mocha/hot chocolate is 4,,3,True,1.0,2.27
+Latte__1___milk___mocha_or_hot_chocolate,"Latte, 1 - milk - mocha or hot chocolate",3,3,low,False,lattes: coffee+milk (1-3) but mocha/hot chocolate is 4,,3,True,1.4,3.37
+Latte__2___milk___mocha_or_hot_chocolate,"Latte, 2 - milk - mocha or hot chocolate",3,3,low,False,lattes: coffee+milk (1-3) but mocha/hot chocolate is 4,,3,True,10.2,21.29
+Latte__Non_fat_milk___mocha_or_hot_chocolate,"Latte, Non fat milk - mocha or hot chocolate",3,3,low,False,lattes: coffee+milk (1-3) but mocha/hot chocolate is 4,,3,True,4.9,10.03
+Latte__rice_milk___mocha_or_hot_chocolate,"Latte, rice milk - mocha or hot chocolate",3,3,low,False,lattes: coffee+milk (1-3) but mocha/hot chocolate is 4,,3,True,1.3,1.16
+Latte__whole_milk___mocha_or_hot_chocolate,"Latte, whole milk - mocha or hot chocolate",3,3,low,False,lattes: coffee+milk (1-3) but mocha/hot chocolate is 4,,3,True,19.6,39.95
+Liquor_and_mixed_drinks,Liquor and mixed drinks,3,3,medium,False,distilled spirits (3); mixers push toward 4,,3,True,37.2,6.93
+Low_or_reduced_fat_cheese__including_cheese_used_in_cooking,"Low or reduced fat cheese, including cheese used in cooking",3,3,low,False,reduced-fat cheese: reformulated but still cheese,,3,False,9.3,1.09
+Miso_soup,Miso soup,3,3,medium,False,miso soup,,3,False,20.0,5.16
+Noodles_and_other_grains__as_a_side_dish_,"Noodles and other grains, as a side dish",3,3,low,False,noodle/rice dishes: restaurant or home (3) vs instant (4),,3,False,13.0,2.05
+Potato__macaroni_and_pasta_salads_made_with_mayonnaise_or_oil,"Potato, macaroni and pasta salads made with mayonnaise or oil",3,3,low,False,mayonnaise-dressed salads,,3,False,19.3,3.66
+Red_Wine,Red Wine,3,3,high,True,fermented alcoholic beverages,,3,True,55.7,52.85
+Refried_beans,Refried beans,3,3,medium,False,canned refried beans,,3,False,18.0,2.58
+Roasted_soy_nuts_and_soy_nut_butter,Roasted soy nuts and soy nut butter,3,3,low,False,roasted soy nuts (3) vs sweetened soy nut butter (4),,3,False,0.9,0.04
+Salsa__as_dip_or_on_foods_,"Salsa, as dip or on foods",3,3,medium,False,jarred salsa,,3,False,41.8,6.66
+Sour_cream__regular__Fats_on_potatoes__rice__noodles_and_beans_,"Sour cream, regular, Fats on potatoes, rice, noodles and beans",3,3,medium,False,sour cream,,3,False,7.4,0.16
+Sour_cream__regular__Fats_used_on_vegetables_,"Sour cream, regular, Fats used on vegetables",3,3,medium,False,sour cream,,3,False,5.3,0.29
+Soy_milk__not_fortified___Milk_as_a_beverage_,"Soy milk, not fortified - Milk as a beverage",3,3,low,False,unfortified soy milk — less processed than the fortified items,,3,True,0.1,0.08
+Soy_milk__not_fortified__Coffee_,"Soy milk, not fortified, Coffee",3,3,low,False,unfortified soy milk — less processed than the fortified items,,3,True,0.2,0.05
+Soy_milk__not_fortified__Milk_on_cold_cereal_,"Soy milk, not fortified, Milk on cold cereal",3,3,low,False,unfortified soy milk — less processed than the fortified items,,3,True,0.5,0.4
+Soy_milk__not_fortified__Milk_on_cooked_cereal_,"Soy milk, not fortified, Milk on cooked cereal",3,3,low,False,unfortified soy milk — less processed than the fortified items,,3,True,0.8,0.32
+Soy_milk__not_fortified__Tea_,"Soy milk, not fortified, Tea",3,3,low,False,unfortified soy milk — less processed than the fortified items,,3,True,0.2,0.11
+Soy_sauce__tamari__teriyaki_sauce__Szechwan_sauce_and_natto,"Soy sauce, tamari, teriyaki sauce, Szechwan sauce and natto",3,3,low,False,BUNDLE: soy sauce/natto (1-3) with teriyaki sauce (4),,3,False,49.8,1.22
+Spaghetti_and_other_pasta_with_oil__cheese_or_cream_sauce__including_macaroni_and_cheese,"Spaghetti and other pasta with oil, cheese or cream sauce, including macaroni and cheese",3,3,low,False,pasta dishes: home-made (3) vs boxed/jarred (4),,3,False,28.5,4.99
+Spaghetti_and_other_pasta_with_oil__cheese_or_cream_sauce__including_macaroni_and_cheese__whole_wheat_,"Spaghetti and other pasta with oil, cheese or cream sauce, including macaroni and cheese, whole wheat",3,3,low,False,pasta dishes: home-made (3) vs boxed/jarred (4),,3,False,17.2,2.57
+Spaghetti__lasagna_and_other_pasta_with_meat_sauce,"Spaghetti, lasagna and other pasta with meat sauce",3,3,low,False,pasta dishes: home-made (3) vs boxed/jarred (4),,3,False,32.7,6.64
+Spaghetti__lasagna_and_other_pasta_with_tomato_sauce__and_no_meat_,"Spaghetti, lasagna and other pasta with tomato sauce, and no meat",3,3,low,False,pasta dishes: home-made (3) vs boxed/jarred (4),,3,False,22.6,6.01
+Spaghetti__lasagna_and_other_pasta_with_tomato_sauce__whole_wheat_and_no_meat_,"Spaghetti, lasagna and other pasta with tomato sauce, whole wheat and no meat",3,3,low,False,pasta dishes: home-made (3) vs boxed/jarred (4),,3,False,21.8,5.59
+Spaghetti__lasagna_and_other_pastas_with_meat_sauce__whole_wheat_,"Spaghetti, lasagna and other pastas with meat sauce, whole wheat",3,3,low,False,pasta dishes: home-made (3) vs boxed/jarred (4),,3,False,22.3,4.05
+Stew__pot_pie__curries_and_casseroles_with_meat_or_chicken,"Stew, pot pie, curries and casseroles with meat or chicken",3,3,low,False,stews/curries (3) vs frozen pot pie (4),,3,False,30.9,12.26
+Tempeh,Tempeh,3,3,medium,False,tofu and tempeh — traditional processing,,3,False,5.2,0.76
+Tofu,Tofu,3,3,medium,False,tofu and tempeh — traditional processing,,3,False,17.6,2.91
+Tomato_juice__V_8_and_other_vegetable_juice,"Tomato juice, V 8 and other vegetable juice",3,3,medium,False,canned vegetable/tomato juice,,3,True,9.1,7.36
+White_or_rosé_wine,White or rosé wine,3,3,high,True,fermented alcoholic beverages,,3,True,42.0,26.98
+All_other_lunch_meat_such_as_bologna__salami_and_Spam,"All other lunch meat such as bologna, salami and Spam",4,4,high,True,processed/reconstituted meats,,4,False,11.2,1.39
+Bacon_and_breakfast_sausage,Bacon and breakfast sausage,4,4,high,True,processed/reconstituted meats,,4,False,50.3,2.72
+Buttered_or_regular_microwave_popcorn,Buttered or regular microwave popcorn,4,4,high,True,packaged savoury snacks and crackers,,4,False,11.4,0.23
+Cheese_sauce_and_cream_sauce,Cheese sauce and cream sauce,4,4,medium,False,packaged cheese and cream sauces,,4,False,12.8,0.91
+Chocolate__candy_bars__and_toffee,"Chocolate, candy bars, and toffee",4,4,high,True,confectionery,,4,False,72.1,6.61
+Complete_or_primarily_whole_grain_cold_cereal,Complete or primarily whole grain cold cereal,4,4,high,True,industrial breakfast cereals,,4,False,24.4,3.2
+Cookies_and_cakes___lowfat,Cookies and cakes - lowfat,4,4,high,True,industrial baked sweets,,4,False,15.2,0.61
+Cookies_and_cakes___regular,Cookies and cakes - regular,4,4,high,True,industrial baked sweets,,4,False,45.6,6.68
+Cornbread_and_corn_muffins,Cornbread and corn muffins,4,4,low,False,cornbread: mix (4) vs scratch (3),,4,False,7.7,0.28
+Cream_soups_such_as_chowders__potato_and_cheese,"Cream soups such as chowders, potato and cheese",4,4,medium,False,canned/packet soups,,4,False,13.2,3.08
+Cream__non_dairy_liquid__Coffee_,"Cream, non dairy liquid, Coffee",4,4,high,True,non-dairy coffee creamer,,4,True,3.0,0.78
+Cream__non_dairy_liquid__Milk_in_cooked_cereal_,"Cream, non dairy liquid, Milk in cooked cereal",4,4,high,True,non-dairy coffee creamer,,4,True,0.3,0.17
+Cream__non_dairy_liquid__Milk_on_cold_cereal_,"Cream, non dairy liquid, Milk on cold cereal",4,4,high,True,non-dairy coffee creamer,,4,True,0.6,0.47
+Cream__non_dairy_liquid__Milk_on_cooked_cereal_,"Cream, non dairy liquid, Milk on cooked cereal",4,4,high,True,non-dairy coffee creamer,,4,True,0.4,0.18
+Cream__non_dairy_liquid__Tea_,"Cream, non dairy liquid, Tea",4,4,high,True,non-dairy coffee creamer,,4,True,0.5,0.18
+Diet_soft_drinks,Diet soft drinks,4,4,high,True,"sugar-sweetened and diet soft drinks, fruit-flavoured drinks",,4,True,15.5,57.78
+Doughnuts__pies_and_pastries,"Doughnuts, pies and pastries",4,4,high,True,industrial baked sweets,,4,False,21.4,3.46
+French_fries__fried_potatoes_and_hash_browns,"French fries, fried potatoes and hash browns",4,4,medium,False,"commercially fried potato, chicken nuggets, fish products",,4,False,42.3,4.97
+Fried_chicken__including_chicken_nuggets_and_tenders,"Fried chicken, including chicken nuggets and tenders",4,4,medium,False,"commercially fried potato, chicken nuggets, fish products",,4,False,13.5,1.93
+Fried_fish__fish_sandwich_and_fried_shellfish__shrimp__oysters_,"Fried fish, fish sandwich and fried shellfish, shrimp, oysters",4,4,medium,False,"commercially fried potato, chicken nuggets, fish products",,4,False,16.9,2.14
+Fruit_drinks_fortified_with_Vitamin_C__such_as_Hi_C__Fruitopia__and_Kool_Aid,"Fruit drinks fortified with Vitamin C, such as Hi C, Fruitopia, and Kool Aid",4,4,high,True,"sugar-sweetened and diet soft drinks, fruit-flavoured drinks",,4,False,0.8,1.4
+Granola_bars_and_cereal_bars_such_as_Nutri_Grain_Bars,Granola bars and cereal bars such as Nutri Grain Bars,4,4,high,True,cereal/energy/meal-replacement bars,,4,False,14.1,1.33
+Highly_fortified_cereals,Highly fortified cereals,4,4,high,True,industrial breakfast cereals,,4,False,1.2,0.14
+Ice_cream_and_milkshakes,Ice cream and milkshakes,4,4,high,True,ice cream and frozen desserts,,4,True,42.4,19.27
+Ketchup,Ketchup,4,4,high,True,"ketchup — sweetened, formulated condiment",,4,False,41.9,2.32
+Latte___nondairy_creamer___mocha_or_hot_chocolate,Latte - nondairy creamer - mocha or hot chocolate,4,4,high,True,latte with non-dairy creamer / hot chocolate,,4,True,1.5,1.48
+Low_fat_Butter__Cereals_and_Breads_,"Low fat Butter, Cereals and Breads",4,4,low,False,"'low fat butter' = reformulated spread (4), not culinary butter (2)",,4,False,1.7,0.08
+Low_fat_Butter__Fats_on_potatoes__rice__noodles_and_beans_,"Low fat Butter, Fats on potatoes, rice, noodles and beans",4,4,low,False,"'low fat butter' = reformulated spread (4), not culinary butter (2)",,4,False,1.2,0.02
+Low_fat_Butter__Fats_used_on_vegetables_,"Low fat Butter, Fats used on vegetables",4,4,low,False,"'low fat butter' = reformulated spread (4), not culinary butter (2)",,4,False,1.1,0.03
+Low_or_nonfat_crackers__such_as_saltines_and_SnackWell_s,"Low or nonfat crackers, such as saltines and SnackWell s",4,4,high,True,packaged savoury snacks and crackers,,4,False,7.4,0.45
+Low_or_nonfat_frozen_desserts_such_as_lowfat_ice_cream__frozen_yogurt__and_sherbet,"Low or nonfat frozen desserts such as lowfat ice cream, frozen yogurt, and sherbet",4,4,high,True,ice cream and frozen desserts,,4,False,8.1,1.72
+Low_or_nonfat_potato_chips__tortilla_chips__corn_chips_and_pretzels,"Low or nonfat potato chips, tortilla chips, corn chips and pretzels",4,4,high,True,packaged savoury snacks and crackers,,4,False,11.6,1.28
+Low_or_reduced_fat_hot_dogs_and_sausage,Low or reduced fat hot dogs and sausage,4,4,high,True,processed/reconstituted meats,,4,False,1.4,0.17
+Lowfat_whole_grain_crackers,Lowfat whole grain crackers,4,4,high,True,packaged savoury snacks and crackers,,4,False,7.4,0.8
+Lunch_meats_such_as_ham__turkey_and_lowfat_bologna,"Lunch meats such as ham, turkey and lowfat bologna",4,4,high,True,processed/reconstituted meats,,4,False,30.8,5.09
+Margarine__lowfat__Cereals_and_Breads_,"Margarine, lowfat, Cereals and Breads",4,4,high,True,margarines and spreads,,4,False,2.3,0.1
+Margarine__lowfat__Fat_used_in_cooking_,"Margarine, lowfat, Fat used in cooking",4,4,high,True,margarines and spreads,,4,False,1.9,0.02
+Margarine__lowfat__Fats_on_potatoes__rice__noodles_and_beans_,"Margarine, lowfat, Fats on potatoes, rice, noodles and beans",4,4,high,True,margarines and spreads,,4,False,2.1,0.06
+Margarine__lowfat__Fats_used_on_vegetables_,"Margarine, lowfat, Fats used on vegetables",4,4,high,True,margarines and spreads,,4,False,1.7,0.07
+Margarine__stick__Cereals_and_Breads_,"Margarine, stick, Cereals and Breads",4,4,high,True,margarines and spreads,,4,False,0.7,0.01
+Margarine__stick__Fat_used_in_cooking_,"Margarine, stick, Fat used in cooking",4,4,high,True,margarines and spreads,,4,False,0.9,0.01
+Margarine__stick__Fats_on_potatoes__rice__noodles_and_beans_,"Margarine, stick, Fats on potatoes, rice, noodles and beans",4,4,high,True,margarines and spreads,,4,False,0.6,0.01
+Margarine__stick__Fats_used_on_vegetables_,"Margarine, stick, Fats used on vegetables",4,4,high,True,margarines and spreads,,4,False,0.4,0.02
+Margarine__tub__Cereals_and_Breads_,"Margarine, tub, Cereals and Breads",4,4,high,True,margarines and spreads,,4,False,4.8,0.16
+Margarine__tub__Fat_used_in_cooking_,"Margarine, tub, Fat used in cooking",4,4,high,True,margarines and spreads,,4,False,2.4,0.05
+Margarine__tub__Fats_on_potatoes__rice__noodles_and_beans_,"Margarine, tub, Fats on potatoes, rice, noodles and beans",4,4,high,True,margarines and spreads,,4,False,2.3,0.05
+Margarine__tub__Fats_used_on_vegetables_,"Margarine, tub, Fats used on vegetables",4,4,high,True,margarines and spreads,,4,False,2.4,0.11
+Mayonnaise__fat_free_or_nonfat,"Mayonnaise, fat free or nonfat",4,4,high,True,fat-free/reduced-fat mayonnaise — reformulated,,4,False,0.8,0.02
+Mayonnaise__low_or_reduced_fat,"Mayonnaise, low or reduced fat",4,4,high,True,fat-free/reduced-fat mayonnaise — reformulated,,4,False,7.2,0.2
+Mayonnaise__regular,"Mayonnaise, regular",4,4,medium,False,commercial mayonnaise and dressings,,4,False,35.2,1.17
+Meal_replacement_drinks_and_shakes_containing_soy_or_soy_protein_[SOY],Meal replacement drinks and shakes containing soy or soy protein [SOY],4,4,high,True,meal-replacement shakes,,4,False,2.4,0.41
+Meal_replacement_drinks_and_shakes_such_as_Slim_Fast__Ensure_and_Carnation_Instant_Breakfast,"Meal replacement drinks and shakes such as Slim Fast, Ensure and Carnation Instant Breakfast",4,4,high,True,meal-replacement shakes,,4,False,3.0,4.5
+Meat_gravies,Meat gravies,4,4,low,False,packet gravy (4) vs pan gravy (3),,4,False,18.3,1.69
+Muffins__scones__croissants_and_biscuits,"Muffins, scones, croissants and biscuits",4,4,medium,False,"commercial muffins, croissants, pancake mixes",,4,False,31.5,5.18
+Orange_and_grapefruit_juice_with_Calcium,Orange and grapefruit juice with Calcium,4,4,medium,False,vitamin/calcium-fortified juice — fortification implies formulation,,4,True,8.0,4.49
+Orange_and_grapefruit_juice_with_Vitamins_A__E_and_C,"Orange and grapefruit juice with Vitamins A, E and C",4,4,medium,False,vitamin/calcium-fortified juice — fortification implies formulation,,4,True,1.0,0.55
+Other_candy__such_as_Lifesavers__licorice_and_jelly_beans,"Other candy, such as Lifesavers, licorice and jelly beans",4,4,high,True,confectionery,,4,False,11.9,0.76
+Other_fortified_cereals,Other fortified cereals,4,4,high,True,industrial breakfast cereals,,4,False,1.7,0.18
+Other_soups_such_as_chicken_Noodle,Other soups such as chicken Noodle,4,4,medium,False,canned/packet soups,,4,False,26.1,10.08
+Other_soy_desserts_such_as_cheesecake,Other soy desserts such as cheesecake,4,4,high,True,packaged soy desserts and mixed dishes,,4,False,1.7,0.24
+Packaged_mixed_dishes_with_soy_or_tofu,Packaged mixed dishes with soy or tofu,4,4,high,True,packaged soy desserts and mixed dishes,,4,False,4.2,1.76
+Pancakes__French_toast__and_waffles,"Pancakes, French toast, and waffles",4,4,medium,False,"commercial muffins, croissants, pancake mixes",,4,False,25.2,1.92
+Pizza,Pizza,4,4,medium,False,pizza — commercial or frozen,,4,False,44.1,13.0
+Pudding__custard_and_flan,"Pudding, custard and flan",4,4,medium,False,packaged pudding/custard,,4,False,11.7,3.05
+Regular_crackers__such_as_Ritz_and_Wheat_Thins,"Regular crackers, such as Ritz and Wheat Thins",4,4,high,True,packaged savoury snacks and crackers,,4,False,19.7,0.79
+Regular_hot_dogs_and_sausage_such_as_bratwurst_and_chorizo,Regular hot dogs and sausage such as bratwurst and chorizo,4,4,high,True,processed/reconstituted meats,,4,False,13.9,1.57
+Regular_potato__tortilla_chips__corn_chips_and_puffs,"Regular potato, tortilla chips, corn chips and puffs",4,4,high,True,packaged savoury snacks and crackers,,4,False,39.5,4.42
+Regular_soft_drinks__not_diet_,"Regular soft drinks, not diet",4,4,high,True,"sugar-sweetened and diet soft drinks, fruit-flavoured drinks",,4,True,10.3,13.86
+Regular_whole_grain_crackers,Regular whole grain crackers,4,4,high,True,packaged savoury snacks and crackers,,4,False,19.7,1.43
+Rice_milk__Coffee_,"Rice milk, Coffee",4,4,high,True,rice milk,,4,True,0.7,0.13
+Rice_milk__Milk_as_a_beverage_,"Rice milk, Milk as a beverage",4,4,high,True,rice milk,,4,True,0.4,0.37
+Rice_milk__Milk_in_cooked_cereal_,"Rice milk, Milk in cooked cereal",4,4,high,True,rice milk,,4,True,0.9,0.55
+Rice_milk__Milk_on_cold_cereal_,"Rice milk, Milk on cold cereal",4,4,high,True,rice milk,,4,True,1.0,0.89
+Rice_milk__Milk_on_cooked_cereal_,"Rice milk, Milk on cooked cereal",4,4,high,True,rice milk,,4,True,0.8,0.43
+Rice_milk__Tea_,"Rice milk, Tea",4,4,high,True,rice milk,,4,True,0.5,0.12
+Salad_dressing___fat_free,Salad dressing - fat free,4,4,high,True,fat-free/lowfat salad dressing — reformulated,,4,False,4.4,0.72
+Salad_dressing___lowfat,Salad dressing - lowfat,4,4,high,True,fat-free/lowfat salad dressing — reformulated,,4,False,8.2,0.96
+Salad_dressing___regular,Salad dressing - regular,4,4,medium,False,commercial mayonnaise and dressings,,4,False,64.8,10.74
+Soy_cheese,Soy cheese,4,4,high,True,"soy cheese, soy yogurt",,4,False,2.1,0.26
+Soy_crackers,Soy crackers,4,4,high,True,packaged savoury snacks and crackers,,4,False,0.8,0.02
+Soy_ice_cream,Soy ice cream,4,4,high,True,ice cream and frozen desserts,,4,False,2.4,0.33
+Soy_milk__fortified__Coffee_,"Soy milk, fortified, Coffee",4,4,high,True,fortified soy milk,,4,True,1.1,0.23
+Soy_milk__fortified__Milk_as_a_beverage_,"Soy milk, fortified, Milk as a beverage",4,4,high,True,fortified soy milk,,4,True,1.1,0.96
+Soy_milk__fortified__Milk_in_cooked_cereal_,"Soy milk, fortified, Milk in cooked cereal",4,4,high,True,fortified soy milk,,4,True,1.0,0.68
+Soy_milk__fortified__Milk_on_cold_cereal_,"Soy milk, fortified, Milk on cold cereal",4,4,high,True,fortified soy milk,,4,True,2.2,1.86
+Soy_milk__fortified__Milk_on_cooked_cereal_,"Soy milk, fortified, Milk on cooked cereal",4,4,high,True,fortified soy milk,,4,True,1.4,0.68
+Soy_milk__fortified__Tea_,"Soy milk, fortified, Tea",4,4,high,True,fortified soy milk,,4,True,0.7,0.29
+Soy_yogurt,Soy yogurt,4,4,high,True,"soy cheese, soy yogurt",,4,False,3.4,2.16
+Sports_bar_and_meal_replacement_bar_containing_soy,Sports bar and meal replacement bar containing soy,4,4,high,True,cereal/energy/meal-replacement bars,,4,False,2.9,0.44
+Sports_or_meal_replacement_bars_such_as_Power_Bars_and_Cliff_Bars,Sports or meal replacement bars such as Power Bars and Cliff Bars,4,4,high,True,cereal/energy/meal-replacement bars,,4,False,20.5,3.27
+Standard_cold_cereals,Standard cold cereals,4,4,high,True,industrial breakfast cereals,,4,False,7.3,0.71
+Sweet_tea_and_bottled_sweetened_tea_drinks_,Sweet tea and bottled sweetened tea drinks,4,4,high,True,"sugar-sweetened and diet soft drinks, fruit-flavoured drinks",,4,True,4.4,4.47
+Sweetened_cold_cereals,Sweetened cold cereals,4,4,high,True,industrial breakfast cereals,,4,False,3.0,0.28
+Tofu_or_soy_breakfast_sausage_or_other_breakfast_meat,Tofu or soy breakfast sausage or other breakfast meat,4,4,high,True,meat-analogue products,,4,False,6.8,0.35
+Tofu_or_soy_chicken_or_turkey,Tofu or soy chicken or turkey,4,4,high,True,meat-analogue products,,4,False,7.0,2.23
+Tofu_or_soy_cold_cuts__hot_dogs_or_deli_substitute,"Tofu or soy cold cuts, hot dogs or deli substitute",4,4,high,True,meat-analogue products,,4,False,3.4,0.32
+Vegetable__minestrone_and_tomato_soup,"Vegetable, minestrone and tomato soup",4,4,medium,False,canned/packet soups,,4,False,50.6,25.79
+Veggie_soy_or_tofu_burgers_or_ground_meat_substitute,Veggie soy or tofu burgers or ground meat substitute,4,4,high,True,meat-analogue products,,4,False,10.4,1.71
+White_breads__including_bagels__rolls_and_English_muffins,"White breads, including bagels, rolls and English muffins",4,4,medium,False,packaged sliced bread — emulsifiers/dough conditioners; artisanal bread would be 3,,4,False,28.9,5.76
+Whole_grain_breads__including_bagels_and_rolls,"Whole grain breads, including bagels and rolls",4,4,medium,False,packaged sliced bread — emulsifiers/dough conditioners; artisanal bread would be 3,,4,False,29.5,2.78
+Whole_grain_breads__including_bagels_and_rolls__100__Whole_Grains_,"Whole grain breads, including bagels and rolls, 100, Whole Grains",4,4,medium,False,packaged sliced bread — emulsifiers/dough conditioners; artisanal bread would be 3,,4,False,60.0,12.97
