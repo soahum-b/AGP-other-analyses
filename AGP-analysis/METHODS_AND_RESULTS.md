@@ -221,6 +221,8 @@ one per participant -> 9,313 aged 18-100 -> 9,127 with >= 1,250 non-bloom reads)
 the 186 samples lost to the post-bloom depth rule (30% and 26% of dropped vs 16% and 16% of kept),
 with no seasonal pattern [17].
 
+**Run 2 [8.2, 14.2, 17, 24.2].** With the FFQ link completed through the Nov2022 export, 2,576 of the 9,127 participants (28.2%) have a VioScreen questionnaire: 1,583 on the V4 instrument, 687 on V5 and 185 on mexico-V5 with a UPF % energy value (2,455 in all), plus 121 whose questionnaire has an HEI score but no Nov2022 intake table (protocol unknown). The flow is otherwise unchanged (9,721 -> 9,313 -> 9,127; 27 participants are now represented by their FFQ-linked sample).
+
 ### Diet
 
 Among the 1,550 respondents with energy data, ultra-processed foods supplied a median 21.2% of energy
@@ -239,6 +241,8 @@ HEI-2010 totals were available for all 1,630 respondents (1,508 with both HEI an
 group by US standards. No component fell outside its bounds and components summed to the total in every row. HEI total
 and UPF % energy were nearly uncorrelated (Spearman rho = -0.084), so the two diet measures are treated as separate
 dimensions [24].
+
+**Run 2 [14.2, 24.2, 25, 27].** Among the 2,455 respondents with energy data from any protocol, ultra-processed food supplied a median 24.8% of energy (6.7% of the weight of all food and drink, 14.3% of food weight without beverages). The share depends on the instrument - medians 21.3% (V4), 33.5% (V5) and 30.9% (mexico-V5) among the 2,497 scored respondents of the 9,313-participant table (1,625 / 687 / 185) - so quartiles are cut within protocol (cut-points V4 12.8/21.3/30.7, V5 23.1/33.5/42.5, mexico-V5 23.3/30.9/38.9 % energy). HEI-2010 totals were available for all 2,576 respondents: median 73.7 (IQR 66.0-79.7; 10th-90th percentile 57.5-84.1; range 20.0-96.3), 74.0 on V4, 74.4 on V5 and 66.5 on mexico-V5; 2,454 scores come from the Nov2022 table and 122 from the 2019 scores only, and for the 1,506 respondents in both sources the totals differ by a median 0.32 points (maximum 6.1; Spearman rho 0.9975). HEI total and UPF % energy were weakly anticorrelated (rho = -0.113, n = 2,455).
 
 ### Sequencing, blooms and taxonomy
 
@@ -290,74 +294,174 @@ reads, 96.3% of samples) and the Clostridia order TANB77 family CAG-508 (0.52%, 
 
 ### Microbiotypes (steps 23 and 25)
 
-The Dirichlet-multinomial mixture on 276 level-6 lineages with prevalence >= 10% (251 named genera and 25 lineages unresolved below family) plus a pooled remainder gave a Laplace score that fell
-monotonically from K = 1 (5,971,175) to K = 10 (5,764,870) without an elbow, so the unsupervised optimum lies at or beyond
-the top of the range, as anticipated for 9,127 samples. The ten components (495-1,276 samples each) have recognisable
-compositions: two *Phocaeicola_A*-*Bacteroides_H* dominated types (MT1, MT3; 21.7% and 26.8% *Phocaeicola_A*), a *Prevotella*
-type (MT8; 21.6% *Prevotella*, depleted in *Bacteroides_H* and *Phocaeicola_A*), an unusual type with *Bifidobacterium*,
-*Escherichia* and *Pseudomonas_E* and a large share of rare genera (MT9), and Oscillospirales-rich types with low
-*Prevotella* (MT2, MT6: *Faecousia*, *Vescimonas*, *Limivicinus*, *Hominicoprocola*) [23]. PAM cross-checks, prediction
-strength and bootstrap stability at K = 10 are still being computed.
+The Dirichlet-multinomial mixture on 276 level-6 lineages with prevalence >= 10% (plus a pooled remainder) gave a
+Laplace score that fell monotonically from K = 1 (5,969,745) to K = 10 (5,763,488) without an elbow, so the unsupervised
+optimum lies at or beyond the top of the range, as anticipated for 9,127 samples. The ten components hold 1,265 / 1,263 /
+1,168 / 1,098 / 916 / 823 / 792 / 703 / 604 / 495 samples; 534 samples (5.9%) are intermediate (maximum posterior < 0.8).
+The fit is stable - 50 bootstrap refits on 80% subsamples agree with the full fit at a median adjusted Rand index of 0.872
+(IQR 0.829-0.907, minimum 0.647) - but the partition is not one of separated clusters: PAM on the same samples reaches a
+silhouette of only 0.137 at K = 2 falling to 0.067 at K = 10 (Bray-Curtis), prediction strength falls from 0.50 (K = 2)
+to 0.19 (K = 8), and PAM at K = 10 agrees with the DMM assignment at ARI 0.17 (Bray-Curtis) / 0.19 (Jensen-Shannon).
+The components have recognisable compositions: two *Phocaeicola_A*-*Bacteroides_H* types (MT1 and MT3, 21.7% and 26.8%
+*Phocaeicola_A*), a *Faecalibacterium*-*Agathobacter* type (MT4, 13.3% and 6.4%), two *Prevotella* types (MT8 21.5%,
+MT10 51.1% *Prevotella*), Oscillospirales-rich types low in *Bacteroides* (MT2, MT6: *PeH17*, *Limivicinus*, *Faecousia*,
+*Dysosmobacter*, *Hominicoprocola*, *Vescimonas*), and a type carrying oral and aerobic genera (MT9: *Streptococcus*,
+*Veillonella_A*, *Rothia*, *Enterococcus_H*, *Haemophilus_D*). Two components track technical strata and are read with
+that in mind: MT5 holds 19.8% of the high-bloom tertile against 3.7% of the low tertile (MT4 the reverse, 5.6% vs 17.1%),
+MT9 10.6% vs 3.6%, and MT3 takes 26.1% of the 2020 samples and 16.9% of the 2021 samples against 8.5-13.3% of every earlier or later year bin [23].
 
-Projecting the ultra-processed-food share onto these components (1,508 respondents with % energy; quartile cut-points
-12.6/21.2/30.7%) showed only weak structure: the association between the UPF extremes (Q1 vs Q4) and component membership
-had Cramer's V <= 0.24 on the selection half and 0.12-0.16 on the validation half for K >= 4, with no K reaching
-significance in validation (all p >= 0.15). The pre-registered rule therefore selected K* = 10 (its maximum - the signature
-of a criterion without a clear optimum), and the merge map assigned a single component to the "UPF-low" group (MT2, odds of
-Q4 versus Q1 0.66, 95% CI 0.44-0.97; 1,252 samples) and none to "UPF-high" (largest odds ratio 1.44, CI 0.91-2.29); the
-remaining 7,875 samples are "neutral". In the validation half the final grouping did not separate Q1 from Q4 (p = 0.16).
-HEI-2010 quartiles differed modestly across the grouping (p = 0.047, V = 0.07; 21.8% of the top HEI quartile in the UPF-low
-type versus 15-16% of the other quartiles) [25]. The conclusion is that in this cohort the share of energy from
-ultra-processed food does not define discrete community types; the microbiotype labels are kept on record, and the diet
-analyses that follow treat UPF as a continuous covariate across components and enterosignatures rather than as the
-basis of a typology.
+Projecting the ultra-processed-food share onto these components (2,455 respondents with % energy; quartiles cut within
+FFQ protocol - V4 12.8/21.3/30.7, V5 23.1/33.5/42.5, mexico-V5 23.3/30.9/38.9 % energy) showed structure on the selection
+half (Cramer's V for Q1 vs Q4 0.133 at K = 2 rising to 0.218 at K = 10; chi-square p < 0.05 at K = 2-6, 9 and 10) that
+did not reproduce on the held-out half (V 0.028-0.120, p 0.17-0.79 at every K). The pre-registered rule therefore selected
+K* = 10 (its maximum) and the merge map assigned no component to either diet group: the extreme components were MT3 (odds
+of Q4 versus Q1 1.49, 95% CI 1.07-2.06) and MT2 (0.67, 0.48-0.93), both short of the 1.5-fold threshold, so all 9,127
+samples are "neutral" in this cohort [25]. HEI-2010 total and UPF % energy were weakly anticorrelated (Spearman rho =
+-0.113, n = 2,455) [24.2]. The half-split design halves an already small contrast set (about 615 respondents per half); the
+per-cluster test of step 29 below, run on all 1,229 Q1 + Q4 respondents, is the more sensitive reading of the same data.
 
 ### McCulloch-style ordination and Phenograph clusters (step 26)
 
-On the same feature set (log2 of ppm + 1), Phenograph (k = 30) partitioned the cohort into 11 clusters - nine of 407-2,143
-samples and two of 23 and 26 (modularity 0.61). Agreement with the ten DMM components was modest (adjusted Rand index 0.22):
-the graph clustering and the mixture model cut the same continuum differently, which is the expected behaviour for a
-cohort without sharply separated types. Agreement with the two-group UPF-derived labelling was 0.035. In a PERMANOVA on
-Bray-Curtis distances of log2 ppm (999 permutations, marginal terms) the UPF-low/neutral grouping explained 3.1% of
-variation, collection-year bin 2.4%, log depth 1.8% and bloom share 0.9% (all p = 0.001). The UPF-low type (MT2) is a
-high-richness Oscillospirales-dominated community: of 334 genus-type pairs with q < 0.01 and |log2FC| >= 1, 165 genera were
-enriched in it (largest fold changes in *PeH17*, *SFMI01*, *RUG13077*, *Avispirillum*, *SFLA01*, *CAG-273*, *Angelakisella*)
-and only *Ruminococcus_B* and *Otoolea* depleted [26]. The tUMAP coordinates, the saved uwot model and the ppm table are
-the basis for placing the patient cohorts on the same map.
+On the same feature set (log2 of ppm + 1), Phenograph (k = 30) partitioned the cohort into 11 clusters - nine of 308-2,091
+samples and two of 175 and 26 (modularity 0.608). Agreement with the ten DMM components was modest (adjusted Rand index
+0.204): the graph clustering and the mixture model cut the same continuum differently, the expected behaviour for a cohort
+without sharply separated types. Because the UPF-derived grouping has a single level in this cohort, the PERMANOVA on
+Bray-Curtis distances of log2 ppm (999 permutations, marginal terms, n = 9,124 with a known collection year) used the ten
+DMM components as the grouping: they explained 18.3% of variation, collection-year bin 1.9%, log depth 1.3% and bloom share
+0.6% (all p = 0.001). Of 1,326 genus-component pairs with q < 0.01 and |log2FC| >= 1, the Oscillospirales type MT2 had 167
+genera enriched and 2 depleted (largest fold changes *PeH17* +7.3, *SFMI01* +6.6, *RUG13077* +6.1, *Avispirillum* +6.1,
+*SFLA01* +5.9, *CAG-273* +5.8, *Angelakisella* +5.7; depleted *Ruminococcus_B* and *Otoolea*), while its mirror image MT3 had
+10 enriched (*Ruminococcus_B* +3.1, *Phocaeicola_A* +2.1, *Bacteroides_H* +1.4) and 150 depleted (*SFMI01* -7.1,
+*Limivicinus* -6.5, *CAG-273* -6.1, *Coprococcus_A* -5.9, *Faecousia* -5.9, *Hominicoprocola* -5.9); MT9 had 197 genera
+depleted and only six enriched (*Stenotrophomonas_A*, *Acinetobacter*, *Pseudomonas_E*, *Ruminococcus_B*, *Enterococcus_H*,
+*Escherichia*) [26]. The t-UMAP coordinates, the saved uwot model and the ppm table are the basis for placing the patient
+cohorts on the same map.
 
 ### Is there a low-K solution? (step 27)
 
-Drawn on the t-UMAP, the cohort is a single continuous cloud (with a handful of outlying samples) and the DMM components at
-every K from 2 to 10 are contiguous regions of it rather than separate islands; the partitions reshuffle as K grows (adjusted
-Rand index between consecutive K 0.49-0.76) instead of nesting. UPF % energy differs across components at K = 2-5
-(Kruskal-Wallis p = 0.0004-0.012) but only slightly: component medians range 19.7-23.9% against a cohort median of 21.2%,
-and at K = 4 the most UPF-rich component (3) holds 26.9% of the top-quartile respondents where 21.0% would be expected
-from its size, with 31.9% of its own respondents in that quartile against 25% overall (Cramer's V for Q1 vs Q4 0.06-0.14
-at every K). Measuring UPF by weight instead of energy (1,630 respondents; median 5.2% of
-all food and drink, 11.9% without beverages) does not change this: at K = 4 the component medians are 4.7-5.7% by weight
-(p = 0.001; V = 0.13) and 10.8-13.3% without beverages (p = 0.0008; V = 0.14), with the same component (3) the most
-ultra-processed on every definition and holding 27.3% (by weight) and 28.6% (without beverages) of the top-quartile
-respondents against 21.7% expected from its size; the weight
-quartiles are as evenly spread over the map as the energy quartiles. HEI-2010 differs more consistently across components (p <= 1e-4 at every K;
-medians 72.2-75.5), in keeping with diet quality tracking the Bacteroides-Prevotella-Oscillospirales gradient more than the
-ultra-processed share does. UPF quartiles and the continuous UPF share are spread evenly over the map [27]. Taken with step
-25, the AGP data support community *gradients* that correlate weakly with diet, not diet-defined community *types*; the
-coarse K = 2-4 partitions are useful descriptive strata (and transfer to the patient cohorts through the saved fits), while
-diet is modelled as a continuous covariate.
+Drawn on the t-UMAP, the cohort is a single continuous cloud with two lobes and a handful of outlying samples; the DMM
+components at every K from 2 to 10 are contiguous regions of it, and the partitions reshuffle as K grows (adjusted Rand
+index between consecutive K 0.50-0.74) rather than nesting. UPF % energy differs across components at every K
+(Kruskal-Wallis p = 1.5e-7 at K = 2, 5.6e-7 at K = 4, 3.5e-8 at K = 10; 2,455 respondents, cohort median 24.8%), as do UPF
+by weight (median 6.7% of all food and drink, 14.3% without beverages; p <= 1.3e-4 at every K) and HEI-2010 (p <= 0.0057;
+2,576 respondents). The effect is a shift of a few points: at K = 2 the two halves of the map have median UPF shares of
+26.9% (MT1, 4,600 samples) and 23.5% (MT2, 4,527) and median HEI 73.0 and 74.4; at K = 10 the range runs from 22.1% (MT2)
+to 28.9% (MT3). Cramer's V for Q1-vs-Q4 membership is 0.07-0.15 on % energy, 0.08-0.13 on % weight and 0.09-0.16 on %
+weight without beverages, rising with K [27]. The AGP data therefore support community *gradients* that correlate with diet,
+not diet-defined community *types*; the coarse partitions are useful descriptive strata (and transfer to the patient
+cohorts through the saved fits), while diet is also modelled as a continuous covariate.
 
 ### What the components eat (step 28)
 
-At K = 4 the components' median UPF shares were 19.7, 21.3, 23.9 and 21.2% of energy (Kruskal-Wallis p = 0.0004); by weight
-4.7, 5.3, 5.7 and 5.4% of all food and drink (p = 0.001) and 10.8, 11.9, 13.3 and 11.2% of food weight without beverages
-(p = 0.0008) - the same ordering on all three definitions, with component 3 the most ultra-processed. Median HEI-2010 totals
-were 74.9, 72.4, 72.9 and 75.1 (p = 1e-4). The HEI difference is carried by a few components of the index:
-total fruit (mean 80% of the maximum score in component 1 versus 71-77% in the others; p = 0.0003), whole fruit (90 vs
-83-90%; p = 2e-5), whole grains (43-52%; p = 0.007), seafood and plant proteins (86-92%; p = 0.008), refined grains
-(92-96%; p = 9e-5), sodium (25-32%; p = 0.02) and total vegetables (92-95%; p = 0.006, a difference of three points on a
-near-saturated score); greens and beans, total protein, the fatty-acid ratio and empty calories do not differ (p >= 0.06). The same pattern holds at K = 2, 3 and 10 (component 3 at K = 10, the
-*Phocaeicola*-dominated type with the lowest sodium and fruit scores, has the lowest HEI median, 71.0; component 4, 76.4).
-In short, the community gradient is accompanied by a fruit / whole-grain / sodium gradient of a few points of HEI and a
-2-4 point gradient of UPF share - real, reproducible across K, but small [28].
+At K = 4 the components' median UPF shares were 23.2, 26.2, 27.5 and 25.4% of energy (Kruskal-Wallis p = 5.6e-7); by
+weight 5.9, 7.2, 7.1 and 7.1% of all food and drink (p = 1.2e-5) and 12.9, 15.0, 15.6 and 14.5% of food weight without
+beverages (p = 1.1e-5) - the same ordering on all three definitions, with component 3 (the *Phocaeicola_A*-dominated type)
+the most ultra-processed. Median HEI-2010 totals were 74.5, 73.3, 72.8 and 74.1 (p = 0.0048). The HEI difference is carried
+by the fruit and vegetable components: total fruit scored a mean 80.6% of its maximum in component 1 and 79.4% in component
+4 against 75.0% and 72.9% in components 2 and 3, whole fruit 90.4 / 91.1 vs 86.9 / 83.9%, total vegetables 94.9 / 94.2 vs
+91.9 / 91.7%, greens and beans 88.9 / 86.8 vs 85.3 / 85.5%, seafood and plant proteins 90.6 / 91.6 vs 90.0 / 86.8%, and sodium
+(a moderation component, higher when intake is lower) 30.6 / 30.6 vs 28.5 / 27.3%; whole grains (47.8-50.9%) did not
+separate the components. At K = 10 the *Phocaeicola_A* type MT3 has the highest UPF median (28.9%) and the lowest HEI
+(71.4), the Oscillospirales type MT2 the lowest UPF (22.1%) and among the highest HEI (74.6; maximum MT4, 75.7) [28].
+
+### Per-cluster enrichment for the diet extremes (step 29)
+
+The analysis that produced the earlier enterotype result - each cluster tested for over- or under-representation of the
+top versus bottom UPF quartile - was run on every clustering (DMM K = 2..10 and Phenograph) with quartiles cut within FFQ
+protocol, Benjamini-Hochberg across the clusters of a solution and a Cochran-Mantel-Haenszel test stratified on protocol
+(and separately on collection-year bin) as the survival rule. On UPF % energy (1,229 Q1 + Q4 respondents; baseline Q4 share
+49.8%) the global chi-square was significant at K = 2 (p = 0.001, V = 0.094), 3 (0.046), 4 (0.0012, V = 0.114), 5 (0.022),
+6 (0.040), 10 (0.002, V = 0.146) and for Phenograph (0.0011, V = 0.154) but not at K = 7-9 (p 0.11-0.13). Clusters surviving
+both corrections: at K = 2 the right lobe of the map MT1 (n = 604; 54.6% Q4 / 45.4% Q1; OR 1.46, 1.17-1.83) and the left
+lobe MT2 (45.1% Q4; OR 0.68, 0.55-0.85); at K = 4 only the depleted MT1 (42.4% Q4; OR 0.64, 0.50-0.81); at K = 10 the
+Oscillospirales type MT2 (39.8% Q4 / 60.2% Q1; OR 0.63, 0.45-0.88) and the *Phocaeicola_A* type MT3 (59.6% Q4; OR 1.59,
+1.14-2.21); no Phenograph cluster survived BH (PG6 59% Q4, q = 0.059; PG9 36% Q4, q = 0.059). Measuring UPF by food weight
+without beverages strengthened the same clusters - K = 10 MT3 64.1% Q4 (OR 1.99, 1.44-2.76), Phenograph PG6 64.6% Q4
+(OR 2.04, 1.48-2.82), K = 4 MT3 58.0% (OR 1.52) and MT1 43.0% (OR 0.66) - and HEI-2010 gave the mirror image on the same
+clusters (K = 2: MT1 OR 0.64, MT2 1.56; K = 10: MT3 0.62, MT4 1.79, MT6 0.59; Phenograph PG6 0.52, PG8 0.58, PG1 1.51,
+PG3 1.55; V 0.11-0.20). Breslow-Day tests gave no evidence that the odds ratios differ between protocols (p >= 0.12 for every
+surviving cluster), although protocol and cluster are strongly associated (chi-square p 4e-7 to 7e-44), which is why the
+stratified test is the one reported. In the primary cohort, then, a UPF-rich *Phocaeicola_A*-*Bacteroides* type and a
+UPF-poor Oscillospirales type are detectable at K = 2, 4 and 10 with odds ratios of about 1.5 and 0.65, weaker than the
+1.88 / 0.53 of the earlier 14,616-sample analysis, which the sensitivity cohorts below address [29].
+
+### Sensitivity cohorts (branches `sensitivity/noabx` and `sensitivity/noabx-all`)
+
+The primary cohort applies the AGP "healthy subset" rule (BMI 18.5-30, no IBD, no diabetes, no antibiotics in the past
+year; blank answers fail) and then one sample per adult participant. The earlier enterotype analysis that motivated this project used a broader rule - every stool sample
+with no antibiotics in the past year - and found two diet-shifted clusters among 18 (OR 1.88 and 0.53). Two branches run the
+identical scripts on that broader definition: `noabx` (one sample per participant, adults 18-100; **12,238 samples**; 3,340
+UPF-scored respondents) and `noabx-all` (every sample and every age, the set of the earlier analysis; **15,478 samples**
+from 13,470 participants; 3,644 UPF-scored). Results are reported per branch and never pooled with the primary cohort.
+
+#### `noabx` (12,238 samples)
+
+The DMM again chose K = 10 by Laplace (272 lineages with prevalence >= 10%; component sizes 1,690 / 1,636 / 1,629 / 1,487 /
+1,210 / 1,065 / 1,065 / 883 / 883 / 690; 756 intermediate, 6.2%), with higher bootstrap stability than the primary cohort
+(median ARI 0.916, IQR 0.895-0.931) and the same low agreement with PAM (ARI 0.167 Bray-Curtis, 0.178 Jensen-Shannon)
+[23]. With 3,340 respondents (within-protocol cut-points V4 13.1/21.7/31.4, V5 23.6/33.7/43.5, mexico-V5 23.8/31.8/39.0
+% energy) the diet-aligned selection now reproduces on the held-out half at every K >= 2 (validation-half p = 9e-6 at K = 2,
+2.5e-6 at K = 4, 0.0011 at K = 10; V 0.15-0.19). K* = 10 (selection-half V 0.200) and the merge map assigns MT2 to
+"UPF-high" (odds of Q4 vs Q1 1.67, 95% CI 1.27-2.18; 1,636 samples) and MT3 to "UPF-low" (0.53, 0.40-0.71; 1,629 samples),
+leaving 8,973 samples neutral; the final grouping separates Q1 from Q4 on the validation half (p = 2.1e-5) and HEI-2010
+quartiles, which played no part in the selection, differ across it (p = 2.4e-4, V = 0.062) [25]. Phenograph (k = 30) found
+10 clusters (modularity 0.620; ARI vs DMM 0.244); in the PERMANOVA the three-level UPF grouping explained 6.2% of
+Bray-Curtis variation, year bin 2.4%, log depth 1.7% and bloom share 0.9% (all p = 0.001; n = 12,232). The UPF-low type is
+the high-richness Oscillospirales community (167 genera enriched, 3 depleted: *PeH17* +7.4, *SFMI01* +6.9, *RUG13077* +6.2,
+*Avispirillum* +6.1, *CAG-273* +6.1; depleted *Ruminococcus_B*, *Otoolea*, *Eggerthella*) and the UPF-high type its mirror
+image (10 enriched - *Ruminococcus_B* +3.0, *Phocaeicola_A* +2.1, *Enterocloster* +1.6, *Bacteroides_H* +1.4,
+*Blautia_A* +1.3 - and 140 depleted) [26]. Across K the UPF gradient is stronger than in the primary cohort (Kruskal-Wallis
+p = 1.5e-11 at K = 2, 5.8e-18 at K = 10; V for Q1 vs Q4 0.12-0.18): at K = 2 the two lobes have median UPF 27.9% (n 6,136)
+and 24.0% (6,102) of energy and HEI 71.6 and 73.5; at K = 10 the UPF-high type MT2 has median 31.4% of energy (9.1% of food
+weight, 18.9% without beverages; HEI 71.2) against 21.2% (5.4%, 12.2%; HEI 74.1) in the UPF-low type MT3 [27, 28].
+
+The per-cluster test (1,672 Q1 + Q4 respondents) is significant at every clustering (global p = 6.3e-7 at K = 2, 2.9e-8 at
+K = 4, 7.5e-9 at K = 10, V = 0.183; Phenograph p = 1.9e-4) and at least two clusters survive BH and the protocol-stratified
+CMH at every K: at K = 2 MT1 (n = 812; 55.9% Q4 / 44.1% Q1; OR 1.64, 1.35-1.99) and MT2 (43.6% Q4; OR 0.61, 0.50-0.74); at
+K = 4 MT1 (40.3% Q4; OR 0.55, 0.45-0.67), MT2 (57.3%; OR 1.57, 1.27-1.93) and MT3 (55.3%; OR 1.32, 1.02-1.70); at K = 10
+MT2 (62.3% Q4 / 37.7% Q1; OR 1.84, 1.40-2.42) and MT3 (34.2% / 65.8%; OR 0.48, 0.36-0.65); Phenograph PG6 (58.1% Q4;
+OR 1.55, 1.23-1.96) and PG5 (41.5%; OR 0.65, 0.52-0.81). HEI-2010 picks the same clusters in the opposite direction (K = 2:
+MT1 OR 0.57, MT2 1.75; K = 10: MT2 0.60, MT3 1.71; Phenograph PG6 0.57, PG4 1.59, PG5 1.42, PG7 0.45). Protocol and
+collection year are strongly associated with cluster membership (chi-square p ~ 1e-30 and 1e-16), but the associations hold
+within strata (CMH odds ratios within 0.03 of the crude ones; Breslow-Day p >= 0.047 for every surviving UPF % energy cluster) [29]. The odds ratios of the earlier
+analysis (1.88 and 0.53 at 18 Phenograph clusters) are thus recovered at K = 10 (1.84 and 0.48) on a cohort defined the same
+way, with the diet quartiles cut within instrument and the test stratified on it.
+
+#### `noabx-all` (15,478 samples)
+
+This branch keeps every no-antibiotic stool sample (repeat samples and all ages; 15,478 samples from 13,470 participants),
+the sample set of the earlier enterotype analysis. The DMM chose K = 10 (268 lineages; sizes 2,224 / 2,132 / 2,059 / 1,745 /
+1,515 / 1,390 / 1,300 / 1,123 / 1,126 / 864; 946 intermediate, 6.1%; bootstrap ARI median 0.941, IQR 0.917-0.950; PAM
+ARI 0.19 / 0.20) [23]. With 3,570 UPF-scored respondents (cut-points V4 13.2/21.8/31.5, V5 23.2/33.9/43.8, mexico-V5
+23.7/31.5/38.9 % energy) the diet-aligned selection reproduces on the held-out half at every K (p = 2.8e-4 at K = 2,
+1.6e-5 at K = 10; validation V 0.11-0.21) and the 90%-of-best rule stops at K* = 8 (selection-half V 0.178 against a best
+of 0.192 at K = 10): MT1 is "UPF-high" (odds of Q4 vs Q1 1.51, 95% CI 1.19-1.92; 2,739 samples) and MT3 "UPF-low" (0.56,
+0.43-0.72; 2,523 samples), 10,216 samples neutral; the grouping separates Q1 from Q4 on the validation half (p = 1.4e-4) and
+HEI quartiles differ across it (p = 0.030, V = 0.044) [25]. Phenograph splits this larger set into 19 clusters (modularity
+0.671; five of 1,596-3,994 samples, the rest 538 or fewer; ARI vs DMM 0.213); the three-level grouping explains 7.1% of Bray-Curtis
+variation (year bin 2.1%, log depth 1.7%, bloom 0.9%; all p = 0.001; n = 15,460), and the UPF-low type is again the
+Oscillospirales community (161 genera enriched - *PeH17* +7.1, *SFLA01* +6.2, *RUG13077* +6.1, *Angelakisella* +6.0,
+*SFMI01* +5.9, *Avispirillum* +5.8 - and 2 depleted, *Ruminococcus_B* and *Bifidobacterium*) with the UPF-high type its
+mirror image (21 enriched - *Ruminococcus_B* +3.8, *Otoolea* +2.2, *Phocaeicola_A* +2.0, *Enterocloster* +1.9,
+*Lawsonibacter* +1.9 - and 124 depleted) [26]. UPF % energy differs across components at every K (Kruskal-Wallis p =
+8.6e-14 at K = 2, 1.3e-21 at K = 10; cohort median 25.9%; V for Q1 vs Q4 0.13-0.19): at K = 2 the two halves have median
+UPF 24.0% (n 8,487) and 28.6% (6,991); at K = 10 the UPF-high component MT3 has median 32.0% of energy (9.5% of food weight,
+19.1% without beverages; HEI 71.4) [27, 28].
+
+The per-cluster test (1,791 Q1 + Q4 respondents; baseline Q4 share 49.9%) is significant at every clustering (global p =
+1.2e-7 at K = 2, 6.9e-8 at K = 4, 2.7e-10 at K = 10, V = 0.188; Phenograph p = 1.0e-6, V = 0.171) with two or three surviving
+clusters at every K: K = 2 MT2 (n = 792; 56.9% Q4 / 43.1% Q1; OR 1.67, 1.38-2.01) and MT1 (44.2% Q4; OR 0.60, 0.50-0.72);
+K = 4 MT1 (41.2% Q4; OR 0.57, 0.47-0.69), MT2 (57.1%; 1.53, 1.25-1.87) and MT3 (55.4%; 1.31, 1.03-1.67); K = 8 (the step-25
+K*) MT1 (60.1% Q4; OR 1.66, 1.31-2.12), MT3 (35.6%; 0.50, 0.38-0.65) and MT6 (59.1%; 1.51, 1.10-2.07); K = 10 MT3
+(65.2% Q4 / 34.8% Q1; OR 2.10, 1.60-2.75) and MT2 (33.9% / 66.1%; OR 0.47, 0.35-0.62); Phenograph PG5 (58.0% Q4; OR 1.56,
+1.26-1.93) and PG4 (35.4%; OR 0.49, 0.38-0.64). UPF by food weight without beverages gives the same clusters with larger
+effects (K = 10 MT3 66.4% Q4, OR 2.27, 1.73-2.96; MT2 OR 0.51; PG5 1.69, PG4 0.58), and HEI-2010 the mirror image (K = 2
+MT1 OR 1.76 / MT2 0.57; K = 10 MT3 0.56 / MT2 1.62 / MT9 1.89 / MT7 0.57; Phenograph PG4 1.96, PG3 1.54, PG5 0.56, PG7 0.45;
+V 0.14-0.21). Protocol-stratified odds ratios are within 0.04 of the crude ones (Breslow-Day p >= 0.048 for every surviving
+UPF % energy cluster) although protocol and year are strongly associated with cluster (chi-square p <= 1.1e-11 and <= 5.1e-8)
+[29]. On the sample set of the earlier analysis the two diet-shifted communities are therefore recovered with odds ratios
+of 2.10 and 0.47 (earlier: 1.88 and 0.53, 18 Phenograph clusters), and they persist - with the same genera and the same
+direction, smaller in size - through the one-per-participant, adults-only and healthy-subset rules.
 
 ## Notes for the manuscript
 **Relation to the earlier AGP-UPMC-bridge microbiotype map (Sept-Nov 2026).** That project embedded 25,572 AGP samples
@@ -370,7 +474,7 @@ not in the late cohort (p = 0.67), and only at p = 0.06-0.18 for the all-specime
 within patient. AGP diet data were never tested there. The present result - a weak, graded association of UPF with the
 community gradient (3% of Bray-Curtis variation for a 2-group partition; Cramer's V 0.06-0.18 for the quartile extremes) and
 no diet-defined type - is consistent with both the earlier silhouettes and a PERMANOVA F of ~3, and is the AGP counterpart of
-test (ii), which step 29 will run in the same form (UPF as a continuous term and as Q4 vs rest).
+test (ii). Run 2 sharpens it: in the primary cohort the K = 2 split of the map carries a 1.46 / 0.68 odds ratio for the UPF extremes and in the no-antibiotic cohorts the same split carries 1.6 / 0.6 (step 29) - a graded shift of the whole gradient, not a UPF-defined island.
 
 **Relation to the earlier enterotype analysis (`Enterotypes/.../phylogenetic_composition`, step 20).** That analysis
 embedded 14,616 AGP stool samples without recent antibiotics (all ages, repeat samples included; 1,607 Greengenes2
@@ -383,7 +487,7 @@ components rather than on the Phenograph clusters, and the type-defining rule (O
 than the per-cluster Fisher/CMH. With the same V (0.14-0.18 at K = 10) at n = 756 the chi-square is 15-25 (p 0.01-0.1)
 instead of 61. Run 2 removes the first difference (2,576 respondents in the primary cohort; 4,278 in `noabx`) and step 29
 runs the earlier test itself on every clustering, so the two analyses become directly comparable; the `noabx-all` branch
-reproduces the earlier sample set.
+reproduces the earlier sample set. Outcome (2026-12-13): on `noabx` the per-cluster test recovers two diet-shifted clusters at every K (K = 10: OR 1.84 and 0.48; the earlier 1.88 and 0.53), on `noabx-all` it recovers them with OR 2.10 and 0.47 at K = 10 (global p 2.7e-10) and a diet-aligned K* = 8 with a UPF-high (OR 1.51) and a UPF-low (0.56) type, and in the healthy primary cohort the same two communities are detectable with odds ratios of about 1.5 and 0.65 - the earlier finding is reproduced and shown to be weaker, not absent, under the stricter cohort rule.
 
 - Comparability: cohort rules, bloom filter, 1,250-read depth and one-sample-per-participant follow
   McDonald et al. 2018; taxonomy/phylogeny are Greengenes2 2024.09 instead of Greengenes 13_8.
@@ -391,6 +495,31 @@ reproduces the earlier sample set.
   NOVA call per food group (sensitivity variants reported); room-temperature shipping (bloom % kept as
   covariate); no quantitative cell counts; rarefaction to 1,250 reads limits richness resolution
   (sensitivity depth planned).
+
+## Appendix - how McCulloch et al. 2022 defined microbiotypes, and how this project does
+
+Built 2026-12-13 from the paper's Methods and Fig. 6 and from this project's step reports; the method references in the last column are from memory and must be verified against CrossRef before submission.
+
+| | McCulloch et al. 2022 (Nat Med 28:545), Fig. 6 / Methods p. 14 | This project (AGP-analysis run 2, steps 1-29; cohort-comparison planned)  | Method references (to verify before submission) |
+|---|---|---|---|
+| **Question asked of the AGP map** | which clusters hold more responders than non-responders (outcome) | which clusters hold more UPF-Q4 than Q1 respondents (diet); outcome comes later, per melanoma cohort, on the same map | Enterotypes / community types as units: Arumugam 2011 Nature 473:174; Costea 2018 Nat Microbiol 3:8 (continuum vs types); Knights 2014 Cell Host Microbe 16:433 |
+| **AGP samples** | ~7,000 stool samples, >= 5,000 reads, read 1 only; no health or one-per-participant rule reported | primary: 9,127 healthy adults, one per participant (BMI 18.5-30, no IBD/diabetes/antibiotics); sensitivity `noabx` 12,238 (antibiotic rule only); `noabx-all` 15,478 (every no-antibiotic stool sample, all ages) | McDonald 2018 mSystems 3:e00031-18 (AGP cohort rules: 1,250 reads, blooms, one sample per participant); Gonzalez 2018 Nat Methods 15:796 (Qiita) |
+| **Patient samples in the map** | pooled into the clustering (4 melanoma 16S cohorts + AGP clustered together) | never pooled: cohorts are placed on the saved AGP t-UMAP model and assigned to the saved DMM fit ("transfer a model, never pool features") | model transfer vs pooling: Gibbons 2018 PLoS Comput Biol 14:e1006102 (batch effects in meta-analysis); Ma 2022 Genome Biol 23:208 (MMUPHin) |
+| **Sequence processing** | Deblur for bloom correction; unique sequences with > 10 reads as reference; bwa mapping; RDP (mothur) taxonomy of each cluster's most abundant sequence | Qiita Deblur 150-nt ASVs; Amir 2017 bloom ASVs removed (top 10); >= 1,250 non-bloom reads; Greengenes2 2024.09 tips and taxonomy; rarefaction only for alpha/beta | Amir 2017 mSystems 2:e00191-16 (Deblur); Amir 2017 mSystems 2:e00199-16 (bloom correction); McDonald 2024 Nat Biotechnol 42:715 (Greengenes2); Li & Durbin 2009 Bioinformatics 25:1754 (bwa); Wang 2007 AEM 73:5261 (RDP); Schloss 2009 AEM 75:7537 (mothur) |
+| **Feature level clustered** | unique sequences (sub-genus) | genus (level 6 of GG2): 276 lineages with prevalence >= 10 % (+ "other") for DMM; log2(ppm + 1) of all genera for t-UMAP / Phenograph | McDonald 2024 Nat Biotechnol 42:715 (GG2 taxonomy, 16S-shotgun namespace); Zhu 2019 Nat Commun 10:5477 (WoL); Zhu 2022 mSystems 7:e01167-21 (Woltka) |
+| **Embedding** | t-SNE (display) | uwot t-UMAP (n_neighbors 15, spca init, seed 2138 - the JAMS_BW settings), model saved for projecting cohorts | van der Maaten & Hinton 2008 JMLR 9:2579 (t-SNE); McInnes 2018 arXiv:1802.03426 (UMAP; uwot implements it); Trinchieri lab JAMS_BW (GitHub johnmcculloch/JAMS_BW) for the tumap settings |
+| **Clustering algorithm** | PhenoGraph R v0.99.1 (kNN graph + Louvain); k not reported (JAMS default k = 30) | two: Dirichlet-multinomial mixtures (K = 1..10, Laplace, bootstrap ARI) and PhenoGraph k = 30 on the same samples | Levine 2015 Cell 162:184 (PhenoGraph); Blondel 2008 J Stat Mech P10008 (Louvain); Holmes 2012 PLoS ONE 7:e30126 (Dirichlet-multinomial mixtures) |
+| **Number of clusters** | 27 "tentative microbiotypes" - an algorithm output, not tuned | varied deliberately, "less to more": DMM K = 2..10; PhenoGraph returns 10-11 | Holmes 2012 PLoS ONE 7:e30126 (Laplace approximation for K); Ding & Schloss 2014 Nature 509:357 (DMM community types in HMP); Koren 2013 PLoS Comput Biol 9:e1002863 (clustering strength depends on method) |
+| **Merge into types** | OR of R vs NR per cluster; random-effects model (R `meta` 5.1-1, Poisson SDs) for uniformity; manual merge into 4 superclusters (Favorable 1 OR 2.75, Favorable 2 1.19, Unfavorable 1 0.75, Unfavorable 2 0.70) | OR of UPF Q4 vs Q1 per cluster; rule-based merge (OR >= 1.5 / <= 1/1.5 -> UPF-high / UPF-low / neutral) chosen on a selection half and reported on a validation half (step 25); plus the per-cluster Fisher + BH + CMH test on every clustering (step 29) | DerSimonian & Laird 1986 Control Clin Trials 7:177 (random-effects model); Balduzzi 2019 Evid Based Ment Health 22:153 (R meta); Woolf 1955 Ann Hum Genet 19:251 (log-OR CI) |
+| **Per-cluster test** | OR with random-effects heterogeneity; no multiple-testing or stratification reported | Fisher exact, Woolf CI, Wilson CI of the Q4 share, Benjamini-Hochberg across clusters, CMH stratified on FFQ protocol and on collection-year bin, Breslow-Day homogeneity | Fisher 1935 J R Stat Soc 98:39; Benjamini & Hochberg 1995 J R Stat Soc B 57:289; Cochran 1954 Biometrics 10:417 and Mantel & Haenszel 1959 J Natl Cancer Inst 22:719 (CMH); Breslow & Day 1980 IARC Sci Publ 32 (homogeneity); Wilson 1927 JASA 22:209 (proportion CI) |
+| **Confounders handled** | geography discussed (microbiotypes unevenly distributed across US states); batch handled only in the ML part (ComBat) | collection year, bloom %, depth as covariates (steps 22, 25); FFQ protocol (V4 / V5 / mexico-V5) as stratum and covariate; quartiles cut within protocol | Anderson 2001 Austral Ecol 26:32 (PERMANOVA); Oksanen et al. vegan (adonis2); Amir 2017 mSystems 2:e00199-16 (blooms); Kristal 2014 J Acad Nutr Diet 114:613 (VioScreen instrument) |
+| **Validation** | none for the clustering; ML validated leave-one-cohort-out | split-half selection / validation for the K rule; 50-bootstrap ARI for DMM stability; PAM / prediction-strength cross-check; two sensitivity cohorts run through identical code | Tibshirani & Walther 2005 J Comput Graph Stat 14:511 (prediction strength); Kaufman & Rousseeuw 1990 (PAM); Hubert & Arabie 1985 J Classif 2:193 (adjusted Rand index); Rousseeuw 1987 J Comput Appl Math 20:53 (silhouette) |
+| **Diet** | not used | NOVA UPF share (% energy, % weight, with / without beverages; 546-item key for all VioScreen protocols) and HEI-2010 with 12 components; HEI held out as an independent check of UPF-defined types | Monteiro 2019 Public Health Nutr 22:936 (NOVA); Martinez Steele 2023 Nat Food 4:445 (NOVA best practices); Guenther 2013 J Acad Nutr Diet 113:569 (HEI-2010); Kristal 2014 J Acad Nutr Diet 114:613 (VioScreen) |
+| **Taxa behind the types** | LEfSe / ANOVA on superclusters | MWU + geometric-mean log2FC per type (JAMS style, step 26); drivers per DMM component (step 23) | Segata 2011 Genome Biol 12:R60 (LEfSe); Mann & Whitney 1947 Ann Math Stat 18:50; JAMS_BW (geometric-mean log2 fold change, gtools::foldchange2logratio) |
+| **Outcome analysis (planned here)** | per-cluster OR of response pooled across cohorts | per-type OR within each cohort (PRIMM, UPMC adjuvant, UPMC advanced, MD Anderson) and random-effects meta-analysis across cohorts; McCulloch ML sequence (ComBat, k-means 150, caret RF/SVM/GLM, leave-one-cohort-out) on GG2 genus features | Johnson 2007 Biostatistics 8:118 (ComBat); Kuhn 2008 J Stat Softw 28:5 (caret); Breiman 2001 Mach Learn 45:5 (random forest); Lloyd 1982 IEEE Trans Inf Theory 28:129 (k-means); DerSimonian & Laird 1986 (meta-analysis); Ma 2022 Genome Biol 23:208 (MMUPHin) |
+| **Result so far** | 27 clusters -> 4 superclusters with ORs 0.70-2.75 for response | `noabx`: two diet-shifted clusters at every K (K = 10: OR 1.84 / 0.48, 62 % / 34 % Q4), on the left-right axis of the map; primary cohort and `noabx-all` pending | Spencer 2021 Science 374:1632 and Lee 2022 Nat Med 28:535 (diet / fibre and PD-1 response in melanoma: the outcome side this maps onto) |
+
+References are given from memory as author-year-journal pointers for review; each must be checked against the source before any of them enters METHODS_AND_RESULTS.md (the same rule already applied to the reference list there).
 
 ## References
 

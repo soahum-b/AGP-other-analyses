@@ -28,6 +28,7 @@ write.csv(data.frame(sample_name = rownames(ppm), round(ppm, 2), check.names = F
 set.seed(2138)
 emb <- uwot::tumap(L2, n_components = 2, n_neighbors = min(nrow(L2) - 1, 15), init = "spca", n_threads = threads, verbose = FALSE, ret_model = TRUE)
 coords <- data.frame(sample_name = rownames(ppm), tumap1 = emb$embedding[, 1], tumap2 = emb$embedding[, 2])
+if (file.exists(file.path(out, "tumap_model.uwot"))) file.remove(file.path(out, "tumap_model.uwot"))   # a failed earlier run leaves the file; save_uwot refuses to overwrite
 uwot::save_uwot(emb, file.path(out, "tumap_model.uwot"), unload = TRUE)
 
 # ---- 3. Phenograph (Levine et al. 2015; Rphenograph 0.99.1, k = k_pg) on the same matrix ----
@@ -36,6 +37,8 @@ pg <- Rphenograph(L2, k = k_pg)
 pg_cl <- as.integer(membership(pg[[2]]))
 names(pg_cl) <- rownames(ppm)
 coords$phenograph <- paste0("PG", pg_cl[coords$sample_name])
+# when step 25 found no diet-shifted type (one level), every grouping below uses the DMM component instead
+if (length(unique(meta$microbiotype)) < 2) { message("microbiotype has one level - using dmm_component as the grouping"); meta$microbiotype <- meta$dmm_component }
 coords$microbiotype <- meta$microbiotype; coords$dmm_component <- meta$dmm_component; coords$upf_quartile <- meta$upf_quartile
 write.csv(coords, file.path(out, "tumap_coordinates_clusters.csv"), row.names = FALSE)
 pg_sizes <- sort(table(coords$phenograph), decreasing = TRUE)

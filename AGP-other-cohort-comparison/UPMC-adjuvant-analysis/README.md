@@ -14,8 +14,11 @@ cohort's sample table and job names; step 1 is shared with the other UPMC pipeli
 | `2026-12-10-1-register-inputs` | FASTQ pairs -> MFID -> patient/time point/stool date -> patient metadata; FFQ flag; cohort-label check; nothing excluded | `upmc_samples.tsv`, raw metadata copies with checksums, codebook, report |
 | `2026-12-10-2-host-rate-qc` | human-read fraction on the first 2 M pairs per sample + read-pair counts; decides whether a host-filtering step is needed | `sample_host_rate.csv`, report |
 | `2026-12-10-3-wol2-alignment` | bowtie2 2.4.5 `--very-sensitive` vs WoLr2 -> Woltka OGU table; 5-sample pilot first (16 CPU / 100 GB / 6 h) | `alignments/`, `ogu.biom`, `sample_alignment.csv`, report |
+| `2026-12-13-4-greengenes2-genus` | WoLr2 OGU -> Greengenes2 2024.09 labels (tree tips + `wol2gg.tsv` proxies; genomes without either dropped) -> genus table; same script as PRIMM step 4 | `ogu_gg2labels.biom`, `taxonomy_gg2.tsv`, `genus_gg2.biom/.tsv`, `sample_gg2_assignment.csv`, report |
 
-Planned: 4 Greengenes2 taxonomy + genus (PRIMM step 4 script), 5 link MetaPhlAn/HUMAnN tables, 6 baseline sample per patient
+Results so far: step 3 208/208 samples aligned (median 73.4% aligned; median 3,002 OGUs per sample); step 4 GG2-assigned fraction of Woltka reads median 89.51%, min 60.55% per sample, 6,338 genus-level features.
+
+Planned: 5 harmonised metadata + link MetaPhlAn/HUMAnN tables, 6 baseline sample per patient, 7 projection onto the AGP microbiotype reference
 (decision: time point 1 = pre-treatment?), 7 harmonised metadata.
 
 Run order
@@ -51,3 +54,5 @@ is a covariate for every downstream model.
 | 2026-12-10 | Sequencing batch (file-name suffix) is recorded and carried into the harmonised metadata | 6 batch dates 2022-2025; 41 samples in the 2025 batch |
 | 2026-12-11 | Step-3 gather (Woltka) runs as a batch job via `main.py --write-gather-sbatch` | as in PRIMM: hours of streaming, not for the interactive node |
 | 2026-12-11 | Step 3 memory 120 GB per task (was 100 GB) | pilot (5 samples, 50-78% aligned, 50-65 min each) reported MaxRSS at the 100 GB cap on most tasks |
+| 2026-12-13 | Step 4 drops OGU genomes that are neither GG2 tree tips nor have a `wol2gg.tsv` proxy (about 12% of reads) rather than inventing labels | keeps the genus table on the same GG2 2024.09 vocabulary as the AGP reference; the dropped fraction is reported per sample in `sample_gg2_assignment.csv` |
+| 2026-12-13 | two SAMs with null bytes (MF0016pGTSH10d20221212, MF0059pGTSH10d20221212) moved to `alignments/corrupt-2026-12-13/` and re-aligned before the gather | the Woltka gather aborted on them; re-alignment restored 208/208 |

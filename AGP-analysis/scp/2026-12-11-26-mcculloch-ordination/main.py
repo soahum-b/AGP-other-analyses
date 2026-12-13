@@ -29,6 +29,8 @@ Outputs  ../../metadata/<step>/mcculloch/  genus_ppm.csv, tumap_coordinates_clus
                                           crosstab_phenograph_by_microbiotype.csv, permanova_microbiotype.csv, mwu_log2fc_by_microbiotype.csv,
                                           heatmap_log2fc_microbiotype.pdf, tumap_microbiotype_phenograph_upf.pdf
          ../../metadata/<step>/meta_input.csv, {commands.sh, report.md}
+Options  --write-sbatch   write run.sbatch
+         --report-only    skip Rscript when all six R outputs already exist; rebuild report.md from them
 Run      cd AGP-analysis/scp/2026-12-11-26-mcculloch-ordination
          /ihome/ddavar/sba50/.conda/envs/redbiom_env/bin/python main.py --write-sbatch && sbatch run.sbatch
 """
@@ -93,8 +95,8 @@ def year_bin(y):
 
 
 def main():
-    """Prepare inputs for R, run mcculloch.R, write the report from its tables."""
-    for p in (COUNTS, FILTER, META, RSCRIPT, "mcculloch.R"):
+    """Prepare inputs for R, run tumap_phenograph_mcculloch.R, write the report from its tables."""
+    for p in (COUNTS, FILTER, META, RSCRIPT, "tumap_phenograph_mcculloch.R"):
         if not os.path.exists(p):
             sys.exit(f"{p} not found - run steps 21, 23 and 25 first")
     os.makedirs(MC_DIR, exist_ok=True)
@@ -110,7 +112,15 @@ def main():
     counts_tsv = os.path.join(OUT_DIR, "genus_counts_input.tsv")
     with gzip.open(COUNTS, "rt") as fi, open(counts_tsv, "w") as fo:
         fo.write(fi.read())
-    run([RSCRIPT, "mcculloch.R", counts_tsv, FILTER, meta_path, MC_DIR, str(THREADS), str(PHENOGRAPH_K), str(PERMUTATIONS)], log)
+    r_outputs = [os.path.join(MC_DIR, f) for f in ("cluster_agreement.csv", "permanova_microbiotype.csv", "mwu_log2fc_by_microbiotype.csv",
+                                                    "crosstab_phenograph_by_microbiotype.csv", "tumap_coordinates_clusters.csv", "tumap_model.uwot")]
+    if "--report-only" in sys.argv[1:] and all(os.path.exists(f) for f in r_outputs):
+        # 2026-12-13: rebuild the report from an R run whose tables are complete but whose process ended non-zero
+        # (noabx-all: the script file was replaced during the rename while R was still reading it; every table and
+        # figure had been written). The R step is not repeated; the log records the skip.
+        log.write("# --report-only: R outputs present, Rscript not re-run\n")
+    else:
+        run([RSCRIPT, "tumap_phenograph_mcculloch.R", counts_tsv, FILTER, meta_path, MC_DIR, str(THREADS), str(PHENOGRAPH_K), str(PERMUTATIONS)], log)
     os.remove(counts_tsv)
 
     agree = pd.read_csv(os.path.join(MC_DIR, "cluster_agreement.csv"))
