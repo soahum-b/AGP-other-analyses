@@ -64,8 +64,9 @@ def main():
        sample_name (smallest first). The first row of each participant is the one to keep.
     3. Keep the first row per host_subject_id; the other rows are the dropped repeats.
     4. Count how often each preference decided the choice (FFQ, reads, tie-break), so the
-       report shows the rules that actually fired. Two assertions guard the result: one row
-       per participant, and every participant who had an FFQ sample still has one.
+       report shows the rules that actually fired. Two checks guard the result: one row per
+       participant (only while the rule is active - AGP_COHORT=noabx-all keeps every sample), and
+       every participant who had an FFQ sample still has one (counted per participant in both modes).
     5. Write the cohort table, the list of dropped repeats (each with the sample kept instead
        and why), the codebook, and report.md.
     """
@@ -86,14 +87,17 @@ def main():
         is_first[:] = True
     kept = ordered[is_first].copy()
     dropped = ordered[~is_first].copy()
-    # built-in checks: exactly one row per participant, and no FFQ participant lost an FFQ
+    # built-in checks (guarded 2026-12-13). "One row per participant" holds only while the rule is active, so that
+    # assertion is conditional. The FFQ check is counted at PARTICIPANT level in both modes: in the pass-through cohort
+    # (noabx-all) a participant may keep several FFQ samples, so a sample count (kept["has_ffq"].sum()) would exceed the
+    # participant count and a sample-level assert would fail although nothing was lost. Both counts go to report.md.
+    rule_active = COHORT != "noabx-all"
     n_participants = table["host_subject_id"].nunique()
     n_ffq_participants_any = table.loc[table["has_ffq"], "host_subject_id"].nunique()
-    if COHORT != "noabx-all":
+    n_ffq_participants_kept = kept.loc[kept["has_ffq"], "host_subject_id"].nunique()
+    if rule_active:
         assert len(kept) == n_participants, "cohort is not one row per participant"
-        assert int(kept["has_ffq"].sum()) == n_ffq_participants_any, "a participant with an FFQ sample lost it"
-    else:
-        assert kept.loc[kept["has_ffq"], "host_subject_id"].nunique() == n_ffq_participants_any, "a participant with an FFQ sample lost it"
+    assert n_ffq_participants_kept == n_ffq_participants_any, "a participant with an FFQ sample lost every FFQ sample"
 
     # 4. why was each repeat dropped? compare with the kept sample of the same participant
     kept_idx = kept.set_index("host_subject_id") if COHORT != "noabx-all" else kept.drop_duplicates("host_subject_id").set_index("host_subject_id")
@@ -139,8 +143,9 @@ def main():
              f"| **kept: analysis cohort, one sample per participant** | **{len(kept):,}** |", "",
              f"- participants (host_subject_id): {kept['host_subject_id'].nunique():,}" + (" (one row each)" if COHORT != "noabx-all" else f" in {len(kept):,} samples"),
              f"- participants who had more than one sample: {int((per_participant > 1).sum()):,}",
-             f"- cohort participants with an FFQ on the kept sample: {int(kept['has_ffq'].sum()):,} "
-             f"(participants with an FFQ on any sample before this step: {n_ffq_participants_any:,} - must be equal)",
+             f"- cohort participants with an FFQ on a kept sample: {n_ffq_participants_kept:,} "
+             f"(participants with an FFQ on any sample before this step: {n_ffq_participants_any:,} - must be equal; checked)"
+             + ("" if rule_active else f"; kept samples with an FFQ: {int(kept['has_ffq'].sum()):,} (several per participant possible)"),
              f"- variables with data: {n_populated:,}; empty: {n_empty:,}", "",
              "## Why repeats were dropped", "| reason | dropped samples |", "|---|---|"] + \
             [f"| {k} | {v:,} |" for k, v in reason_counts.items()] + [

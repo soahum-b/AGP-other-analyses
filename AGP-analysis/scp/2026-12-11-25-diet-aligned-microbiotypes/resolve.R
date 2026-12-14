@@ -1,12 +1,15 @@
 #!/usr/bin/env Rscript
 # Diet-aligned resolution of the DMM microbiotypes.
 #   Rscript resolve.R <dmm_fits_all_K.rds> <ffq.csv> <out_dir> <seed> <threshold>
-# ffq.csv: sample_name, upf_quartile (Q1..Q4, cut within ffq_protocol), hei_quartile (Q1..Q4 or ""), ffq_protocol, year_bin, bloom_pct, log10_depth
+# ffq.csv: sample_name, upf_quartile (Q1..Q4, cut WITHIN ffq_protocol by main.py - the UPF share is not comparable across
+#          the V4 / V5 / mexico-V5 instruments), hei_quartile (Q1..Q4 or ""), ffq_protocol, year_bin, bloom_pct, log10_depth
 # For each K the saved DMM fit gives every cohort sample its component (max posterior). Among FFQ respondents the
 # UPF extremes (Q1 vs Q4) are cross-tabulated with the components; separation metrics are computed on a random
-# half (selection half) and reported on the other half (validation half). K* = the smallest K whose selection-half
-# separation is >= threshold x the best K's. Components are then merged by UPF profile (Q4:Q1 odds ratio) into
-# three groups: UPF-high (OR >= 1.5), UPF-low (OR <= 1/1.5), neutral - the final microbiotypes.
+# half (selection half) and reported on the other half (validation half). The adjusted test is a multinomial
+# likelihood-ratio test of upf_quartile with ffq_protocol, year_bin, bloom_pct and log10_depth as covariates.
+# K* = the smallest K whose selection-half separation is >= threshold x the best K's. Components are then merged by
+# UPF profile (Q4:Q1 odds ratio) into three groups: UPF-high (OR >= 1.5), UPF-low (OR <= 1/1.5), neutral - the
+# final microbiotypes.
 suppressPackageStartupMessages({ library(DirichletMultinomial); library(nnet) })
 args <- commandArgs(trailingOnly = TRUE)
 if (length(args) != 5) stop("usage: resolve.R fits.rds ffq.csv out_dir seed threshold")
@@ -39,7 +42,7 @@ rows <- list()
 for (k in seq_along(fits)) {
   a <- assignments[[k]]
   ms <- metrics_for(a, ext[ext$half == "selection", ]); mv <- metrics_for(a, ext[ext$half == "validation", ])
-  # adjusted test: multinomial component ~ upf extreme + year_bin + bloom + depth, likelihood-ratio vs without UPF (selection half)
+  # adjusted test: multinomial component ~ upf extreme + ffq_protocol + year_bin + bloom + depth, likelihood-ratio vs without UPF (selection half)
   s <- ext[ext$half == "selection", ]; s$comp <- factor(a[s$sample_name]); s <- s[!is.na(s$comp), ]
   p_adj <- NA
   if (k > 1 && nlevels(droplevels(s$comp)) > 1) {

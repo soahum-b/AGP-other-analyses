@@ -81,20 +81,26 @@ feats <- unique(sel$feature)
 if (length(feats) >= 2) {
   mat <- sapply(types, function(t) mwu$log2fc[mwu$microbiotype == t][match(feats, mwu$feature[mwu$microbiotype == t])])
   rownames(mat) <- sub(".*;", "", feats); colnames(mat) <- types
-  pdf(file.path(out, "heatmap_log2fc_microbiotype.pdf"), width = 6, height = 3 + 0.22 * nrow(mat))
-  print(Heatmap(mat, name = "log2FC\n(geom. mean ppm+1)", col = colorRamp2(c(-4, 0, 4), c("#2166ac", "white", "#b2182b")), cluster_columns = FALSE,
-                row_names_gp = gpar(fontsize = 7), column_title = "Genera discriminating the microbiotypes (MWU q < 0.01, |log2FC| >= 1)"))
-  dev.off()
+  for (dev_ in c("pdf", "svg")) {   # 2026-12-14: every figure as PDF and SVG (text kept as text)
+    f_ <- file.path(out, paste0("heatmap_log2fc_microbiotype.", dev_))
+    if (dev_ == "pdf") pdf(f_, width = 6, height = 3 + 0.22 * nrow(mat)) else svg(f_, width = 6, height = 3 + 0.22 * nrow(mat))
+    print(Heatmap(mat, name = "log2FC\n(geom. mean ppm+1)", col = colorRamp2(c(-4, 0, 4), c("#2166ac", "white", "#b2182b")), cluster_columns = FALSE,
+                  row_names_gp = gpar(fontsize = 7), column_title = "Genera discriminating the microbiotypes (MWU q < 0.01, |log2FC| >= 1)"))
+    dev.off()
+  }
 }
 # tUMAP figures
-pdf(file.path(out, "tumap_microbiotype_phenograph_upf.pdf"), width = 15, height = 5)
-par(mfrow = c(1, 3), mar = c(4, 4, 3, 1))
 pal <- function(f) { f <- factor(f); list(col = rainbow(nlevels(f), v = 0.8)[as.integer(f)], lev = levels(f), colv = rainbow(nlevels(f), v = 0.8)) }
-for (what in c("microbiotype", "phenograph", "upf_quartile")) {
-  v <- coords[[what]]; v[v == ""] <- NA
-  p <- pal(v); plot(coords$tumap1, coords$tumap2, pch = 16, cex = 0.35, col = ifelse(is.na(v), "grey85", p$col), xlab = "tUMAP 1", ylab = "tUMAP 2", main = what)
-  if (length(p$lev) <= 12) legend("topright", legend = p$lev, col = p$colv, pch = 16, cex = 0.7, bty = "n")
+for (dev_ in c("pdf", "svg")) {   # 2026-12-14: every figure as PDF and SVG (text kept as text)
+  f_ <- file.path(out, paste0("tumap_microbiotype_phenograph_upf.", dev_))
+  if (dev_ == "pdf") pdf(f_, width = 15, height = 5) else svg(f_, width = 15, height = 5)
+  par(mfrow = c(1, 3), mar = c(4, 4, 3, 1))
+  for (what in c("microbiotype", "phenograph", "upf_quartile")) {
+    v <- coords[[what]]; v[v == ""] <- NA
+    p <- pal(v); plot(coords$tumap1, coords$tumap2, pch = 16, cex = 0.35, col = ifelse(is.na(v), "grey85", p$col), xlab = "tUMAP 1", ylab = "tUMAP 2", main = what)
+    if (length(p$lev) <= 12) legend("topright", legend = p$lev, col = p$colv, pch = 16, cex = 0.7, bty = "n")
+  }
+  dev.off()
 }
-dev.off()
 cat(sprintf("phenograph_clusters=%d ari_vs_dmm=%.3f ari_vs_final=%.3f permanova_R2_microbiotype=%.4f n_sig_features=%d\n",
             length(pg_sizes), agree$ari[1], agree$ari[2], res$R2[res$term == "microbiotype"], sum(mwu$q_bh < 0.01 & abs(mwu$log2fc) >= 1)))

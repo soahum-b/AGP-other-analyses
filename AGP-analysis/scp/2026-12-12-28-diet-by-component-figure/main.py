@@ -28,6 +28,8 @@ import sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+sys.path.insert(0, "../lib")
+from figio import save_figure  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure)
 import numpy as np
 import pandas as pd
 from scipy.stats import kruskal
@@ -65,6 +67,7 @@ def boxpanel(ax, groups, labels, colors, ylabel, title, p):
 
 
 def main():
+    figures_only = "--figures-only" in sys.argv[1:]   # 2026-12-14: redraw the figures (png/svg/pdf) only; diet_by_component.csv and report untouched
     for p in (ASSIGN, META, BOUNDS):
         if not os.path.exists(p):
             sys.exit(f"{p} not found - run steps 24 and 25 first")
@@ -121,7 +124,7 @@ def main():
         cb = fig.colorbar(im, ax=ax3, fraction=0.02, pad=0.01); cb.set_label("% of maximum score")
         n_resp = int(df.loc[df["hei_total"].notna(), col].notna().sum())
         fig.suptitle(f"Diet by DMM component, K = {k} (FFQ respondents: UPF % energy n = {int(df['upf_pct_energy'].notna().sum()):,}, UPF % weight n = {int(df['upf_pct_grams'].notna().sum()):,}, HEI n = {n_resp:,})", x=0.01, ha="left")
-        out = os.path.join(OUT_DIR, f"diet_by_component_K{k}.png"); fig.savefig(out, dpi=200); plt.close(fig); figs.append(out)
+        out = os.path.join(OUT_DIR, f"diet_by_component_K{k}.png"); save_figure(fig, out[:-4], dpi=200); plt.close(fig); figs.append(out)
         for j, m in enumerate(comps):
             row = {"K": k, "component": m, "n": int((df[col] == m).sum()), "n_upf": len(upf[j]), "upf_median": np.median(upf[j]), "upf_q25": np.percentile(upf[j], 25), "upf_q75": np.percentile(upf[j], 75),
                    "n_upf_grams": len(upf_g[j]), "upf_grams_median": np.median(upf_g[j]), "upf_grams_q25": np.percentile(upf_g[j], 25), "upf_grams_q75": np.percentile(upf_g[j], 75),
@@ -130,6 +133,9 @@ def main():
                    "p_upf_K": p_upf, "p_upf_grams_K": p_upf_g, "p_upf_grams_excl_bev_K": p_upf_gx, "p_hei_K": p_hei}
             row.update({f"pct_max_{cc[4:]}": H[i, j] for i, cc in enumerate(comp_cols)})
             rows.append(row)
+    if figures_only:
+        print(f"--figures-only: redrew {len(figs)} figures as png/svg/pdf in {OUT_DIR}; table and report untouched")
+        return
     tab = pd.DataFrame(rows); tab.to_csv(os.path.join(OUT_DIR, "diet_by_component.csv"), index=False, float_format="%.4g")
 
     lines = ["# Step 28 - diet by DMM component (UPF % energy, HEI-2010 total and components)", "",

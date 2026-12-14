@@ -1,0 +1,3 @@
+grouping,step26_levels,n_pairs,spearman_rho,max_abs_diff_log2fc,max_abs_diff_log10p,note
+final_microbiotype,UPF-high;UPF-low;neutral,804,1.0,3.62010046951744e-06,0.0005718933217906397,same grouping as step 26
+dmm_K10,UPF-high;UPF-low;neutral,0,,,,step 26 did not group by this variable - no comparison

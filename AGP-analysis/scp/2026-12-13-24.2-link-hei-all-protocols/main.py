@@ -68,7 +68,8 @@ def quartiles(values, mask):
     q = pd.Series("", index=values.index, dtype=object)
     if mask.sum() >= 4:
         cuts = values[mask].quantile([0.25, 0.5, 0.75]).values
-        q[mask] = pd.cut(values[mask], bins=[-np.inf, *cuts, np.inf], labels=["Q1", "Q2", "Q3", "Q4"]).astype(str)
+        # rank-based assignment: identical totals (repeat samples of one questionnaire) can make cut-points coincide
+        q[mask] = pd.qcut(values[mask].rank(method="first"), 4, labels=["Q1", "Q2", "Q3", "Q4"]).astype(str)
         return q, cuts
     return q, np.array([np.nan] * 3)
 

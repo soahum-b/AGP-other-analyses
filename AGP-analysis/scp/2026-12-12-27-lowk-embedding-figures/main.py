@@ -33,6 +33,8 @@ import sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+sys.path.insert(0, "../lib")
+from figio import save_figure  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure)
 import numpy as np
 import pandas as pd
 from scipy.stats import kruskal, chi2_contingency
@@ -83,6 +85,7 @@ def scatter(ax, x, y, labels, palette, title, order=None, label_medians=True):
 
 
 def main():
+    figures_only = "--figures-only" in sys.argv[1:]   # 2026-12-14: redraw the three figures (png/svg/pdf) only; tables and report untouched
     for p in (COORDS, ASSIGN, META):
         if not os.path.exists(p):
             sys.exit(f"{p} not found - run steps 25 and 26 first")
@@ -120,7 +123,7 @@ def main():
         ax.axis("off")
     fig.suptitle(f"Dirichlet-multinomial components on the t-UMAP of log2 genus ppm (AGP, n = {len(df):,}); labels at component medians", x=0.01, ha="left")
     fig.tight_layout()
-    f1 = os.path.join(OUT_DIR, "tumap_components_by_K.png"); fig.savefig(f1, dpi=200); plt.close(fig)
+    f1 = os.path.join(OUT_DIR, "tumap_components_by_K.png"); save_figure(fig, f1[:-4], dpi=200); plt.close(fig)
 
     # figure 2: phenograph, UPF quartile, HEI quartile, UPF continuous
     fig, axes = plt.subplots(1, 4, figsize=(14, 3.8))
@@ -139,7 +142,7 @@ def main():
         sp.set_visible(False)
     axes[1].legend(frameon=False, markerscale=6, loc="lower left", fontsize=6)
     fig.tight_layout()
-    f2 = os.path.join(OUT_DIR, "tumap_phenograph_upf_hei.png"); fig.savefig(f2, dpi=200); plt.close(fig)
+    f2 = os.path.join(OUT_DIR, "tumap_phenograph_upf_hei.png"); save_figure(fig, f2[:-4], dpi=200); plt.close(fig)
 
     # figure 3: UPF by weight (with and without beverages), quartiles and continuous
     fig, axes = plt.subplots(1, 4, figsize=(14, 3.8))
@@ -157,7 +160,11 @@ def main():
             sp.set_visible(False)
     axes[0].legend(frameon=False, markerscale=6, loc="lower left", fontsize=6)
     fig.tight_layout()
-    f3 = os.path.join(OUT_DIR, "tumap_upf_weight.png"); fig.savefig(f3, dpi=200); plt.close(fig)
+    f3 = os.path.join(OUT_DIR, "tumap_upf_weight.png"); save_figure(fig, f3[:-4], dpi=200); plt.close(fig)
+
+    if figures_only:
+        print(f"--figures-only: redrew {os.path.basename(f1)}, {os.path.basename(f2)}, {os.path.basename(f3)} as png/svg/pdf in {OUT_DIR}; tables and report untouched")
+        return
 
     # tables - one block per UPF definition
     rows, ksum = [], []

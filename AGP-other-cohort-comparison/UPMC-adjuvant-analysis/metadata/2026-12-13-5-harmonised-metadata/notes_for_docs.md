@@ -1,0 +1,30 @@
+# notes_for_docs - UPMC-adjuvant-analysis steps 5 and 6 (2026-12-13)
+
+All numbers below are copied from `metadata/2026-12-13-5-harmonised-metadata/report.md` [5] and `metadata/2026-12-13-6-baseline-sample/report.md` [6].
+
+## README step rows
+
+| step | decision / action | output |
+|---|---|---|
+| `2026-12-13-5-harmonised-metadata` | one row per sequenced sample: identifiers, time point, stool/regimen dates and days from treatment start, sequencing batch, step 2-4 QC columns, clinical fields recoded to the shared vocabulary (treatment, responder, PFS/OS, age, sex, flags), FFQ fields; nothing excluded | `harmonised_metadata.tsv` (cluster only), `variable_codebook.md/.csv`, `report.md`, `commands.sh` |
+| `2026-12-13-6-baseline-sample` | one sample per patient: representative run per stool (most read pairs), earliest stool per patient, kept as baseline only if collected at or before the start of the primary regimen; window flags (<= 7/14/30/60/90 d) carried for a later decision | `baseline_sample.tsv` (cluster only), `baseline_sample_ids.txt`, codebook, `report.md` |
+
+## README "Results so far"
+
+Step 5 (2026-12-13): 208 samples, 67 patients, 205 distinct MFIDs (6 rows are re-sequencing of 3 stools: `P1`/`Repeat` tags). Treatment anti-PD-1 65, other 2 (pembrolizumab + CMP-001 or V940); responder per `Response_24_months` defined for 44 of 67 (Responder 35, Non_Responder 9; 23 Censored -> empty); recurrence-free survival (source `PFS_days`/`Prog_event`, 16 events) and OS (`FollowUp_Time_days`/`Death_event`, 8 deaths) for all 67; age (median 63.6), sex (M 42, F 25), stage, PPI/H2RA (23), antibiotics (2), irAE (36) for all 67; ADI/SDI for 61; no FFQ. Fields the source lacks: best response (RECIST), BMI, FFQ. Stool collected at or before the start of the primary regimen: 3 of 208 samples (`Sample1#` median 44 d after start, range -17 to 1393). Batches: pGTSH10d20221212 112, pGTSH18d20250919 41, pGTSH15d20221212 27, pGTSH14d20240603 18, pGTSH10d20230615 10. Checks: all 208 samples carry step 2-4 QC columns; no unmapped regimen label; PFS <= OS for all; event flags agree with event dates.
+
+Step 6 (2026-12-13): 3 runs collapsed as re-sequencing (3 stools), 205 stools, 67 patients. Earliest stool per patient median 44 d after treatment start (IQR 8-149, range -17 to 1393); it is time point 1 for 63 patients and `Sample2#` for 4. Strict baseline (<= 0 d): 3 patients kept, 64 dropped; all 3 are `Sample1#`, batch pGTSH10d20221212, anti-PD-1, with responder/RFS/OS data, no FFQ. Relaxed windows: <= 7 d 16 patients (10 with responder), <= 14 d 21 (11), <= 30 d 30 (16), <= 60 d 39 (23), <= 90 d 41 (24), all 67 (44).
+
+## Decisions rows
+
+| date | decision | reason |
+|---|---|---|
+| 2026-12-13 | Step 5 harmonises to a shared vocabulary (treatment anti-PD-1 / anti-PD-1 + anti-CTLA-4 / other, with `treatment_detail` keeping anti-LAG-3 and investigational combinations apart; responder 1/0 as the source defines it; PFS/OS days + event; sex M/F; 1/0 flags); fields a source lacks stay empty and are listed in the report, never filled from a publication | one column set for UPMC-adjuvant, UPMC-advanced, PRIMM and later MD Anderson; the source's own labels are kept in `*_source_label` / `response_12m` / `response_24m` columns |
+| 2026-12-13 | `harmonised_metadata.tsv` and `baseline_sample.tsv` (UPMC) are patient-level and stay on the cluster; only report, codebook (aggregate counts, identifier and date columns excluded), commands and the kept sample-id list are mirrored to the Mac | the Mac mirror is destined for GitHub; the step-1 metadata folder was likewise never mirrored |
+| 2026-12-13 | Adjuvant responder flag = `Response_24_months` (Censored -> empty); the source's `Response_12_months` is N_A for every adjuvant patient; the PFS columns are labelled recurrence-free survival in `pfs_endpoint` | the only response definition the source gives for this cohort |
+| 2026-12-13 | Re-sequenced stools (same MFID, `P<n>`/`Repeat` tags) are collapsed in step 6 to the run with the most read pairs; the other runs are listed in `alternate_runs` | one feature vector per stool; the alternates remain in the step-5 table for a technical-replicate check |
+| 2026-12-13 | Baseline = earliest stool at or before the start of the primary regimen; `Sample1#` is NOT treated as baseline | time-point labels count stools from enrolment: `Sample1#` is a median 44 d after treatment start and EXIS/CMP patients were enrolled months to years into therapy. Only 3 of 67 patients satisfy the strict rule; choosing a relaxed window (`within_<n>d` columns) is an open project decision |
+
+## METHODS paragraph (draft)
+
+Sample metadata of the UPMC adjuvant cohort were harmonised to a vocabulary shared with the other patient cohorts (step 5 [5]): one row per sequenced FASTQ pair (208 samples, 67 patients, 205 stools), joined to the human-read fraction (step 2), WoLr2 alignment rate and OGU count (step 3) and Greengenes2-assigned fraction (step 4), with the primary regimen recoded as anti-PD-1 (65 patients) or other (2; anti-PD-1 plus an investigational agent), the responder flag taken from the source's 24-month response (44 of 67 defined), recurrence-free and overall survival in days with event flags, age, sex, stage, PPI/H2RA, antibiotic and irAE flags and neighbourhood deprivation scores (ADI, SDI; 61 of 67). The source holds no RECIST best response, BMI or dietary questionnaire for this cohort; these fields were left empty. Sequencing batch (five library dates, 2022-2025) and days from the start of the primary regimen to stool collection were derived from the file names and the regimen start date. One sample per patient was then selected (step 6 [6]) as the earliest stool, after collapsing re-sequenced stools to the run with the most read pairs, and retained as a pre-treatment baseline only when collected at or before the regimen start; this held for 3 of 67 patients (earliest stool median 44 d after start), so the pre-treatment subset of this cohort is too small for outcome models and an early-on-treatment window remains to be decided.

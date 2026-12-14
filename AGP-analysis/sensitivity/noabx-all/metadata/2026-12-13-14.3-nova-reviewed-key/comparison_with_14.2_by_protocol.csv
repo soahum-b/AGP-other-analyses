@@ -1,0 +1,4 @@
+protocol,n,median_upf_pct_energy_14.2,median_upf_pct_energy_14.3,cut_q25_14.2,cut_q50_14.2,cut_q75_14.2,cut_q25_14.3,cut_q50_14.3,cut_q75_14.3,n_quartile_changed,pct_quartile_changed,n_value_changed,median_abs_diff,max_abs_diff,spearman_rho_14.2_vs_14.3
+V4,2321,21.8,21.8,13.3,21.8,31.6,13.3,21.8,31.6,0,0.0,0,0.0,0.0,1.0
+V5,1023,33.9,33.9,23.25,33.9,43.8,23.25,33.9,43.8,0,0.0,0,0.0,0.0,1.0
+mexico-V5,300,31.55,31.55,23.68,31.55,38.92,24.2,31.55,38.23,31,10.3,232,0.45,22.4,0.9861

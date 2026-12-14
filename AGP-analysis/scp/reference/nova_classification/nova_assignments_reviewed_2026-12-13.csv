@@ -1,0 +1,46 @@
+review_id,food_code,column,food_description,protocols,nova_group,nova_group_sensitivity,confidence,is_beverage,rationale,mexicoV5_n,mexicoV5_mean_kcal_day,mexicoV5_pct_total_energy,mexicoV5_pct_consumers,V5_share,kcal_note,reviewer_decision,reviewer_comment
+1,120255,Mango_foodCode_120255,Mango,mexico-V5,1,1,high,FALSE,fresh fruit,185,19.76,0.837,54.1,not asked in V5,,,
+2,140001,Milk__semi_skimmed__Milk_as_a_beverage__foodCode_140001,Milk semi skimmed Milk as a beverage,mexico-V5,1,1,high,TRUE,"milk, as the V4 milk lines",185,11.49,0.487,11.4,not asked in V5,,,
+3,120873,Papaya_foodCode_120873,Papaya,mexico-V5,1,1,high,FALSE,fresh fruit,185,10.84,0.459,63.2,not asked in V5,,,
+4,120869,Lime_foodCode_120869,Lime,mexico-V5,1,1,high,FALSE,fresh fruit,185,7.51,0.318,93,not asked in V5,,,
+5,120872,Guava_foodCode_120872,Guava,mexico-V5,1,1,high,FALSE,fresh fruit,185,6.91,0.293,43.8,not asked in V5,,,
+6,120862,Pozole___beef/pork_soup/stew_foodCode_120862,Pozole beef/pork soup/stew,mexico-V5,1,1,low,FALSE,traditional home-cooked dish; hominy would be 3 on its own,185,6.79,0.288,48.6,not asked in V5,,3,as it is processed meat
+7,120865,Hot_chilies/peppers__fresh__packaged__or_canned__foodCode_120865,Hot chilies/peppers fresh packaged or canned,mexico-V5,1,1,medium,FALSE,fresh dominates; canned chilies in brine would be 3,185,6.3,0.267,63.8,not asked in V5,,4,packaged food and canned 
+8,120845,Natural_juices_with_sugar_foodCode_120845,Natural juices with sugar,mexico-V5,1,1,low,TRUE,freshly squeezed juice (NOVA 1) with table sugar (NOVA 2); counted with the main ingredient,185,5.21,0.221,11.9,not asked in V5,,1,freshly squuezed 
+9,120866,Vegetable_pancakes_foodCode_120866,Vegetable pancakes,mexico-V5,1,1,low,FALSE,home-prepared dish from NOVA 1/2 ingredients,185,4.64,0.197,17.3,not asked in V5,,3,pancake with pre mixed stuff
+10,120871,Fried_plantain_foodCode_120871,Fried plantain,mexico-V5,1,1,medium,FALSE,fruit fried in oil (NOVA 1 + 2 culinary preparation),185,4.17,0.177,19.5,not asked in V5,,4,processed and reused plantian 
+11,120867,Jicama_foodCode_120867,Jicama,mexico-V5,1,1,high,FALSE,fresh vegetable,185,2.65,0.112,45.9,not asked in V5,,,
+12,120027,Cantaloupe_foodCode_120027,Cantaloupe,mexico-V5,1,1,high,FALSE,fresh fruit,185,2.62,0.111,44.3,not asked in V5,,,
+13,120863,Cucumber_foodCode_120863,Cucumber,mexico-V5,1,1,high,FALSE,fresh vegetable,185,2.29,0.097,77.3,not asked in V5,,,
+14,120864,Nopales___cactus_foodCode_120864,Nopales cactus,mexico-V5,1,1,high,FALSE,fresh vegetable,185,2.25,0.095,70.8,not asked in V5,,,
+15,120849,Atole_with_whole_milk_foodCode_120849,Atole with whole milk,mexico-V5,1,1,low,TRUE,"as atole with water, milk is NOVA 1",185,1.52,0.064,5.9,not asked in V5,,1,
+16,140001,Milk__semi_skimmed__Milk_on_cold_cereal__foodCode_140001,Milk semi skimmed Milk on cold cereal,mexico-V5,1,1,high,TRUE,"milk, as the V4 milk lines",185,1.23,0.052,8.6,not asked in V5,,,
+17,140001,Milk__semi_skimmed__Milk_in_cooked_cereal__foodCode_140001,Milk semi skimmed Milk in cooked cereal,mexico-V5,1,1,high,TRUE,"milk, as the V4 milk lines",185,0.83,0.035,2.7,not asked in V5,,,
+18,120848,Atole_with_water_foodCode_120848,Atole with water,mexico-V5,1,1,low,TRUE,maize-flour drink prepared at home from NOVA 1/2 ingredients; commercial instant atole would be 4,185,0.73,0.031,4.3,not asked in V5,,1,
+19,140001,Milk__semi_skimmed__Coffee__foodCode_140001,Milk semi skimmed Coffee,mexico-V5,1,1,high,TRUE,"milk, as the V4 milk lines",185,0.62,0.026,5.9,not asked in V5,,,
+20,120870,Dry_chili_foodCode_120870,Dry chili,mexico-V5,1,1,high,FALSE,"dried vegetable, no added ingredients",185,0.52,0.022,35.1,not asked in V5,,,
+21,140001,Milk__semi_skimmed__Green__black_or_white_tea__foodCode_140001,Milk semi skimmed Green black or white tea,mexico-V5,1,1,high,TRUE,"milk, as the V4 milk lines",185,0.33,0.014,1.6,not asked in V5,,,
+22,120850,Atole_with_whole_milk_and_water_foodCode_120850,Atole with whole milk and water,mexico-V5,1,1,low,TRUE,as atole with water,185,0.26,0.011,2.2,not asked in V5,,1,
+23,120855,Atole_with_nonfat_milk_foodCode_120855,Atole with nonfat milk,mexico-V5,1,1,low,TRUE,as atole with water,185,0.23,0.01,1.6,not asked in V5,,1,
+24,140001,Milk__semi_skimmed__Milk_on_cooked_cereal__foodCode_140001,Milk semi skimmed Milk on cooked cereal,mexico-V5,1,1,high,TRUE,"milk, as the V4 milk lines",185,0.2,0.009,2.2,not asked in V5,,,
+25,140006,Atole_with_semi_skimmed__milk_and_water_foodCode_140006,Atole with semi skimmed milk and water,mexico-V5,1,1,low,TRUE,as atole with water,185,0.19,0.008,1.6,not asked in V5,,1,
+26,140005,Atole_with_semi_skimmed_milk_foodCode_140005,Atole with semi skimmed milk,mexico-V5,1,1,low,TRUE,as atole with water,185,0.11,0.004,1.1,not asked in V5,,1,
+27,140001,Milk__semi_skimmed__Iced_coffee__foodCode_140001,Milk semi skimmed Iced coffee,mexico-V5,1,1,high,TRUE,"milk, as the V4 milk lines",185,0.05,0.002,1.1,not asked in V5,,,
+28,140001,Milk__semi_skimmed__Herbal_tea__foodCode_140001,Milk semi skimmed Herbal tea,mexico-V5,1,1,high,TRUE,"milk, as the V4 milk lines",185,0.04,0.001,1.1,not asked in V5,,,
+29,120856,Atole_with_nonfat_milk_and_water_foodCode_120856,Atole with nonfat milk and water,mexico-V5,1,1,low,TRUE,as atole with water,185,0,0,0,not asked in V5,,1,
+30,120603,Decaf_coffee__not_lattes_or_mochas__foodCode_120603,Decaf coffee not lattes or mochas,V5+mexico-V5,1,1,high,TRUE,"coffee infusion, as the V4 coffee line",185,,,,"asked in V5, grams only (no kcal column)","column exists only in the grams tables (V5, mexico-V5), no kcal column - share not obtainable",,
+31,120603,Decaf_iced_coffee_foodCode_120603,Decaf iced coffee,V5+mexico-V5,1,1,high,TRUE,"coffee infusion, as the V4 coffee line",185,,,,"asked in V5, grams only (no kcal column)","column exists only in the grams tables (V5, mexico-V5), no kcal column - share not obtainable",,
+32,120246,Vegetable_shortening__Fat_used_in_cooking__foodCode_120246,Vegetable shortening Fat used in cooking,mexico-V5,2,2,low,FALSE,culinary fat (NOVA 2); hydrogenated shortenings are also listed as NOVA 4 markers,185,2.55,0.108,8.1,not asked in V5,,1,processed fat
+33,140004,Semi_skimmed_milk__Latte__cappuccino_and_mocha__foodCode_140004,Semi skimmed milk Latte cappuccino and mocha,mexico-V5,3,3,low,TRUE,"as the V4 latte / mocha lines (3, low)",185,8.28,0.351,11.4,not asked in V5,,3,
+34,140002,Semi_skimmed_milk__Decaf_latte__cappuccino_and_mocha__foodCode_140002,Semi skimmed milk Decaf latte cappuccino and mocha,mexico-V5,3,3,low,TRUE,"as the V4 latte / mocha lines (3, low)",185,1.73,0.073,6.5,not asked in V5,,3,
+35,140003,Semi_skimmed_milk__Hot_chocolate__foodCode_140003,Semi skimmed milk Hot chocolate,mexico-V5,3,3,low,TRUE,"as the V4 latte / mocha / hot chocolate lines (3, low)",185,1.09,0.046,5.9,not asked in V5,,1,pre mixed / homogenized milk
+36,120860,Dried_beef__machaca__foodCode_120860,Dried beef machaca,mexico-V5,3,3,medium,FALSE,salted dried meat = processed food,185,0.69,0.029,9.7,not asked in V5,,3,
+37,120861,Dried_fish__charalitos__cod__foodCode_120861,Dried fish charalitos cod,mexico-V5,3,3,medium,FALSE,salted dried fish = processed food,185,0.12,0.005,4.9,not asked in V5,,3,
+38,120843,Japanese_nuts_foodCode_120843,Japanese nuts,mexico-V5,4,4,medium,FALSE,"flour-coated, flavoured peanuts (cacahuates japoneses) are an industrial snack",185,14.22,0.603,40,not asked in V5,,1,un processed and natural ingredients ( 1) 
+39,120846,Yogurt_drink___with_fruit__whole_milk__foodCode_120846,Yogurt drink with fruit whole milk,mexico-V5,4,4,medium,TRUE,sweetened/flavoured dairy drinks,185,6.54,0.277,10.8,not asked in V5,,1,un processed and natural ingredients ( 1) 
+40,120844,Fruit_nectars_foodCode_120844,Fruit nectars,mexico-V5,4,4,medium,TRUE,commercial fruit nectars are reconstituted juice with added sugar and additives,185,6.06,0.257,11.4,not asked in V5,,4,
+41,120874,Marshmallow_sweets_foodCode_120874,Marshmallow sweets,mexico-V5,4,4,high,FALSE,confectionery,185,5.06,0.214,23.8,not asked in V5,,,
+42,120847,Yogurt_drink___low_fat_with_fruit__vitalinea_fruit__alpura_light__lala_light__foodCode_120847,Yogurt drink low fat with fruit vitalinea fruit alpura light lala light,mexico-V5,4,4,medium,TRUE,branded sweetened/flavoured dairy drinks,185,4.48,0.19,10.3,not asked in V5,,4,
+43,120868,Hot_sauce_foodCode_120868,Hot sauce,mexico-V5,4,4,low,FALSE,bottled commercial sauces are NOVA 4; home-made salsa would be 1-3 (the V4 salsa line is 3),185,0.48,0.021,50.8,not asked in V5,,4,pre mixed -- UPF
+44,120858,Atole_made_with_nondairy_milk_and_water_foodCode_120858,Atole made with nondairy milk and water,mexico-V5,4,4,low,TRUE,as atole with nondairy milk,185,0.06,0.003,0.5,not asked in V5,,1, as it is from plant based souces
+45,120857,Atole_with_nondairy_milk_foodCode_120857,Atole with nondairy milk,mexico-V5,4,4,low,TRUE,plant-based milks are formulated products (same as fortified soy / rice milk in the V4 key),185,0,0,0,not asked in V5,,1,home made 

@@ -1,75 +1,75 @@
 # AGP metadata codebook - sequenced samples
 
-All counts are over n = 36,586 samples.
+All counts are over n = 36,490 samples.
 Blank = missing after removing Qiita missing codes.
 
 ### sample_name
 
-non-missing: 36,586 of 36,586 (100.0%); distinct values: 36,586
+non-missing: 36,490 of 36,490 (100.0%); distinct values: 36,490
 
-| response (top 10 of 36,586) | n |
+| response (top 10 of 36,490) | n |
 |---|---|
 | 10317.000001000 | 1 |
-| 10317.000108594 | 1 |
-| 10317.000108582 | 1 |
-| 10317.000108583 | 1 |
-| 10317.000108584 | 1 |
-| 10317.000108586 | 1 |
-| 10317.000108587 | 1 |
-| 10317.000108592 | 1 |
-| 10317.000108595 | 1 |
-| 10317.000108580 | 1 |
+| 10317.000108510 | 1 |
+| 10317.000108502 | 1 |
+| 10317.000108503 | 1 |
+| 10317.000108504 | 1 |
+| 10317.000108506 | 1 |
+| 10317.000108508 | 1 |
+| 10317.000108509 | 1 |
+| 10317.000108511 | 1 |
+| 10317.000108500 | 1 |
 
 ### acid_reflux
 
-non-missing: 20,484 of 36,586 (56.0%); distinct values: 4
+non-missing: 20,480 of 36,490 (56.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 16,212 |
+| I do not have this condition | 16,208 |
 | Diagnosed by a medical professional (doctor, physician assistant) | 3,275 |
 | Self-diagnosed | 938 |
 | Diagnosed by an alternative medicine practitioner | 59 |
 
 ### acne_medication
 
-non-missing: 30,362 of 36,586 (83.0%); distinct values: 2
+non-missing: 30,342 of 36,490 (83.2%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 29,699 |
+| No | 29,679 |
 | Yes | 663 |
 
 ### add_adhd
 
-non-missing: 25,521 of 36,586 (69.8%); distinct values: 4
+non-missing: 25,451 of 36,490 (69.7%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 23,012 |
-| Self-diagnosed | 1,233 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 1,186 |
+| I do not have this condition | 22,951 |
+| Self-diagnosed | 1,230 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 1,180 |
 | Diagnosed by an alternative medicine practitioner | 90 |
 
 ### age_cat
 
-non-missing: 30,385 of 36,586 (83.1%); distinct values: 9
+non-missing: 30,314 of 36,490 (83.1%); distinct values: 9
 
 | response | n |
 |---|---|
-| 30s | 5,870 |
-| 50s | 5,774 |
-| 40s | 5,703 |
-| 60s | 5,335 |
-| 20s | 3,568 |
-| 70+ | 1,985 |
-| child | 1,095 |
-| teen | 715 |
+| 30s | 5,863 |
+| 50s | 5,758 |
+| 40s | 5,694 |
+| 60s | 5,312 |
+| 20s | 3,567 |
+| 70+ | 1,972 |
+| child | 1,094 |
+| teen | 714 |
 | baby | 340 |
 
 ### age_years
 
-non-missing: 2 of 36,586 (0.0%); distinct values: 2
+non-missing: 2 of 36,490 (0.0%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -78,48 +78,48 @@ non-missing: 2 of 36,586 (0.0%); distinct values: 2
 
 ### alcohol_consumption
 
-non-missing: 30,799 of 36,586 (84.2%); distinct values: 2
+non-missing: 30,728 of 36,490 (84.2%); distinct values: 2
 
 | response | n |
 |---|---|
-| Yes | 23,129 |
-| No | 7,670 |
+| Yes | 23,082 |
+| No | 7,646 |
 
 ### alcohol_frequency
 
-non-missing: 30,799 of 36,586 (84.2%); distinct values: 5
+non-missing: 30,728 of 36,490 (84.2%); distinct values: 5
 
 | response | n |
 |---|---|
-| Rarely (a few times/month) | 8,256 |
-| Never | 7,670 |
-| Occasionally (1-2 times/week) | 6,740 |
-| Regularly (3-5 times/week) | 5,406 |
-| Daily | 2,727 |
+| Rarely (a few times/month) | 8,229 |
+| Never | 7,646 |
+| Occasionally (1-2 times/week) | 6,731 |
+| Regularly (3-5 times/week) | 5,399 |
+| Daily | 2,723 |
 
 ### alcohol_types
 
-non-missing: 277 of 36,586 (0.8%); distinct values: 23
+non-missing: 268 of 36,490 (0.7%); distinct values: 23
 
 | response | n |
 |---|---|
-| ['Unspecified'] | 75 |
-| ['Beer/Cider', 'Red wine'] | 23 |
+| ['Unspecified'] | 72 |
+| ['Beer/Cider', 'Red wine'] | 22 |
 | ['Red wine'] | 21 |
 | ['Red wine', 'White wine'] | 19 |
 | ['Beer/Cider', 'Red wine', 'White wine'] | 18 |
 | ['Beer/Cider'] | 18 |
-| ['Beer/Cider', 'Red wine', 'Spirits/hard alcohol', 'White wine'] | 17 |
-| ['Spirits/hard alcohol'] | 11 |
+| ['Beer/Cider', 'Red wine', 'Spirits/hard alcohol', 'White wine'] | 16 |
 | ['Beer/Cider', 'Red wine', 'Sour beers', 'Spirits/hard alcohol', 'White wine'] | 11 |
+| ['Spirits/hard alcohol'] | 10 |
 | ['Beer/Cider', 'Red wine', 'Spirits/hard alcohol'] | 9 |
 | ['Red wine', 'Spirits/hard alcohol'] | 8 |
 | ['Beer/Cider', 'Spirits/hard alcohol'] | 8 |
 | ['Beer/Cider', 'White wine'] | 8 |
 | ['Red wine', 'Spirits/hard alcohol', 'White wine'] | 7 |
 | ['Spirits/hard alcohol', 'White wine'] | 7 |
-| ['White wine'] | 5 |
 | ['Beer/Cider', 'Red wine', 'Sour beers', 'White wine'] | 2 |
+| ['White wine'] | 2 |
 | ['Beer/Cider', 'Sour beers', 'Spirits/hard alcohol'] | 2 |
 | ['Beer/Cider', 'Red wine', 'Sour beers'] | 2 |
 | ['Beer/Cider', 'Red wine', 'Sour beers', 'Spirits/hard alcohol'] | 2 |
@@ -129,7 +129,7 @@ non-missing: 277 of 36,586 (0.8%); distinct values: 23
 
 ### alcohol_types_beercider
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -139,7 +139,7 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### alcohol_types_red_wine
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -149,7 +149,7 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### alcohol_types_sour_beers
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -159,7 +159,7 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### alcohol_types_spiritshard_alcohol
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -169,7 +169,7 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### alcohol_types_unspecified
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -179,178 +179,178 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### alcohol_types_v2_beer
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 4
+non-missing: 827 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 539 |
-| true | 294 |
-| FALSE | 48 |
+| false | 474 |
+| true | 280 |
+| FALSE | 47 |
 | TRUE | 26 |
 
 ### alcohol_types_v2_fortified_wine
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 3
+non-missing: 827 of 36,490 (2.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 827 |
-| FALSE | 74 |
+| false | 748 |
+| FALSE | 73 |
 | true | 6 |
 
 ### alcohol_types_v2_hard_cider
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 4
+non-missing: 827 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 759 |
-| true | 74 |
-| FALSE | 68 |
+| false | 683 |
+| true | 71 |
+| FALSE | 67 |
 | TRUE | 6 |
 
 ### alcohol_types_v2_hard_kombucha
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 4
+non-missing: 827 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 792 |
-| FALSE | 72 |
-| true | 41 |
+| false | 716 |
+| FALSE | 71 |
+| true | 38 |
 | TRUE | 2 |
 
 ### alcohol_types_v2_hard_seltzer
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 4
+non-missing: 827 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 779 |
-| FALSE | 72 |
-| true | 54 |
+| false | 703 |
+| FALSE | 71 |
+| true | 51 |
 | TRUE | 2 |
 
 ### alcohol_types_v2_hard_tea
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 3
+non-missing: 827 of 36,490 (2.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 825 |
-| FALSE | 74 |
+| false | 746 |
+| FALSE | 73 |
 | true | 8 |
 
 ### alcohol_types_v2_malt_liquor
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 3
+non-missing: 827 of 36,490 (2.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 830 |
-| FALSE | 74 |
+| false | 751 |
+| FALSE | 73 |
 | true | 3 |
 
 ### alcohol_types_v2_mead
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 3
+non-missing: 827 of 36,490 (2.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 822 |
-| FALSE | 74 |
+| false | 743 |
+| FALSE | 73 |
 | true | 11 |
 
 ### alcohol_types_v2_red_wine
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 4
+non-missing: 827 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 454 |
-| true | 379 |
-| FALSE | 38 |
+| false | 412 |
+| true | 342 |
+| FALSE | 37 |
 | TRUE | 36 |
 
 ### alcohol_types_v2_rose_wine
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 4
+non-missing: 827 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 749 |
-| true | 84 |
-| FALSE | 71 |
+| false | 675 |
+| true | 79 |
+| FALSE | 70 |
 | TRUE | 3 |
 
 ### alcohol_types_v2_sake
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 4
+non-missing: 827 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 793 |
-| FALSE | 71 |
-| true | 40 |
+| false | 717 |
+| FALSE | 70 |
+| true | 37 |
 | TRUE | 3 |
 
 ### alcohol_types_v2_sour_beer
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 4
+non-missing: 827 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 791 |
-| FALSE | 72 |
+| false | 712 |
+| FALSE | 71 |
 | true | 42 |
 | TRUE | 2 |
 
 ### alcohol_types_v2_sparkling_wine
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 4
+non-missing: 827 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 722 |
-| true | 111 |
-| FALSE | 69 |
+| false | 650 |
+| true | 104 |
+| FALSE | 68 |
 | TRUE | 5 |
 
 ### alcohol_types_v2_spiritsliquorshard_alcohol
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 4
+non-missing: 827 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 551 |
-| true | 282 |
-| FALSE | 55 |
+| false | 495 |
+| true | 259 |
+| FALSE | 54 |
 | TRUE | 19 |
 
 ### alcohol_types_v2_unspecified
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 3
+non-missing: 827 of 36,490 (2.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 832 |
-| FALSE | 74 |
+| false | 753 |
+| FALSE | 73 |
 | true | 1 |
 
 ### alcohol_types_v2_white_wine
 
-non-missing: 907 of 36,586 (2.5%); distinct values: 4
+non-missing: 827 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 589 |
-| true | 244 |
-| FALSE | 51 |
+| false | 537 |
+| true | 217 |
+| FALSE | 50 |
 | TRUE | 23 |
 
 ### alcohol_types_white_wine
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -360,72 +360,72 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### allergic_to_i_have_no_food_allergies_that_i_know_of
 
-non-missing: 31,848 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,769 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| true | 17,327 |
-| false | 14,446 |
-| TRUE | 60 |
+| true | 17,268 |
+| false | 14,427 |
+| TRUE | 59 |
 | FALSE | 15 |
 
 ### allergic_to_peanuts
 
-non-missing: 31,848 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,769 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,260 |
-| true | 513 |
-| FALSE | 73 |
+| false | 31,183 |
+| true | 512 |
+| FALSE | 72 |
 | TRUE | 2 |
 
 ### allergic_to_shellfish
 
-non-missing: 31,848 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,769 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,142 |
-| true | 631 |
-| FALSE | 71 |
+| false | 31,066 |
+| true | 629 |
+| FALSE | 70 |
 | TRUE | 4 |
 
 ### allergic_to_tree_nuts
 
-non-missing: 31,848 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,769 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,292 |
+| false | 31,214 |
 | true | 481 |
-| FALSE | 73 |
+| FALSE | 72 |
 | TRUE | 2 |
 
 ### allergic_to_unspecified
 
-non-missing: 31,848 of 36,586 (87.0%); distinct values: 3
+non-missing: 31,769 of 36,490 (87.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 22,180 |
+| false | 22,102 |
 | true | 9,593 |
-| FALSE | 75 |
+| FALSE | 74 |
 
 ### alzheimers
 
-non-missing: 25,821 of 36,586 (70.6%); distinct values: 4
+non-missing: 25,752 of 36,490 (70.6%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 25,719 |
+| I do not have this condition | 25,650 |
 | Diagnosed by a medical professional (doctor, physician assistant) | 80 |
 | Self-diagnosed | 16 |
 | Diagnosed by an alternative medicine practitioner | 6 |
 
 ### animal_gender
 
-non-missing: 18 of 36,586 (0.0%); distinct values: 2
+non-missing: 18 of 36,490 (0.0%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -434,7 +434,7 @@ non-missing: 18 of 36,586 (0.0%); distinct values: 2
 
 ### animal_origin
 
-non-missing: 18 of 36,586 (0.0%); distinct values: 4
+non-missing: 18 of 36,490 (0.0%); distinct values: 4
 
 | response | n |
 |---|---|
@@ -445,7 +445,7 @@ non-missing: 18 of 36,586 (0.0%); distinct values: 4
 
 ### animal_type
 
-non-missing: 19 of 36,586 (0.1%); distinct values: 3
+non-missing: 19 of 36,490 (0.1%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -455,337 +455,337 @@ non-missing: 19 of 36,586 (0.1%); distinct values: 3
 
 ### anonymized_name
 
-non-missing: 36,074 of 36,586 (98.6%); distinct values: 35,953
+non-missing: 35,994 of 36,490 (98.6%); distinct values: 35,873
 
-| response (top 10 of 35,953) | n |
+| response (top 10 of 35,873) | n |
 |---|---|
 | BLANK236.4A | 32 |
 | BLANK245.1A | 8 |
 | blank275.2F | 4 |
-| BLANK2.2D | 3 |
-| BLANK2.2E | 3 |
-| BLANK2.2B | 3 |
-| BLANK2.2G | 3 |
-| BLANK2.2H | 3 |
-| BLANK2.2F | 3 |
+| BLANK3.3C | 3 |
+| BLANK3.3D | 3 |
 | BLANK2.2A | 3 |
+| BLANK2.2B | 3 |
+| BLANK2.2C | 3 |
+| BLANK3.3B | 3 |
+| BLANK2.2D | 3 |
 
 ### antibiotic_history
 
-non-missing: 30,651 of 36,586 (83.8%); distinct values: 5
+non-missing: 30,580 of 36,490 (83.8%); distinct values: 5
 
 | response | n |
 |---|---|
-| I have not taken antibiotics in the past year. | 20,099 |
-| Year | 4,522 |
-| 6 months | 3,970 |
-| Month | 1,373 |
-| Week | 687 |
+| I have not taken antibiotics in the past year. | 20,050 |
+| Year | 4,513 |
+| 6 months | 3,962 |
+| Month | 1,371 |
+| Week | 684 |
 
 ### app_tracker_activityexercise
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| true | 446 |
-| false | 393 |
-| FALSE | 46 |
+| true | 405 |
+| false | 355 |
+| FALSE | 45 |
 | TRUE | 28 |
 
 ### app_tracker_diet
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 711 |
-| true | 128 |
-| FALSE | 62 |
+| false | 645 |
+| true | 115 |
+| FALSE | 61 |
 | TRUE | 12 |
 
 ### app_tracker_i_do_not_track_any_of_my_activities
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 559 |
-| true | 280 |
+| false | 504 |
+| true | 256 |
 | FALSE | 41 |
-| TRUE | 33 |
+| TRUE | 32 |
 
 ### app_tracker_sleep
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 514 |
-| true | 325 |
-| FALSE | 51 |
+| false | 469 |
+| true | 291 |
+| FALSE | 50 |
 | TRUE | 23 |
 
 ### app_tracker_unspecified
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 3
+non-missing: 833 of 36,490 (2.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 835 |
-| FALSE | 74 |
+| false | 756 |
+| FALSE | 73 |
 | true | 4 |
 
 ### appendix_removed
 
-non-missing: 30,692 of 36,586 (83.9%); distinct values: 3
+non-missing: 30,621 of 36,490 (83.9%); distinct values: 3
 
 | response | n |
 |---|---|
-| No | 27,530 |
-| Yes | 3,020 |
+| No | 27,467 |
+| Yes | 3,012 |
 | Not sure | 142 |
 
 ### artificial_beverage_consumption
 
-non-missing: 288 of 36,586 (0.8%); distinct values: 6
+non-missing: 272 of 36,490 (0.7%); distinct values: 6
 
 | response | n |
 |---|---|
-| 8-12 fl oz (237-355 ml) | 108 |
-| 4-8 fl oz (118-237 ml) | 74 |
-| <4 fl oz (<118 ml) | 44 |
-| 12-16 fl oz (355-473 ml) | 44 |
+| 8-12 fl oz (237-355 ml) | 101 |
+| 4-8 fl oz (118-237 ml) | 71 |
+| 12-16 fl oz (355-473 ml) | 43 |
+| <4 fl oz (<118 ml) | 41 |
 | 16-20 fl oz (473-591 ml) | 10 |
-| >20 fl oz (>591 ml) | 8 |
+| >20 fl oz (>591 ml) | 6 |
 
 ### artificial_gi_disorder_types_constipation
 
-non-missing: 2,345 of 36,586 (6.4%); distinct values: 3
+non-missing: 2,299 of 36,490 (6.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 2,264 |
-| FALSE | 74 |
+| false | 2,219 |
+| FALSE | 73 |
 | true | 7 |
 
 ### artificial_gi_disorder_types_diarrhea
 
-non-missing: 2,345 of 36,586 (6.4%); distinct values: 3
+non-missing: 2,299 of 36,490 (6.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 2,257 |
-| FALSE | 74 |
-| true | 14 |
+| false | 2,213 |
+| FALSE | 73 |
+| true | 13 |
 
 ### artificial_gi_disorder_types_soft_stools
 
-non-missing: 2,345 of 36,586 (6.4%); distinct values: 4
+non-missing: 2,299 of 36,490 (6.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 2,245 |
-| FALSE | 73 |
-| true | 26 |
+| false | 2,202 |
+| FALSE | 72 |
+| true | 24 |
 | TRUE | 1 |
 
 ### artificial_gi_disorder_types_stomachache
 
-non-missing: 2,345 of 36,586 (6.4%); distinct values: 4
+non-missing: 2,299 of 36,490 (6.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 2,246 |
-| FALSE | 71 |
-| true | 25 |
+| false | 2,203 |
+| FALSE | 70 |
+| true | 23 |
 | TRUE | 3 |
 
 ### artificial_gi_disorder_types_unspecified
 
-non-missing: 2,345 of 36,586 (6.4%); distinct values: 3
+non-missing: 2,299 of 36,490 (6.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 2,270 |
-| FALSE | 74 |
+| false | 2,225 |
+| FALSE | 73 |
 | true | 1 |
 
 ### artificial_gi_disorders
 
-non-missing: 609 of 36,586 (1.7%); distinct values: 2
+non-missing: 588 of 36,490 (1.6%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 539 |
-| Yes | 70 |
+| No | 521 |
+| Yes | 67 |
 
 ### artificial_sweetener_types_acesulfame_potassium
 
-non-missing: 870 of 36,586 (2.4%); distinct values: 4
+non-missing: 792 of 36,490 (2.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 777 |
-| FALSE | 73 |
-| true | 19 |
+| false | 701 |
+| FALSE | 72 |
+| true | 18 |
 | TRUE | 1 |
 
 ### artificial_sweetener_types_aspartame
 
-non-missing: 870 of 36,586 (2.4%); distinct values: 4
+non-missing: 792 of 36,490 (2.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 707 |
-| true | 89 |
-| FALSE | 65 |
+| false | 636 |
+| true | 83 |
+| FALSE | 64 |
 | TRUE | 9 |
 
 ### artificial_sweetener_types_monk_fruit
 
-non-missing: 870 of 36,586 (2.4%); distinct values: 4
+non-missing: 792 of 36,490 (2.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 708 |
-| true | 88 |
-| FALSE | 65 |
+| false | 637 |
+| true | 82 |
+| FALSE | 64 |
 | TRUE | 9 |
 
 ### artificial_sweetener_types_saccharin
 
-non-missing: 870 of 36,586 (2.4%); distinct values: 4
+non-missing: 792 of 36,490 (2.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 783 |
-| FALSE | 73 |
+| false | 706 |
+| FALSE | 72 |
 | true | 13 |
 | TRUE | 1 |
 
 ### artificial_sweetener_types_stevia
 
-non-missing: 870 of 36,586 (2.4%); distinct values: 4
+non-missing: 792 of 36,490 (2.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 639 |
-| true | 157 |
-| FALSE | 67 |
+| false | 573 |
+| true | 146 |
+| FALSE | 66 |
 | TRUE | 7 |
 
 ### artificial_sweetener_types_sucralose
 
-non-missing: 870 of 36,586 (2.4%); distinct values: 4
+non-missing: 792 of 36,490 (2.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 718 |
-| true | 78 |
-| FALSE | 72 |
+| false | 644 |
+| true | 75 |
+| FALSE | 71 |
 | TRUE | 2 |
 
 ### artificial_sweetener_types_sugar_alcohols_sorbitol_xylitol_lactitol_mannitol_erythritol_and_maltitol
 
-non-missing: 870 of 36,586 (2.4%); distinct values: 4
+non-missing: 792 of 36,490 (2.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 698 |
-| true | 98 |
-| FALSE | 65 |
+| false | 628 |
+| true | 91 |
+| FALSE | 64 |
 | TRUE | 9 |
 
 ### artificial_sweetener_types_unspecified
 
-non-missing: 870 of 36,586 (2.4%); distinct values: 3
+non-missing: 792 of 36,490 (2.2%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 786 |
-| FALSE | 74 |
+| false | 709 |
+| FALSE | 73 |
 | true | 10 |
 
 ### artificial_sweeteners
 
-non-missing: 21,416 of 36,586 (58.5%); distinct values: 5
+non-missing: 21,347 of 36,490 (58.5%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 15,077 |
-| Rarely (a few times/month) | 3,207 |
-| Occasionally (1-2 times/week) | 1,302 |
-| Daily | 933 |
-| Regularly (3-5 times/week) | 897 |
+| Never | 15,024 |
+| Rarely (a few times/month) | 3,203 |
+| Occasionally (1-2 times/week) | 1,301 |
+| Daily | 926 |
+| Regularly (3-5 times/week) | 893 |
 
 ### artificial_sweeteners_food
 
-non-missing: 1,324 of 36,586 (3.6%); distinct values: 5
+non-missing: 1,255 of 36,490 (3.4%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 745 |
-| Rarely (a few times/month) | 336 |
-| Occasionally (1-2 times/week) | 128 |
-| Regularly (3-5 times/week) | 65 |
-| Daily | 50 |
+| Never | 692 |
+| Rarely (a few times/month) | 328 |
+| Occasionally (1-2 times/week) | 125 |
+| Regularly (3-5 times/week) | 64 |
+| Daily | 46 |
 
 ### asd
 
-non-missing: 25,703 of 36,586 (70.3%); distinct values: 4
+non-missing: 25,633 of 36,490 (70.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 24,889 |
+| I do not have this condition | 24,820 |
 | Diagnosed by a medical professional (doctor, physician assistant) | 537 |
-| Self-diagnosed | 246 |
+| Self-diagnosed | 245 |
 | Diagnosed by an alternative medicine practitioner | 31 |
 
 ### atypical_sleep_time
 
-non-missing: 1,355 of 36,586 (3.7%); distinct values: 2
+non-missing: 1,284 of 36,490 (3.5%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 1,276 |
-| Yes | 79 |
+| No | 1,207 |
+| Yes | 77 |
 
 ### atypical_sleep_time_how_long
 
-non-missing: 8 of 36,586 (0.0%); distinct values: 2
+non-missing: 6 of 36,490 (0.0%); distinct values: 2
 
 | response | n |
 |---|---|
-| More than 1 year | 6 |
+| More than 1 year | 4 |
 | Less than 1 year | 2 |
 
 ### autoimmune
 
-non-missing: 25,594 of 36,586 (70.0%); distinct values: 4
+non-missing: 25,524 of 36,490 (69.9%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 22,211 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 3,033 |
+| I do not have this condition | 22,156 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 3,019 |
 | Self-diagnosed | 218 |
-| Diagnosed by an alternative medicine practitioner | 132 |
+| Diagnosed by an alternative medicine practitioner | 131 |
 
 ### beet_frequency
 
-non-missing: 5,519 of 36,586 (15.1%); distinct values: 5
+non-missing: 5,450 of 36,490 (14.9%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 2,998 |
-| Rarely (less than once/week) | 1,949 |
-| Occasionally (1-2 times/week) | 442 |
-| Regularly (3-5 times/week) | 100 |
-| Daily | 30 |
+| Never | 2,972 |
+| Rarely (less than once/week) | 1,920 |
+| Occasionally (1-2 times/week) | 432 |
+| Regularly (3-5 times/week) | 98 |
+| Daily | 28 |
 
 ### birth_year
 
-non-missing: 30,677 of 36,586 (83.8%); distinct values: 100
+non-missing: 30,606 of 36,490 (83.9%); distinct values: 100
 
 | statistic | n |
 |---|---|
@@ -798,18 +798,18 @@ non-missing: 30,677 of 36,586 (83.8%); distinct values: 100
 
 ### bmi_cat
 
-non-missing: 29,543 of 36,586 (80.7%); distinct values: 4
+non-missing: 29,475 of 36,490 (80.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| Normal | 16,339 |
-| Overweight | 7,419 |
-| Obese | 3,565 |
-| Underweight | 2,220 |
+| Normal | 16,302 |
+| Overweight | 7,397 |
+| Obese | 3,560 |
+| Underweight | 2,216 |
 
 ### body_site
 
-non-missing: 30,905 of 36,586 (84.5%); distinct values: 13
+non-missing: 30,905 of 36,490 (84.7%); distinct values: 13
 
 | response | n |
 |---|---|
@@ -829,515 +829,513 @@ non-missing: 30,905 of 36,586 (84.5%); distinct values: 13
 
 ### bowel_movement_frequency
 
-non-missing: 24,070 of 36,586 (65.8%); distinct values: 6
+non-missing: 23,999 of 36,490 (65.8%); distinct values: 6
 
 | response | n |
 |---|---|
-| One | 11,886 |
-| Two | 7,013 |
-| Less than one | 2,584 |
-| Three | 1,838 |
+| One | 11,857 |
+| Two | 6,992 |
+| Less than one | 2,579 |
+| Three | 1,827 |
 | Four | 466 |
-| Five or more | 283 |
+| Five or more | 278 |
 
 ### bowel_movement_quality
 
-non-missing: 25,602 of 36,586 (70.0%); distinct values: 5
+non-missing: 25,531 of 36,490 (70.0%); distinct values: 5
 
 | response | n |
 |---|---|
-| I tend to have normal formed stool - Type 3 and 4 | 18,288 |
-| I tend to have diarrhea (watery stool) - Type 5, 6 and 7 | 3,880 |
-| I tend to be constipated (have difficulty passing stool) - Type 1 and 2 | 2,888 |
-| I don't know, I do not have a point of reference | 544 |
+| I tend to have normal formed stool - Type 3 and 4 | 18,237 |
+| I tend to have diarrhea (watery stool) - Type 5, 6 and 7 | 3,874 |
+| I tend to be constipated (have difficulty passing stool) - Type 1 and 2 | 2,875 |
+| I don't know, I do not have a point of reference | 543 |
 | I tend to have normal formed stool - type 3 and 4 | 2 |
 
 ### breastmilk_formula_ensure
 
-non-missing: 24,620 of 36,586 (67.3%); distinct values: 3
+non-missing: 24,612 of 36,490 (67.4%); distinct values: 3
 
 | response | n |
 |---|---|
-| No | 23,980 |
+| No | 23,972 |
 | Yes | 387 |
 | I eat both solid food and formula/breast milk | 253 |
 
 ### breastmilk_formula_ensure_v2
 
-non-missing: 819 of 36,586 (2.2%); distinct values: 2
+non-missing: 752 of 36,490 (2.1%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 808 |
+| No | 741 |
 | Yes | 11 |
 
 ### cancer
 
-non-missing: 20,554 of 36,586 (56.2%); distinct values: 4
+non-missing: 20,550 of 36,490 (56.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 19,074 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 1,475 |
+| I do not have this condition | 19,072 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 1,473 |
 | Diagnosed by an alternative medicine practitioner | 4 |
 | Self-diagnosed | 1 |
 
 ### cancer_treatment
 
-non-missing: 1,445 of 36,586 (3.9%); distinct values: 4
+non-missing: 1,443 of 36,490 (4.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| Surgery only | 895 |
+| Surgery only | 893 |
 | Chemotherapy | 274 |
 | Radiation therapy | 180 |
 | No treatment | 96 |
 
 ### cancer_treatments_chemotherapy
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 4
+non-missing: 668 of 36,490 (1.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 642 |
-| FALSE | 71 |
-| true | 19 |
+| false | 581 |
+| FALSE | 70 |
+| true | 14 |
 | TRUE | 3 |
 
 ### cancer_treatments_homeopathic_medicines
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 4
+non-missing: 668 of 36,490 (1.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 658 |
-| FALSE | 73 |
-| true | 3 |
+| false | 594 |
+| FALSE | 72 |
 | TRUE | 1 |
+| true | 1 |
 
 ### cancer_treatments_hormone_therapy
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 4
+non-missing: 668 of 36,490 (1.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 653 |
-| FALSE | 72 |
-| true | 8 |
+| false | 589 |
+| FALSE | 71 |
+| true | 6 |
 | TRUE | 2 |
 
 ### cancer_treatments_hyperthermia
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 661 |
-| FALSE | 73 |
+| false | 595 |
+| FALSE | 72 |
 | TRUE | 1 |
 
 ### cancer_treatments_immunotherapy
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 4
+non-missing: 668 of 36,490 (1.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 652 |
-| FALSE | 73 |
-| true | 9 |
+| false | 589 |
+| FALSE | 72 |
+| true | 6 |
 | TRUE | 1 |
 
 ### cancer_treatments_none
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 4
+non-missing: 668 of 36,490 (1.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 657 |
-| FALSE | 73 |
+| false | 591 |
+| FALSE | 72 |
 | true | 4 |
 | TRUE | 1 |
 
 ### cancer_treatments_photodynamic_therapy
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 2
+non-missing: 668 of 36,490 (1.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 661 |
-| FALSE | 74 |
+| false | 595 |
+| FALSE | 73 |
 
 ### cancer_treatments_radiotherapy
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 4
+non-missing: 668 of 36,490 (1.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 636 |
-| FALSE | 70 |
-| true | 25 |
+| false | 573 |
+| FALSE | 69 |
+| true | 22 |
 | TRUE | 4 |
 
 ### cancer_treatments_stem_cell_transplant
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 660 |
-| FALSE | 74 |
-| true | 1 |
+| false | 595 |
+| FALSE | 73 |
 
 ### cancer_treatments_surgery
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 4
+non-missing: 668 of 36,490 (1.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 571 |
-| true | 90 |
-| FALSE | 66 |
+| false | 517 |
+| true | 78 |
+| FALSE | 65 |
 | TRUE | 8 |
 
 ### cancer_treatments_targeted_medication_therapy
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 651 |
-| FALSE | 74 |
-| true | 10 |
+| false | 588 |
+| FALSE | 73 |
+| true | 7 |
 
 ### cancer_treatments_unspecified
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 2
+non-missing: 668 of 36,490 (1.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 661 |
-| FALSE | 74 |
+| false | 595 |
+| FALSE | 73 |
 
 ### cancer_types_adrenal_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 2
+non-missing: 668 of 36,490 (1.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 661 |
-| FALSE | 74 |
+| false | 595 |
+| FALSE | 73 |
 
 ### cancer_types_bladder_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 4
+non-missing: 668 of 36,490 (1.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 657 |
-| FALSE | 73 |
+| false | 591 |
+| FALSE | 72 |
 | true | 4 |
 | TRUE | 1 |
 
 ### cancer_types_brain_cancer_includes_gliomas_and_glioblastomas
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 2
+non-missing: 668 of 36,490 (1.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 661 |
-| FALSE | 74 |
+| false | 595 |
+| FALSE | 73 |
 
 ### cancer_types_breast_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 4
+non-missing: 668 of 36,490 (1.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 641 |
-| FALSE | 70 |
-| true | 20 |
+| false | 576 |
+| FALSE | 69 |
+| true | 19 |
 | TRUE | 4 |
 
 ### cancer_types_cervical_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 660 |
-| FALSE | 74 |
+| false | 594 |
+| FALSE | 73 |
 | true | 1 |
 
 ### cancer_types_cholangiocarcinoma
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 2
+non-missing: 668 of 36,490 (1.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 661 |
-| FALSE | 74 |
+| false | 595 |
+| FALSE | 73 |
 
 ### cancer_types_colon_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 654 |
-| FALSE | 74 |
-| true | 7 |
+| false | 589 |
+| FALSE | 73 |
+| true | 6 |
 
 ### cancer_types_esophageal_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 660 |
-| FALSE | 74 |
-| true | 1 |
+| false | 595 |
+| FALSE | 73 |
 
 ### cancer_types_head_and_neck_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 657 |
-| FALSE | 74 |
+| false | 591 |
+| FALSE | 73 |
 | true | 4 |
 
 ### cancer_types_kidney_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 657 |
-| FALSE | 74 |
-| true | 4 |
+| false | 592 |
+| FALSE | 73 |
+| true | 3 |
 
 ### cancer_types_leukemia
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 660 |
-| FALSE | 74 |
+| false | 594 |
+| FALSE | 73 |
 | true | 1 |
 
 ### cancer_types_liver_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 659 |
-| FALSE | 74 |
+| false | 593 |
+| FALSE | 73 |
 | true | 2 |
 
 ### cancer_types_lung_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 660 |
-| FALSE | 74 |
+| false | 594 |
+| FALSE | 73 |
 | true | 1 |
 
 ### cancer_types_lymphoma
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 658 |
-| FALSE | 74 |
+| false | 592 |
+| FALSE | 73 |
 | true | 3 |
 
 ### cancer_types_melanoma_skin
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 4
+non-missing: 668 of 36,490 (1.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 635 |
-| FALSE | 73 |
-| true | 26 |
+| false | 572 |
+| FALSE | 72 |
+| true | 23 |
 | TRUE | 1 |
 
 ### cancer_types_ovarian_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 2
+non-missing: 668 of 36,490 (1.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 661 |
-| FALSE | 74 |
+| false | 595 |
+| FALSE | 73 |
 
 ### cancer_types_pancreatic_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 660 |
-| FALSE | 74 |
+| false | 594 |
+| FALSE | 73 |
 | true | 1 |
 
 ### cancer_types_pheochromocytoma_and_paraganglioma_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 2
+non-missing: 668 of 36,490 (1.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 661 |
-| FALSE | 74 |
+| false | 595 |
+| FALSE | 73 |
 
 ### cancer_types_prostate_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 4
+non-missing: 668 of 36,490 (1.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 644 |
-| FALSE | 72 |
-| true | 17 |
+| false | 581 |
+| FALSE | 71 |
+| true | 14 |
 | TRUE | 2 |
 
 ### cancer_types_rectal_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 659 |
-| FALSE | 74 |
+| false | 593 |
+| FALSE | 73 |
 | true | 2 |
 
 ### cancer_types_sarcoma
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 4
+non-missing: 668 of 36,490 (1.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 660 |
-| FALSE | 73 |
+| false | 594 |
+| FALSE | 72 |
 | true | 1 |
 | TRUE | 1 |
 
 ### cancer_types_stomach_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 2
+non-missing: 668 of 36,490 (1.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 661 |
-| FALSE | 74 |
+| false | 595 |
+| FALSE | 73 |
 
 ### cancer_types_testicular_germ_cell_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 659 |
-| FALSE | 74 |
+| false | 593 |
+| FALSE | 73 |
 | true | 2 |
 
 ### cancer_types_thyroid_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 657 |
-| FALSE | 74 |
-| true | 4 |
+| false | 592 |
+| FALSE | 73 |
+| true | 3 |
 
 ### cancer_types_unspecified
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 2
+non-missing: 668 of 36,490 (1.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 661 |
-| FALSE | 74 |
+| false | 595 |
+| FALSE | 73 |
 
 ### cancer_types_uterine_cancer
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 3
+non-missing: 668 of 36,490 (1.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 659 |
-| FALSE | 74 |
-| true | 2 |
+| false | 594 |
+| FALSE | 73 |
+| true | 1 |
 
 ### cancer_types_uveal_melanoma
 
-non-missing: 735 of 36,586 (2.0%); distinct values: 2
+non-missing: 668 of 36,490 (1.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 661 |
-| FALSE | 74 |
+| false | 595 |
+| FALSE | 73 |
 
 ### cancer_v2
 
-non-missing: 835 of 36,586 (2.3%); distinct values: 2
+non-missing: 765 of 36,490 (2.1%); distinct values: 2
 
 | response | n |
 |---|---|
-| No, I do not have this condition | 709 |
-| Yes, diagnosed by a medical professional (doctor, physician assistant) | 126 |
+| No, I do not have this condition | 653 |
+| Yes, diagnosed by a medical professional (doctor, physician assistant) | 112 |
 
 ### cardiovascular_disease
 
-non-missing: 25,698 of 36,586 (70.2%); distinct values: 4
+non-missing: 25,628 of 36,490 (70.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 24,507 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 1,151 |
+| I do not have this condition | 24,441 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 1,147 |
 | Self-diagnosed | 33 |
 | Diagnosed by an alternative medicine practitioner | 7 |
 
 ### cat
 
-non-missing: 30,737 of 36,586 (84.0%); distinct values: 2
+non-missing: 30,667 of 36,490 (84.0%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 22,995 |
-| Yes | 7,742 |
+| No | 22,948 |
+| Yes | 7,719 |
 
 ### cat_location_v2
 
-non-missing: 230 of 36,586 (0.6%); distinct values: 3
+non-missing: 207 of 36,490 (0.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| Indoors | 175 |
-| Both equally | 49 |
+| Indoors | 158 |
+| Both equally | 43 |
 | Outdoors | 6 |
 
 ### cdiff
 
-non-missing: 25,384 of 36,586 (69.4%); distinct values: 4
+non-missing: 25,314 of 36,490 (69.4%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 24,827 |
+| I do not have this condition | 24,757 |
 | Diagnosed by a medical professional (doctor, physician assistant) | 427 |
 | Diagnosed by an alternative medicine practitioner | 84 |
 | Self-diagnosed | 46 |
 
 ### census_region
 
-non-missing: 15 of 36,586 (0.0%); distinct values: 1
+non-missing: 15 of 36,490 (0.0%); distinct values: 1
 
 | response | n |
 |---|---|
@@ -1345,39 +1343,39 @@ non-missing: 15 of 36,586 (0.0%); distinct values: 1
 
 ### chickenpox
 
-non-missing: 30,608 of 36,586 (83.7%); distinct values: 3
+non-missing: 30,537 of 36,490 (83.7%); distinct values: 3
 
 | response | n |
 |---|---|
-| Yes | 23,966 |
-| No | 4,858 |
-| Not sure | 1,784 |
+| Yes | 23,911 |
+| No | 4,850 |
+| Not sure | 1,776 |
 
 ### clinical_condition
 
-non-missing: 24,207 of 36,586 (66.2%); distinct values: 4
+non-missing: 24,199 of 36,490 (66.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 19,185 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 4,696 |
+| I do not have this condition | 19,180 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 4,693 |
 | Self-diagnosed | 216 |
 | Diagnosed by an alternative medicine practitioner | 110 |
 
 ### clinical_condition_v2
 
-non-missing: 834 of 36,586 (2.3%); distinct values: 2
+non-missing: 764 of 36,490 (2.1%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 578 |
-| Yes | 256 |
+| No | 531 |
+| Yes | 233 |
 
 ### collection_date
 
-non-missing: 33,082 of 36,586 (90.4%); distinct values: 26,815
+non-missing: 32,986 of 36,490 (90.4%); distinct values: 26,735
 
-| response (top 10 of 26,815) | n |
+| response (top 10 of 26,735) | n |
 |---|---|
 | missing: control sample | 146 |
 | 2017-01-25T09:00:00 | 130 |
@@ -1385,16 +1383,16 @@ non-missing: 33,082 of 36,586 (90.4%); distinct values: 26,815
 | 2017-02-07T09:00:00 | 87 |
 | 2016-11-21T20:00:00 | 82 |
 | 2020-24-5 | 76 |
-| 8/23/21 | 70 |
 | 2016-12-17T20:00:00 | 70 |
+| 8/23/21 | 70 |
 | 7/7/21 | 60 |
 | 2016-11-23T20:00:00 | 59 |
 
 ### collection_timestamp
 
-non-missing: 33,082 of 36,586 (90.4%); distinct values: 26,815
+non-missing: 32,986 of 36,490 (90.4%); distinct values: 26,735
 
-| response (top 10 of 26,815) | n |
+| response (top 10 of 26,735) | n |
 |---|---|
 | 2020-23-5 | 146 |
 | 2017-01-25T09:00:00 | 130 |
@@ -1402,38 +1400,38 @@ non-missing: 33,082 of 36,586 (90.4%); distinct values: 26,815
 | 2017-02-07T09:00:00 | 87 |
 | 2016-11-21T20:00:00 | 82 |
 | 2020-24-5 | 76 |
-| 8/23/21 | 70 |
 | 2016-12-17T20:00:00 | 70 |
+| 8/23/21 | 70 |
 | 7/7/21 | 60 |
 | 2016-11-23T20:00:00 | 59 |
 
 ### condition_diagnosis
 
-non-missing: 255 of 36,586 (0.7%); distinct values: 3
+non-missing: 232 of 36,490 (0.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| Diagnosed by a medical professional (doctor, physician assistant) | 243 |
-| Self-diagnosed | 7 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 221 |
+| Self-diagnosed | 6 |
 | Diagnosed by an alternative medicine practitioner | 5 |
 
 ### consume_animal_products_abx
 
-non-missing: 25,812 of 36,586 (70.6%); distinct values: 3
+non-missing: 25,743 of 36,490 (70.5%); distinct values: 3
 
 | response | n |
 |---|---|
-| Not sure | 9,764 |
-| Yes | 9,220 |
-| No | 6,828 |
+| Not sure | 9,737 |
+| Yes | 9,202 |
+| No | 6,804 |
 
 ### contraceptive
 
-non-missing: 26,939 of 36,586 (73.6%); distinct values: 7
+non-missing: 26,931 of 36,490 (73.8%); distinct values: 7
 
 | response | n |
 |---|---|
-| No | 24,487 |
+| No | 24,479 |
 | """Yes, I am taking the """"pill""" | 1,398 |
 | Yes, I use a hormonal IUD (Mirena) | 829 |
 | Yes, I use the NuvaRing | 106 |
@@ -1443,20 +1441,20 @@ non-missing: 26,939 of 36,586 (73.6%); distinct values: 7
 
 ### contraceptive_v2
 
-non-missing: 825 of 36,586 (2.3%); distinct values: 6
+non-missing: 755 of 36,490 (2.1%); distinct values: 6
 
 | response | n |
 |---|---|
-| No | 749 |
-| Yes, I use a hormonal IUD/implant | 36 |
-| """Yes, I am taking the """"pill""""""" | 26 |
+| No | 684 |
+| Yes, I use a hormonal IUD/implant | 35 |
+| """Yes, I am taking the """"pill""""""" | 22 |
 | No, I use a copper IUD | 9 |
 | Yes, I use a contraceptive vaginal ring | 3 |
 | Yes, I use an injected contraceptive | 2 |
 
 ### coprophage
 
-non-missing: 18 of 36,586 (0.0%); distinct values: 3
+non-missing: 18 of 36,490 (0.0%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1466,19 +1464,19 @@ non-missing: 18 of 36,586 (0.0%); distinct values: 3
 
 ### cosmetics_frequency
 
-non-missing: 30,602 of 36,586 (83.6%); distinct values: 5
+non-missing: 30,531 of 36,490 (83.7%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 15,940 |
-| Daily | 6,112 |
-| Rarely (a few times/month) | 3,132 |
-| Regularly (3-5 times/week) | 3,112 |
-| Occasionally (1-2 times/week) | 2,306 |
+| Never | 15,927 |
+| Daily | 6,078 |
+| Rarely (a few times/month) | 3,122 |
+| Regularly (3-5 times/week) | 3,104 |
+| Occasionally (1-2 times/week) | 2,300 |
 
 ### country
 
-non-missing: 57 of 36,586 (0.2%); distinct values: 3
+non-missing: 57 of 36,490 (0.2%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1488,28 +1486,28 @@ non-missing: 57 of 36,586 (0.2%); distinct values: 3
 
 ### country_of_birth
 
-non-missing: 30,742 of 36,586 (84.0%); distinct values: 143
+non-missing: 30,671 of 36,490 (84.1%); distinct values: 143
 
 | response (top 10 of 143) | n |
 |---|---|
-| United States | 17,754 |
+| United States | 17,696 |
 | United Kingdom | 5,945 |
 | Mexico | 737 |
-| Canada | 630 |
-| Japan | 570 |
+| Canada | 629 |
+| Japan | 569 |
 | Australia | 553 |
-| Spain | 536 |
+| Spain | 535 |
 | Germany | 469 |
-| India | 250 |
+| India | 247 |
 | Ireland | 245 |
 
 ### country_residence
 
-non-missing: 21,226 of 36,586 (58.0%); distinct values: 82
+non-missing: 21,155 of 36,490 (58.0%); distinct values: 82
 
 | response (top 10 of 82) | n |
 |---|---|
-| United States | 12,200 |
+| United States | 12,129 |
 | United Kingdom | 5,437 |
 | Mexico | 643 |
 | Japan | 532 |
@@ -1522,19 +1520,19 @@ non-missing: 21,226 of 36,586 (58.0%); distinct values: 82
 
 ### covid_anxious
 
-non-missing: 5,594 of 36,586 (15.3%); distinct values: 5
+non-missing: 5,523 of 36,490 (15.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| One or two days | 2,079 |
-| Not at all | 1,907 |
-| Several days per week | 918 |
-| Nearly every day | 383 |
-| More than half the days | 307 |
+| One or two days | 2,056 |
+| Not at all | 1,873 |
+| Several days per week | 910 |
+| Nearly every day | 380 |
+| More than half the days | 304 |
 
 ### covid_chronic_conditions
 
-non-missing: 36 of 36,586 (0.1%); distinct values: 21
+non-missing: 36 of 36,490 (0.1%); distinct values: 21
 
 | response | n |
 |---|---|
@@ -1562,7 +1560,7 @@ non-missing: 36 of 36,586 (0.1%); distinct values: 21
 
 ### covid_chronic_conditions_any_autoimmune_disease
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1572,7 +1570,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_arthritis
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1582,7 +1580,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_asthma_or_other_lung_problems
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1592,7 +1590,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_atrial_fibrillation_or_atrial_flutter
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1602,7 +1600,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_cancer
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1612,7 +1610,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_chronic_obstructive_pulmonary_disease_copd
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1622,7 +1620,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_congestive_heart_failure
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1632,7 +1630,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_deep_vein_thrombosis
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1642,7 +1640,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_diabetes_or_high_blood_sugar
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1652,7 +1650,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_epilepsy_or_seizures
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1662,7 +1660,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_frequent_or_very_bad_headaches
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1672,7 +1670,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_heart_disease__myocardial_infarction
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1682,7 +1680,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_heart_problems
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1692,7 +1690,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_hiv
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1702,7 +1700,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_hypertension
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1712,7 +1710,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_immune_disorder
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1722,7 +1720,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_kidney_problems
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1732,7 +1730,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_pulmonary_embolism
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1742,7 +1740,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_seasonal_allergies
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1752,7 +1750,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_serious_acne_or_skin_problems
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1762,7 +1760,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_serious_stomach_or_bowel_problems
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1772,7 +1770,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_stroke
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1782,7 +1780,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_chronic_conditions_unspecified
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1792,41 +1790,41 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_depressed
 
-non-missing: 5,587 of 36,586 (15.3%); distinct values: 5
+non-missing: 5,516 of 36,490 (15.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Not at all | 3,056 |
-| One or two days | 1,603 |
-| Several days per week | 528 |
-| More than half the days | 220 |
+| Not at all | 3,010 |
+| One or two days | 1,582 |
+| Several days per week | 525 |
+| More than half the days | 219 |
 | Nearly every day | 180 |
 
 ### covid_difficulty_falling_asleep
 
-non-missing: 2,875 of 36,586 (7.9%); distinct values: 4
+non-missing: 2,839 of 36,490 (7.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| Mild | 1,780 |
-| Moderate | 836 |
-| Severe | 207 |
-| Very Severe | 52 |
+| Mild | 1,752 |
+| Moderate | 832 |
+| Severe | 204 |
+| Very Severe | 51 |
 
 ### covid_difficulty_staying_asleep
 
-non-missing: 3,363 of 36,586 (9.2%); distinct values: 4
+non-missing: 3,313 of 36,490 (9.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| Mild | 2,031 |
-| Moderate | 1,003 |
-| Severe | 273 |
-| Very Severe | 56 |
+| Mild | 2,000 |
+| Moderate | 991 |
+| Severe | 267 |
+| Very Severe | 55 |
 
 ### covid_family_members
 
-non-missing: 50 of 36,586 (0.1%); distinct values: 9
+non-missing: 50 of 36,490 (0.1%); distinct values: 9
 
 | response | n |
 |---|---|
@@ -1842,7 +1840,7 @@ non-missing: 50 of 36,586 (0.1%); distinct values: 9
 
 ### covid_family_members_fallen_ill_physically
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1852,7 +1850,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_family_members_hospitalized
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1862,7 +1860,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_family_members_lost_job
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1872,7 +1870,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_family_members_none_of_the_above
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1882,7 +1880,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_family_members_passed_away
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1892,7 +1890,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_family_members_put_into_self_quarantine_with_symptoms
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1902,7 +1900,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_family_members_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1912,7 +1910,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_family_members_reduced_ability_to_earn_money
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1922,7 +1920,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_family_members_unspecified
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1932,7 +1930,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_happened_to_you
 
-non-missing: 44 of 36,586 (0.1%); distinct values: 8
+non-missing: 44 of 36,490 (0.1%); distinct values: 8
 
 | response | n |
 |---|---|
@@ -1947,7 +1945,7 @@ non-missing: 44 of 36,586 (0.1%); distinct values: 8
 
 ### covid_happened_to_you_fallen_ill_physically
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1957,7 +1955,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_happened_to_you_hospitalized
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1967,7 +1965,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_happened_to_you_lost_job
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1977,7 +1975,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_happened_to_you_none_of_the_above
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1987,7 +1985,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_happened_to_you_put_into_self_quarantine_with_symptoms
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -1997,7 +1995,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_happened_to_you_put_into_self_quarantine_without_symptoms_eg_due_to_possible_exposure
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -2007,7 +2005,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_happened_to_you_reduced_ability_to_earn_money
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -2017,7 +2015,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_happened_to_you_unspecified
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -2027,19 +2025,19 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### covid_interest_pleasure
 
-non-missing: 5,576 of 36,586 (15.2%); distinct values: 5
+non-missing: 5,505 of 36,490 (15.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Not at all | 3,050 |
-| One or two days | 1,499 |
-| Several days per week | 622 |
-| Nearly every day | 203 |
-| More than half the days | 202 |
+| Not at all | 3,001 |
+| One or two days | 1,484 |
+| Several days per week | 617 |
+| Nearly every day | 202 |
+| More than half the days | 201 |
 
 ### covid_left_home
 
-non-missing: 4,705 of 36,586 (12.9%); distinct values: 5
+non-missing: 4,705 of 36,490 (12.9%); distinct values: 5
 
 | response | n |
 |---|---|
@@ -2051,83 +2049,83 @@ non-missing: 4,705 of 36,586 (12.9%); distinct values: 5
 
 ### covid_level_of_wellbeing
 
-non-missing: 5,597 of 36,586 (15.3%); distinct values: 6
+non-missing: 5,526 of 36,490 (15.1%); distinct values: 6
 
 | response | n |
 |---|---|
-| Good | 1,937 |
-| Very good | 1,854 |
-| Fair | 924 |
-| Excellent | 616 |
-| Poor | 239 |
-| Very poor | 27 |
+| Good | 1,917 |
+| Very good | 1,833 |
+| Fair | 915 |
+| Excellent | 599 |
+| Poor | 236 |
+| Very poor | 26 |
 
 ### covid_likely_exposure_no
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 27,890 |
-| true | 3,882 |
-| TRUE | 55 |
+| false | 27,869 |
+| true | 3,824 |
+| TRUE | 54 |
 | FALSE | 20 |
 
 ### covid_likely_exposure_unspecified
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 3
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,591 |
+| false | 31,512 |
 | true | 181 |
-| FALSE | 75 |
+| FALSE | 74 |
 
 ### covid_likely_exposure_yes_someone_with_medical_diagnosis_but_no_test
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,666 |
-| true | 106 |
-| FALSE | 74 |
+| false | 31,588 |
+| true | 105 |
+| FALSE | 73 |
 | TRUE | 1 |
 
 ### covid_likely_exposure_yes_someone_with_positive_test
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,736 |
-| true | 1,036 |
-| FALSE | 69 |
+| false | 30,659 |
+| true | 1,034 |
+| FALSE | 68 |
 | TRUE | 6 |
 
 ### covid_likely_exposure_yes_someone_with_possible_symptoms_but_no_diagnosis_by_doctor
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,335 |
-| true | 437 |
-| FALSE | 67 |
+| false | 31,267 |
+| true | 426 |
+| FALSE | 66 |
 | TRUE | 8 |
 
 ### covid_patient_care
 
-non-missing: 5,622 of 36,586 (15.4%); distinct values: 2
+non-missing: 5,551 of 36,490 (15.2%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 4,932 |
-| Yes | 690 |
+| No | 4,870 |
+| Yes | 681 |
 
 ### covid_patient_care_ppe
 
-non-missing: 204 of 36,586 (0.6%); distinct values: 3
+non-missing: 204 of 36,490 (0.6%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -2137,7 +2135,7 @@ non-missing: 204 of 36,586 (0.6%); distinct values: 3
 
 ### covid_patient_care_seven_days
 
-non-missing: 1,059 of 36,586 (2.9%); distinct values: 2
+non-missing: 1,059 of 36,490 (2.9%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -2146,7 +2144,7 @@ non-missing: 1,059 of 36,586 (2.9%); distinct values: 2
 
 ### covid_patient_care_seven_days_confirmed
 
-non-missing: 894 of 36,586 (2.4%); distinct values: 2
+non-missing: 894 of 36,490 (2.4%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -2155,228 +2153,228 @@ non-missing: 894 of 36,586 (2.4%); distinct values: 2
 
 ### covid_quality_of_life
 
-non-missing: 5,129 of 36,586 (14.0%); distinct values: 5
+non-missing: 5,091 of 36,490 (14.0%); distinct values: 5
 
 | response | n |
 |---|---|
-| Not at all | 2,441 |
-| Barely noticeable | 1,488 |
-| Somewhat noticeable | 866 |
-| Quite Noticeable | 231 |
-| Very noticeable | 103 |
+| Not at all | 2,426 |
+| Barely noticeable | 1,478 |
+| Somewhat noticeable | 858 |
+| Quite Noticeable | 228 |
+| Very noticeable | 101 |
 
 ### covid_rideshare
 
-non-missing: 5,554 of 36,586 (15.2%); distinct values: 2
+non-missing: 5,483 of 36,490 (15.0%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 4,171 |
-| Yes | 1,383 |
+| No | 4,154 |
+| Yes | 1,329 |
 
 ### covid_sleep_interference
 
-non-missing: 5,164 of 36,586 (14.1%); distinct values: 5
+non-missing: 5,126 of 36,490 (14.0%); distinct values: 5
 
 | response | n |
 |---|---|
-| Not at all | 2,708 |
-| Interfering | 1,052 |
-| Somewhat interfering | 966 |
-| Quite interfering | 294 |
-| Very interfering | 144 |
+| Not at all | 2,693 |
+| Interfering | 1,044 |
+| Somewhat interfering | 957 |
+| Quite interfering | 290 |
+| Very interfering | 142 |
 
 ### covid_sleep_pattern
 
-non-missing: 5,623 of 36,586 (15.4%); distinct values: 5
+non-missing: 5,552 of 36,490 (15.2%); distinct values: 5
 
 | response | n |
 |---|---|
-| Moderately satisfied | 1,787 |
-| Satisfied | 1,640 |
-| Dissatisfied | 1,117 |
-| Very satisfied | 775 |
-| Very dissatisfied | 304 |
+| Moderately satisfied | 1,768 |
+| Satisfied | 1,617 |
+| Dissatisfied | 1,103 |
+| Very satisfied | 765 |
+| Very dissatisfied | 299 |
 
 ### covid_suspected_positive
 
-non-missing: 5,433 of 36,586 (14.8%); distinct values: 5
+non-missing: 5,362 of 36,490 (14.7%); distinct values: 5
 
 | response | n |
 |---|---|
-| No symptoms or signs | 4,208 |
+| No symptoms or signs | 4,143 |
 | Yes, with a positive test | 482 |
-| Yes, have had some possible symptoms but tested negative | 408 |
-| Yes, have had some possible symptoms, but no diagnosis by doctor | 303 |
+| Yes, have had some possible symptoms but tested negative | 406 |
+| Yes, have had some possible symptoms, but no diagnosis by doctor | 299 |
 | Yes, medical diagnosis, but no test | 32 |
 
 ### covid_symptoms_chest_pain_or_tightness_in_chest
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,521 |
-| true | 251 |
-| FALSE | 70 |
+| false | 31,445 |
+| true | 248 |
+| FALSE | 69 |
 | TRUE | 5 |
 
 ### covid_symptoms_cough
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,823 |
-| true | 949 |
-| FALSE | 60 |
+| false | 30,760 |
+| true | 933 |
+| FALSE | 59 |
 | TRUE | 15 |
 
 ### covid_symptoms_diarrhea
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,165 |
-| true | 607 |
-| FALSE | 64 |
+| false | 31,094 |
+| true | 599 |
+| FALSE | 63 |
 | TRUE | 11 |
 
 ### covid_symptoms_fatigue
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,389 |
-| true | 1,383 |
+| false | 30,333 |
+| true | 1,360 |
 | FALSE | 53 |
-| TRUE | 22 |
+| TRUE | 21 |
 
 ### covid_symptoms_fever
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,089 |
-| true | 683 |
-| FALSE | 71 |
+| false | 31,012 |
+| true | 681 |
+| FALSE | 70 |
 | TRUE | 4 |
 
 ### covid_symptoms_headaches
 
-non-missing: 925 of 36,586 (2.5%); distinct values: 4
+non-missing: 845 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 673 |
-| true | 178 |
-| FALSE | 63 |
+| false | 609 |
+| true | 163 |
+| FALSE | 62 |
 | TRUE | 11 |
 
 ### covid_symptoms_lack_of_appetitie
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,358 |
-| true | 414 |
-| FALSE | 73 |
+| false | 31,284 |
+| true | 409 |
+| FALSE | 72 |
 | TRUE | 2 |
 
 ### covid_symptoms_loss_of_taste_or_smell
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 3
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,475 |
-| true | 297 |
-| FALSE | 75 |
+| false | 31,397 |
+| true | 296 |
+| FALSE | 74 |
 
 ### covid_symptoms_muscle_aches
 
-non-missing: 925 of 36,586 (2.5%); distinct values: 4
+non-missing: 845 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 695 |
-| true | 156 |
-| FALSE | 63 |
+| false | 632 |
+| true | 140 |
+| FALSE | 62 |
 | TRUE | 11 |
 
 ### covid_symptoms_nausea
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,426 |
-| true | 346 |
-| FALSE | 67 |
+| false | 31,352 |
+| true | 341 |
+| FALSE | 66 |
 | TRUE | 8 |
 
 ### covid_symptoms_none_of_the_above
 
-non-missing: 925 of 36,586 (2.5%); distinct values: 4
+non-missing: 845 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 596 |
-| true | 255 |
-| FALSE | 50 |
+| false | 541 |
+| true | 231 |
+| FALSE | 49 |
 | TRUE | 24 |
 
 ### covid_symptoms_runny_or_stuffy_nose
 
-non-missing: 925 of 36,586 (2.5%); distinct values: 4
+non-missing: 845 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 602 |
-| true | 249 |
-| FALSE | 54 |
+| false | 545 |
+| true | 227 |
+| FALSE | 53 |
 | TRUE | 20 |
 
 ### covid_symptoms_shortness_of_breath
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,428 |
-| true | 344 |
-| FALSE | 72 |
+| false | 31,352 |
+| true | 341 |
+| FALSE | 71 |
 | TRUE | 3 |
 
 ### covid_symptoms_shortness_of_breath_or_difficulty_breathing
 
-non-missing: 925 of 36,586 (2.5%); distinct values: 4
+non-missing: 845 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 832 |
-| FALSE | 72 |
-| true | 19 |
+| false | 755 |
+| FALSE | 71 |
+| true | 17 |
 | TRUE | 2 |
 
 ### covid_symptoms_sore_throat
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,790 |
-| true | 982 |
-| FALSE | 64 |
+| false | 30,719 |
+| true | 974 |
+| FALSE | 63 |
 | TRUE | 11 |
 
 ### covid_symptoms_stay_home
 
-non-missing: 2,170 of 36,586 (5.9%); distinct values: 2
+non-missing: 2,170 of 36,490 (5.9%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -2385,119 +2383,119 @@ non-missing: 2,170 of 36,586 (5.9%); distinct values: 2
 
 ### covid_symptoms_unspecified
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,316 |
+| false | 31,237 |
 | true | 456 |
-| FALSE | 74 |
+| FALSE | 73 |
 | TRUE | 1 |
 
 ### covid_symptoms_wheezing
 
-non-missing: 925 of 36,586 (2.5%); distinct values: 3
+non-missing: 845 of 36,490 (2.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 831 |
-| FALSE | 74 |
-| true | 20 |
+| false | 753 |
+| FALSE | 73 |
+| true | 19 |
 
 ### covid_times_infected
 
-non-missing: 839 of 36,586 (2.3%); distinct values: 4
+non-missing: 768 of 36,490 (2.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| 1 | 374 |
-| 2 | 214 |
-| 0 | 174 |
-| 3 or more | 77 |
+| 1 | 349 |
+| 2 | 196 |
+| 0 | 155 |
+| 3 or more | 68 |
 
 ### covid_waking_up_early
 
-non-missing: 2,798 of 36,586 (7.6%); distinct values: 4
+non-missing: 2,750 of 36,490 (7.5%); distinct values: 4
 
 | response | n |
 |---|---|
-| Mild | 1,672 |
-| Moderate | 799 |
-| Severe | 261 |
+| Mild | 1,646 |
+| Moderate | 787 |
+| Severe | 251 |
 | Very Severe | 66 |
 
 ### covid_worried_sleep
 
-non-missing: 5,193 of 36,586 (14.2%); distinct values: 5
+non-missing: 5,155 of 36,490 (14.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Not at all | 2,859 |
-| A little worried | 1,495 |
-| Somewhat worried | 548 |
-| Quite worried | 215 |
-| Very worried | 76 |
+| Not at all | 2,848 |
+| A little worried | 1,478 |
+| Somewhat worried | 544 |
+| Quite worried | 210 |
+| Very worried | 75 |
 
 ### covid_worrying
 
-non-missing: 5,577 of 36,586 (15.2%); distinct values: 5
+non-missing: 5,506 of 36,490 (15.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Not at all | 3,345 |
-| One or two days | 1,290 |
-| Several days per week | 499 |
+| Not at all | 3,299 |
+| One or two days | 1,276 |
+| Several days per week | 491 |
 | Nearly every day | 231 |
-| More than half the days | 212 |
+| More than half the days | 209 |
 
 ### csection
 
-non-missing: 30,646 of 36,586 (83.8%); distinct values: 3
+non-missing: 30,576 of 36,490 (83.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| No | 26,088 |
-| Yes | 3,396 |
-| Not sure | 1,162 |
+| No | 26,024 |
+| Yes | 3,393 |
+| Not sure | 1,159 |
 
 ### dark_mode_on
 
-non-missing: 1,346 of 36,586 (3.7%); distinct values: 3
+non-missing: 1,275 of 36,490 (3.5%); distinct values: 3
 
 | response | n |
 |---|---|
-| Yes | 662 |
-| No | 487 |
-| I do not use these devices before bed | 197 |
+| Yes | 627 |
+| No | 463 |
+| I do not use these devices before bed | 185 |
 
 ### deodorant_use
 
-non-missing: 30,699 of 36,586 (83.9%); distinct values: 5
+non-missing: 30,628 of 36,490 (83.9%); distinct values: 5
 
 | response | n |
 |---|---|
-| I use deodorant | 11,931 |
-| I do not use deodorant or an antiperspirant | 7,854 |
-| I use an antiperspirant | 6,583 |
-| Not sure, but I use some form of deodorant/antiperspirant | 4,277 |
-| I use both | 54 |
+| I use deodorant | 11,900 |
+| I do not use deodorant or an antiperspirant | 7,838 |
+| I use an antiperspirant | 6,570 |
+| Not sure, but I use some form of deodorant/antiperspirant | 4,272 |
+| I use both | 48 |
 
 ### depression_bipolar_schizophrenia
 
-non-missing: 4,515 of 36,586 (12.3%); distinct values: 4
+non-missing: 4,511 of 36,490 (12.4%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 3,628 |
+| I do not have this condition | 3,624 |
 | Diagnosed by a medical professional (doctor, physician assistant) | 660 |
 | Self-diagnosed | 204 |
 | Diagnosed by an alternative medicine practitioner | 23 |
 
 ### description
 
-non-missing: 36,547 of 36,586 (99.9%); distinct values: 504
+non-missing: 36,451 of 36,490 (99.9%); distinct values: 488
 
-| response (top 10 of 504) | n |
+| response (top 10 of 488) | n |
 |---|---|
 | American Gut Project Stool sample | 26,962 |
 | american gut control | 4,232 |
@@ -2506,24 +2504,24 @@ non-missing: 36,547 of 36,586 (99.9%); distinct values: 504
 | Microsetta Initiative cheek skin sample | 350 |
 | American Gut Project Right Hand sample | 304 |
 | American Gut Project Left Hand sample | 295 |
-| Microsetta Initiative Stool sample | 243 |
 | American Gut Project Nares sample | 202 |
+| Microsetta Initiative Stool sample | 163 |
 | American Gut Project Vaginal mucus sample | 145 |
 
 ### diabetes
 
-non-missing: 30,448 of 36,586 (83.2%); distinct values: 4
+non-missing: 30,378 of 36,490 (83.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 29,631 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 771 |
+| I do not have this condition | 29,563 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 769 |
 | Self-diagnosed | 33 |
 | Diagnosed by an alternative medicine practitioner | 13 |
 
 ### diabetes_type
 
-non-missing: 574 of 36,586 (1.6%); distinct values: 3
+non-missing: 574 of 36,490 (1.6%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -2533,18 +2531,18 @@ non-missing: 574 of 36,586 (1.6%); distinct values: 3
 
 ### diabetes_type_v2
 
-non-missing: 28 of 36,586 (0.1%); distinct values: 4
+non-missing: 26 of 36,490 (0.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| Type II diabetes | 14 |
-| Type I diabetes | 6 |
+| Type II diabetes | 13 |
 | Prediabetes | 6 |
+| Type I diabetes | 5 |
 | Gestational diabetes | 2 |
 
 ### diet
 
-non-missing: 18 of 36,586 (0.0%); distinct values: 2
+non-missing: 18 of 36,490 (0.0%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -2553,90 +2551,90 @@ non-missing: 18 of 36,586 (0.0%); distinct values: 2
 
 ### diet_type
 
-non-missing: 30,564 of 36,586 (83.5%); distinct values: 5
+non-missing: 30,496 of 36,490 (83.6%); distinct values: 5
 
 | response | n |
 |---|---|
-| Omnivore | 24,982 |
-| Omnivore but do not eat red meat | 1,925 |
-| Vegetarian but eat seafood | 1,624 |
-| Vegetarian | 1,289 |
-| Vegan | 744 |
+| Omnivore | 24,936 |
+| Omnivore but do not eat red meat | 1,916 |
+| Vegetarian but eat seafood | 1,619 |
+| Vegetarian | 1,284 |
+| Vegan | 741 |
 
 ### dna_extracted
 
-non-missing: 36,553 of 36,586 (99.9%); distinct values: 2
+non-missing: 36,457 of 36,490 (99.9%); distinct values: 2
 
 | response | n |
 |---|---|
-| TRUE | 36,535 |
+| TRUE | 36,439 |
 | FALSE | 18 |
 
 ### dog
 
-non-missing: 30,784 of 36,586 (84.1%); distinct values: 2
+non-missing: 30,713 of 36,490 (84.2%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 20,530 |
-| Yes | 10,254 |
+| No | 20,486 |
+| Yes | 10,227 |
 
 ### dog_location_v2
 
-non-missing: 342 of 36,586 (0.9%); distinct values: 3
+non-missing: 315 of 36,490 (0.9%); distinct values: 3
 
 | response | n |
 |---|---|
-| Indoors | 271 |
-| Both equally | 70 |
+| Indoors | 251 |
+| Both equally | 63 |
 | Outdoors | 1 |
 
 ### dominant_hand
 
-non-missing: 30,637 of 36,586 (83.7%); distinct values: 3
+non-missing: 30,566 of 36,490 (83.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| I am right handed | 27,099 |
-| I am left handed | 2,784 |
+| I am right handed | 27,033 |
+| I am left handed | 2,779 |
 | I am ambidextrous | 754 |
 
 ### drinking_water_source
 
-non-missing: 30,287 of 36,586 (82.8%); distinct values: 7
+non-missing: 30,278 of 36,490 (83.0%); distinct values: 7
 
 | response | n |
 |---|---|
-| City | 14,101 |
-| Filtered | 10,316 |
-| Bottled | 3,625 |
-| Well | 1,783 |
+| City | 14,100 |
+| Filtered | 10,312 |
+| Bottled | 3,624 |
+| Well | 1,780 |
 | Not sure | 460 |
 | well | 1 |
 | city | 1 |
 
 ### drinks_per_session
 
-non-missing: 17,056 of 36,586 (46.6%); distinct values: 8
+non-missing: 17,034 of 36,490 (46.7%); distinct values: 8
 
 | response | n |
 |---|---|
-| 1-2 | 5,822 |
-| 1 | 3,643 |
-| I don't drink | 3,402 |
-| 2-3 | 2,496 |
-| 3-4 | 1,010 |
+| 1-2 | 5,811 |
+| 1 | 3,637 |
+| I don't drink | 3,401 |
+| 2-3 | 2,493 |
+| 3-4 | 1,009 |
 | 4+ | 656 |
 | 2-Jan | 19 |
 | 3-Feb | 8 |
 
 ### elevation
 
-non-missing: 4,687 of 36,586 (12.8%); distinct values: 22
+non-missing: 4,671 of 36,490 (12.8%); distinct values: 22
 
 | response | n |
 |---|---|
-| 193 | 4,666 |
+| 193 | 4,650 |
 | 340 | 1 |
 | 212 | 1 |
 | 211 | 1 |
@@ -2661,73 +2659,73 @@ non-missing: 4,687 of 36,586 (12.8%); distinct values: 22
 
 ### empo_1
 
-non-missing: 36,547 of 36,586 (99.9%); distinct values: 3
+non-missing: 36,451 of 36,490 (99.9%); distinct values: 3
 
 | response | n |
 |---|---|
-| Host-associated | 31,830 |
+| Host-associated | 31,750 |
 | control | 4,235 |
-| Control | 482 |
+| Control | 466 |
 
 ### empo_2
 
-non-missing: 36,547 of 36,586 (99.9%); distinct values: 4
+non-missing: 36,451 of 36,490 (99.9%); distinct values: 4
 
 | response | n |
 |---|---|
-| Animal | 31,830 |
+| Animal | 31,750 |
 | negative | 4,232 |
-| Negative | 482 |
+| Negative | 466 |
 | positive | 3 |
 
 ### empo_3
 
-non-missing: 36,547 of 36,586 (99.9%); distinct values: 7
+non-missing: 36,451 of 36,490 (99.9%); distinct values: 7
 
 | response | n |
 |---|---|
-| Animal distal gut | 27,218 |
+| Animal distal gut | 27,138 |
 | sterile water blank | 4,232 |
 | Animal secretion | 2,567 |
 | Animal surface | 2,040 |
-| Sterile water blank | 482 |
+| Sterile water blank | 466 |
 | Animal corpus | 5 |
 | mock community | 3 |
 
 ### empo_4
 
-non-missing: 164 of 36,586 (0.4%); distinct values: 1
+non-missing: 148 of 36,490 (0.4%); distinct values: 1
 
 | response | n |
 |---|---|
-| Sterile water blank | 164 |
+| Sterile water blank | 148 |
 
 ### env_biome
 
-non-missing: 36,531 of 36,586 (99.8%); distinct values: 2
+non-missing: 36,435 of 36,490 (99.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| dense settlement biome | 31,830 |
-| urban biome | 4,701 |
+| dense settlement biome | 31,750 |
+| urban biome | 4,685 |
 
 ### env_feature
 
-non-missing: 36,531 of 36,586 (99.8%); distinct values: 2
+non-missing: 36,435 of 36,490 (99.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| human-associated habitat | 31,830 |
-| research facility | 4,701 |
+| human-associated habitat | 31,750 |
+| research facility | 4,685 |
 
 ### env_material
 
-non-missing: 36,352 of 36,586 (99.4%); distinct values: 10
+non-missing: 36,256 of 36,490 (99.4%); distinct values: 10
 
 | response | n |
 |---|---|
-| feces | 27,218 |
-| sterile water | 4,698 |
+| feces | 27,138 |
+| sterile water | 4,682 |
 | saliva | 2,270 |
 | sebum | 1,255 |
 | mucus | 443 |
@@ -2739,12 +2737,12 @@ non-missing: 36,352 of 36,586 (99.4%); distinct values: 10
 
 ### env_package
 
-non-missing: 36,586 of 36,586 (100.0%); distinct values: 7
+non-missing: 36,490 of 36,490 (100.0%); distinct values: 7
 
 | response | n |
 |---|---|
-| human-gut | 27,218 |
-| misc environment | 4,717 |
+| human-gut | 27,138 |
+| misc environment | 4,701 |
 | human-oral | 2,270 |
 | human-skin | 1,967 |
 | human-associated | 230 |
@@ -2753,113 +2751,113 @@ non-missing: 36,586 of 36,586 (100.0%); distinct values: 7
 
 ### epilepsy_or_seizure_disorder
 
-non-missing: 25,774 of 36,586 (70.4%); distinct values: 4
+non-missing: 25,704 of 36,490 (70.4%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 25,439 |
+| I do not have this condition | 25,369 |
 | Diagnosed by a medical professional (doctor, physician assistant) | 307 |
 | Self-diagnosed | 17 |
 | Diagnosed by an alternative medicine practitioner | 11 |
 
 ### exercise_frequency
 
-non-missing: 30,702 of 36,586 (83.9%); distinct values: 5
+non-missing: 30,631 of 36,490 (83.9%); distinct values: 5
 
 | response | n |
 |---|---|
-| Regularly (3-5 times/week) | 11,411 |
-| Occasionally (1-2 times/week) | 7,722 |
-| Daily | 6,228 |
-| Rarely (a few times/month) | 4,185 |
-| Never | 1,156 |
+| Regularly (3-5 times/week) | 11,379 |
+| Occasionally (1-2 times/week) | 7,713 |
+| Daily | 6,202 |
+| Rarely (a few times/month) | 4,183 |
+| Never | 1,154 |
 
 ### exercise_intensity_low
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 515 |
-| true | 324 |
+| false | 463 |
+| true | 297 |
 | FALSE | 50 |
-| TRUE | 24 |
+| TRUE | 23 |
 
 ### exercise_intensity_moderate
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| true | 539 |
-| false | 300 |
+| true | 489 |
+| false | 271 |
 | TRUE | 45 |
-| FALSE | 29 |
+| FALSE | 28 |
 
 ### exercise_intensity_unspecified
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 2
+non-missing: 833 of 36,490 (2.3%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 839 |
-| FALSE | 74 |
+| false | 760 |
+| FALSE | 73 |
 
 ### exercise_intensity_vigorous
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 651 |
-| true | 188 |
-| FALSE | 55 |
+| false | 593 |
+| true | 167 |
+| FALSE | 54 |
 | TRUE | 19 |
 
 ### exercise_location
 
-non-missing: 30,238 of 36,586 (82.6%); distinct values: 5
+non-missing: 30,169 of 36,490 (82.7%); distinct values: 5
 
 | response | n |
 |---|---|
-| Both | 10,442 |
-| Outdoors | 8,814 |
-| Indoors | 7,042 |
-| Depends on the season | 3,012 |
+| Both | 10,407 |
+| Outdoors | 8,803 |
+| Indoors | 7,027 |
+| Depends on the season | 3,004 |
 | None of the above | 928 |
 
 ### familiarity_with_microbiome
 
-non-missing: 478 of 36,586 (1.3%); distinct values: 6
+non-missing: 419 of 36,490 (1.1%); distinct values: 6
 
 | response | n |
 |---|---|
-| I was already familiar with it, and I am actively trying to take care of my gut microbiome | 230 |
-| I was already familiar with it, and I am actively trying to take care of all my various microbiomes | 135 |
-| I was already familiar with it | 88 |
-| I had heard of it, but I didn't really know what it meant | 15 |
-| I was not familiar with it | 7 |
+| I was already familiar with it, and I am actively trying to take care of my gut microbiome | 199 |
+| I was already familiar with it, and I am actively trying to take care of all my various microbiomes | 120 |
+| I was already familiar with it | 80 |
+| I had heard of it, but I didn't really know what it meant | 11 |
+| I was not familiar with it | 6 |
 | I was already familiar with it, and I am actively trying to take care of my skin microbiome | 3 |
 
 ### farm_animals
 
-non-missing: 851 of 36,586 (2.3%); distinct values: 2
+non-missing: 780 of 36,490 (2.1%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 810 |
-| Yes | 41 |
+| No | 742 |
+| Yes | 38 |
 
 ### fasting_type
 
-non-missing: 829 of 36,586 (2.3%); distinct values: 8
+non-missing: 760 of 36,490 (2.1%); distinct values: 8
 
 | response | n |
 |---|---|
-| I do not practice intermittent fasting | 555 |
-| Daily time-restricted eating (TRE) | 203 |
-| Periodic fasting | 43 |
-| Other | 20 |
+| I do not practice intermittent fasting | 516 |
+| Daily time-restricted eating (TRE) | 181 |
+| Periodic fasting | 38 |
+| Other | 17 |
 | Alternate day fasting | 4 |
 | 5:2 method | 2 |
 | Only during Ramadan | 1 |
@@ -2867,169 +2865,169 @@ non-missing: 829 of 36,586 (2.3%); distinct values: 8
 
 ### fed_as_infant
 
-non-missing: 25,825 of 36,586 (70.6%); distinct values: 4
+non-missing: 25,754 of 36,490 (70.6%); distinct values: 4
 
 | response | n |
 |---|---|
-| Primarily breast milk | 12,273 |
-| Primarily infant formula | 6,115 |
-| A mixture of breast milk and formula | 4,128 |
-| Not sure | 3,309 |
+| Primarily breast milk | 12,251 |
+| Primarily infant formula | 6,095 |
+| A mixture of breast milk and formula | 4,112 |
+| Not sure | 3,296 |
 
 ### fermented_consumed_beer
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,867 |
-| true | 532 |
-| FALSE | 63 |
+| false | 30,797 |
+| true | 524 |
+| FALSE | 62 |
 | TRUE | 12 |
 
 ### fermented_consumed_chicha
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,395 |
-| FALSE | 75 |
+| false | 31,317 |
+| FALSE | 74 |
 | true | 4 |
 
 ### fermented_consumed_cider
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,306 |
-| true | 93 |
-| FALSE | 73 |
+| false | 31,229 |
+| true | 92 |
+| FALSE | 72 |
 | TRUE | 2 |
 
 ### fermented_consumed_cottage_cheese
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,144 |
-| true | 255 |
-| FALSE | 69 |
+| false | 31,085 |
+| true | 236 |
+| FALSE | 68 |
 | TRUE | 6 |
 
 ### fermented_consumed_fermented_beansmisonatto
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,035 |
-| true | 364 |
-| FALSE | 69 |
+| false | 30,962 |
+| true | 359 |
+| FALSE | 68 |
 | TRUE | 6 |
 
 ### fermented_consumed_fermented_breadsourdoughinjera
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,052 |
-| true | 347 |
-| FALSE | 69 |
+| false | 30,986 |
+| true | 335 |
+| FALSE | 68 |
 | TRUE | 6 |
 
 ### fermented_consumed_fermented_fish
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,384 |
-| FALSE | 73 |
+| false | 31,306 |
+| FALSE | 72 |
 | true | 15 |
 | TRUE | 2 |
 
 ### fermented_consumed_fermented_tofu
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,341 |
-| FALSE | 71 |
-| true | 58 |
+| false | 31,264 |
+| FALSE | 70 |
+| true | 57 |
 | TRUE | 4 |
 
 ### fermented_consumed_fish_sauce
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,276 |
-| true | 123 |
-| FALSE | 72 |
+| false | 31,202 |
+| true | 119 |
+| FALSE | 71 |
 | TRUE | 3 |
 
 ### fermented_consumed_kefir_milk
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,921 |
-| true | 478 |
-| FALSE | 62 |
+| false | 30,851 |
+| true | 470 |
+| FALSE | 61 |
 | TRUE | 13 |
 
 ### fermented_consumed_kefir_water
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,340 |
-| FALSE | 75 |
-| true | 59 |
+| false | 31,264 |
+| FALSE | 74 |
+| true | 57 |
 
 ### fermented_consumed_kimchi
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,926 |
-| true | 473 |
-| FALSE | 62 |
+| false | 30,865 |
+| true | 456 |
+| FALSE | 61 |
 | TRUE | 13 |
 
 ### fermented_consumed_kombucha
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,855 |
-| true | 544 |
-| FALSE | 60 |
+| false | 30,788 |
+| true | 533 |
+| FALSE | 59 |
 | TRUE | 15 |
 
 ### fermented_consumed_mead
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,389 |
-| FALSE | 75 |
+| false | 31,311 |
+| FALSE | 74 |
 | true | 10 |
 
 ### fermented_consumed_other_1
 
-non-missing: 451 of 36,586 (1.2%); distinct values: 2
+non-missing: 451 of 36,490 (1.2%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -3038,282 +3036,282 @@ non-missing: 451 of 36,586 (1.2%); distinct values: 2
 
 ### fermented_consumed_pickled_vegetables
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,820 |
-| true | 579 |
-| FALSE | 66 |
+| false | 30,764 |
+| true | 557 |
+| FALSE | 65 |
 | TRUE | 9 |
 
 ### fermented_consumed_sauerkraut
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,825 |
-| true | 574 |
-| FALSE | 60 |
+| false | 30,766 |
+| true | 555 |
+| FALSE | 59 |
 | TRUE | 15 |
 
 ### fermented_consumed_sour_creamcreme_fraiche
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,139 |
-| true | 260 |
-| FALSE | 73 |
+| false | 31,067 |
+| true | 254 |
+| FALSE | 72 |
 | TRUE | 2 |
 
 ### fermented_consumed_tempeh
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,304 |
-| true | 95 |
-| FALSE | 67 |
+| false | 31,230 |
+| true | 91 |
+| FALSE | 66 |
 | TRUE | 8 |
 
 ### fermented_consumed_unspecified
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,251 |
-| true | 148 |
-| FALSE | 74 |
+| false | 31,174 |
+| true | 147 |
+| FALSE | 73 |
 | TRUE | 1 |
 
 ### fermented_consumed_wine
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,778 |
-| true | 621 |
-| FALSE | 60 |
+| false | 30,715 |
+| true | 606 |
+| FALSE | 59 |
 | TRUE | 15 |
 
 ### fermented_consumed_yogurtlassi
 
-non-missing: 31,474 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,395 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,153 |
-| true | 1,246 |
-| FALSE | 43 |
+| false | 30,110 |
+| true | 1,211 |
+| FALSE | 42 |
 | TRUE | 32 |
 
 ### fermented_foods_start
 
-non-missing: 821 of 36,586 (2.2%); distinct values: 6
+non-missing: 753 of 36,490 (2.1%); distinct values: 6
 
 | response | n |
 |---|---|
-| More than 10 years ago | 270 |
-| Since infancy/childhood | 203 |
-| Within the last 10 years | 110 |
-| Within the last 5 years | 98 |
-| I do not eat fermented foods | 84 |
-| Within the last year | 56 |
+| More than 10 years ago | 250 |
+| Since infancy/childhood | 191 |
+| Within the last 10 years | 103 |
+| Within the last 5 years | 84 |
+| I do not eat fermented foods | 74 |
+| Within the last year | 51 |
 
 ### fermented_frequency
 
-non-missing: 2,191 of 36,586 (6.0%); distinct values: 5
+non-missing: 2,133 of 36,490 (5.8%); distinct values: 5
 
 | response | n |
 |---|---|
-| Rarely (a few times/month) | 558 |
-| Regularly (3-5 times/week) | 485 |
-| Occasionally (1-2 times/week) | 446 |
-| Never | 389 |
-| Daily | 313 |
+| Rarely (a few times/month) | 548 |
+| Regularly (3-5 times/week) | 473 |
+| Occasionally (1-2 times/week) | 426 |
+| Never | 379 |
+| Daily | 307 |
 
 ### fermented_increased
 
-non-missing: 2,144 of 36,586 (5.9%); distinct values: 5
+non-missing: 2,086 of 36,490 (5.7%); distinct values: 5
 
 | response | n |
 |---|---|
-| I have not increased my intake | 1,250 |
-| Year | 409 |
-| 6 months | 284 |
-| Month | 173 |
-| Week | 28 |
+| I have not increased my intake | 1,219 |
+| Year | 396 |
+| 6 months | 276 |
+| Month | 168 |
+| Week | 27 |
 
 ### fermented_plant_frequency
 
-non-missing: 24,924 of 36,586 (68.1%); distinct values: 5
+non-missing: 24,916 of 36,490 (68.3%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 9,145 |
-| Rarely (less than once/week) | 8,523 |
+| Never | 9,141 |
+| Rarely (less than once/week) | 8,522 |
 | Occasionally (1-2 times/week) | 3,617 |
-| Regularly (3-5 times/week) | 2,105 |
+| Regularly (3-5 times/week) | 2,102 |
 | Daily | 1,534 |
 
 ### fermented_produce_commercial_beer
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,213 |
-| FALSE | 75 |
+| false | 31,135 |
+| FALSE | 74 |
 | true | 11 |
 
 ### fermented_produce_commercial_chicha
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 2
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 31,224 |
-| FALSE | 75 |
+| false | 31,146 |
+| FALSE | 74 |
 
 ### fermented_produce_commercial_cider
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,222 |
-| FALSE | 75 |
+| false | 31,144 |
+| FALSE | 74 |
 | true | 2 |
 
 ### fermented_produce_commercial_cottage_cheese
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,223 |
-| FALSE | 75 |
+| false | 31,145 |
+| FALSE | 74 |
 | true | 1 |
 
 ### fermented_produce_commercial_fermented_beansmisonatto
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,222 |
-| FALSE | 75 |
+| false | 31,144 |
+| FALSE | 74 |
 | true | 2 |
 
 ### fermented_produce_commercial_fermented_breadsourdoughinjera
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,219 |
-| FALSE | 75 |
+| false | 31,141 |
+| FALSE | 74 |
 | true | 5 |
 
 ### fermented_produce_commercial_fermented_fish
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,222 |
-| FALSE | 75 |
+| false | 31,144 |
+| FALSE | 74 |
 | true | 2 |
 
 ### fermented_produce_commercial_fermented_tofu
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,223 |
-| FALSE | 75 |
+| false | 31,145 |
+| FALSE | 74 |
 | true | 1 |
 
 ### fermented_produce_commercial_fish_sauce
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 2
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 31,224 |
-| FALSE | 75 |
+| false | 31,146 |
+| FALSE | 74 |
 
 ### fermented_produce_commercial_i_do_not_produce_fermented_foods
 
-non-missing: 912 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| true | 724 |
-| false | 114 |
+| true | 658 |
+| false | 102 |
 | TRUE | 62 |
-| FALSE | 12 |
+| FALSE | 11 |
 
 ### fermented_produce_commercial_kefir_milk
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,220 |
-| FALSE | 75 |
+| false | 31,142 |
+| FALSE | 74 |
 | true | 4 |
 
 ### fermented_produce_commercial_kefir_water
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 2
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 2
 
 | response | n |
 |---|---|
-| false | 31,224 |
-| FALSE | 75 |
+| false | 31,146 |
+| FALSE | 74 |
 
 ### fermented_produce_commercial_kimchi
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,221 |
-| FALSE | 75 |
+| false | 31,143 |
+| FALSE | 74 |
 | true | 3 |
 
 ### fermented_produce_commercial_kombucha
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 4
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,222 |
-| FALSE | 74 |
+| false | 31,144 |
+| FALSE | 73 |
 | true | 2 |
 | TRUE | 1 |
 
 ### fermented_produce_commercial_mead
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,223 |
-| FALSE | 75 |
+| false | 31,145 |
+| FALSE | 74 |
 | true | 1 |
 
 ### fermented_produce_commercial_other_1
 
-non-missing: 451 of 36,586 (1.2%); distinct values: 1
+non-missing: 451 of 36,490 (1.2%); distinct values: 1
 
 | response | n |
 |---|---|
@@ -3321,237 +3319,237 @@ non-missing: 451 of 36,586 (1.2%); distinct values: 1
 
 ### fermented_produce_commercial_pickled_vegetables
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,218 |
-| FALSE | 75 |
+| false | 31,140 |
+| FALSE | 74 |
 | true | 6 |
 
 ### fermented_produce_commercial_sauerkraut
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 4
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,219 |
-| FALSE | 74 |
+| false | 31,141 |
+| FALSE | 73 |
 | true | 5 |
 | TRUE | 1 |
 
 ### fermented_produce_commercial_sour_creamcreme_fraiche
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,222 |
-| FALSE | 75 |
+| false | 31,144 |
+| FALSE | 74 |
 | true | 2 |
 
 ### fermented_produce_commercial_tempeh
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 4
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,223 |
-| FALSE | 74 |
+| false | 31,145 |
+| FALSE | 73 |
 | TRUE | 1 |
 | true | 1 |
 
 ### fermented_produce_commercial_unspecified
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 4
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,000 |
-| true | 1,224 |
+| false | 29,923 |
+| true | 1,223 |
 | FALSE | 71 |
-| TRUE | 4 |
+| TRUE | 3 |
 
 ### fermented_produce_commercial_wine
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,221 |
-| FALSE | 75 |
+| false | 31,143 |
+| FALSE | 74 |
 | true | 3 |
 
 ### fermented_produce_commercial_yogurtlassi
 
-non-missing: 31,299 of 36,586 (85.5%); distinct values: 3
+non-missing: 31,220 of 36,490 (85.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,213 |
-| FALSE | 75 |
-| true | 11 |
+| false | 31,136 |
+| FALSE | 74 |
+| true | 10 |
 
 ### fermented_produce_personal_beer
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,343 |
-| FALSE | 74 |
-| true | 58 |
+| false | 31,266 |
+| FALSE | 73 |
+| true | 57 |
 | TRUE | 1 |
 
 ### fermented_produce_personal_chicha
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,399 |
-| FALSE | 75 |
+| false | 31,321 |
+| FALSE | 74 |
 | true | 2 |
 
 ### fermented_produce_personal_cider
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,380 |
-| FALSE | 74 |
+| false | 31,302 |
+| FALSE | 73 |
 | true | 21 |
 | TRUE | 1 |
 
 ### fermented_produce_personal_cottage_cheese
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,389 |
-| FALSE | 75 |
+| false | 31,311 |
+| FALSE | 74 |
 | true | 12 |
 
 ### fermented_produce_personal_fermented_beansmisonatto
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,370 |
-| FALSE | 75 |
-| true | 31 |
+| false | 31,293 |
+| FALSE | 74 |
+| true | 30 |
 
 ### fermented_produce_personal_fermented_breadsourdoughinjera
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,264 |
-| true | 137 |
-| FALSE | 73 |
+| false | 31,194 |
+| true | 129 |
+| FALSE | 72 |
 | TRUE | 2 |
 
 ### fermented_produce_personal_fermented_fish
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,400 |
-| FALSE | 75 |
+| false | 31,322 |
+| FALSE | 74 |
 | true | 1 |
 
 ### fermented_produce_personal_fermented_tofu
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,398 |
-| FALSE | 75 |
+| false | 31,320 |
+| FALSE | 74 |
 | true | 3 |
 
 ### fermented_produce_personal_fish_sauce
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,397 |
-| FALSE | 75 |
+| false | 31,319 |
+| FALSE | 74 |
 | true | 4 |
 
 ### fermented_produce_personal_i_do_not_produce_fermented_foods
 
-non-missing: 912 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| true | 538 |
-| false | 300 |
-| TRUE | 44 |
+| true | 491 |
+| false | 269 |
+| TRUE | 43 |
 | FALSE | 30 |
 
 ### fermented_produce_personal_kefir_milk
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,205 |
-| true | 196 |
-| FALSE | 71 |
+| false | 31,128 |
+| true | 195 |
+| FALSE | 70 |
 | TRUE | 4 |
 
 ### fermented_produce_personal_kefir_water
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,362 |
-| FALSE | 75 |
+| false | 31,284 |
+| FALSE | 74 |
 | true | 39 |
 
 ### fermented_produce_personal_kimchi
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,264 |
-| true | 137 |
-| FALSE | 74 |
+| false | 31,189 |
+| true | 134 |
+| FALSE | 73 |
 | TRUE | 1 |
 
 ### fermented_produce_personal_kombucha
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,180 |
-| true | 221 |
-| FALSE | 68 |
+| false | 31,106 |
+| true | 217 |
+| FALSE | 67 |
 | TRUE | 7 |
 
 ### fermented_produce_personal_mead
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,390 |
-| FALSE | 75 |
+| false | 31,312 |
+| FALSE | 74 |
 | true | 11 |
 
 ### fermented_produce_personal_other_1
 
-non-missing: 451 of 36,586 (1.2%); distinct values: 1
+non-missing: 451 of 36,490 (1.2%); distinct values: 1
 
 | response | n |
 |---|---|
@@ -3559,212 +3557,212 @@ non-missing: 451 of 36,586 (1.2%); distinct values: 1
 
 ### fermented_produce_personal_pickled_vegetables
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,156 |
-| true | 245 |
-| FALSE | 73 |
+| false | 31,089 |
+| true | 234 |
+| FALSE | 72 |
 | TRUE | 2 |
 
 ### fermented_produce_personal_sauerkraut
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,097 |
-| true | 304 |
-| FALSE | 67 |
+| false | 31,026 |
+| true | 297 |
+| FALSE | 66 |
 | TRUE | 8 |
 
 ### fermented_produce_personal_sour_creamcreme_fraiche
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,378 |
-| FALSE | 75 |
+| false | 31,300 |
+| FALSE | 74 |
 | true | 23 |
 
 ### fermented_produce_personal_tempeh
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,389 |
-| FALSE | 75 |
-| true | 12 |
+| false | 31,312 |
+| FALSE | 74 |
+| true | 11 |
 
 ### fermented_produce_personal_unspecified
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,687 |
+| false | 30,609 |
 | true | 714 |
-| FALSE | 73 |
+| FALSE | 72 |
 | TRUE | 2 |
 
 ### fermented_produce_personal_wine
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 3
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,380 |
-| FALSE | 75 |
+| false | 31,302 |
+| FALSE | 74 |
 | true | 21 |
 
 ### fermented_produce_personal_yogurtlassi
 
-non-missing: 31,476 of 36,586 (86.0%); distinct values: 4
+non-missing: 31,397 of 36,490 (86.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,199 |
-| true | 202 |
-| FALSE | 66 |
+| false | 31,129 |
+| true | 194 |
+| FALSE | 65 |
 | TRUE | 9 |
 
 ### fiber_supplement_types_apple_fiber
 
-non-missing: 912 of 36,586 (2.5%); distinct values: 3
+non-missing: 833 of 36,490 (2.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 824 |
-| FALSE | 74 |
-| true | 14 |
+| false | 749 |
+| FALSE | 73 |
+| true | 11 |
 
 ### fiber_supplement_types_functional_food_eg_chia_seeds_wheat_bran
 
-non-missing: 912 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 726 |
-| true | 112 |
-| FALSE | 63 |
+| false | 660 |
+| true | 100 |
+| FALSE | 62 |
 | TRUE | 11 |
 
 ### fiber_supplement_types_i_do_not_take_fiber_supplements
 
-non-missing: 912 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| true | 500 |
-| false | 338 |
+| true | 460 |
+| false | 300 |
 | TRUE | 44 |
-| FALSE | 30 |
+| FALSE | 29 |
 
 ### fiber_supplement_types_i_take_a_supplement_but_do_not_know_what_kind
 
-non-missing: 912 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 819 |
+| false | 742 |
 | FALSE | 72 |
-| true | 19 |
-| TRUE | 2 |
+| true | 18 |
+| TRUE | 1 |
 
 ### fiber_supplement_types_inulin_eg_fiber_choice
 
-non-missing: 912 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 797 |
-| FALSE | 68 |
-| true | 41 |
+| false | 726 |
+| FALSE | 67 |
+| true | 34 |
 | TRUE | 6 |
 
 ### fiber_supplement_types_methylcellulose_eg_citrucel
 
-non-missing: 912 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 827 |
-| FALSE | 72 |
-| true | 11 |
+| false | 751 |
+| FALSE | 71 |
+| true | 9 |
 | TRUE | 2 |
 
 ### fiber_supplement_types_oat_fiber
 
-non-missing: 912 of 36,586 (2.5%); distinct values: 3
+non-missing: 833 of 36,490 (2.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 819 |
-| FALSE | 74 |
-| true | 19 |
+| false | 743 |
+| FALSE | 73 |
+| true | 17 |
 
 ### fiber_supplement_types_psyllium_eg_metamucil
 
-non-missing: 912 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 724 |
-| true | 114 |
-| FALSE | 67 |
+| false | 659 |
+| true | 101 |
+| FALSE | 66 |
 | TRUE | 7 |
 
 ### fiber_supplement_types_unspecified
 
-non-missing: 912 of 36,586 (2.5%); distinct values: 3
+non-missing: 833 of 36,490 (2.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 835 |
-| FALSE | 74 |
+| false | 757 |
+| FALSE | 73 |
 | true | 3 |
 
 ### fiber_supplement_types_wheat_dextrin_eg_benefiber
 
-non-missing: 912 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 820 |
-| FALSE | 72 |
-| true | 18 |
+| false | 747 |
+| FALSE | 71 |
+| true | 13 |
 | TRUE | 2 |
 
 ### flossing_frequency
 
-non-missing: 30,697 of 36,586 (83.9%); distinct values: 5
+non-missing: 30,626 of 36,490 (83.9%); distinct values: 5
 
 | response | n |
 |---|---|
-| Daily | 10,264 |
-| Rarely (a few times/month) | 6,074 |
-| Occasionally (1-2 times/week) | 5,113 |
-| Regularly (3-5 times/week) | 4,893 |
-| Never | 4,353 |
+| Daily | 10,222 |
+| Rarely (a few times/month) | 6,065 |
+| Occasionally (1-2 times/week) | 5,104 |
+| Regularly (3-5 times/week) | 4,884 |
+| Never | 4,351 |
 
 ### flu_vaccine_date
 
-non-missing: 30,656 of 36,586 (83.8%); distinct values: 5
+non-missing: 30,586 of 36,490 (83.8%); distinct values: 5
 
 | response | n |
 |---|---|
-| I have not gotten the flu vaccine in the past year. | 16,954 |
-| Year | 6,163 |
-| 6 months | 5,942 |
-| Month | 1,059 |
+| I have not gotten the flu vaccine in the past year. | 16,916 |
+| Year | 6,156 |
+| 6 months | 5,920 |
+| Month | 1,056 |
 | Week | 538 |
 
 ### food_source_human_food
 
-non-missing: 3,481 of 36,586 (9.5%); distinct values: 2
+non-missing: 3,481 of 36,490 (9.5%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -3773,7 +3771,7 @@ non-missing: 3,481 of 36,586 (9.5%); distinct values: 2
 
 ### food_source_pet_store_food
 
-non-missing: 3,481 of 36,586 (9.5%); distinct values: 2
+non-missing: 3,481 of 36,490 (9.5%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -3782,7 +3780,7 @@ non-missing: 3,481 of 36,586 (9.5%); distinct values: 2
 
 ### food_source_unspecified
 
-non-missing: 3,481 of 36,586 (9.5%); distinct values: 1
+non-missing: 3,481 of 36,490 (9.5%); distinct values: 1
 
 | response | n |
 |---|---|
@@ -3790,7 +3788,7 @@ non-missing: 3,481 of 36,586 (9.5%); distinct values: 1
 
 ### food_source_wild_food
 
-non-missing: 3,481 of 36,586 (9.5%); distinct values: 2
+non-missing: 3,481 of 36,490 (9.5%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -3799,7 +3797,7 @@ non-missing: 3,481 of 36,586 (9.5%); distinct values: 2
 
 ### food_special_grain_free
 
-non-missing: 3,481 of 36,586 (9.5%); distinct values: 2
+non-missing: 3,481 of 36,490 (9.5%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -3808,7 +3806,7 @@ non-missing: 3,481 of 36,586 (9.5%); distinct values: 2
 
 ### food_special_organic
 
-non-missing: 3,481 of 36,586 (9.5%); distinct values: 2
+non-missing: 3,481 of 36,490 (9.5%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -3817,7 +3815,7 @@ non-missing: 3,481 of 36,586 (9.5%); distinct values: 2
 
 ### food_special_unspecified
 
-non-missing: 3,481 of 36,586 (9.5%); distinct values: 2
+non-missing: 3,481 of 36,490 (9.5%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -3826,7 +3824,7 @@ non-missing: 3,481 of 36,586 (9.5%); distinct values: 2
 
 ### food_type
 
-non-missing: 18 of 36,586 (0.0%); distinct values: 3
+non-missing: 18 of 36,490 (0.0%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -3836,245 +3834,245 @@ non-missing: 18 of 36,586 (0.0%); distinct values: 3
 
 ### freq_abdominal_bloating
 
-non-missing: 848 of 36,586 (2.3%); distinct values: 5
+non-missing: 777 of 36,490 (2.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 434 |
-| Once per week | 199 |
-| 2-3 days per week | 125 |
-| Daily | 51 |
-| 4-6 days per week | 39 |
+| Never | 395 |
+| Once per week | 187 |
+| 2-3 days per week | 116 |
+| Daily | 44 |
+| 4-6 days per week | 35 |
 
 ### freq_abdominal_pain
 
-non-missing: 849 of 36,586 (2.3%); distinct values: 5
+non-missing: 778 of 36,490 (2.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 523 |
-| Once per week | 182 |
-| 2-3 days per week | 92 |
-| Daily | 26 |
-| 4-6 days per week | 26 |
+| Never | 473 |
+| Once per week | 173 |
+| 2-3 days per week | 86 |
+| Daily | 23 |
+| 4-6 days per week | 23 |
 
 ### freq_fiber_supplement
 
-non-missing: 279 of 36,586 (0.8%); distinct values: 4
+non-missing: 250 of 36,490 (0.7%); distinct values: 4
 
 | response | n |
 |---|---|
-| Daily | 149 |
-| Regularly (3-5 times/week) | 67 |
-| Occasionally (1-2 times/week) | 39 |
-| Rarely (a few times/month) | 24 |
+| Daily | 133 |
+| Regularly (3-5 times/week) | 62 |
+| Occasionally (1-2 times/week) | 35 |
+| Rarely (a few times/month) | 20 |
 
 ### freq_flatulence
 
-non-missing: 847 of 36,586 (2.3%); distinct values: 5
+non-missing: 776 of 36,490 (2.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Daily | 296 |
-| 2-3 days per week | 222 |
-| Once per week | 136 |
-| 4-6 days per week | 135 |
-| Never | 58 |
+| Daily | 272 |
+| 2-3 days per week | 202 |
+| Once per week | 127 |
+| 4-6 days per week | 126 |
+| Never | 49 |
 
 ### freq_migraines
 
-non-missing: 143 of 36,586 (0.4%); distinct values: 4
+non-missing: 132 of 36,490 (0.4%); distinct values: 4
 
 | response | n |
 |---|---|
-| A few times a year | 85 |
-| Monthly | 41 |
+| A few times a year | 76 |
+| Monthly | 39 |
 | Weekly | 16 |
 | Daily | 1 |
 
 ### freq_rumbling_stomach
 
-non-missing: 845 of 36,586 (2.3%); distinct values: 5
+non-missing: 774 of 36,490 (2.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 381 |
-| Once per week | 222 |
-| 2-3 days per week | 144 |
-| Daily | 52 |
-| 4-6 days per week | 46 |
+| Never | 339 |
+| Once per week | 207 |
+| 2-3 days per week | 138 |
+| Daily | 46 |
+| 4-6 days per week | 44 |
 
 ### frozen_dessert_frequency
 
-non-missing: 25,855 of 36,586 (70.7%); distinct values: 5
+non-missing: 25,786 of 36,490 (70.7%); distinct values: 5
 
 | response | n |
 |---|---|
-| Rarely (less than once/week) | 13,338 |
-| Never | 6,707 |
-| Occasionally (1-2 times/week) | 4,230 |
-| Regularly (3-5 times/week) | 1,367 |
-| Daily | 213 |
+| Rarely (less than once/week) | 13,304 |
+| Never | 6,685 |
+| Occasionally (1-2 times/week) | 4,220 |
+| Regularly (3-5 times/week) | 1,366 |
+| Daily | 211 |
 
 ### fruit_frequency
 
-non-missing: 25,841 of 36,586 (70.6%); distinct values: 5
+non-missing: 25,772 of 36,490 (70.6%); distinct values: 5
 
 | response | n |
 |---|---|
-| Daily | 7,972 |
-| Regularly (3-5 times/week) | 7,632 |
-| Occasionally (1-2 times/week) | 5,455 |
-| Rarely (less than once/week) | 3,509 |
-| Never | 1,273 |
+| Daily | 7,945 |
+| Regularly (3-5 times/week) | 7,612 |
+| Occasionally (1-2 times/week) | 5,443 |
+| Rarely (less than once/week) | 3,501 |
+| Never | 1,271 |
 
 ### fungal_overgrowth
 
-non-missing: 25,220 of 36,586 (68.9%); distinct values: 4
+non-missing: 25,149 of 36,490 (68.9%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 21,871 |
-| Diagnosed by an alternative medicine practitioner | 1,210 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 1,124 |
-| Self-diagnosed | 1,015 |
+| I do not have this condition | 21,807 |
+| Diagnosed by an alternative medicine practitioner | 1,209 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 1,122 |
+| Self-diagnosed | 1,011 |
 
 ### gardening
 
-non-missing: 848 of 36,586 (2.3%); distinct values: 5
+non-missing: 777 of 36,490 (2.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Rarely (a few times/month) | 261 |
-| Occasionally (1-2 times/week) | 217 |
-| Never | 182 |
-| Regularly (3-5 times/week) | 136 |
-| Daily | 52 |
+| Rarely (a few times/month) | 243 |
+| Occasionally (1-2 times/week) | 200 |
+| Never | 162 |
+| Regularly (3-5 times/week) | 123 |
+| Daily | 49 |
 
 ### gender_v2
 
-non-missing: 819 of 36,586 (2.2%); distinct values: 2
+non-missing: 750 of 36,490 (2.1%); distinct values: 2
 
 | response | n |
 |---|---|
-| Female | 489 |
-| Male | 330 |
+| Female | 444 |
+| Male | 306 |
 
 ### geo_loc_name
 
-non-missing: 36,507 of 36,586 (99.8%); distinct values: 410
+non-missing: 36,411 of 36,490 (99.8%); distinct values: 410
 
 | response (top 10 of 410) | n |
 |---|---|
-| US:CA | 6,633 |
+| US:CA | 6,612 |
 | GB:England | 6,179 |
 | usa:ca:san diego | 4,206 |
-| US:CO | 1,293 |
-| US:NY | 1,082 |
+| US:CO | 1,290 |
+| US:NY | 1,078 |
 | US:OK | 1,048 |
-| US:MA | 1,021 |
-| US:TX | 855 |
-| US:WA | 805 |
-| US:AZ | 683 |
+| US:MA | 1,015 |
+| US:TX | 854 |
+| US:WA | 801 |
+| US:AZ | 681 |
 
 ### gluten
 
-non-missing: 28,878 of 36,586 (78.9%); distinct values: 4
+non-missing: 28,809 of 36,490 (79.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| No | 23,940 |
-| I do not eat gluten because it makes me feel bad | 3,872 |
-| I was diagnosed with gluten allergy (anti-gluten IgG), but not celiac disease | 705 |
-| I was diagnosed with celiac disease | 361 |
+| No | 23,884 |
+| I do not eat gluten because it makes me feel bad | 3,863 |
+| I was diagnosed with gluten allergy (anti-gluten IgG), but not celiac disease | 702 |
+| I was diagnosed with celiac disease | 360 |
 
 ### has_cancer
 
-non-missing: 124 of 36,586 (0.3%); distinct values: 2
+non-missing: 110 of 36,490 (0.3%); distinct values: 2
 
 | response | n |
 |---|---|
-| No, I no longer have cancer | 103 |
-| Yes, I currently have cancer | 21 |
+| No, I no longer have cancer | 95 |
+| Yes, I currently have cancer | 15 |
 
 ### high_fat_red_meat_frequency
 
-non-missing: 25,666 of 36,586 (70.2%); distinct values: 5
+non-missing: 25,597 of 36,490 (70.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Rarely (less than once/week) | 10,728 |
-| Occasionally (1-2 times/week) | 6,577 |
-| Never | 5,843 |
-| Regularly (3-5 times/week) | 2,302 |
+| Rarely (less than once/week) | 10,698 |
+| Occasionally (1-2 times/week) | 6,563 |
+| Never | 5,826 |
+| Regularly (3-5 times/week) | 2,294 |
 | Daily | 216 |
 
 ### home_water_source
 
-non-missing: 833 of 36,586 (2.3%); distinct values: 9
+non-missing: 764 of 36,490 (2.1%); distinct values: 9
 
 | response | n |
 |---|---|
-| Filtered tap water (pitcher, faucet or under the sink water purifiers, reverse osmosis systems, water softener) | 490 |
-| Tap water | 197 |
-| Well water | 53 |
-| Natural mineral or spring water bottled* locally (i.e. in your country of residence) | 46 |
+| Filtered tap water (pitcher, faucet or under the sink water purifiers, reverse osmosis systems, water softener) | 452 |
+| Tap water | 177 |
+| Well water | 47 |
+| Natural mineral or spring water bottled* locally (i.e. in your country of residence) | 43 |
 | """Bottled* purified water (does not indicate """"spring water"""" or """"natural mineral water"""" on the label)""" | 23 |
-| Other | 11 |
+| Other | 9 |
 | Natural mineral or spring water bottled* in another country in the European Union or the UK | 7 |
 | Natural mineral or spring water bottled* in another country not in the European Union or the UK | 4 |
 | I don't drink plain, unflavored water | 2 |
 
 ### home_water_treatment
 
-non-missing: 825 of 36,586 (2.3%); distinct values: 2
+non-missing: 757 of 36,490 (2.1%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 784 |
-| Yes | 41 |
+| No | 720 |
+| Yes | 37 |
 
 ### homecooked_meals_frequency
 
-non-missing: 25,767 of 36,586 (70.4%); distinct values: 5
+non-missing: 25,698 of 36,490 (70.4%); distinct values: 5
 
 | response | n |
 |---|---|
-| Daily | 13,913 |
-| Regularly (3-5 times/week) | 8,884 |
-| Occasionally (1-2 times/week) | 1,807 |
-| Rarely (less than once/week) | 771 |
-| Never | 392 |
+| Daily | 13,870 |
+| Regularly (3-5 times/week) | 8,861 |
+| Occasionally (1-2 times/week) | 1,806 |
+| Rarely (less than once/week) | 770 |
+| Never | 391 |
 
 ### host_age
 
-non-missing: 30,424 of 36,586 (83.2%); distinct values: 916
+non-missing: 30,353 of 36,490 (83.2%); distinct values: 916
 
 | statistic | n |
 |---|---|
 | min | -62.70 |
-| 25% | 33.18 |
+| 25% | 33.10 |
 | 50% | 46.30 |
-| mean | 45.57 |
+| mean | 45.54 |
 | 75% | 59.40 |
 | max | 173.10 |
 
 ### host_age_normalized_years
 
-non-missing: 30,424 of 36,586 (83.2%); distinct values: 916
+non-missing: 30,353 of 36,490 (83.2%); distinct values: 916
 
 | statistic | n |
 |---|---|
 | min | -62.70 |
-| 25% | 33.18 |
+| 25% | 33.10 |
 | 50% | 46.30 |
-| mean | 45.57 |
+| mean | 45.54 |
 | 75% | 59.40 |
 | max | 173.10 |
 
 ### host_age_units
 
-non-missing: 33,782 of 36,586 (92.3%); distinct values: 1
+non-missing: 33,782 of 36,490 (92.6%); distinct values: 1
 
 | response | n |
 |---|---|
@@ -4082,11 +4080,11 @@ non-missing: 33,782 of 36,586 (92.3%); distinct values: 1
 
 ### host_body_habitat
 
-non-missing: 31,830 of 36,586 (87.0%); distinct values: 9
+non-missing: 31,750 of 36,490 (87.0%); distinct values: 9
 
 | response | n |
 |---|---|
-| UBERON:feces | 27,218 |
+| UBERON:feces | 27,138 |
 | UBERON:oral cavity | 2,270 |
 | UBERON:skin | 1,765 |
 | UBERON:nose | 298 |
@@ -4098,7 +4096,7 @@ non-missing: 31,830 of 36,586 (87.0%); distinct values: 9
 
 ### host_body_mass_index
 
-non-missing: 30,357 of 36,586 (83.0%); distinct values: 914
+non-missing: 30,286 of 36,490 (83.0%); distinct values: 913
 
 non-finite values (inf / unparseable) excluded from the summary: 30
 
@@ -4107,17 +4105,17 @@ non-finite values (inf / unparseable) excluded from the summary: 30
 | min | 0.00 |
 | 25% | 21.00 |
 | 50% | 23.60 |
-| mean | 799.67 |
+| mean | 801.38 |
 | 75% | 26.80 |
 | max | 1130000.00 |
 
 ### host_body_product
 
-non-missing: 31,830 of 36,586 (87.0%); distinct values: 6
+non-missing: 31,750 of 36,490 (87.0%); distinct values: 6
 
 | response | n |
 |---|---|
-| UBERON:feces | 27,218 |
+| UBERON:feces | 27,138 |
 | UBERON:saliva | 2,270 |
 | UBERON:sebum | 1,789 |
 | UBERON:mucus | 443 |
@@ -4126,11 +4124,11 @@ non-missing: 31,830 of 36,586 (87.0%); distinct values: 6
 
 ### host_body_site
 
-non-missing: 31,830 of 36,586 (87.0%); distinct values: 14
+non-missing: 31,750 of 36,490 (87.0%); distinct values: 14
 
 | response | n |
 |---|---|
-| UBERON:feces | 27,218 |
+| UBERON:feces | 27,138 |
 | UBERON:tongue | 2,270 |
 | UBERON:skin of hand | 599 |
 | UBERON:skin of head | 578 |
@@ -4147,36 +4145,36 @@ non-missing: 31,830 of 36,586 (87.0%); distinct values: 14
 
 ### host_common_name
 
-non-missing: 31,830 of 36,586 (87.0%); distinct values: 1
+non-missing: 31,750 of 36,490 (87.0%); distinct values: 1
 
 | response | n |
 |---|---|
-| human | 31,830 |
+| human | 31,750 |
 
 ### host_height
 
-non-missing: 30,496 of 36,586 (83.4%); distinct values: 386
+non-missing: 30,425 of 36,490 (83.4%); distinct values: 386
 
 | statistic | n |
 |---|---|
 | min | 0.00 |
 | 25% | 162.56 |
 | 50% | 170.00 |
-| mean | 170.15 |
+| mean | 170.16 |
 | 75% | 177.80 |
 | max | 17462.50 |
 
 ### host_height_units
 
-non-missing: 36,090 of 36,586 (98.6%); distinct values: 1
+non-missing: 36,010 of 36,490 (98.7%); distinct values: 1
 
 | response | n |
 |---|---|
-| cm | 36,090 |
+| cm | 36,010 |
 
 ### host_scientific_name
 
-non-missing: 16 of 36,586 (0.0%); distinct values: 1
+non-missing: 16 of 36,490 (0.0%); distinct values: 1
 
 | response | n |
 |---|---|
@@ -4184,9 +4182,9 @@ non-missing: 16 of 36,586 (0.0%); distinct values: 1
 
 ### host_subject_id
 
-non-missing: 36,554 of 36,586 (99.9%); distinct values: 29,082
+non-missing: 36,458 of 36,490 (99.9%); distinct values: 29,004
 
-| response (top 10 of 29,082) | n |
+| response (top 10 of 29,004) | n |
 |---|---|
 | ['ce7f4f3fccf59859b9917d20935457503f1f96c318bee968f87c6e1840f7e5b0372979de866f12463b79122938a438b447967c3cf12f157758f0890033f26884'] | 307 |
 | ['c49a20c842aaa9c0d3785822239c2068e7fd443c79001d3f251c898337dde811f44b2bbb4c995b3dbc78c4c0273a29070d77f358decbbb18391bccfd8913ded4'] | 274 |
@@ -4197,19 +4195,19 @@ non-missing: 36,554 of 36,586 (99.9%); distinct values: 29,082
 | ['4b46d37d6afb3517bb136e47c2dcf7b063f9f4b6c598bbaebf17729e89ba989d3a00cd6c7f57cadda08703fe7c4cd7bdb4c4bdb2e611384d74e587549a3e6817'] | 39 |
 | ['4fd422ca431160419573d5a9d921b8652bbca3c752bd68930d43df2c7b53789b83d0046bc9b86d367e306807ce97784f8e28731e66c53f1f00e49afc8cc10e89'] | 37 |
 | ['c32320c0c5b9ed9b5c1141158e1eeb2d2b65a8551a6f9f2f51bbd4c37776daa654f7013ef5b0e1ab2b656d07a8b983c3c6f7e7c9220c4cd82cfd71d573aa5944'] | 35 |
-| ['62f6034d8dc0bcbc75fca76d8129599cb99605eac52ae01c368c070d461087fd055f7499c6d4b36ab868e0ec7487699083b4177b16ff5c421f02ab94b07e9921'] | 30 |
+| ['e9d9745a80df9360b7366e0863168f06294307001818c082f8e2c102549460de5cd4a0d0703599d71edc684acbbd2c63b1677028568dd24dd55d362bf26a1ad5'] | 30 |
 
 ### host_taxid
 
-non-missing: 31,830 of 36,586 (87.0%); distinct values: 1
+non-missing: 31,750 of 36,490 (87.0%); distinct values: 1
 
 | response | n |
 |---|---|
-| 9606 | 31,830 |
+| 9606 | 31,750 |
 
 ### host_weight
 
-non-missing: 30,562 of 36,586 (83.5%); distinct values: 660
+non-missing: 30,491 of 36,490 (83.6%); distinct values: 660
 
 | statistic | n |
 |---|---|
@@ -4222,15 +4220,15 @@ non-missing: 30,562 of 36,586 (83.5%); distinct values: 660
 
 ### host_weight_units
 
-non-missing: 36,089 of 36,586 (98.6%); distinct values: 1
+non-missing: 36,009 of 36,490 (98.7%); distinct values: 1
 
 | response | n |
 |---|---|
-| kg | 36,089 |
+| kg | 36,009 |
 
 ### hours_outside
 
-non-missing: 17 of 36,586 (0.0%); distinct values: 4
+non-missing: 17 of 36,490 (0.0%); distinct values: 4
 
 | response | n |
 |---|---|
@@ -4241,18 +4239,18 @@ non-missing: 17 of 36,586 (0.0%); distinct values: 4
 
 ### ibd
 
-non-missing: 29,697 of 36,586 (81.2%); distinct values: 4
+non-missing: 29,626 of 36,490 (81.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 28,254 |
+| I do not have this condition | 28,184 |
 | Diagnosed by a medical professional (doctor, physician assistant) | 1,160 |
-| Self-diagnosed | 238 |
+| Self-diagnosed | 237 |
 | Diagnosed by an alternative medicine practitioner | 45 |
 
 ### ibd_diagnosed_as_type
 
-non-missing: 23 of 36,586 (0.1%); distinct values: 5
+non-missing: 23 of 36,490 (0.1%); distinct values: 5
 
 | response | n |
 |---|---|
@@ -4264,7 +4262,7 @@ non-missing: 23 of 36,586 (0.1%); distinct values: 5
 
 ### ibd_diagnosis
 
-non-missing: 4 of 36,586 (0.0%); distinct values: 2
+non-missing: 4 of 36,490 (0.0%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -4273,7 +4271,7 @@ non-missing: 4 of 36,586 (0.0%); distinct values: 2
 
 ### ibd_diagnosis_refined
 
-non-missing: 718 of 36,586 (2.0%); distinct values: 5
+non-missing: 718 of 36,490 (2.0%); distinct values: 5
 
 | response | n |
 |---|---|
@@ -4285,38 +4283,38 @@ non-missing: 718 of 36,586 (2.0%); distinct values: 5
 
 ### ibs
 
-non-missing: 25,323 of 36,586 (69.2%); distinct values: 4
+non-missing: 25,252 of 36,490 (69.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 20,428 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 3,218 |
-| Self-diagnosed | 1,485 |
+| I do not have this condition | 20,365 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 3,212 |
+| Self-diagnosed | 1,483 |
 | Diagnosed by an alternative medicine practitioner | 192 |
 
 ### irregular_menstrual_cycle
 
-non-missing: 107 of 36,586 (0.3%); distinct values: 4
+non-missing: 97 of 36,490 (0.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| No | 62 |
-| Yes | 26 |
-| I don't know because I don't currently have periods (e.g. due to hormonal contraceptives) | 17 |
+| No | 56 |
+| Yes | 23 |
+| I don't know because I don't currently have periods (e.g. due to hormonal contraceptives) | 16 |
 | Not sure | 2 |
 
 ### is_surfer
 
-non-missing: 848 of 36,586 (2.3%); distinct values: 2
+non-missing: 778 of 36,490 (2.1%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 791 |
-| Yes | 57 |
+| No | 728 |
+| Yes | 50 |
 
 ### keep_sample_for_thdmi
 
-non-missing: 3,302 of 36,586 (9.0%); distinct values: 2
+non-missing: 3,302 of 36,490 (9.0%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -4325,50 +4323,50 @@ non-missing: 3,302 of 36,586 (9.0%); distinct values: 2
 
 ### kidney_disease
 
-non-missing: 25,686 of 36,586 (70.2%); distinct values: 4
+non-missing: 25,616 of 36,490 (70.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 25,159 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 483 |
+| I do not have this condition | 25,091 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 481 |
 | Self-diagnosed | 32 |
 | Diagnosed by an alternative medicine practitioner | 12 |
 
 ### lactose
 
-non-missing: 29,950 of 36,586 (81.9%); distinct values: 2
+non-missing: 29,883 of 36,490 (81.9%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 25,228 |
-| Yes | 4,722 |
+| No | 25,170 |
+| Yes | 4,713 |
 
 ### last_meal_time
 
-non-missing: 837 of 36,586 (2.3%); distinct values: 29
+non-missing: 768 of 36,490 (2.1%); distinct values: 29
 
 | response | n |
 |---|---|
-| 7:00PM | 164 |
-| 8:00PM | 126 |
-| 6:00PM | 114 |
-| 6:30PM | 95 |
-| 7:30PM | 93 |
-| 9:00PM | 56 |
-| 5:00PM | 44 |
-| 8:30PM | 38 |
-| 5:30PM | 30 |
+| 7:00PM | 150 |
+| 8:00PM | 116 |
+| 6:00PM | 102 |
+| 6:30PM | 87 |
+| 7:30PM | 85 |
+| 9:00PM | 51 |
+| 5:00PM | 39 |
+| 8:30PM | 37 |
+| 5:30PM | 28 |
 | 10:00PM | 19 |
 | 4:30PM | 10 |
-| 9:30PM | 9 |
-| 11:00PM | 7 |
+| 9:30PM | 7 |
+| 11:00PM | 6 |
 | 4:00PM | 5 |
 | 3:00PM | 4 |
 | 6:00AM | 3 |
 | 10:30PM | 3 |
 | 12:00AM | 3 |
-| 1:00AM | 3 |
 | 2:00AM | 2 |
+| 1:00AM | 2 |
 | 1:00PM | 1 |
 | 2:30PM | 1 |
 | 3:30PM | 1 |
@@ -4381,31 +4379,31 @@ non-missing: 837 of 36,586 (2.3%); distinct values: 29
 
 ### last_move
 
-non-missing: 25,846 of 36,586 (70.6%); distinct values: 5
+non-missing: 25,776 of 36,490 (70.6%); distinct values: 5
 
 | response | n |
 |---|---|
-| I have lived in my current state of residence for more than a year. | 23,808 |
-| Within the past year | 891 |
+| I have lived in my current state of residence for more than a year. | 23,740 |
+| Within the past year | 889 |
 | Within the past 6 months | 522 |
 | Within the past 3 months | 417 |
 | Within the past month | 208 |
 
 ### last_travel
 
-non-missing: 30,368 of 36,586 (83.0%); distinct values: 5
+non-missing: 30,297 of 36,490 (83.0%); distinct values: 5
 
 | response | n |
 |---|---|
-| I have not been outside of my country of residence in the past year. | 14,729 |
-| 1 year | 5,312 |
-| 3 months | 3,750 |
-| 6 months | 3,517 |
-| Month | 3,060 |
+| I have not been outside of my country of residence in the past year. | 14,695 |
+| 1 year | 5,300 |
+| 3 months | 3,735 |
+| 6 months | 3,512 |
+| Month | 3,055 |
 
 ### latitude
 
-non-missing: 36,511 of 36,586 (99.8%); distinct values: 87
+non-missing: 36,415 of 36,490 (99.8%); distinct values: 87
 
 | statistic | n |
 |---|---|
@@ -4418,14 +4416,14 @@ non-missing: 36,511 of 36,586 (99.8%); distinct values: 87
 
 ### level_of_education
 
-non-missing: 24,421 of 36,586 (66.7%); distinct values: 8
+non-missing: 24,413 of 36,490 (66.9%); distinct values: 8
 
 | response | n |
 |---|---|
-| Graduate or Professional degree | 10,875 |
+| Graduate or Professional degree | 10,868 |
 | Bachelor's degree | 6,324 |
 | Some college or technical school | 2,753 |
-| Some graduate school or professional | 1,717 |
+| Some graduate school or professional | 1,716 |
 | High School or GED equilivant | 1,167 |
 | Did not complete high school | 806 |
 | Associate's degree | 778 |
@@ -4433,48 +4431,47 @@ non-missing: 24,421 of 36,586 (66.7%); distinct values: 8
 
 ### level_of_education_v2
 
-non-missing: 848 of 36,586 (2.3%); distinct values: 11
+non-missing: 777 of 36,490 (2.1%); distinct values: 10
 
 | response | n |
 |---|---|
-| Master's degree (e.g. MS, MA) | 276 |
-| Bachelor's degree (e.g. BA, BS) | 248 |
-| Doctorate (eg. PhD, EdD) | 146 |
-| Professional degree (e.g. MD,DDS, DVM) | 79 |
-| Some college or technical school | 46 |
-| Associate's degree (e.g. AA, AS)) | 32 |
-| High school diploma or GED equivalent | 10 |
+| Master's degree (e.g. MS, MA) | 260 |
+| Bachelor's degree (e.g. BA, BS) | 229 |
+| Doctorate (eg. PhD, EdD) | 133 |
+| Professional degree (e.g. MD,DDS, DVM) | 68 |
+| Some college or technical school | 40 |
+| Associate's degree (e.g. AA, AS)) | 30 |
+| High school diploma or GED equivalent | 9 |
 | Vocational training | 5 |
-| Currently in K-12 | 4 |
-| Other | 1 |
+| Currently in K-12 | 2 |
 | No formal education | 1 |
 
 ### lifestage
 
-non-missing: 30,385 of 36,586 (83.1%); distinct values: 5
+non-missing: 30,314 of 36,490 (83.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Adult | 26,250 |
-| Elderly | 1,985 |
-| Child | 1,095 |
-| Teen | 715 |
+| Adult | 26,194 |
+| Elderly | 1,972 |
+| Child | 1,094 |
+| Teen | 714 |
 | Infant | 340 |
 
 ### liver_disease
 
-non-missing: 25,395 of 36,586 (69.4%); distinct values: 4
+non-missing: 25,325 of 36,490 (69.4%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 24,854 |
+| I do not have this condition | 24,784 |
 | Diagnosed by a medical professional (doctor, physician assistant) | 480 |
 | Diagnosed by an alternative medicine practitioner | 34 |
 | Self-diagnosed | 27 |
 
 ### living_status
 
-non-missing: 18 of 36,586 (0.0%); distinct values: 2
+non-missing: 18 of 36,490 (0.0%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -4483,88 +4480,88 @@ non-missing: 18 of 36,586 (0.0%); distinct values: 2
 
 ### livingwith
 
-non-missing: 30,397 of 36,586 (83.1%); distinct values: 3
+non-missing: 30,326 of 36,490 (83.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| No | 18,882 |
-| Yes | 10,079 |
-| Not sure | 1,436 |
+| No | 18,835 |
+| Yes | 10,072 |
+| Not sure | 1,419 |
 
 ### longitude
 
-non-missing: 36,511 of 36,586 (99.8%); distinct values: 183
+non-missing: 36,415 of 36,490 (99.8%); distinct values: 183
 
 | statistic | n |
 |---|---|
 | min | -166.00 |
 | 25% | -112.00 |
 | 50% | -78.00 |
-| mean | -43.44 |
+| mean | -43.28 |
 | 75% | 0.00 |
 | max | 177.00 |
 
 ### lowgrain_diet_type
 
-non-missing: 7,364 of 36,586 (20.1%); distinct values: 2
+non-missing: 7,359 of 36,490 (20.2%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 5,013 |
-| Yes | 2,351 |
+| No | 5,009 |
+| Yes | 2,350 |
 
 ### lung_disease
 
-non-missing: 30,066 of 36,586 (82.2%); distinct values: 4
+non-missing: 29,996 of 36,490 (82.2%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 26,861 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 3,090 |
-| Self-diagnosed | 72 |
+| I do not have this condition | 26,800 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 3,082 |
+| Self-diagnosed | 71 |
 | Diagnosed by an alternative medicine practitioner | 43 |
 
 ### meal_count
 
-non-missing: 842 of 36,586 (2.3%); distinct values: 5
+non-missing: 773 of 36,490 (2.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| 3 | 517 |
-| 2 | 279 |
-| 1 | 25 |
-| 4 | 14 |
-| More than 4 | 7 |
+| 3 | 473 |
+| 2 | 260 |
+| 1 | 22 |
+| 4 | 13 |
+| More than 4 | 5 |
 
 ### meat_eggs_frequency
 
-non-missing: 25,976 of 36,586 (71.0%); distinct values: 5
+non-missing: 25,907 of 36,490 (71.0%); distinct values: 5
 
 | response | n |
 |---|---|
-| Regularly (3-5 times/week) | 10,890 |
-| Daily | 8,591 |
-| Occasionally (1-2 times/week) | 3,961 |
-| Rarely (less than once/week) | 1,440 |
-| Never | 1,094 |
+| Regularly (3-5 times/week) | 10,874 |
+| Daily | 8,560 |
+| Occasionally (1-2 times/week) | 3,950 |
+| Rarely (less than once/week) | 1,433 |
+| Never | 1,090 |
 
 ### mental_illness
 
-non-missing: 20,472 of 36,586 (56.0%); distinct values: 2
+non-missing: 20,468 of 36,490 (56.1%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 16,923 |
-| Yes | 3,549 |
+| No | 16,920 |
+| Yes | 3,548 |
 
 ### mental_illness_type
 
-non-missing: 164 of 36,586 (0.4%); distinct values: 14
+non-missing: 160 of 36,490 (0.4%); distinct values: 14
 
 | response | n |
 |---|---|
-| ['Unspecified'] | 131 |
-| ['Depression'] | 14 |
+| ['Unspecified'] | 128 |
+| ['Depression'] | 13 |
 | ['Schizophrenia'] | 4 |
 | ['Depression', 'Schizophrenia'] | 4 |
 | ['PTSD (post-traumatic stress disorder)'] | 2 |
@@ -4580,7 +4577,7 @@ non-missing: 164 of 36,586 (0.4%); distinct values: 14
 
 ### mental_illness_type_anorexia_nervosa
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -4590,7 +4587,7 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### mental_illness_type_bipolar_disorder
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -4600,7 +4597,7 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### mental_illness_type_bulimia_nervosa
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -4610,7 +4607,7 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### mental_illness_type_depression
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -4620,7 +4617,7 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### mental_illness_type_ptsd_post_traumatic_stress_disorder
 
-non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,922 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -4630,7 +4627,7 @@ non-missing: 30,922 of 36,586 (84.5%); distinct values: 3
 
 ### mental_illness_type_schizophrenia
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -4640,7 +4637,7 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### mental_illness_type_substance_abuse
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -4650,7 +4647,7 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### mental_illness_type_unspecified
 
-non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
+non-missing: 30,924 of 36,490 (84.7%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -4660,153 +4657,153 @@ non-missing: 30,924 of 36,586 (84.5%); distinct values: 3
 
 ### mental_illness_type_v2_anorexia_nervosa
 
-non-missing: 828 of 36,586 (2.3%); distinct values: 3
+non-missing: 762 of 36,490 (2.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 748 |
-| FALSE | 74 |
+| false | 683 |
+| FALSE | 73 |
 | true | 6 |
 
 ### mental_illness_type_v2_bipolar_disorder
 
-non-missing: 828 of 36,586 (2.3%); distinct values: 3
+non-missing: 762 of 36,490 (2.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 747 |
-| FALSE | 74 |
-| true | 7 |
+| false | 683 |
+| FALSE | 73 |
+| true | 6 |
 
 ### mental_illness_type_v2_bulimia_nervosa
 
-non-missing: 828 of 36,586 (2.3%); distinct values: 4
+non-missing: 762 of 36,490 (2.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 747 |
-| FALSE | 73 |
+| false | 682 |
+| FALSE | 72 |
 | true | 7 |
 | TRUE | 1 |
 
 ### mental_illness_type_v2_depression
 
-non-missing: 828 of 36,586 (2.3%); distinct values: 4
+non-missing: 762 of 36,490 (2.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 631 |
-| true | 123 |
-| FALSE | 65 |
+| false | 578 |
+| true | 111 |
+| FALSE | 64 |
 | TRUE | 9 |
 
 ### mental_illness_type_v2_generalized_anxiety_disorder
 
-non-missing: 828 of 36,586 (2.3%); distinct values: 4
+non-missing: 762 of 36,490 (2.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 662 |
-| true | 92 |
-| FALSE | 67 |
+| false | 605 |
+| true | 84 |
+| FALSE | 66 |
 | TRUE | 7 |
 
 ### mental_illness_type_v2_ptsd_post_traumatic_stress_disorder
 
-non-missing: 828 of 36,586 (2.3%); distinct values: 3
+non-missing: 762 of 36,490 (2.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 722 |
-| FALSE | 74 |
-| true | 32 |
+| false | 659 |
+| FALSE | 73 |
+| true | 30 |
 
 ### mental_illness_type_v2_schizophrenia
 
-non-missing: 828 of 36,586 (2.3%); distinct values: 3
+non-missing: 762 of 36,490 (2.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 752 |
-| FALSE | 74 |
+| false | 687 |
+| FALSE | 73 |
 | true | 2 |
 
 ### mental_illness_type_v2_substance_abuse
 
-non-missing: 828 of 36,586 (2.3%); distinct values: 4
+non-missing: 762 of 36,490 (2.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 746 |
-| FALSE | 73 |
+| false | 681 |
+| FALSE | 72 |
 | true | 8 |
 | TRUE | 1 |
 
 ### mental_illness_type_v2_unspecified
 
-non-missing: 828 of 36,586 (2.3%); distinct values: 3
+non-missing: 762 of 36,490 (2.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 752 |
-| FALSE | 74 |
+| false | 687 |
+| FALSE | 73 |
 | true | 2 |
 
 ### mental_illness_v2
 
-non-missing: 831 of 36,586 (2.3%); distinct values: 4
+non-missing: 762 of 36,490 (2.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| No, I do not have this condition | 648 |
-| Yes, diagnosed by a licensed mental health professional | 162 |
-| Self-diagnosed | 18 |
+| No, I do not have this condition | 595 |
+| Yes, diagnosed by a licensed mental health professional | 148 |
+| Self-diagnosed | 16 |
 | Yes, diagnosed by an alternative or complementary practitioner | 3 |
 
 ### migraine
 
-non-missing: 29,867 of 36,586 (81.6%); distinct values: 4
+non-missing: 29,798 of 36,490 (81.7%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 25,143 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 3,063 |
-| Self-diagnosed | 1,625 |
+| I do not have this condition | 25,085 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 3,055 |
+| Self-diagnosed | 1,622 |
 | Diagnosed by an alternative medicine practitioner | 36 |
 
 ### migraine_factors_caffeine
 
-non-missing: 71 of 36,586 (0.2%); distinct values: 8
+non-missing: 68 of 36,490 (0.2%); distinct values: 8
 
 | response | n |
 |---|---|
-| 1 | 17 |
-| 8 | 11 |
+| 1 | 16 |
 | 3 | 10 |
+| 8 | 10 |
 | 4 | 9 |
-| 2 | 8 |
 | 5 | 8 |
+| 2 | 7 |
 | 7 | 6 |
 | 6 | 2 |
 
 ### migraine_factors_depression
 
-non-missing: 56 of 36,586 (0.2%); distinct values: 8
+non-missing: 53 of 36,490 (0.1%); distinct values: 8
 
 | response | n |
 |---|---|
-| 1 | 12 |
+| 1 | 11 |
 | 7 | 9 |
 | 3 | 8 |
-| 4 | 7 |
 | 2 | 6 |
-| 8 | 6 |
+| 4 | 6 |
+| 8 | 5 |
 | 6 | 5 |
 | 5 | 3 |
 
 ### migraine_factors_foods
 
-non-missing: 81 of 36,586 (0.2%); distinct values: 8
+non-missing: 79 of 36,490 (0.2%); distinct values: 8
 
 | response | n |
 |---|---|
@@ -4815,48 +4812,48 @@ non-missing: 81 of 36,586 (0.2%); distinct values: 8
 | 3 | 11 |
 | 2 | 10 |
 | 7 | 10 |
-| 6 | 9 |
-| 8 | 8 |
+| 6 | 8 |
+| 8 | 7 |
 | 4 | 6 |
 
 ### migraine_factors_hormones
 
-non-missing: 69 of 36,586 (0.2%); distinct values: 8
+non-missing: 62 of 36,490 (0.2%); distinct values: 8
 
 | response | n |
 |---|---|
-| 1 | 21 |
-| 5 | 14 |
+| 1 | 17 |
+| 5 | 12 |
 | 4 | 9 |
-| 3 | 6 |
 | 7 | 6 |
 | 8 | 6 |
+| 3 | 5 |
 | 6 | 5 |
 | 2 | 2 |
 
 ### migraine_factors_lackofsleep
 
-non-missing: 101 of 36,586 (0.3%); distinct values: 8
+non-missing: 96 of 36,490 (0.3%); distinct values: 8
 
 | response | n |
 |---|---|
-| 2 | 20 |
-| 3 | 16 |
+| 2 | 18 |
+| 3 | 15 |
 | 4 | 13 |
 | 1 | 12 |
 | 7 | 12 |
 | 5 | 10 |
-| 6 | 9 |
-| 8 | 9 |
+| 6 | 8 |
+| 8 | 8 |
 
 ### migraine_factors_medications
 
-non-missing: 27 of 36,586 (0.1%); distinct values: 7
+non-missing: 25 of 36,490 (0.1%); distinct values: 7
 
 | response | n |
 |---|---|
-| 1 | 12 |
-| 8 | 5 |
+| 1 | 11 |
+| 8 | 4 |
 | 7 | 3 |
 | 2 | 3 |
 | 6 | 2 |
@@ -4865,12 +4862,12 @@ non-missing: 27 of 36,586 (0.1%); distinct values: 7
 
 ### migraine_factors_nitrates
 
-non-missing: 41 of 36,586 (0.1%); distinct values: 8
+non-missing: 39 of 36,490 (0.1%); distinct values: 8
 
 | response | n |
 |---|---|
-| 8 | 11 |
-| 1 | 10 |
+| 8 | 10 |
+| 1 | 9 |
 | 3 | 6 |
 | 5 | 4 |
 | 6 | 3 |
@@ -4880,194 +4877,194 @@ non-missing: 41 of 36,586 (0.1%); distinct values: 8
 
 ### migraine_factors_stress
 
-non-missing: 113 of 36,586 (0.3%); distinct values: 8
+non-missing: 107 of 36,490 (0.3%); distinct values: 8
 
 | response | n |
 |---|---|
-| 1 | 30 |
+| 1 | 26 |
 | 3 | 17 |
 | 7 | 17 |
-| 8 | 13 |
 | 5 | 12 |
 | 2 | 12 |
+| 8 | 11 |
 | 4 | 8 |
 | 6 | 4 |
 
 ### migraine_rx
 
-non-missing: 148 of 36,586 (0.4%); distinct values: 2
+non-missing: 137 of 36,490 (0.4%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 105 |
-| Yes | 43 |
+| No | 96 |
+| Yes | 41 |
 
 ### migraine_symptoms_aura
 
-non-missing: 796 of 36,586 (2.2%); distinct values: 4
+non-missing: 725 of 36,490 (2.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 670 |
-| FALSE | 68 |
-| true | 52 |
+| false | 607 |
+| FALSE | 67 |
+| true | 45 |
 | TRUE | 6 |
 
 ### migraine_symptoms_body_pain_where_it_shouldnt_exist
 
-non-missing: 796 of 36,586 (2.2%); distinct values: 4
+non-missing: 725 of 36,490 (2.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 695 |
-| FALSE | 73 |
+| false | 625 |
+| FALSE | 72 |
 | true | 27 |
 | TRUE | 1 |
 
 ### migraine_symptoms_irritability_or_avoidance_of_routine
 
-non-missing: 796 of 36,586 (2.2%); distinct values: 4
+non-missing: 725 of 36,490 (2.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 656 |
-| FALSE | 71 |
-| true | 66 |
+| false | 589 |
+| FALSE | 70 |
+| true | 63 |
 | TRUE | 3 |
 
 ### migraine_symptoms_nausea_andor_vomiting
 
-non-missing: 796 of 36,586 (2.2%); distinct values: 4
+non-missing: 725 of 36,490 (2.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 658 |
-| FALSE | 69 |
-| true | 64 |
+| false | 591 |
+| FALSE | 68 |
+| true | 61 |
 | TRUE | 5 |
 
 ### migraine_symptoms_phonophobia_sensitivity_to_sound
 
-non-missing: 796 of 36,586 (2.2%); distinct values: 4
+non-missing: 725 of 36,490 (2.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 651 |
-| FALSE | 71 |
-| true | 71 |
+| false | 585 |
+| FALSE | 70 |
+| true | 67 |
 | TRUE | 3 |
 
 ### migraine_symptoms_photophobia_sensitivity_to_light
 
-non-missing: 796 of 36,586 (2.2%); distinct values: 4
+non-missing: 725 of 36,490 (2.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 617 |
-| true | 105 |
-| FALSE | 67 |
+| false | 552 |
+| true | 100 |
+| FALSE | 66 |
 | TRUE | 7 |
 
 ### migraine_symptoms_unspecified
 
-non-missing: 796 of 36,586 (2.2%); distinct values: 4
+non-missing: 725 of 36,490 (2.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 719 |
-| FALSE | 73 |
+| false | 649 |
+| FALSE | 72 |
 | true | 3 |
 | TRUE | 1 |
 
 ### milk_cheese_frequency
 
-non-missing: 25,852 of 36,586 (70.7%); distinct values: 5
+non-missing: 25,783 of 36,490 (70.7%); distinct values: 5
 
 | response | n |
 |---|---|
-| Regularly (3-5 times/week) | 7,075 |
-| Daily | 6,055 |
-| Occasionally (1-2 times/week) | 4,997 |
-| Rarely (less than once/week) | 4,428 |
-| Never | 3,297 |
+| Regularly (3-5 times/week) | 7,059 |
+| Daily | 6,042 |
+| Occasionally (1-2 times/week) | 4,983 |
+| Rarely (less than once/week) | 4,415 |
+| Never | 3,284 |
 
 ### milk_substitute_frequency
 
-non-missing: 25,807 of 36,586 (70.5%); distinct values: 5
+non-missing: 25,738 of 36,490 (70.5%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 11,311 |
-| Rarely (less than once/week) | 4,717 |
-| Daily | 4,200 |
-| Regularly (3-5 times/week) | 2,817 |
-| Occasionally (1-2 times/week) | 2,762 |
+| Never | 11,281 |
+| Rarely (less than once/week) | 4,707 |
+| Daily | 4,185 |
+| Regularly (3-5 times/week) | 2,811 |
+| Occasionally (1-2 times/week) | 2,754 |
 
 ### multivitamin
 
-non-missing: 30,603 of 36,586 (83.6%); distinct values: 2
+non-missing: 30,535 of 36,490 (83.7%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 20,039 |
-| Yes | 10,564 |
+| No | 19,999 |
+| Yes | 10,536 |
 
 ### nail_biter
 
-non-missing: 30,441 of 36,586 (83.2%); distinct values: 2
+non-missing: 30,370 of 36,490 (83.2%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 23,920 |
-| Yes | 6,521 |
+| No | 23,861 |
+| Yes | 6,509 |
 
 ### non_food_allergies_beestings
 
-non-missing: 31,848 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,769 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,942 |
-| true | 831 |
-| FALSE | 70 |
+| false | 30,866 |
+| true | 829 |
+| FALSE | 69 |
 | TRUE | 5 |
 
 ### non_food_allergies_drug_eg_penicillin
 
-non-missing: 31,848 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,769 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 27,940 |
-| true | 3,833 |
-| FALSE | 61 |
+| false | 27,879 |
+| true | 3,816 |
+| FALSE | 60 |
 | TRUE | 14 |
 
 ### non_food_allergies_none_of_the_above
 
-non-missing: 924 of 36,586 (2.5%); distinct values: 4
+non-missing: 845 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 521 |
-| true | 329 |
-| FALSE | 47 |
+| false | 478 |
+| true | 294 |
+| FALSE | 46 |
 | TRUE | 27 |
 
 ### non_food_allergies_pet_dander
 
-non-missing: 31,848 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,769 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 28,706 |
-| true | 3,067 |
+| false | 28,642 |
+| true | 3,053 |
 | FALSE | 64 |
-| TRUE | 11 |
+| TRUE | 10 |
 
 ### non_food_allergies_poison_ivyoak
 
-non-missing: 31,315 of 36,586 (85.6%); distinct values: 4
+non-missing: 31,315 of 36,490 (85.8%); distinct values: 4
 
 | response | n |
 |---|---|
@@ -5078,315 +5075,315 @@ non-missing: 31,315 of 36,586 (85.6%); distinct values: 4
 
 ### non_food_allergies_poison_ivyoaksumac
 
-non-missing: 592 of 36,586 (1.6%); distinct values: 4
+non-missing: 513 of 36,490 (1.4%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 414 |
-| true | 105 |
-| FALSE | 54 |
+| false | 348 |
+| true | 93 |
+| FALSE | 53 |
 | TRUE | 19 |
 
 ### non_food_allergies_sun
 
-non-missing: 31,848 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,769 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,203 |
+| false | 31,125 |
 | true | 570 |
-| FALSE | 74 |
+| FALSE | 73 |
 | TRUE | 1 |
 
 ### non_food_allergies_unspecified
 
-non-missing: 31,848 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,769 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| true | 20,719 |
-| false | 11,054 |
-| FALSE | 68 |
+| true | 20,717 |
+| false | 10,978 |
+| FALSE | 67 |
 | TRUE | 7 |
 
 ### oils_frequency_animal
 
-non-missing: 557 of 36,586 (1.5%); distinct values: 5
+non-missing: 488 of 36,490 (1.3%); distinct values: 5
 
 | response | n |
 |---|---|
-| Rarely (a few times/month) | 170 |
-| Never | 169 |
-| Occasionally (1-2 times/week) | 132 |
-| Regularly (3-5 times/week) | 70 |
-| Daily | 16 |
+| Rarely (a few times/month) | 147 |
+| Never | 146 |
+| Occasionally (1-2 times/week) | 118 |
+| Regularly (3-5 times/week) | 63 |
+| Daily | 14 |
 
 ### oils_frequency_margarine
 
-non-missing: 557 of 36,586 (1.5%); distinct values: 5
+non-missing: 488 of 36,490 (1.3%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 490 |
-| Rarely (a few times/month) | 39 |
-| Occasionally (1-2 times/week) | 19 |
-| Regularly (3-5 times/week) | 7 |
+| Never | 430 |
+| Rarely (a few times/month) | 35 |
+| Occasionally (1-2 times/week) | 17 |
+| Regularly (3-5 times/week) | 4 |
 | Daily | 2 |
 
 ### oils_frequency_other
 
-non-missing: 555 of 36,586 (1.5%); distinct values: 5
+non-missing: 486 of 36,490 (1.3%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 349 |
-| Rarely (a few times/month) | 139 |
-| Occasionally (1-2 times/week) | 47 |
-| Regularly (3-5 times/week) | 16 |
-| Daily | 4 |
+| Never | 307 |
+| Rarely (a few times/month) | 123 |
+| Occasionally (1-2 times/week) | 40 |
+| Regularly (3-5 times/week) | 13 |
+| Daily | 3 |
 
 ### oils_frequency_oxalate
 
-non-missing: 1,187 of 36,586 (3.2%); distinct values: 5
+non-missing: 1,118 of 36,490 (3.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Regularly (3-5 times/week) | 390 |
-| Daily | 332 |
-| Occasionally (1-2 times/week) | 291 |
-| Rarely (a few times/month) | 148 |
-| Never | 26 |
+| Regularly (3-5 times/week) | 362 |
+| Daily | 311 |
+| Occasionally (1-2 times/week) | 277 |
+| Rarely (a few times/month) | 144 |
+| Never | 24 |
 
 ### oils_frequency_soy
 
-non-missing: 1,186 of 36,586 (3.2%); distinct values: 5
+non-missing: 1,117 of 36,490 (3.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Rarely (a few times/month) | 380 |
-| Never | 318 |
-| Occasionally (1-2 times/week) | 225 |
-| Regularly (3-5 times/week) | 177 |
-| Daily | 86 |
+| Rarely (a few times/month) | 357 |
+| Never | 296 |
+| Occasionally (1-2 times/week) | 213 |
+| Regularly (3-5 times/week) | 171 |
+| Daily | 80 |
 
 ### oils_frequency_vegetable
 
-non-missing: 554 of 36,586 (1.5%); distinct values: 5
+non-missing: 485 of 36,490 (1.3%); distinct values: 5
 
 | response | n |
 |---|---|
-| Regularly (3-5 times/week) | 145 |
-| Never | 115 |
-| Rarely (a few times/month) | 114 |
-| Occasionally (1-2 times/week) | 95 |
-| Daily | 85 |
+| Regularly (3-5 times/week) | 128 |
+| Rarely (a few times/month) | 102 |
+| Never | 98 |
+| Occasionally (1-2 times/week) | 86 |
+| Daily | 71 |
 
 ### olive_oil
 
-non-missing: 25,743 of 36,586 (70.4%); distinct values: 5
+non-missing: 25,674 of 36,490 (70.4%); distinct values: 5
 
 | response | n |
 |---|---|
-| Regularly (3-5 times/week) | 9,552 |
-| Daily | 6,524 |
-| Occasionally (1-2 times/week) | 5,135 |
-| Rarely (less than once/week) | 2,754 |
-| Never | 1,778 |
+| Regularly (3-5 times/week) | 9,525 |
+| Daily | 6,501 |
+| Occasionally (1-2 times/week) | 5,125 |
+| Rarely (less than once/week) | 2,751 |
+| Never | 1,772 |
 
 ### one_liter_of_water_a_day_frequency
 
-non-missing: 25,779 of 36,586 (70.5%); distinct values: 5
+non-missing: 25,710 of 36,490 (70.5%); distinct values: 5
 
 | response | n |
 |---|---|
-| Daily | 13,436 |
-| Regularly (3-5 times/week) | 6,572 |
-| Occasionally (1-2 times/week) | 3,161 |
-| Rarely (less than once/week) | 1,826 |
+| Daily | 13,391 |
+| Regularly (3-5 times/week) | 6,559 |
+| Occasionally (1-2 times/week) | 3,154 |
+| Rarely (less than once/week) | 1,822 |
 | Never | 784 |
 
 ### other_supplement_frequency
 
-non-missing: 30,466 of 36,586 (83.3%); distinct values: 2
+non-missing: 30,399 of 36,490 (83.3%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 15,808 |
-| Yes | 14,658 |
+| No | 15,783 |
+| Yes | 14,616 |
 
 ### outside_water_source
 
-non-missing: 830 of 36,586 (2.3%); distinct values: 10
+non-missing: 761 of 36,490 (2.1%); distinct values: 10
 
 | response | n |
 |---|---|
-| Tap water | 279 |
-| Filtered tap water (pitcher, faucet or under the sink water purifiers, reverse osmosis systems, water softener) | 187 |
-| Natural mineral or spring water bottled* locally (i.e. in your country of residence) | 140 |
-| """Bottled* purified water (does not indicate """"spring water"""" or """"natural mineral water"""" on the label)""" | 129 |
-| Not sure | 50 |
-| Natural mineral or spring water bottled* in another country in the European Union or the UK | 18 |
-| Natural mineral or spring water bottled* in another country not in the European Union or the UK | 10 |
-| Well water | 8 |
+| Tap water | 255 |
+| Filtered tap water (pitcher, faucet or under the sink water purifiers, reverse osmosis systems, water softener) | 172 |
+| Natural mineral or spring water bottled* locally (i.e. in your country of residence) | 126 |
+| """Bottled* purified water (does not indicate """"spring water"""" or """"natural mineral water"""" on the label)""" | 123 |
+| Not sure | 47 |
+| Natural mineral or spring water bottled* in another country in the European Union or the UK | 15 |
+| Natural mineral or spring water bottled* in another country not in the European Union or the UK | 8 |
+| Well water | 7 |
 | Other | 5 |
-| I don't drink plain, unflavored water | 4 |
+| I don't drink plain, unflavored water | 3 |
 
 ### outside_water_treatment
 
-non-missing: 827 of 36,586 (2.3%); distinct values: 2
+non-missing: 758 of 36,490 (2.1%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 817 |
+| No | 748 |
 | Yes | 10 |
 
 ### peak_consumption
 
-non-missing: 840 of 36,586 (2.3%); distinct values: 4
+non-missing: 771 of 36,490 (2.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| In the evening | 311 |
-| Calories are evenly distributed throughout the day | 254 |
-| In the afternoon | 197 |
-| In the morning | 78 |
+| In the evening | 289 |
+| Calories are evenly distributed throughout the day | 236 |
+| In the afternoon | 178 |
+| In the morning | 68 |
 
 ### pets_other
 
-non-missing: 21,345 of 36,586 (58.3%); distinct values: 2
+non-missing: 21,275 of 36,490 (58.3%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 18,994 |
-| Yes | 2,351 |
+| No | 18,933 |
+| Yes | 2,342 |
 
 ### physical_specimen_location
 
-non-missing: 36,547 of 36,586 (99.9%); distinct values: 5
+non-missing: 36,451 of 36,490 (99.9%); distinct values: 5
 
 | response | n |
 |---|---|
-| UCSDMI | 31,814 |
+| UCSDMI | 31,734 |
 | ucsdmi | 4,091 |
-| UCSD | 628 |
+| UCSD | 612 |
 | ucsd | 11 |
 | aalborg university | 3 |
 
 ### physical_specimen_remaining
 
-non-missing: 36,547 of 36,586 (99.9%); distinct values: 3
+non-missing: 36,451 of 36,490 (99.9%); distinct values: 3
 
 | response | n |
 |---|---|
-| Yes | 31,814 |
-| FALSE | 4,708 |
+| Yes | 31,734 |
+| FALSE | 4,692 |
 | TRUE | 25 |
 
 ### pku
 
-non-missing: 30,252 of 36,586 (82.7%); distinct values: 4
+non-missing: 30,182 of 36,490 (82.7%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 30,214 |
+| I do not have this condition | 30,144 |
 | Diagnosed by a medical professional (doctor, physician assistant) | 18 |
 | Self-diagnosed | 12 |
 | Diagnosed by an alternative medicine practitioner | 8 |
 
 ### plant_protein_frequency
 
-non-missing: 5,567 of 36,586 (15.2%); distinct values: 5
+non-missing: 5,498 of 36,490 (15.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Occasionally (1-2 times/week) | 1,705 |
-| Regularly (3-5 times/week) | 1,426 |
-| Rarely (less than once/week) | 1,113 |
-| Daily | 923 |
-| Never | 400 |
+| Occasionally (1-2 times/week) | 1,686 |
+| Regularly (3-5 times/week) | 1,410 |
+| Rarely (less than once/week) | 1,099 |
+| Daily | 904 |
+| Never | 399 |
 
 ### pool_frequency
 
-non-missing: 30,688 of 36,586 (83.9%); distinct values: 5
+non-missing: 30,617 of 36,490 (83.9%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 14,639 |
-| Rarely (a few times/month) | 12,061 |
-| Occasionally (1-2 times/week) | 2,555 |
-| Regularly (3-5 times/week) | 1,260 |
-| Daily | 173 |
+| Never | 14,605 |
+| Rarely (a few times/month) | 12,040 |
+| Occasionally (1-2 times/week) | 2,545 |
+| Regularly (3-5 times/week) | 1,255 |
+| Daily | 172 |
 
 ### poultry_frequency
 
-non-missing: 25,837 of 36,586 (70.6%); distinct values: 5
+non-missing: 25,768 of 36,490 (70.6%); distinct values: 5
 
 | response | n |
 |---|---|
-| Occasionally (1-2 times/week) | 10,062 |
-| Regularly (3-5 times/week) | 8,728 |
-| Rarely (less than once/week) | 3,080 |
-| Never | 3,054 |
-| Daily | 913 |
+| Occasionally (1-2 times/week) | 10,044 |
+| Regularly (3-5 times/week) | 8,697 |
+| Rarely (less than once/week) | 3,074 |
+| Never | 3,042 |
+| Daily | 911 |
 
 ### pregnant
 
-non-missing: 26,926 of 36,586 (73.6%); distinct values: 3
+non-missing: 26,858 of 36,490 (73.6%); distinct values: 3
 
 | response | n |
 |---|---|
-| No | 26,625 |
+| No | 26,557 |
 | Yes | 186 |
 | Not sure | 115 |
 
 ### prepared_meals_frequency
 
-non-missing: 25,933 of 36,586 (70.9%); distinct values: 5
+non-missing: 25,864 of 36,490 (70.9%); distinct values: 5
 
 | response | n |
 |---|---|
-| Rarely (less than once/week) | 10,327 |
-| Occasionally (1-2 times/week) | 9,802 |
-| Regularly (3-5 times/week) | 3,259 |
-| Never | 1,994 |
-| Daily | 551 |
+| Rarely (less than once/week) | 10,298 |
+| Occasionally (1-2 times/week) | 9,775 |
+| Regularly (3-5 times/week) | 3,254 |
+| Never | 1,987 |
+| Daily | 550 |
 
 ### probiotic_frequency
 
-non-missing: 25,784 of 36,586 (70.5%); distinct values: 5
+non-missing: 25,715 of 36,490 (70.5%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 10,876 |
-| Rarely (a few times/month) | 5,263 |
-| Daily | 4,624 |
-| Regularly (3-5 times/week) | 2,540 |
-| Occasionally (1-2 times/week) | 2,481 |
+| Never | 10,841 |
+| Rarely (a few times/month) | 5,256 |
+| Daily | 4,611 |
+| Regularly (3-5 times/week) | 2,531 |
+| Occasionally (1-2 times/week) | 2,476 |
 
 ### public
 
-non-missing: 36,065 of 36,586 (98.6%); distinct values: 2
+non-missing: 35,985 of 36,490 (98.6%); distinct values: 2
 
 | response | n |
 |---|---|
-| TRUE | 35,919 |
+| TRUE | 35,839 |
 | FALSE | 146 |
 
 ### qiita_study_id
 
-non-missing: 36,586 of 36,586 (100.0%); distinct values: 1
+non-missing: 36,490 of 36,490 (100.0%); distinct values: 1
 
 | response | n |
 |---|---|
-| 10317 | 36,586 |
+| 10317 | 36,490 |
 
 ### race
 
-non-missing: 30,218 of 36,586 (82.6%); distinct values: 5
+non-missing: 30,209 of 36,490 (82.8%); distinct values: 5
 
 | response | n |
 |---|---|
-| Caucasian | 25,515 |
+| Caucasian | 25,506 |
 | Asian or Pacific Islander | 1,926 |
 | Hispanic | 1,432 |
 | Other | 1,023 |
@@ -5394,119 +5391,119 @@ non-missing: 30,218 of 36,586 (82.6%); distinct values: 5
 
 ### race_v2
 
-non-missing: 851 of 36,586 (2.3%); distinct values: 7
+non-missing: 780 of 36,490 (2.1%); distinct values: 7
 
 | response | n |
 |---|---|
-| White | 739 |
-| Asian | 44 |
-| Hispanic or Latino | 32 |
-| Multiracial | 20 |
-| Other | 7 |
-| Black or African American | 7 |
+| White | 681 |
+| Asian | 41 |
+| Hispanic or Latino | 27 |
+| Multiracial | 18 |
+| Other | 6 |
+| Black or African American | 5 |
 | Native American or Alaska Native | 2 |
 
 ### ready_to_eat_meals_frequency
 
-non-missing: 25,866 of 36,586 (70.7%); distinct values: 5
+non-missing: 25,798 of 36,490 (70.7%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 10,896 |
-| Rarely (less than once/week) | 8,702 |
-| Occasionally (1-2 times/week) | 4,668 |
-| Regularly (3-5 times/week) | 1,342 |
-| Daily | 258 |
+| Never | 10,863 |
+| Rarely (less than once/week) | 8,678 |
+| Occasionally (1-2 times/week) | 4,661 |
+| Regularly (3-5 times/week) | 1,339 |
+| Daily | 257 |
 
 ### red_meat_frequency
 
-non-missing: 25,818 of 36,586 (70.6%); distinct values: 5
+non-missing: 25,749 of 36,490 (70.6%); distinct values: 5
 
 | response | n |
 |---|---|
-| Occasionally (1-2 times/week) | 9,403 |
-| Rarely (less than once/week) | 6,335 |
-| Regularly (3-5 times/week) | 5,488 |
-| Never | 4,113 |
-| Daily | 479 |
+| Occasionally (1-2 times/week) | 9,379 |
+| Rarely (less than once/week) | 6,316 |
+| Regularly (3-5 times/week) | 5,478 |
+| Never | 4,099 |
+| Daily | 477 |
 
 ### relatives_migraines
 
-non-missing: 148 of 36,586 (0.4%); distinct values: 3
+non-missing: 137 of 36,490 (0.4%); distinct values: 3
 
 | response | n |
 |---|---|
-| Yes | 69 |
-| No | 51 |
-| Don't know | 28 |
+| Yes | 64 |
+| No | 46 |
+| Don't know | 27 |
 
 ### reproductive_stage
 
-non-missing: 352 of 36,586 (1.0%); distinct values: 4
+non-missing: 302 of 36,490 (0.8%); distinct values: 4
 
 | response | n |
 |---|---|
-| Menopause (at least 12 months have passed since the last menstrual period) | 178 |
-| Reproductive maturity | 161 |
+| Menopause (at least 12 months have passed since the last menstrual period) | 150 |
+| Reproductive maturity | 141 |
 | Not sure | 10 |
-| Puberty | 3 |
+| Puberty | 1 |
 
 ### ris_is_living_with
 
-non-missing: 95 of 36,586 (0.3%); distinct values: 3
+non-missing: 88 of 36,490 (0.2%); distinct values: 3
 
 | response | n |
 |---|---|
-| Yes | 79 |
-| No | 15 |
+| Yes | 74 |
+| No | 13 |
 | Not sure | 1 |
 
 ### ris_is_related
 
-non-missing: 96 of 36,586 (0.3%); distinct values: 3
+non-missing: 89 of 36,490 (0.2%); distinct values: 3
 
 | response | n |
 |---|---|
-| No | 60 |
-| Yes | 35 |
+| No | 57 |
+| Yes | 31 |
 | Not sure | 1 |
 
 ### roommates
 
-non-missing: 6,603 of 36,586 (18.0%); distinct values: 4
+non-missing: 6,591 of 36,490 (18.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| One | 4,177 |
-| Two | 996 |
-| Three | 801 |
-| More than three | 629 |
+| One | 4,168 |
+| Two | 995 |
+| Three | 800 |
+| More than three | 628 |
 
 ### roommates_in_study
 
-non-missing: 23,798 of 36,586 (65.0%); distinct values: 3
+non-missing: 23,784 of 36,490 (65.2%); distinct values: 3
 
 | response | n |
 |---|---|
-| No | 18,548 |
-| Yes | 4,934 |
+| No | 18,535 |
+| Yes | 4,933 |
 | Not sure | 316 |
 
 ### salted_snacks_frequency
 
-non-missing: 25,795 of 36,586 (70.5%); distinct values: 5
+non-missing: 25,726 of 36,490 (70.5%); distinct values: 5
 
 | response | n |
 |---|---|
-| Rarely (less than once/week) | 9,492 |
-| Occasionally (1-2 times/week) | 7,281 |
-| Regularly (3-5 times/week) | 3,971 |
-| Never | 3,935 |
-| Daily | 1,116 |
+| Rarely (less than once/week) | 9,456 |
+| Occasionally (1-2 times/week) | 7,269 |
+| Regularly (3-5 times/week) | 3,963 |
+| Never | 3,923 |
+| Daily | 1,115 |
 
 ### sample_site_last_washed_date
 
-non-missing: 343 of 36,586 (0.9%); distinct values: 30
+non-missing: 343 of 36,490 (0.9%); distinct values: 30
 
 | response | n |
 |---|---|
@@ -5543,7 +5540,7 @@ non-missing: 343 of 36,586 (0.9%); distinct values: 30
 
 ### sample_site_last_washed_product
 
-non-missing: 341 of 36,586 (0.9%); distinct values: 5
+non-missing: 341 of 36,490 (0.9%); distinct values: 5
 
 | response | n |
 |---|---|
@@ -5555,7 +5552,7 @@ non-missing: 341 of 36,586 (0.9%); distinct values: 5
 
 ### sample_site_last_washed_time
 
-non-missing: 291 of 36,586 (0.8%); distinct values: 40
+non-missing: 291 of 36,490 (0.8%); distinct values: 40
 
 | response | n |
 |---|---|
@@ -5602,12 +5599,12 @@ non-missing: 291 of 36,586 (0.8%); distinct values: 40
 
 ### sample_type
 
-non-missing: 36,516 of 36,586 (99.8%); distinct values: 19
+non-missing: 36,420 of 36,490 (99.8%); distinct values: 19
 
 | response | n |
 |---|---|
-| Stool | 27,218 |
-| control blank | 4,683 |
+| Stool | 27,138 |
+| control blank | 4,667 |
 | Mouth | 2,270 |
 | Forehead | 578 |
 | skin of cheek | 350 |
@@ -5628,12 +5625,12 @@ non-missing: 36,516 of 36,586 (99.8%); distinct values: 19
 
 ### scientific_name
 
-non-missing: 36,547 of 36,586 (99.9%); distinct values: 10
+non-missing: 36,451 of 36,490 (99.9%); distinct values: 10
 
 | response | n |
 |---|---|
-| human gut metagenome | 27,218 |
-| metagenome | 4,714 |
+| human gut metagenome | 27,138 |
+| metagenome | 4,698 |
 | human oral metagenome | 2,270 |
 | human skin metagenome | 1,784 |
 | human nasal/pharyngeal metagenome | 298 |
@@ -5645,28 +5642,28 @@ non-missing: 36,547 of 36,586 (99.9%); distinct values: 10
 
 ### seafood_frequency
 
-non-missing: 25,741 of 36,586 (70.4%); distinct values: 5
+non-missing: 25,672 of 36,490 (70.4%); distinct values: 5
 
 | response | n |
 |---|---|
-| Occasionally (1-2 times/week) | 10,690 |
-| Rarely (less than once/week) | 7,921 |
-| Never | 3,462 |
-| Regularly (3-5 times/week) | 3,449 |
-| Daily | 219 |
+| Occasionally (1-2 times/week) | 10,658 |
+| Rarely (less than once/week) | 7,909 |
+| Never | 3,449 |
+| Regularly (3-5 times/week) | 3,439 |
+| Daily | 217 |
 
 ### seasonal_allergies
 
-non-missing: 30,148 of 36,586 (82.4%); distinct values: 2
+non-missing: 30,078 of 36,490 (82.4%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 18,002 |
-| Yes | 12,146 |
+| No | 17,961 |
+| Yes | 12,117 |
 
 ### setting
 
-non-missing: 19 of 36,586 (0.1%); distinct values: 3
+non-missing: 19 of 36,490 (0.1%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -5676,132 +5673,132 @@ non-missing: 19 of 36,586 (0.1%); distinct values: 3
 
 ### sex
 
-non-missing: 30,021 of 36,586 (82.1%); distinct values: 3
+non-missing: 30,012 of 36,490 (82.2%); distinct values: 3
 
 | response | n |
 |---|---|
-| female | 16,993 |
-| male | 12,992 |
+| female | 16,986 |
+| male | 12,990 |
 | other | 36 |
 
 ### sibo
 
-non-missing: 25,098 of 36,586 (68.6%); distinct values: 4
+non-missing: 25,028 of 36,490 (68.6%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 23,605 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 614 |
-| Self-diagnosed | 569 |
+| I do not have this condition | 23,546 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 608 |
+| Self-diagnosed | 564 |
 | Diagnosed by an alternative medicine practitioner | 310 |
 
 ### skin_condition
 
-non-missing: 28,839 of 36,586 (78.8%); distinct values: 4
+non-missing: 28,831 of 36,490 (79.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 22,036 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 6,047 |
+| I do not have this condition | 22,030 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 6,045 |
 | Self-diagnosed | 634 |
 | Diagnosed by an alternative medicine practitioner | 122 |
 
 ### skin_condition_diag
 
-non-missing: 140 of 36,586 (0.4%); distinct values: 3
+non-missing: 137 of 36,490 (0.4%); distinct values: 3
 
 | response | n |
 |---|---|
-| Diagnosed by a medical professional (doctor, physician assistant) | 136 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 133 |
 | Self-diagnosed | 3 |
 | Diagnosed by an alternative medicine practitioner | 1 |
 
 ### skin_condition_v2
 
-non-missing: 370 of 36,586 (1.0%); distinct values: 2
+non-missing: 358 of 36,490 (1.0%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 230 |
-| Yes | 140 |
+| No | 221 |
+| Yes | 137 |
 
 ### sleep_duration
 
-non-missing: 30,874 of 36,586 (84.4%); distinct values: 5
+non-missing: 30,803 of 36,490 (84.4%); distinct values: 5
 
 | response | n |
 |---|---|
-| 7-8 hours | 12,138 |
-| 6-7 hours | 9,734 |
-| 8 or more hours | 4,903 |
-| 5-6 hours | 3,577 |
-| Less than 5 hours | 522 |
+| 7-8 hours | 12,113 |
+| 6-7 hours | 9,705 |
+| 8 or more hours | 4,897 |
+| 5-6 hours | 3,568 |
+| Less than 5 hours | 520 |
 
 ### sleep_medication_past_month
 
-non-missing: 466 of 36,586 (1.3%); distinct values: 5
+non-missing: 407 of 36,490 (1.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| I have never taken medicine to help me sleep | 259 |
-| Not during the past month | 119 |
-| Three or more times a week | 46 |
-| Less than once a week | 23 |
-| Once or twice a week | 19 |
+| I have never taken medicine to help me sleep | 226 |
+| Not during the past month | 103 |
+| Three or more times a week | 42 |
+| Less than once a week | 20 |
+| Once or twice a week | 16 |
 
 ### sleep_quality
 
-non-missing: 1,366 of 36,586 (3.7%); distinct values: 5
+non-missing: 1,295 of 36,490 (3.5%); distinct values: 5
 
 | response | n |
 |---|---|
-| Fair | 591 |
-| Good | 479 |
-| Poor | 168 |
-| Very good | 95 |
-| Very poor | 33 |
+| Fair | 572 |
+| Good | 445 |
+| Poor | 161 |
+| Very good | 88 |
+| Very poor | 29 |
 
 ### smoking_average_per_day
 
-non-missing: 102 of 36,586 (0.3%); distinct values: 5
+non-missing: 92 of 36,490 (0.3%); distinct values: 5
 
 | response | n |
 |---|---|
-| 11 to 20 | 41 |
-| 6 to 10 | 30 |
-| 5 or fewer | 21 |
+| 11 to 20 | 36 |
+| 6 to 10 | 27 |
+| 5 or fewer | 20 |
 | More than 20 | 7 |
-| Not sure | 3 |
+| Not sure | 2 |
 
 ### smoking_five_packs_year_ever
 
-non-missing: 463 of 36,586 (1.3%); distinct values: 3
+non-missing: 406 of 36,490 (1.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| No | 355 |
-| Yes | 103 |
+| No | 308 |
+| Yes | 93 |
 | Not sure | 5 |
 
 ### smoking_five_packs_year_how_many
 
-non-missing: 103 of 36,586 (0.3%); distinct values: 5
+non-missing: 93 of 36,490 (0.3%); distinct values: 5
 
 | response | n |
 |---|---|
-| 5 or fewer | 35 |
-| 6 to 10 | 28 |
-| 11 to 20 | 26 |
+| 5 or fewer | 31 |
+| 6 to 10 | 25 |
+| 11 to 20 | 23 |
 | More than 20 | 11 |
 | Not sure | 3 |
 
 ### smoking_frequency
 
-non-missing: 30,832 of 36,586 (84.3%); distinct values: 5
+non-missing: 30,761 of 36,490 (84.3%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 28,561 |
+| Never | 28,490 |
 | Rarely (a few times/month) | 1,154 |
 | Daily | 618 |
 | Occasionally (1-2 times/week) | 325 |
@@ -5809,204 +5806,204 @@ non-missing: 30,832 of 36,586 (84.3%); distinct values: 5
 
 ### snack_count
 
-non-missing: 840 of 36,586 (2.3%); distinct values: 6
+non-missing: 772 of 36,490 (2.1%); distinct values: 6
 
 | response | n |
 |---|---|
-| 1 | 347 |
-| 2 | 286 |
-| 0 | 112 |
-| 3 | 67 |
+| 1 | 326 |
+| 2 | 263 |
+| 0 | 94 |
+| 3 | 62 |
 | 4 | 18 |
-| More than 4 | 10 |
+| More than 4 | 9 |
 
 ### softener
 
-non-missing: 29,866 of 36,586 (81.6%); distinct values: 2
+non-missing: 29,857 of 36,490 (81.8%); distinct values: 2
 
 | response | n |
 |---|---|
-| No | 19,102 |
-| Yes | 10,764 |
+| No | 19,095 |
+| Yes | 10,762 |
 
 ### specialized_diet_exclude_dairy
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,768 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,078 |
-| true | 1,694 |
-| FALSE | 58 |
+| false | 30,008 |
+| true | 1,686 |
+| FALSE | 57 |
 | TRUE | 17 |
 
 ### specialized_diet_exclude_nightshades
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,768 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,467 |
-| true | 305 |
-| FALSE | 69 |
+| false | 31,390 |
+| true | 304 |
+| FALSE | 68 |
 | TRUE | 6 |
 
 ### specialized_diet_exclude_refined_sugars
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,768 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 29,121 |
-| true | 2,651 |
-| FALSE | 60 |
+| false | 29,054 |
+| true | 2,640 |
+| FALSE | 59 |
 | TRUE | 15 |
 
 ### specialized_diet_fodmap
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,768 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,391 |
-| true | 381 |
-| FALSE | 72 |
+| false | 31,315 |
+| true | 379 |
+| FALSE | 71 |
 | TRUE | 3 |
 
 ### specialized_diet_halaal
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 3
+non-missing: 31,768 of 36,490 (87.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,706 |
-| FALSE | 75 |
+| false | 31,628 |
+| FALSE | 74 |
 | true | 66 |
 
 ### specialized_diet_i_do_not_eat_a_specialized_diet
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 5
+non-missing: 31,768 of 36,490 (87.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| false | 21,498 |
-| true | 10,273 |
-| FALSE | 42 |
+| false | 21,459 |
+| true | 10,234 |
+| FALSE | 41 |
 | TRUE | 33 |
 | Yes | 1 |
 
 ### specialized_diet_kosher
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,768 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,718 |
-| FALSE | 74 |
+| false | 31,640 |
+| FALSE | 73 |
 | true | 54 |
 | TRUE | 1 |
 
 ### specialized_diet_modified_paleo_diet
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,768 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,538 |
-| true | 1,234 |
+| false | 30,469 |
+| true | 1,225 |
 | FALSE | 66 |
-| TRUE | 9 |
+| TRUE | 8 |
 
 ### specialized_diet_other_restrictions_not_described_here
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,768 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 29,546 |
-| true | 2,226 |
-| FALSE | 54 |
+| false | 29,479 |
+| true | 2,215 |
+| FALSE | 53 |
 | TRUE | 21 |
 
 ### specialized_diet_paleo_diet_or_primal_diet
 
-non-missing: 31,846 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 31,363 |
-| true | 408 |
-| FALSE | 72 |
+| false | 31,288 |
+| true | 405 |
+| FALSE | 71 |
 | TRUE | 3 |
 
 ### specialized_diet_raw_food_diet
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 3
+non-missing: 31,768 of 36,490 (87.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 31,672 |
-| true | 100 |
-| FALSE | 75 |
+| false | 31,595 |
+| true | 99 |
+| FALSE | 74 |
 
 ### specialized_diet_unspecified
 
-non-missing: 31,847 of 36,586 (87.0%); distinct values: 3
+non-missing: 31,768 of 36,490 (87.1%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 29,068 |
+| false | 28,990 |
 | true | 2,704 |
-| FALSE | 75 |
+| FALSE | 74 |
 
 ### specialized_diet_weston_price_or_other_low_grain_low_processed_food_diet
 
-non-missing: 31,846 of 36,586 (87.0%); distinct values: 4
+non-missing: 31,767 of 36,490 (87.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 30,341 |
-| true | 1,430 |
+| false | 30,266 |
+| true | 1,427 |
 | FALSE | 65 |
-| TRUE | 10 |
+| TRUE | 9 |
 
 ### state
 
-non-missing: 31,869 of 36,586 (87.1%); distinct values: 383
+non-missing: 31,789 of 36,490 (87.1%); distinct values: 383
 
 | response (top 10 of 383) | n |
 |---|---|
-| CA | 6,633 |
+| CA | 6,612 |
 | England | 6,179 |
-| CO | 1,319 |
-| NY | 1,082 |
+| CO | 1,316 |
+| NY | 1,078 |
 | OK | 1,048 |
-| MA | 1,021 |
-| WA | 864 |
-| TX | 855 |
-| AZ | 683 |
-| MD | 600 |
+| MA | 1,015 |
+| WA | 860 |
+| TX | 854 |
+| AZ | 681 |
+| MD | 598 |
 
 ### stress_level
 
-non-missing: 845 of 36,586 (2.3%); distinct values: 10
+non-missing: 774 of 36,490 (2.1%); distinct values: 10
 
 | response | n |
 |---|---|
-| 7 | 151 |
-| 3 | 118 |
-| 6 | 111 |
-| 5 | 110 |
-| 8 | 100 |
-| 2 | 89 |
-| 4 | 81 |
-| 1 | 34 |
-| 9 | 30 |
-| 10 | 21 |
+| 7 | 137 |
+| 3 | 112 |
+| 6 | 106 |
+| 5 | 103 |
+| 8 | 91 |
+| 2 | 83 |
+| 4 | 71 |
+| 1 | 28 |
+| 9 | 26 |
+| 10 | 17 |
 
 ### subset_age
 
-non-missing: 57 of 36,586 (0.2%); distinct values: 2
+non-missing: 57 of 36,490 (0.2%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -6015,7 +6012,7 @@ non-missing: 57 of 36,586 (0.2%); distinct values: 2
 
 ### subset_antibiotic_history
 
-non-missing: 57 of 36,586 (0.2%); distinct values: 2
+non-missing: 57 of 36,490 (0.2%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -6024,7 +6021,7 @@ non-missing: 57 of 36,586 (0.2%); distinct values: 2
 
 ### subset_bmi
 
-non-missing: 57 of 36,586 (0.2%); distinct values: 2
+non-missing: 57 of 36,490 (0.2%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -6033,7 +6030,7 @@ non-missing: 57 of 36,586 (0.2%); distinct values: 2
 
 ### subset_diabetes
 
-non-missing: 57 of 36,586 (0.2%); distinct values: 2
+non-missing: 57 of 36,490 (0.2%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -6042,7 +6039,7 @@ non-missing: 57 of 36,586 (0.2%); distinct values: 2
 
 ### subset_healthy
 
-non-missing: 57 of 36,586 (0.2%); distinct values: 2
+non-missing: 57 of 36,490 (0.2%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -6051,7 +6048,7 @@ non-missing: 57 of 36,586 (0.2%); distinct values: 2
 
 ### subset_ibd
 
-non-missing: 57 of 36,586 (0.2%); distinct values: 2
+non-missing: 57 of 36,490 (0.2%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -6060,31 +6057,31 @@ non-missing: 57 of 36,586 (0.2%); distinct values: 2
 
 ### sugar_sweetened_drink_frequency
 
-non-missing: 25,824 of 36,586 (70.6%); distinct values: 5
+non-missing: 25,756 of 36,490 (70.6%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 17,023 |
-| Rarely (less than once/week) | 5,793 |
-| Occasionally (1-2 times/week) | 1,722 |
+| Never | 16,969 |
+| Rarely (less than once/week) | 5,781 |
+| Occasionally (1-2 times/week) | 1,720 |
 | Regularly (3-5 times/week) | 785 |
 | Daily | 501 |
 
 ### sugary_sweets_frequency
 
-non-missing: 25,821 of 36,586 (70.6%); distinct values: 5
+non-missing: 25,752 of 36,490 (70.6%); distinct values: 5
 
 | response | n |
 |---|---|
-| Occasionally (1-2 times/week) | 6,972 |
-| Rarely (less than once/week) | 6,627 |
-| Regularly (3-5 times/week) | 5,867 |
-| Never | 3,409 |
-| Daily | 2,946 |
+| Occasionally (1-2 times/week) | 6,956 |
+| Rarely (less than once/week) | 6,606 |
+| Regularly (3-5 times/week) | 5,855 |
+| Never | 3,398 |
+| Daily | 2,937 |
 
 ### surf_board_type
 
-non-missing: 477 of 36,586 (1.3%); distinct values: 5
+non-missing: 477 of 36,490 (1.3%); distinct values: 5
 
 | response | n |
 |---|---|
@@ -6096,7 +6093,7 @@ non-missing: 477 of 36,586 (1.3%); distinct values: 5
 
 ### surf_frequency
 
-non-missing: 484 of 36,586 (1.3%); distinct values: 5
+non-missing: 484 of 36,490 (1.3%); distinct values: 5
 
 | response | n |
 |---|---|
@@ -6108,7 +6105,7 @@ non-missing: 484 of 36,586 (1.3%); distinct values: 5
 
 ### surf_loal_break_frequency
 
-non-missing: 485 of 36,586 (1.3%); distinct values: 5
+non-missing: 485 of 36,490 (1.3%); distinct values: 5
 
 | response | n |
 |---|---|
@@ -6120,7 +6117,7 @@ non-missing: 485 of 36,586 (1.3%); distinct values: 5
 
 ### surf_local_break
 
-non-missing: 501 of 36,586 (1.4%); distinct values: 15
+non-missing: 501 of 36,490 (1.4%); distinct values: 15
 
 | response | n |
 |---|---|
@@ -6142,7 +6139,7 @@ non-missing: 501 of 36,586 (1.4%); distinct values: 15
 
 ### surf_shower_frequency
 
-non-missing: 483 of 36,586 (1.3%); distinct values: 4
+non-missing: 483 of 36,490 (1.3%); distinct values: 4
 
 | response | n |
 |---|---|
@@ -6153,7 +6150,7 @@ non-missing: 483 of 36,586 (1.3%); distinct values: 4
 
 ### surf_stance
 
-non-missing: 477 of 36,586 (1.3%); distinct values: 2
+non-missing: 477 of 36,490 (1.3%); distinct values: 2
 
 | response | n |
 |---|---|
@@ -6162,7 +6159,7 @@ non-missing: 477 of 36,586 (1.3%); distinct values: 2
 
 ### surf_sunscreen
 
-non-missing: 405 of 36,586 (1.1%); distinct values: 4
+non-missing: 405 of 36,490 (1.1%); distinct values: 4
 
 | response | n |
 |---|---|
@@ -6173,7 +6170,7 @@ non-missing: 405 of 36,586 (1.1%); distinct values: 4
 
 ### surf_sunscreen_frequency
 
-non-missing: 479 of 36,586 (1.3%); distinct values: 4
+non-missing: 479 of 36,490 (1.3%); distinct values: 4
 
 | response | n |
 |---|---|
@@ -6184,7 +6181,7 @@ non-missing: 479 of 36,586 (1.3%); distinct values: 4
 
 ### surf_travel_distance
 
-non-missing: 471 of 36,586 (1.3%); distinct values: 3
+non-missing: 471 of 36,490 (1.3%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -6194,7 +6191,7 @@ non-missing: 471 of 36,586 (1.3%); distinct values: 3
 
 ### surf_travel_frequency
 
-non-missing: 421 of 36,586 (1.2%); distinct values: 5
+non-missing: 421 of 36,490 (1.2%); distinct values: 5
 
 | response | n |
 |---|---|
@@ -6206,7 +6203,7 @@ non-missing: 421 of 36,586 (1.2%); distinct values: 5
 
 ### surf_wax
 
-non-missing: 472 of 36,586 (1.3%); distinct values: 5
+non-missing: 472 of 36,490 (1.3%); distinct values: 5
 
 | response | n |
 |---|---|
@@ -6218,7 +6215,7 @@ non-missing: 472 of 36,586 (1.3%); distinct values: 5
 
 ### surf_weetsuit
 
-non-missing: 455 of 36,586 (1.2%); distinct values: 4
+non-missing: 455 of 36,490 (1.2%); distinct values: 4
 
 | response | n |
 |---|---|
@@ -6229,24 +6226,24 @@ non-missing: 455 of 36,586 (1.2%); distinct values: 4
 
 ### taking_allergy_meds
 
-non-missing: 405 of 36,586 (1.1%); distinct values: 5
+non-missing: 376 of 36,490 (1.0%); distinct values: 5
 
 | response | n |
 |---|---|
-| Yes, I take over-the-counter medication | 242 |
-| No, I do not take any medications for my allergies | 114 |
-| Yes, I take prescription medication | 32 |
+| Yes, I take over-the-counter medication | 222 |
+| No, I do not take any medications for my allergies | 107 |
+| Yes, I take prescription medication | 30 |
 | Yes, I take homeopathic medication | 12 |
 | Yes, I use other types of medication not listed here | 5 |
 
 ### taxon_id
 
-non-missing: 36,543 of 36,586 (99.9%); distinct values: 9
+non-missing: 36,447 of 36,490 (99.9%); distinct values: 9
 
 | response | n |
 |---|---|
-| 408170 | 27,218 |
-| 256318 | 4,715 |
+| 408170 | 27,138 |
+| 256318 | 4,699 |
 | 447426 | 2,270 |
 | 539655 | 1,784 |
 | 1131769 | 298 |
@@ -6257,23 +6254,23 @@ non-missing: 36,543 of 36,586 (99.9%); distinct values: 9
 
 ### team_activities
 
-non-missing: 849 of 36,586 (2.3%); distinct values: 5
+non-missing: 778 of 36,490 (2.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 649 |
-| Few times/year | 116 |
-| Occasionally (1-2 times/week) | 42 |
-| Rarely (a few times/month) | 29 |
-| Regularly (3-5 times/week) | 13 |
+| Never | 596 |
+| Few times/year | 103 |
+| Occasionally (1-2 times/week) | 39 |
+| Rarely (a few times/month) | 28 |
+| Regularly (3-5 times/week) | 12 |
 
 ### teethbrushing_frequency
 
-non-missing: 30,257 of 36,586 (82.7%); distinct values: 5
+non-missing: 30,248 of 36,490 (82.9%); distinct values: 5
 
 | response | n |
 |---|---|
-| Daily | 28,268 |
+| Daily | 28,259 |
 | Regularly (3-5 times/week) | 1,388 |
 | Occasionally (1-2 times/week) | 368 |
 | Rarely (a few times/month) | 135 |
@@ -6281,18 +6278,18 @@ non-missing: 30,257 of 36,586 (82.7%); distinct values: 5
 
 ### teethbrushing_frequency_v2
 
-non-missing: 853 of 36,586 (2.3%); distinct values: 4
+non-missing: 782 of 36,490 (2.1%); distinct values: 4
 
 | response | n |
 |---|---|
-| 2 times a day | 527 |
-| Once a day | 234 |
-| More than 2 times a day | 88 |
+| 2 times a day | 483 |
+| Once a day | 213 |
+| More than 2 times a day | 82 |
 | Never | 4 |
 
 ### thdmi_cohort
 
-non-missing: 2,913 of 36,586 (8.0%); distinct values: 7
+non-missing: 2,913 of 36,490 (8.0%); distinct values: 7
 
 | response | n |
 |---|---|
@@ -6306,23 +6303,23 @@ non-missing: 2,913 of 36,586 (8.0%); distinct values: 7
 
 ### thyroid
 
-non-missing: 25,624 of 36,586 (70.0%); distinct values: 4
+non-missing: 25,554 of 36,490 (70.0%); distinct values: 4
 
 | response | n |
 |---|---|
-| I do not have this condition | 22,431 |
-| Diagnosed by a medical professional (doctor, physician assistant) | 2,652 |
+| I do not have this condition | 22,369 |
+| Diagnosed by a medical professional (doctor, physician assistant) | 2,644 |
 | Self-diagnosed | 394 |
 | Diagnosed by an alternative medicine practitioner | 147 |
 
 ### title
 
-non-missing: 36,522 of 36,586 (99.8%); distinct values: 12
+non-missing: 36,426 of 36,490 (99.8%); distinct values: 12
 
 | response | n |
 |---|---|
-| American Gut Project | 35,821 |
-| TMI | 368 |
+| American Gut Project | 35,741 |
+| TMI | 352 |
 | MIDAS | 100 |
 | THDMI_Spain | 57 |
 | t1000 u19 | 48 |
@@ -6336,7 +6333,7 @@ non-missing: 36,522 of 36,586 (99.8%); distinct values: 12
 
 ### toilet_water_access
 
-non-missing: 19 of 36,586 (0.1%); distinct values: 3
+non-missing: 19 of 36,490 (0.1%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -6346,202 +6343,201 @@ non-missing: 19 of 36,586 (0.1%); distinct values: 3
 
 ### tonsils_removed
 
-non-missing: 30,665 of 36,586 (83.8%); distinct values: 3
+non-missing: 30,594 of 36,490 (83.8%); distinct values: 3
 
 | response | n |
 |---|---|
-| No | 23,597 |
-| Yes | 6,701 |
-| Not sure | 367 |
+| No | 23,550 |
+| Yes | 6,679 |
+| Not sure | 365 |
 
 ### types_of_plants
 
-non-missing: 25,983 of 36,586 (71.0%); distinct values: 5
+non-missing: 25,915 of 36,490 (71.0%); distinct values: 5
 
 | response | n |
 |---|---|
-| 11 to 20 | 8,918 |
-| 6 to 10 | 7,184 |
-| 21 to 30 | 4,689 |
-| More than 30 | 2,763 |
-| Less than 5 | 2,429 |
+| 11 to 20 | 8,897 |
+| 6 to 10 | 7,172 |
+| 21 to 30 | 4,673 |
+| More than 30 | 2,749 |
+| Less than 5 | 2,424 |
 
 ### typical_exercise_aerobiccardio_training
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| true | 571 |
-| false | 268 |
+| true | 513 |
+| false | 247 |
 | TRUE | 46 |
-| FALSE | 28 |
+| FALSE | 27 |
 
 ### typical_exercise_balance_training
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 585 |
-| true | 254 |
+| false | 531 |
+| true | 229 |
 | FALSE | 52 |
-| TRUE | 22 |
+| TRUE | 21 |
 
 ### typical_exercise_flexibility_training
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| false | 498 |
-| true | 341 |
-| FALSE | 45 |
+| false | 447 |
+| true | 313 |
+| FALSE | 44 |
 | TRUE | 29 |
 
 ### typical_exercise_strength_training
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 4
+non-missing: 833 of 36,490 (2.3%); distinct values: 4
 
 | response | n |
 |---|---|
-| true | 488 |
-| false | 351 |
+| true | 439 |
+| false | 321 |
 | TRUE | 46 |
-| FALSE | 28 |
+| FALSE | 27 |
 
 ### typical_exercise_unspecified
 
-non-missing: 913 of 36,586 (2.5%); distinct values: 3
+non-missing: 833 of 36,490 (2.3%); distinct values: 3
 
 | response | n |
 |---|---|
-| false | 837 |
-| FALSE | 74 |
+| false | 758 |
+| FALSE | 73 |
 | true | 2 |
 
 ### urbanization_level
 
-non-missing: 849 of 36,586 (2.3%); distinct values: 5
+non-missing: 778 of 36,490 (2.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Town (population is more than 1,000 and less than 100,000) | 319 |
-| City (population is more than 100,000 and less than 1 million) | 260 |
-| Metropolis (population is more than 1 million) | 232 |
-| Small town or village (population is more than 100 and less than 1,000) | 24 |
-| Isolated house/farm (population is less than 100) | 14 |
+| Town (population is more than 1,000 and less than 100,000) | 281 |
+| City (population is more than 100,000 and less than 1 million) | 240 |
+| Metropolis (population is more than 1 million) | 221 |
+| Small town or village (population is more than 100 and less than 1,000) | 23 |
+| Isolated house/farm (population is less than 100) | 13 |
 
 ### vegetable_frequency
 
-non-missing: 25,814 of 36,586 (70.6%); distinct values: 5
+non-missing: 25,745 of 36,490 (70.6%); distinct values: 5
 
 | response | n |
 |---|---|
-| Daily | 12,576 |
-| Regularly (3-5 times/week) | 9,192 |
-| Occasionally (1-2 times/week) | 2,857 |
-| Rarely (less than once/week) | 912 |
+| Daily | 12,543 |
+| Regularly (3-5 times/week) | 9,165 |
+| Occasionally (1-2 times/week) | 2,851 |
+| Rarely (less than once/week) | 909 |
 | Never | 277 |
 
 ### vitamin_b_supplement_frequency
 
-non-missing: 25,614 of 36,586 (70.0%); distinct values: 5
+non-missing: 25,545 of 36,490 (70.0%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 14,534 |
-| Daily | 4,531 |
-| Rarely (a few times/month) | 3,088 |
-| Regularly (3-5 times/week) | 1,837 |
-| Occasionally (1-2 times/week) | 1,624 |
+| Never | 14,506 |
+| Daily | 4,507 |
+| Rarely (a few times/month) | 3,082 |
+| Regularly (3-5 times/week) | 1,827 |
+| Occasionally (1-2 times/week) | 1,623 |
 
 ### vitamin_d_supplement_frequency
 
-non-missing: 25,724 of 36,586 (70.3%); distinct values: 5
+non-missing: 25,656 of 36,490 (70.3%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 11,339 |
-| Daily | 6,865 |
-| Rarely (a few times/month) | 3,109 |
-| Regularly (3-5 times/week) | 2,465 |
-| Occasionally (1-2 times/week) | 1,946 |
+| Never | 11,327 |
+| Daily | 6,828 |
+| Rarely (a few times/month) | 3,105 |
+| Regularly (3-5 times/week) | 2,455 |
+| Occasionally (1-2 times/week) | 1,941 |
 
 ### vivid_dreams
 
-non-missing: 20,978 of 36,586 (57.3%); distinct values: 5
+non-missing: 20,907 of 36,490 (57.3%); distinct values: 5
 
 | response | n |
 |---|---|
-| Rarely (a few times/month) | 9,238 |
-| Never | 8,527 |
-| Occasionally (1-2 times/week) | 2,050 |
-| Regularly (3-5 times/week) | 918 |
-| Daily | 245 |
+| Rarely (a few times/month) | 9,207 |
+| Never | 8,502 |
+| Occasionally (1-2 times/week) | 2,037 |
+| Regularly (3-5 times/week) | 917 |
+| Daily | 244 |
 
 ### weekday_sleep_time
 
-non-missing: 1,256 of 36,586 (3.4%); distinct values: 32
+non-missing: 1,196 of 36,490 (3.3%); distinct values: 31
 
 | response | n |
 |---|---|
-| 10:00PM | 198 |
-| 11:00PM | 184 |
-| 10:30PM | 144 |
-| 12:00AM | 137 |
-| 11:30PM | 113 |
-| 9:00PM | 89 |
-| 9:30PM | 68 |
-| 1:00AM | 63 |
+| 10:00PM | 185 |
+| 11:00PM | 176 |
+| 10:30PM | 134 |
+| 12:00AM | 132 |
+| 11:30PM | 112 |
+| 9:00PM | 81 |
+| 9:30PM | 63 |
+| 1:00AM | 61 |
 | 12:30AM | 56 |
 | 1:30AM | 29 |
-| 10:30AM | 25 |
+| 10:30AM | 24 |
 | 2:00AM | 20 |
-| 8:30PM | 19 |
-| 9:30AM | 17 |
+| 8:30PM | 17 |
 | 8:00PM | 17 |
+| 9:30AM | 16 |
 | 11:00AM | 14 |
-| 12:00PM | 11 |
 | 10:00AM | 11 |
-| 9:00AM | 8 |
-| 11:30AM | 5 |
-| 3:00AM | 5 |
+| 12:00PM | 11 |
+| 9:00AM | 7 |
 | 2:30AM | 5 |
+| 3:00AM | 5 |
+| 11:30AM | 4 |
 | 8:30AM | 4 |
+| 7:00PM | 2 |
 | 8:00AM | 2 |
 | 4:00AM | 2 |
-| 7:00PM | 2 |
-| 7:30PM | 2 |
 | 12:30PM | 2 |
 | 5:00PM | 1 |
-| 5:30AM | 1 |
+| 7:30PM | 1 |
 | 3:00PM | 1 |
-| 6:00AM | 1 |
+| 5:30AM | 1 |
 
 ### weekday_wake_time
 
-non-missing: 1,259 of 36,586 (3.4%); distinct values: 24
+non-missing: 1,199 of 36,490 (3.3%); distinct values: 24
 
 | response | n |
 |---|---|
-| 6:00AM | 288 |
-| 7:00AM | 230 |
-| 6:30AM | 195 |
-| 5:30AM | 146 |
-| 7:30AM | 108 |
-| 5:00AM | 93 |
-| 8:00AM | 61 |
-| 4:30AM | 32 |
-| 8:30AM | 27 |
+| 6:00AM | 274 |
+| 7:00AM | 223 |
+| 6:30AM | 188 |
+| 5:30AM | 139 |
+| 7:30AM | 96 |
+| 5:00AM | 90 |
+| 8:00AM | 59 |
+| 4:30AM | 31 |
+| 8:30AM | 22 |
 | 4:00AM | 22 |
 | 9:00AM | 20 |
-| 10:00AM | 6 |
 | 9:30AM | 6 |
-| 3:00AM | 5 |
+| 10:00AM | 6 |
 | 11:30AM | 4 |
-| 3:30AM | 4 |
+| 3:00AM | 4 |
 | 11:00AM | 3 |
+| 3:30AM | 3 |
 | 7:30PM | 2 |
 | 10:30AM | 2 |
 | 6:30PM | 1 |
@@ -6552,31 +6548,31 @@ non-missing: 1,259 of 36,586 (3.4%); distinct values: 24
 
 ### weekend_sleep_time
 
-non-missing: 1,327 of 36,586 (3.6%); distinct values: 36
+non-missing: 1,259 of 36,490 (3.5%); distinct values: 35
 
 | response | n |
 |---|---|
-| 11:00PM | 223 |
-| 10:00PM | 156 |
-| 12:00AM | 153 |
-| 11:30PM | 142 |
-| 10:30PM | 118 |
+| 11:00PM | 213 |
+| 12:00AM | 147 |
+| 10:00PM | 140 |
+| 11:30PM | 133 |
+| 10:30PM | 112 |
 | 1:00AM | 85 |
-| 9:00PM | 64 |
-| 12:30AM | 58 |
-| 9:30PM | 57 |
-| 2:00AM | 46 |
+| 9:00PM | 58 |
+| 12:30AM | 56 |
+| 9:30PM | 55 |
+| 2:00AM | 45 |
 | 1:30AM | 41 |
-| 10:30AM | 22 |
-| 9:30AM | 18 |
+| 10:30AM | 21 |
 | 10:00AM | 18 |
-| 11:30AM | 17 |
+| 9:30AM | 17 |
+| 11:30AM | 16 |
 | 11:00AM | 16 |
-| 8:30PM | 15 |
-| 8:00PM | 12 |
-| 9:00AM | 11 |
-| 3:00AM | 9 |
+| 8:30PM | 13 |
+| 9:00AM | 10 |
+| 8:00PM | 10 |
 | 2:30AM | 8 |
+| 3:00AM | 8 |
 | 12:00PM | 7 |
 | 4:00AM | 5 |
 | 1:00PM | 5 |
@@ -6586,40 +6582,39 @@ non-missing: 1,327 of 36,586 (3.6%); distinct values: 36
 | 7:00PM | 2 |
 | 3:00PM | 2 |
 | 1:30PM | 1 |
-| 7:30AM | 1 |
 | 5:30AM | 1 |
 | 7:30PM | 1 |
 | 2:00PM | 1 |
 | 8:30AM | 1 |
-| 6:00AM | 1 |
+| 7:30AM | 1 |
 
 ### weekend_wake_time
 
-non-missing: 1,329 of 36,586 (3.6%); distinct values: 32
+non-missing: 1,260 of 36,490 (3.5%); distinct values: 32
 
 | response | n |
 |---|---|
-| 7:00AM | 233 |
-| 8:00AM | 205 |
-| 7:30AM | 169 |
-| 6:30AM | 141 |
-| 6:00AM | 139 |
-| 9:00AM | 103 |
-| 8:30AM | 75 |
-| 5:30AM | 50 |
-| 10:00AM | 46 |
-| 5:00AM | 43 |
-| 9:30AM | 40 |
-| 11:00AM | 16 |
-| 4:30AM | 15 |
+| 7:00AM | 224 |
+| 8:00AM | 191 |
+| 7:30AM | 159 |
+| 6:30AM | 134 |
+| 6:00AM | 132 |
+| 9:00AM | 99 |
+| 8:30AM | 68 |
+| 5:30AM | 48 |
+| 10:00AM | 45 |
+| 5:00AM | 42 |
+| 9:30AM | 39 |
+| 11:00AM | 14 |
+| 4:30AM | 13 |
 | 4:00AM | 12 |
 | 10:30AM | 9 |
 | 12:00PM | 5 |
-| 3:00AM | 4 |
-| 3:30AM | 3 |
 | 12:30PM | 3 |
 | 11:30AM | 3 |
+| 3:00AM | 3 |
 | 12:00AM | 2 |
+| 3:30AM | 2 |
 | 6:00PM | 2 |
 | 7:30PM | 2 |
 | 8:00PM | 1 |
@@ -6634,19 +6629,19 @@ non-missing: 1,329 of 36,586 (3.6%); distinct values: 32
 
 ### weekly_fiber_fortified_foods
 
-non-missing: 821 of 36,586 (2.2%); distinct values: 5
+non-missing: 754 of 36,490 (2.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Never | 465 |
-| Rarely (a few times/month) | 173 |
-| Occasionally (1-2 times/week) | 91 |
-| Daily | 50 |
-| Regularly (3-5 times/week) | 42 |
+| Never | 424 |
+| Rarely (a few times/month) | 158 |
+| Occasionally (1-2 times/week) | 87 |
+| Daily | 48 |
+| Regularly (3-5 times/week) | 37 |
 
 ### weight_cat
 
-non-missing: 19 of 36,586 (0.1%); distinct values: 3
+non-missing: 19 of 36,490 (0.1%); distinct values: 3
 
 | response | n |
 |---|---|
@@ -6656,48 +6651,48 @@ non-missing: 19 of 36,586 (0.1%); distinct values: 3
 
 ### weight_change
 
-non-missing: 30,485 of 36,586 (83.3%); distinct values: 3
+non-missing: 30,415 of 36,490 (83.4%); distinct values: 3
 
 | response | n |
 |---|---|
-| Remained stable | 24,781 |
-| Decreased more than 10 pounds | 3,073 |
-| Increased more than 10 pounds | 2,631 |
+| Remained stable | 24,725 |
+| Decreased more than 10 pounds | 3,065 |
+| Increased more than 10 pounds | 2,625 |
 
 ### whole_eggs
 
-non-missing: 25,773 of 36,586 (70.4%); distinct values: 5
+non-missing: 25,704 of 36,490 (70.4%); distinct values: 5
 
 | response | n |
 |---|---|
-| Occasionally (1-2 times/week) | 9,484 |
-| Regularly (3-5 times/week) | 6,856 |
-| Rarely (less than once/week) | 4,438 |
-| Daily | 2,763 |
-| Never | 2,232 |
+| Occasionally (1-2 times/week) | 9,468 |
+| Regularly (3-5 times/week) | 6,841 |
+| Rarely (less than once/week) | 4,426 |
+| Daily | 2,745 |
+| Never | 2,224 |
 
 ### whole_grain_frequency
 
-non-missing: 25,649 of 36,586 (70.1%); distinct values: 5
+non-missing: 25,580 of 36,490 (70.1%); distinct values: 5
 
 | response | n |
 |---|---|
-| Regularly (3-5 times/week) | 7,193 |
-| Occasionally (1-2 times/week) | 6,000 |
-| Rarely (less than once/week) | 5,348 |
-| Daily | 4,437 |
-| Never | 2,671 |
+| Regularly (3-5 times/week) | 7,173 |
+| Occasionally (1-2 times/week) | 5,990 |
+| Rarely (less than once/week) | 5,331 |
+| Daily | 4,422 |
+| Never | 2,664 |
 
 ### n_preps
 
-non-missing: 36,586 of 36,586 (100.0%); distinct values: 30
+non-missing: 36,490 of 36,490 (100.0%); distinct values: 30
 
 | response | n |
 |---|---|
-| 1 | 28,261 |
-| 2 | 2,454 |
+| 1 | 28,158 |
 | 3 | 2,144 |
-| 4 | 1,193 |
+| 2 | 2,087 |
+| 4 | 1,567 |
 | 11 | 511 |
 | 6 | 448 |
 | 7 | 437 |
@@ -6727,20 +6722,20 @@ non-missing: 36,586 of 36,586 (100.0%); distinct values: 30
 
 ### sequenced
 
-non-missing: 36,586 of 36,586 (100.0%); distinct values: 1
+non-missing: 36,490 of 36,490 (100.0%); distinct values: 1
 
 | response | n |
 |---|---|
-| True | 36,586 |
+| True | 36,490 |
 
 ### is_control
 
-non-missing: 36,586 of 36,586 (100.0%); distinct values: 2
+non-missing: 36,490 of 36,490 (100.0%); distinct values: 2
 
 | response | n |
 |---|---|
-| False | 31,869 |
-| True | 4,717 |
+| False | 31,789 |
+| True | 4,701 |
 
 ---
 

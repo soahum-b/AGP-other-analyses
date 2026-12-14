@@ -4,11 +4,16 @@ Step 25: choose the number of microbiotypes by how the ultra-processed-food shar
 
 Decision (README 2026-12-11): the DMM of step 23 is kept unsupervised and its fits for K = 1..10 are
 reused; this step picks the resolution. Among FFQ respondents the UPF extremes (Q1 = lowest, Q4 =
-highest quartile of % energy from NOVA-4 foods, quartiles computed on the in-cohort respondents) are
-cross-tabulated with the K components. On a random half of the Q1+Q4 respondents (the selection
-half) the separation is measured (Cramer's V; the odds ratio of Q4 vs Q1 in the most UPF-enriched
-component; the share of Q1+Q4 samples in the two most polarised components; and a likelihood-ratio
-test of UPF in a multinomial model that already contains year bin, bloom % and log depth). K* is the
+highest quartile of % energy from NOVA-4 foods) are cross-tabulated with the K components. Quartiles
+are cut WITHIN FFQ PROTOCOL (V4 / V5 / mexico-V5, column ffq_protocol from step 24.2; method since
+2026-12-13): the UPF share is not comparable across the three VioScreen instruments (step 14.2), so
+each respondent's Q1-Q4 label is relative to the in-cohort respondents of the same protocol, and Q1 vs
+Q4 is balanced within protocol by construction. On a random half of the Q1+Q4 respondents (the
+selection half) the separation is measured (Cramer's V; the odds ratio of Q4 vs Q1 in the most
+UPF-enriched component; the share of Q1+Q4 samples in the two most polarised components; and a
+likelihood-ratio test of UPF in a multinomial model that already contains ffq_protocol, year bin,
+bloom % and log depth - ffq_protocol is a covariate because cluster membership, unlike the quartile
+label, is not balanced across protocols). K* is the
 SMALLEST K whose Cramer's V reaches THRESHOLD x the best K's. The same metrics on the other half are
 the honest report. Components are then merged by their UPF profile - odds ratio of Q4 vs Q1 >= 1.5
 is "UPF-high", <= 1/1.5 "UPF-low", otherwise "neutral" - and the merged groups are the final
@@ -19,12 +24,12 @@ groups as an independent check; it takes no part in the choice of K or the mergi
     main.py                    run (inside the job)
 
 Inputs   ../../metadata/2026-12-11-23-microbiotypes/dmm/dmm_fits_all_K.rds
-         ../../metadata/2026-12-13-24.2-link-hei-all-protocols/agp_metadata_cohort_hei.tsv.gz
+         ../../metadata/${AGP_HEI_STEP:-2026-12-13-24.2-link-hei-all-protocols}/agp_metadata_cohort_hei.tsv.gz
 Outputs  ../../metadata/<step>/resolve/   k_selection_upf.csv, merge_map.csv, sample_microbiotype_final.csv,
                                         crosstab_upf_quartile_by_microbiotype.csv, crosstab_hei_quartile_by_microbiotype.csv,
                                         validation_half_final_by_upf_extreme.csv, summary.txt
-         ../../metadata/<step>/ffq_input.csv                                   what R saw (sample, quartiles, covariates)
-         ../../metadata/<step>/agp_metadata_cohort_microbiotype_final.tsv.gz   step-24 metadata + upf_quartile, dmm_component, microbiotype, microbiotype_posterior
+         ../../metadata/<step>/ffq_input.csv                                   what R saw (sample, within-protocol quartiles, ffq_protocol + covariates)
+         ../../metadata/<step>/agp_metadata_cohort_microbiotype_final.tsv.gz   step-24.2 metadata + upf_quartile (within protocol), dmm_component, microbiotype, microbiotype_posterior
          ../../metadata/<step>/{variable_codebook.md, variable_codebook.csv, commands.sh, report.md}
 Run      cd AGP-analysis/scp/2026-12-11-25-diet-aligned-microbiotypes
          /ihome/ddavar/sba50/.conda/envs/redbiom_env/bin/python main.py --write-sbatch && sbatch run.sbatch
@@ -48,8 +53,10 @@ except ModuleNotFoundError:
 PYTHON = os.environ.get("STEP_PYTHON", "/ihome/ddavar/sba50/.conda/envs/redbiom_env/bin/python")
 RSCRIPT = os.environ.get("RSCRIPT", "/software/rhel9/manual/install/r/4.5.0/bin/Rscript")   # module r/4.5.0
 FITS = "../../metadata/2026-12-11-23-microbiotypes/dmm/dmm_fits_all_K.rds"
-# input moved from step 24 to step 24.2 on 2026-12-13 (HEI and UPF for all VioScreen protocols)
-META = "../../metadata/2026-12-13-24.2-link-hei-all-protocols/agp_metadata_cohort_hei.tsv.gz"
+# input moved from step 24 to step 24.2 on 2026-12-13 (HEI and UPF for all VioScreen protocols); since 2026-12-13 the folder can be
+# switched with AGP_HEI_STEP (e.g. 2026-12-13-24.3-link-hei-upf-reviewed = reviewed NOVA key, step 14.3) - unset, nothing changes
+HEI_STEP = os.environ.get("AGP_HEI_STEP", "2026-12-13-24.2-link-hei-all-protocols")
+META = f"../../metadata/{HEI_STEP}/agp_metadata_cohort_hei.tsv.gz"
 OUT_DIR = f"../../metadata/{STEP}"
 RES_DIR = os.path.join(OUT_DIR, "resolve")
 UPF_COLUMN = "upf_pct_energy"       # % energy from NOVA-4 foods (step 14, primary definition)
@@ -152,6 +159,7 @@ def main():
     lines = [
         "# Step 25 - diet-aligned resolution of the microbiotypes (UPF selects K; HEI projected afterwards)",
         "",
+        f"Input metadata: `{META}` (AGP_HEI_STEP = {HEI_STEP}).", "",
         f"UPF variable: `{UPF_COLUMN}`; respondents with a value: {int(has.sum()):,}; quartiles cut within FFQ protocol - cut-points (% energy): " + "; ".join(f"{p} (n = {n:,}) {c[0]:.1f} / {c[1]:.1f} / {c[2]:.1f}" for p, (n, c) in cuts_by_protocol.items()) + ". "
         f"Rows passed to R (known collection year): {len(ffq):,}. Selection rule: smallest K with Cramer's V >= {THRESHOLD:.0%} of the best (K > 1), on the selection half; seed {SEED}.",
         "",

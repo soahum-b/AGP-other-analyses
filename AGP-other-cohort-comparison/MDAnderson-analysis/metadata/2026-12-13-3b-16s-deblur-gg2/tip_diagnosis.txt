@@ -1,0 +1,18 @@
+AGP GG2 ASVs 424216 example TACGGAGGATCCGAGCGTTATCCGGATTTATTGGGTGTAA len 150
+Deblur features 27495 samples 481 reads 13172518.0 idlen {32}
+exact tips fwd 0 reads 0.0 | revcomp tips 0 reads 0.0
+table_gg2 features 0 samples 0 reads 0.0
+top deblur seqs:
+1702334.0 ac5402de1ddf427ab8d2b0a8a0a44f19
+749719.0 ea2b0e4a93c24c6c3661cbe347f93b74
+445658.0 c4f9ef34bd2919511069f409c25de6f1
+434380.0 40c85a458df8d5a935122ba778d4f334
+402512.0 c162a4f3943238810eba8a25f0563cca
+prefix of AGP tips (first 12): {'TACGTAGGGGGC': 43953, 'TACGTAGGTGGC': 32403, 'TACGTAGGGAGC': 19177, 'TACGTATGGTGC': 14336, 'TACGGAGGATCC': 13628}
+prefix of Deblur seqs (first 12): {'3f9c51dc992a': 1, 'ea2b0e4a93c2': 1, 'ac5402de1ddf': 1, '33f9226b33e1': 1, 'c4f9ef34bd29': 1}
+SRR16506871_R1 20000 [(('fwd', 0), 15865), (('fwd', 1), 979), (('fwd', 2), 114), (('fwd', 4), 68)]
+SRR16506871_R2 20000 [(('rc', 14), 6), (('fwd', 0), 0), (('fwd', 1), 0), (('fwd', 2), 0)]
+SRR16506990_R1 20000 [(('fwd', 0), 14318), (('fwd', 1), 487), (('fwd', 2), 9), (('fwd', 3), 0)]
+ERR2162225_Wargo.109865 17515 [(('fwd', 0), 15802), (('fwd', 1), 101), (('fwd', 2), 61), (('fwd', 13), 31)]
+R2 rc-then-prefix [(1, 45), (10, 4), (18, 4)]
+ERR rc-then-prefix [(0, 0), (1, 0), (2, 0)]

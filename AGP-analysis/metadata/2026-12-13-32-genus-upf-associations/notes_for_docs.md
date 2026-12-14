@@ -1,0 +1,27 @@
+# notes_for_docs - step 2026-12-13-32-genus-upf-associations (primary + noabx + noabx-all)
+
+All numbers are copied from the three `.../2026-12-13-32-genus-upf-associations/report.md` files [32].
+
+## README step row
+
+| `2026-12-13-32-genus-upf-associations` | per genus of the step-23 feature set (prevalence >= 10%): OLS of log2(ppm + 1) (primary transform, ppm as step 26) and of CLR (kept genera + other, pseudocount 0.5; sensitivity transform) on UPF % energy and on HEI-2010 total with `ffq_protocol + year_bin + bloom_pct + log10_depth`, HC3 SE (closed-form, checked against statsmodels), effect per 10 % of energy / 10 HEI points, BH across genera; top 20 per direction; per-genus flag of the step-26 microbiotype-defining genera (MWU q < 0.01, abs log2FC >= 1) and hypergeometric overlap; volcano and forest figures; respondents only, no exclusion; run in both branches | step-21 counts + step-23 `feature_filter.csv` + step-24.2 table + step-26 MWU table | `genus_associations.csv`, `genus_associations_wide.csv`, `top_hits.csv`, `volcano_upf_hei.png`, `forest_top_hits.png`, codebook, report |
+
+## Participant-flow / results row
+
+| 32 genus-level associations (2,455 respondents, 276 genera): UPF % energy 97 genera at q < 0.05 on log2 ppm (23 higher, 74 lower), HEI 122 (80 higher, 42 lower); per-genus UPF and HEI effects anti-correlated (rho -0.594; 71 genera significant for both, 68 with opposite sign); log2 ppm and CLR effects agree (rho 0.985; 74 significant on both); higher with UPF: Bifidobacterium (+0.57 log2 ppm per 10 % of energy, 95% CI +0.42 to +0.72), Clostridium_A (+0.43), Hominenteromicrobium (+0.41), Eisenbergiella (+0.31), Acutalibacter (+0.27), Eubacterium_G (+0.27), Anaeromassilibacillus (+0.25), Acidaminococcus (+0.23); lower: G11 (-0.65, CI -0.80 to -0.50), CAG-269 (-0.59), unclassified CAG-508 (-0.56), Suilimivivens (-0.48), Eubacterium_R (-0.47), Eubacterium_J (-0.44), unclassified UBA660 (-0.44), Jutongia (-0.44), Muricoprocola (-0.33); higher with HEI: CAG-269 (+0.89 per 10 points), Eubacterium_J (+0.72), Eubacterium_F (+0.68), Butyribacter (+0.62), Jutongia (+0.57); lower with HEI: Negativibacillus (-0.59), Ruthenibacterium (-0.46), Ruminococcus_B (-0.44); 263 of 276 genera define some step-26 microbiotype, so the overlap test is uninformative (94 of 97 hits, hypergeometric p 0.27) - the UPF-lower genera are the MT2-enriched / MT3- and MT9-depleted Lachnospiraceae/Oscillospirales set, the UPF-higher genera mostly MT4/MT6/MT7-enriched | 9,127 | 9,127 |
+
+Sensitivity branches: noabx (3,338 respondents, 272 genera) 119 UPF hits (25 higher / 94 lower), 138 HEI hits; noabx-all (3,566 respondents, 268 genera) 143 UPF hits (36 / 107), 143 HEI hits; same leading genera (Bifidobacterium, Clostridium_A, Hominenteromicrobium up; G11, CAG-269, Eubacterium_J, Jutongia, Suilimivivens down); UPF-vs-HEI effect rho -0.678 / -0.702; log2 ppm vs CLR rho 0.987 / 0.989; overlap with step-26 defining genera 97 of 119 (of 187 defining; p 4.2e-5) and 116 of 143 (of 194; p 0.0005).
+
+## Decisions rows
+
+| 2026-12-13 | step 32 reports log2(ppm + 1) as the primary transform and CLR as sensitivity | consistency with step 26 (JAMS arithmetic); CLR included because log-ppm effects can be driven by compositional closure - the two agree (rho 0.985) |
+| 2026-12-13 | step 32 fits the per-genus OLS in closed form (HC3) and checks one genus per exposure x transform against statsmodels (equality to 1e-8 asserted in the report) | 1,100 fits per cohort; identical results, no dependency on per-fit statsmodels calls |
+| 2026-12-13 | effect size per 10 % of energy (UPF) and per 10 HEI points | UPF IQR is about 20 points; a 10-point step is a readable unit |
+
+## METHODS paragraph
+
+For each of the 276 genera of the step-23 feature set (prevalence >= 10%) we regressed log2(ppm + 1) [26] - and, as a sensitivity transform, the centred log-ratio over the kept genera plus the pooled remainder (pseudocount 0.5) - on the UPF share of energy [14.2] and, separately, on the HEI-2010 total [24.2], adjusting for FFQ protocol, collection-year bin, bloom share and log10 depth, with HC3 standard errors and Benjamini-Hochberg correction across genera; effects are reported per 10 % of energy or 10 HEI points, and each genus carries the microbiotypes it defines in step 26 (Mann-Whitney q < 0.01, |log2FC| >= 1) [32]. The same script was run in the two sensitivity branches.
+
+## RESULTS paragraph
+
+Among 2,455 respondents, 97 of 276 genera were associated with the UPF share of energy at q < 0.05 (23 higher, 74 lower) and 122 with HEI-2010 (80 higher, 42 lower); the per-genus UPF and HEI effects were anti-correlated (Spearman rho -0.59; of 71 genera significant for both, 68 had opposite signs), and log-ppm and CLR effects agreed (rho 0.985) [32]. Bifidobacterium (+0.57 log2 ppm per 10 % of energy, 95% CI +0.42 to +0.72), Clostridium_A (+0.43) and Hominenteromicrobium (+0.41) rose with UPF; the largest decreases were Lachnospiraceae and Oscillospirales genera - G11 (-0.65), CAG-269 (-0.59), Suilimivivens (-0.48), Eubacterium_J and Eubacterium_R (-0.44 / -0.47), Jutongia (-0.44) - the same genera that rose with HEI (CAG-269 +0.89, Eubacterium_J +0.72 per 10 points). These UPF-depleted genera are the ones enriched in the step-26 component MT2 and depleted in MT3 and MT9, which is the per-genus reading of the step-29 cluster result (MT2 depleted, MT3 enriched for UPF Q4) [32]. Both sensitivity branches reproduced the hit lists (119 and 143 UPF-associated genera; UPF-HEI effect rho -0.68 / -0.70) [32].
