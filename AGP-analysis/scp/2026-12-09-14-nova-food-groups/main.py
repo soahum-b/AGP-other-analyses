@@ -180,6 +180,8 @@ def main():
     # 4. attach (by sample_name), blank elsewhere
     sn = table.set_index("sample_name")
     def put(col, series, nd=1):
+        """Add column col to the outer table: series (indexed by sample_name) mapped onto every row, formatted
+        with nd decimals, blank where the sample has no value."""
         table[col] = fmt(pd.Series(table["sample_name"].map(series).values, index=table.index), nd)
     for g in (1, 2, 3, 4):
         put(f"nova{g}_g_day", g_prim[f"g{g}"])
@@ -219,6 +221,7 @@ def main():
     contrib.to_csv(os.path.join(OUT_DIR, "nova_food_contributions.csv"), index_label="vioscreen_column")
 
     def dist(s):
+        """One markdown table row (n, mean, p10, p25, p50, p75, p90) describing the non-missing values of s."""
         q = s.dropna().describe(percentiles=[0.1, 0.25, 0.5, 0.75, 0.9])
         return f"| {int(q['count']):,} | {q['mean']:.1f} | {q['10%']:.1f} | {q['25%']:.1f} | {q['50%']:.1f} | {q['75%']:.1f} | {q['90%']:.1f} |"
     top4 = contrib[contrib["nova_group"] == 4].head(12)

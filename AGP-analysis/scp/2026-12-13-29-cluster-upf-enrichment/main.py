@@ -73,11 +73,13 @@ FOREST_PANELS = ["phenograph", "dmm_K4", "dmm_K10"]
 
 
 def year_bin(y):
+    """Map a collection year (any type) to its YEAR_BINS label; an unbinned all-digit year is returned as its own string, anything else as 'unknown'."""
     y = str(y)
     return YEAR_BINS.get(y, y if y.isdigit() else "unknown")
 
 
 def wilson(k, n, z=1.959964):
+    """Wilson score interval (lower, upper) of the proportion k / n at the given z (95% by default); (nan, nan) when n is 0."""
     if n == 0:
         return (np.nan, np.nan)
     p = k / n; d = 1 + z * z / n
@@ -94,6 +96,7 @@ def odds_ratio_ci(a, b, c, d, z=1.959964):
 
 
 def bh(p):
+    """Benjamini-Hochberg adjusted q-values for an array-like of p-values, returned in the input order and capped at 1."""
     p = np.asarray(p, dtype=float); n = len(p); order = np.argsort(p); ranked = np.empty(n)
     q = p[order] * n / (np.arange(n) + 1)
     q = np.minimum.accumulate(q[::-1])[::-1]
@@ -193,6 +196,9 @@ def per_cluster_tests(df, label_col, group_col, strata_cols):
 
 
 def forest(ax, res, baseline, title):
+    """Draw one forest row per cluster of `res` on `ax`: the Q4 share among Q1+Q4 respondents with its Wilson CI, red/blue when the cluster survives (q_BH and
+    CMH-on-protocol p < ALPHA, enriched/depleted), grey when n < MIN_N, with n, shares, OR and q as text; dashed line at `baseline`, `title` top-left.
+    """
     res = res.copy()
     res["informative"] = res["n"] >= MIN_N
     res["survives"] = (res["q_bh"] < ALPHA) & (res["cmh_p_ffq_protocol"] < ALPHA)
@@ -242,6 +248,10 @@ def load_saved_tables():
 
 
 def main():
+    """Test every clustering (DMM K = 2..10, Phenograph) for Q4-vs-Q1 enrichment of each CONTRASTS variable (quartiles within FFQ protocol): per-cluster Fisher / OR
+    / CMH tables, forest plots, enriched-cluster maps and the across-K summary. Writes enrichment_per_cluster.csv, global_tests.csv, the figures and report.md under
+    OUT_DIR; --figures-only / --panels redraw from the saved tables (panels under OUT_DIR/panels/).
+    """
     panels = "--panels" in sys.argv[1:]   # 2026-12-14: also write every panel as a stand-alone figure under OUT_DIR/panels/ (implies --figures-only)
     figures_only = "--figures-only" in sys.argv[1:] or panels
     draw_panels = panels or not figures_only   # a full run writes the panels too; plain --figures-only redraws the combined figures only
@@ -301,6 +311,7 @@ def main():
     plt.rcParams.update({"font.size": 7})
 
     def pretty(p):
+        """Display name of a clustering key: 'dmm_K4' -> 'DMM K4', 'phenograph' -> 'Phenograph'."""
         return p.replace("dmm_", "DMM ").replace("phenograph", "Phenograph")
 
     def forest_panel(comb, cname, clabel, p, suffix=""):
@@ -405,6 +416,9 @@ def main():
 
     # forest + map side by side for every clustering (one row per K, then Phenograph)
     def map_panel(ax, pn, cname, res, g, label_size=6):
+        """Scatter the step-26 t-UMAP on `ax` with the clusters of `res` that survive (q_BH and CMH-on-protocol p < ALPHA, n >= MIN_N) coloured whole (red enriched,
+        blue depleted) and labelled at their medians, all other samples grey; closes over emb and clusterings. `cname` and `g` are accepted but unused.
+        """
         surv = res[(res["q_bh"] < ALPHA) & (res["cmh_p_ffq_protocol"] < ALPHA) & (res["n"] >= MIN_N)]
         lab = emb[clusterings[pn]].astype(str)
         ax.scatter(emb["tumap1"], emb["tumap2"], s=0.8, c="#d9d9d9", linewidths=0, rasterized=True)
@@ -538,6 +552,9 @@ def main():
         return
 
     def glob_table(cname):
+        """Markdown table lines of the global chi-square tests of contrast `cname` for every clustering in `order` (n, chi2, df, p, V, cluster counts, BH and CMH
+        survivors, interaction p); closes over glob and order.
+        """
         g = glob[glob["contrast"] == cname].set_index("clustering").reindex(order)
         return ["| clustering | n | chi2 | df | p | V | clusters | n >= %d | BH < %.2f | + CMH protocol | + CMH year | protocol x cluster p | year x cluster p |" % (MIN_N, ALPHA),
                 "|---|---|---|---|---|---|---|---|---|---|---|---|---|"] + \

@@ -92,11 +92,15 @@ def short_names(features):
 
 
 def rank(feature, level):
+    """Name at taxonomic `level` (the rank prefix: 'p', 'c', 'o', 'f', 'g', ...) of the GG2 lineage string `feature`, with the numeric GG2 suffix (_<digits>)
+    stripped; '' when the level is absent.
+    """
     parts = dict(p.split("__", 1) for p in feature.split(";") if "__" in p)
     return re.sub(r"_\d+$", "", parts.get(level, ""))
 
 
 def bh(p):
+    """Benjamini-Hochberg adjusted q-values for an array-like of p-values, returned in the input order and capped at 1."""
     p = np.asarray(p, dtype=float)
     n = len(p)
     order = np.argsort(p)
@@ -163,6 +167,10 @@ def composition_label(sig, abund):
 
 
 def upf_row(enr, clustering, comp):
+    """Step-29 UPF Q4-vs-Q1 result of component `comp` of `clustering` from the enrichment table `enr`, as a dict (upf_direction, upf_or with CI, upf_q_bh,
+    upf_cmh_p_protocol, upf_n_contrast); direction is enriched / depleted only when q_BH and CMH-on-protocol p are both < 0.05, else neutral, and 'not tested' with
+    NaN values when the row is absent.
+    """
     r = enr[(enr["clustering"] == clustering) & (enr["contrast"] == UPF_CONTRAST) & (enr["cluster"] == comp)]
     if len(r) == 0:
         return dict(upf_direction="not tested", upf_or=np.nan, upf_or_lo=np.nan, upf_or_hi=np.nan, upf_q_bh=np.nan, upf_cmh_p_protocol=np.nan, upf_n_contrast=np.nan)
@@ -174,6 +182,7 @@ def upf_row(enr, clustering, comp):
 
 
 def upf_text(u):
+    """One-line bugs-list text of an upf_row() dict `u`: UPF-high / UPF-low / UPF-neutral with OR, CI, q_BH, CMH p and n, or the 'not tested in step 29' note."""
     if u["upf_direction"] == "not tested":
         return "UPF % energy: not tested in step 29"
     arrow = {"enriched": "UPF-high (Q4 enriched)", "depleted": "UPF-low (Q4 depleted)", "neutral": "UPF-neutral"}[u["upf_direction"]]
@@ -181,6 +190,7 @@ def upf_text(u):
 
 
 def md_table(df, cols, fmt):
+    """Markdown table lines of `df` for the (column, header) pairs in `cols`, formatting each value with fmt[column] when present, else str()."""
     lines = ["| " + " | ".join(c[1] for c in cols) + " |", "|" + "---|" * len(cols)]
     for r in df.itertuples(index=False):
         d = r._asdict()
@@ -198,6 +208,9 @@ COLS_AB = [("genus", "genus"), ("family", "family"), ("mean_pct_in", "mean % in"
 
 
 def bugs_list_md(sig_all, labels_df, clustering, tag, n_samples):
+    """Write bugs_list_<tag>.md under OUT for one `clustering`: an overview table of its components from `labels_df` and, per component, the top N_TOP enriched and
+    depleted discriminating genera and the N_ABUND most abundant genera from `sig_all`; `n_samples` goes into the title.
+    """
     sub = sig_all[sig_all["clustering"] == clustering]
     L = labels_df[labels_df["clustering"] == clustering]
     lines = [f"# Bugs list - {clustering} ({COHORT} cohort, n = {n_samples:,} samples)", "",
@@ -301,6 +314,10 @@ def crosscheck(ppm, feat, groupings, mwu26_path):
 
 
 def main():
+    """Compute in-vs-out genus signatures (Mann-Whitney U, log2FC, BH) for DMM K = 2, 4, 10 and Phenograph on the step-26 ppm matrix, label every component, attach
+    the step-29 UPF direction, write the bugs lists and heat maps and cross-check against step 26. Writes genus_signatures_long.csv, component_labels.csv,
+    bugs_list_*.md, heatmap_log2fc_*, crosscheck_step26.csv, commands.sh, variable_codebook.md and report.md under OUT; exits if an input is missing.
+    """
     for p in (PPM, COORDS, MWU26, ASSIGN, STEP29):
         if not os.path.exists(p):
             sys.exit(f"{p} not found - run steps 25, 26 and 29 first")

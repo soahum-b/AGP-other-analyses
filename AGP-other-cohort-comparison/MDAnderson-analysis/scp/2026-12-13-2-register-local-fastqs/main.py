@@ -65,6 +65,7 @@ cd {step_dir} || exit 1
 
 
 def manifest():
+    """Read the step-1 run manifest (MANIFEST, mda_runs.tsv) as strings, sorted by run_accession; exits if the file is missing."""
     if not os.path.exists(MANIFEST):
         sys.exit(f"{MANIFEST} not found - run step 1 first")
     m = pd.read_csv(MANIFEST, sep="\t", dtype=str, keep_default_na=False)
@@ -81,6 +82,7 @@ def expected_files(row):
 
 
 def locate(name):
+    """Path of the FASTQ file `name` in the first of FASTQ_DIRS that holds it, or '' if none does."""
     for d in FASTQ_DIRS:
         p = os.path.join(d, name)
         if os.path.exists(p):
@@ -119,11 +121,14 @@ def md5_and_reads(path):
 
 
 def slices(m):
+    """Split the manifest `m` into consecutive slices of SLICE runs; returns [(1-based slice index, sub-DataFrame), ...]."""
     n = (len(m) + SLICE - 1) // SLICE
     return [(i + 1, m.iloc[i * SLICE:(i + 1) * SLICE]) for i in range(n)]
 
 
 def write_sbatch():
+    """Write run.sbatch as an array over the slices without an md5/slice_<i>.csv result yet (creates MD5_DIR and logs/); exits if every slice is
+    verified. Prints the sbatch command; nothing is submitted."""
     m = manifest()
     os.makedirs(MD5_DIR, exist_ok=True); os.makedirs("logs", exist_ok=True)
     todo = [i for i, _ in slices(m) if not os.path.exists(os.path.join(MD5_DIR, f"slice_{i}.csv"))]
@@ -137,6 +142,8 @@ def write_sbatch():
 
 
 def run_task(i):
+    """Array task: verify every expected FASTQ file of slice `i` (MD5 against ENA, else gzip integrity + read count against ENA's read_count) and
+    write the per-file results to MD5_DIR/slice_<i>.csv (via a .part file)."""
     m = manifest()
     sl = dict(slices(m))[i]
     rows = []
@@ -156,6 +163,8 @@ def run_task(i):
 
 
 def gather():
+    """Concatenate the slice results into md5_results.csv, join them to the manifest as mda_runs_local.tsv (local paths, verification route, verified
+    flag), and write runs_to_redownload.tsv and report.md under OUT_DIR; exits if any slice result is missing."""
     m = manifest()
     parts = [os.path.join(MD5_DIR, f"slice_{i}.csv") for i, _ in slices(m)]
     missing = [p for p in parts if not os.path.exists(p)]

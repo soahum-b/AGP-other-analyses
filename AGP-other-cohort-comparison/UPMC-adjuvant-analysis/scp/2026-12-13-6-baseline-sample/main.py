@@ -46,6 +46,9 @@ WINDOWS = [0, 7, 14, 30, 60, 90]
 
 
 def main():
+    """Read the harmonised table (STEP5), collapse re-sequenced MFIDs to the run with most read pairs, take the earliest stool per patient, flag
+    baseline_strict (<= 0 d from regimen start) and the within_<w>d windows, and write baseline_sample.tsv, baseline_sample_ids.txt, the codebook,
+    report.md and commands.sh under OUT_DIR. Exits if the input is missing or any sample lacks days_from_rx_start."""
     if not os.path.exists(STEP5):
         sys.exit(f"{STEP5} not found - run step 5 / 5.2 first or set UPMC_HARMONISED")
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -94,6 +97,7 @@ def main():
 
     # report
     def avail(frame):
+        """Counts of patients in `frame` with a responder label, PFS days, OS days and an FFQ (dict)."""
         return {"responder": int((frame["responder"] != "").sum()), "pfs": int((frame["pfs_days"] != "").sum()),
                 "os": int((frame["os_days"] != "").sum()), "ffq": int((frame["has_ffq"] == "1").sum())}
     d = first["days_n"]

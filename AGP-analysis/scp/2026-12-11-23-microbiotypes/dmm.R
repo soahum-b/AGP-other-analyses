@@ -71,7 +71,10 @@ for (k in seq_len(k_best)) drivers[[paste0("log2fc_MT", k)]] <- log2((expected[,
 write.csv(drivers, file.path(out, "microbiotype_drivers.csv"), row.names = FALSE)
 
 # ---- 3. PAM cross-check on Bray-Curtis and Jensen-Shannon distance of proportions ----
+# Jensen-Shannon distance between every pair of rows of the proportion matrix P (rows sum to 1):
+# sqrt(H(mean) - mean(H)) with natural-log Shannon entropy; returns a 'dist' object of nrow(P) samples.
 jsd <- function(P) {
+  # Shannon entropy (nats) of each row of Q, with 0 * log(0) taken as 0; returns one value per row.
   Hrows <- function(Q) { L <- Q * log(Q); L[Q == 0] <- 0; -rowSums(L) }   # Shannon entropy of each row, vectorised
   n <- nrow(P); D <- matrix(0, n, n)
   hp <- Hrows(P)

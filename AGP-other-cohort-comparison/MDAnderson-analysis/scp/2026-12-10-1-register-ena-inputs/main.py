@@ -64,6 +64,7 @@ def fetch(url, retries=8):
 
 
 def sha256(path):
+    """Hex SHA-256 digest of the file at `path`, read in 1 MiB blocks."""
     h = hashlib.sha256()
     with open(path, "rb") as fh:
         for block in iter(lambda: fh.read(1 << 20), b""):
@@ -124,6 +125,8 @@ def _parse_ncbi(xml, wanted):
 
 
 def _parse_ena(xml, wanted):
+    """Parse ENA sample XML into (rows, seen): rows = {sample_accession, tag, value} dicts for every SAMPLE_ATTRIBUTE, with the accession matched to
+    `wanted` through the sample's primary / secondary / external ids; seen = the accessions found."""
     rows, seen = [], set()
     root = ET.fromstring(xml)
     for sample in root.iter("SAMPLE"):
@@ -211,6 +214,7 @@ def main():
 
     # 4. on disk
     def local(run, mate):
+        """Absolute path of <ON_DISK>/<run>_<mate>.fastq.gz if the file exists, else ''."""
         p = os.path.join(ON_DISK, f"{run}_{mate}.fastq.gz")
         return os.path.abspath(p) if os.path.exists(p) else ""
     human["local_r1"] = human["run_accession"].map(lambda r: local(r, 1))

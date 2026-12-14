@@ -46,6 +46,8 @@ per project, pick up the MD Anderson {assay} data as a cohort of its own. Everyt
 
 
 def link(assay, src):
+    """Expose `src` as <TREES[assay]>/metadata/<STEP>/genus_gg2.tsv (relative symlink, replacing any existing file) and rewrite that tree's README.md;
+    returns the symlink path."""
     d = os.path.join(PROJECT_ROOT, TREES[assay], "metadata", STEP)
     os.makedirs(d, exist_ok=True)
     dst = os.path.join(d, "genus_gg2.tsv")
@@ -58,6 +60,8 @@ def link(assay, src):
 
 
 def main():
+    """Copy the step-3 (WGS) and step-3b (16S) genus tables into OUT_DIR as genus_gg2_wgs.tsv / genus_gg2_16s.tsv (plus genus_gg2.tsv = the 16S
+    table), link both assay trees, and write sample_assay.csv, genus_overlap.csv, report.md and commands.sh. Exits if any step-3 input is missing."""
     for p in (f"{S3A}/genus_gg2.tsv", f"{S3A}/sample_gg2_assignment.csv", f"{S3B}/genus_gg2.tsv", f"{S3B}/sample_table.csv", f"{S3B}/sample_read_depth.csv"):
         if not os.path.exists(p):
             sys.exit(f"{p} not found - step 3 (both routes) must have finished")
@@ -97,6 +101,8 @@ def main():
     a16 = sa[(sa.assay == "16S") & (sa.alias_numeric != "")].set_index("alias_numeric")
     pairs18 = [(a16.loc[a, "sample"], s) for a, s in zip(pw["alias_numeric"], pw["sample"]) if a and a in a16.index]
     def spearman_pairs(pairs):
+        """Spearman rho of 16S vs WGS genus relative abundances for each (16S sample, WGS run) pair over the shared genera present in either profile;
+        returns a Series (NaN when fewer than 3 genera)."""
         from scipy.stats import spearmanr
         idx = sorted(shared); vals = []
         for s16_, sw in pairs:

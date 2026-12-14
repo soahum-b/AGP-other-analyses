@@ -32,6 +32,8 @@ OUT_DIR = f"../../metadata/{STEP}"
 
 
 def main():
+    """Read the step-5 harmonised table, keep every run as one assumed patient (patient_id = sample_id, baseline_strict = ''), and write
+    baseline_sample.tsv, baseline_sample_ids.txt, the codebook, report.md and commands.sh under OUT_DIR. Exits if the step-5 table is missing."""
     if not os.path.exists(STEP5):
         sys.exit(f"{STEP5} not found - run step 5 first")
     os.makedirs(OUT_DIR, exist_ok=True)

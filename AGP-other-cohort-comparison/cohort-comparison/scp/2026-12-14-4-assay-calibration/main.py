@@ -78,12 +78,15 @@ COL16, COLW, COLSEG = "#1b7837", "#b2182b", "#8c8c8c"
 
 
 def style():
+    """Set the matplotlib rcParams shared by this step's figures (8 pt fonts, no top/right spines, 300 dpi tight saves). Mutates plt.rcParams."""
     plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "legend.fontsize": 7,
                          "xtick.labelsize": 6, "ytick.labelsize": 6, "axes.spines.top": False, "axes.spines.right": False,
                          "legend.frameon": False, "savefig.dpi": 300, "savefig.bbox": "tight"})
 
 
 def dl_meta(y, v):
+    """DerSimonian-Laird random-effects pooling of log effects `y` with variances `v`; returns dict(k, pooled, lo, hi, p, tau2, I2) with pooled / lo /
+    hi exponentiated."""
     y, v = np.asarray(y, float), np.asarray(v, float); k = len(y); w = 1 / v
     yf = (w * y).sum() / w.sum(); Q = (w * (y - yf) ** 2).sum(); C = w.sum() - (w ** 2).sum() / w.sum()
     tau2 = max(0.0, (Q - (k - 1)) / C) if k > 1 else 0.0
@@ -96,12 +99,16 @@ def draw_figures(P, XY, d_rand_med, S, edge_def, V, agree, panels=False):
     # ---- figures ----
     # 2026-12-14 (user request): the same-stool pairs as three figures on identical axes - (a) 16S profiles only, (b) WGS profiles only,
     # (c) both with the grey segments joining the two profiles of one stool; fig_pairs_tumap keeps the combined view under its old name.
+    """Write fig_pairs_tumap (+ _16s, _wgs, _pairs), fig_shares_by_assay and fig_agreement under OUT via save_figure; with panels=True also the per-K
+    share panels and the per-fit agreement and kappa panels under OUT/panels plus the panels README."""
     allx = np.concatenate([XY[:, 0], P["tumap1_16s"].to_numpy(), P["tumap1_wgs"].to_numpy()]); ally = np.concatenate([XY[:, 1], P["tumap2_16s"].to_numpy(), P["tumap2_wgs"].to_numpy()])
     padx, pady = 0.04 * (allx.max() - allx.min()), 0.04 * (ally.max() - ally.min())
     xlim, ylim = (allx.min() - padx, allx.max() + padx), (ally.min() - pady, ally.max() + pady)
     dmed = float(P["tumap_displacement"].median())
 
     def pairs_panel(kind, path):
+        """Save one t-UMAP figure of the pairs to `path`: kind '16s' (16S points only), 'wgs' (WGS points only) or 'pairs' (both, with grey segments
+        joining a stool's two profiles), on shared axis limits."""
         fig, ax = plt.subplots(figsize=(6.4, 5.2))
         ax.scatter(XY[:, 0], XY[:, 1], s=2, c="#d9d9d9", linewidths=0, rasterized=True, label=f"AGP reference sample (n = {len(XY):,})")
         if kind == "pairs":
@@ -135,6 +142,8 @@ def draw_figures(P, XY, d_rand_med, S, edge_def, V, agree, panels=False):
     pal = {"AGP": "#9e9e9e", "MDA paired 16S": COL16, "MDA paired WGS": COLW, "UPMC+PRIMM (shotgun)": "#1f78b4"}
 
     def shares_panel(ax, K):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
+        """Grouped bars on `ax` of the primary-fit component shares at `K` for AGP, paired 16S, paired WGS and the pooled shotgun cohorts (edge
+        components marked; dots = 0 %), titled with the edge shares and verdict; returns the group order."""
         g = S[(S["reference"] == "primary") & (S["K"] == K)]
         comps = [f"MT{i}" for i in range(1, K + 1)]; grps = list(pal); w = 0.8 / len(grps); x = np.arange(K)
         for gi_, gname in enumerate(grps):
@@ -167,6 +176,8 @@ def draw_figures(P, XY, d_rand_med, S, edge_def, V, agree, panels=False):
     AGREE_STYLE = [("primary", "#1f78b4", "o"), ("noabx", "#e66101", "s")]
 
     def agreement_panel(ax, refs):   # 2026-12-14: the former body, shared by the combined figure (both fits) and the per-fit panels
+        """Plot % agreement (solid) and chance-expected agreement (dotted) of the 16S vs WGS assignment against K on `ax` for the reference fits in
+        `refs`."""
         for ref, col, mk in [s for s in AGREE_STYLE if s[0] in refs]:
             g = agree[agree["reference"] == ref]
             ax.plot(g["K"], 100 * g["percent_agreement"], color=col, marker=mk, ms=4, lw=1, label=f"{ref} fit: % agreement")
@@ -198,6 +209,10 @@ def draw_figures(P, XY, d_rand_med, S, edge_def, V, agree, panels=False):
 
 
 def main():
+    """Run the step: build the same-stool 16S / WGS pair table from the step-1 assignments, compute agreement and kappa per reference and K, the
+    t-UMAP displacements, the component shares by group with edge components and the per-K verdict, and the DL meta-analyses by cohort set; draw
+    the figures and write pairs_assignments.csv, the tables, report.md, the codebook and commands.sh under OUT. With --figures-only / --panels only
+    the figures are redrawn."""
     os.makedirs(OUT, exist_ok=True); style()
     if "--figures-only" in sys.argv[1:] or "--panels" in sys.argv[1:]:   # 2026-12-14: redraw every figure (png/svg/pdf) from the saved tables; statistics, tables and report untouched; --panels adds the single panels
         P = pd.read_csv(f"{OUT}/pairs_assignments.csv", dtype={"responder": str, "patient_id": str})
@@ -260,6 +275,7 @@ def main():
     d_nn_agp = tree.query(XY, k=2)[0][:, 1]
     P["nn_agp_dist_16s"], P["nn_agp_dist_wgs"] = d_nn_16, d_nn_w
     def summ(name, d):
+        """Summary row for the displacement table: dict(quantity=name, n, median, q25, q75, mean) of the values `d`."""
         d = np.asarray(d); return dict(quantity=name, n=len(d), median=float(np.median(d)), q25=float(np.percentile(d, 25)), q75=float(np.percentile(d, 75)), mean=float(d.mean()))
     disp = pd.DataFrame([summ("pair displacement 16S->WGS (all pairs)", P["tumap_displacement"])] +
                         [summ(f"pair displacement ({s})", P.loc[P["pair_set"] == s, "tumap_displacement"]) for s in sorted(P["pair_set"].unique())] +
@@ -340,7 +356,9 @@ def main():
             if len(gi):
                 prow.append(dict(score=score, cohort_set=sname, cohorts=";".join(gi["cohort"]), n=int(gi["n"].sum()), **dl_meta(gi["log_or"], gi["se"] ** 2)))
     PL = pd.DataFrame(prow); PL.to_csv(f"{OUT}/pole_continuous_by_cohort_set.csv", index=False)
-    def sig(r): return (r["lo"] > 1) or (r["hi"] < 1)
+    def sig(r):
+        """True when the pooled CI of row `r` (columns lo, hi) excludes 1."""
+        return (r["lo"] > 1) or (r["hi"] < 1)
     changes = []
     for gid, g in M.groupby("grouping"):
         s0 = g[g["cohort_set"].str.startswith("S0")]; s1 = g[g["cohort_set"].str.startswith("S1")]

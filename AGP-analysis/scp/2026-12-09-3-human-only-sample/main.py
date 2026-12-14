@@ -39,6 +39,8 @@ def read_text_table(path):
 
 
 def main():
+    """Keep the step-2 rows whose env_package starts with "human-" and that carry a host_subject_id; write
+    agp_metadata_human.tsv.gz, the variable codebook and report.md to OUT_DIR and print the counts."""
     table = read_text_table(INPUT)
     human = table["env_package"].str.lower().str.startswith("human-")
     has_subject = table["host_subject_id"] != ""

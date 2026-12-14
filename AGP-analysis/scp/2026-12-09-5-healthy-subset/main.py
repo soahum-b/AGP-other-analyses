@@ -58,6 +58,9 @@ def read_text_table(path):
 
 
 def main():
+    """Apply RULES (all four for the primary cohort, antibiotics only for noabx / noabx-all) to the step-4 stool
+    table in order, recording what each rule drops; write agp_metadata_healthy.tsv.gz, the variable codebook
+    and report.md to OUT_DIR and print the flow counts."""
     table = read_text_table(INPUT)
 
     # apply the rules one after another, recording what each one removes

@@ -67,15 +67,19 @@ cd {step_dir} || exit 1
 
 
 def read_samples():
+    """Read the step-1 sample table (SAMPLES) as strings and keep the rows with both fastq_r1 and fastq_r2 set; returns it re-indexed from 0 (row i =
+    array task i + 1)."""
     t = pd.read_csv(SAMPLES, sep="\t", dtype=str, na_filter=False, quoting=csv.QUOTE_NONE)
     return t[(t["fastq_r1"] != "") & (t["fastq_r2"] != "")].reset_index(drop=True)
 
 
 def result_paths(sample):
+    """(<PER_SAMPLE>/<sample>.bowtie2.log, <PER_SAMPLE>/<sample>.pairs): the two result files one array task writes for a sample."""
     return os.path.join(PER_SAMPLE, f"{sample}.bowtie2.log"), os.path.join(PER_SAMPLE, f"{sample}.pairs")
 
 
 def done(sample):
+    """True when both per-sample result files exist and the bowtie2 log holds the 'overall alignment rate' line."""
     log, pairs = result_paths(sample)
     return os.path.exists(log) and os.path.exists(pairs) and "overall alignment rate" in open(log).read()
 
@@ -118,6 +122,7 @@ def run_task(index):
 
 
 def parse_rate(log_text):
+    """Extract (overall alignment rate in %, number of reads tested) from bowtie2's summary text; a value is None when its line is absent."""
     m = re.search(r"([\d.]+)% overall alignment rate", log_text)
     tested = re.search(r"^(\d+) reads; of these", log_text, re.M)
     return float(m.group(1)) if m else None, int(tested.group(1)) if tested else None

@@ -37,6 +37,7 @@ RULES = {"noabx": "stool, no antibiotics in the past year; one sample per partic
 
 
 def link(target_rel, path):
+    """Create the symlink `path` -> `target_rel` unless something already exists at `path`; return True when a link was made, else False."""
     if os.path.lexists(path):
         return False
     os.symlink(target_rel, path)
@@ -44,6 +45,10 @@ def link(target_rel, path):
 
 
 def main():
+    """Build the sensitivity branch sensitivity/<name> (name = argv[1], one of RULES) under the AGP-analysis root: symlink every step script, scp/lib, scp/reference
+    and the SHARED_META metadata into it, write env.sh (AGP_COHORT=<name>) and README.md, and print the link count. Exits on a bad argument or when not run from the
+    root.
+    """
     if len(sys.argv) != 2 or sys.argv[1] not in RULES:
         sys.exit(f"usage: python3 scp/lib/make_branch.py <{'|'.join(RULES)}>  (from the AGP-analysis root)")
     name = sys.argv[1]

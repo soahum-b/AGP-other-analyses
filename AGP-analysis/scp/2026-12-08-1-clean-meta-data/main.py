@@ -141,6 +141,9 @@ def count_values(table, col, k=8):
 # Main
 # --------------------------------------------------------------------------------------
 def main():
+    """Read the newest Qiita export and prep summary, blank the missing codes, add the sequenced / n_preps /
+    is_control flags; write agp_metadata_clean.tsv.gz, column_inventory.csv, missing_code_counts.csv, the
+    variable codebook and import_report.md to PROCESSED_DIR. Exits if sample_name is not unique."""
     # 1. locate inputs
     sample_info = newest_file("10317_*.txt") or newest_file("Sample_information_10317_*.txt")
     prep_summary = newest_file("study_10317_sample_preparations_summary.tsv")

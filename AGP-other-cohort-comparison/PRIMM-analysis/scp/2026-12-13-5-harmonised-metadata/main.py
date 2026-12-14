@@ -52,10 +52,13 @@ NOT_DEPOSITED = ["patient_id", "time_point", "stool_date", "rx_start_date", "day
 
 
 def clean(s):
+    """Strip a string Series and blank out values whose upper-cased form is a source missing code (MISSING); returns the cleaned Series."""
     return s.astype(str).str.strip().map(lambda v: "" if v.upper() in MISSING else v)
 
 
 def main():
+    """Build harmonised_metadata.tsv (one row per ERR run) from the step-1 sample table and the step-2/3/4 QC tables, then write
+    variable_codebook.md/.csv, report.md and commands.sh under OUT_DIR. Exits if a required input is missing."""
     os.makedirs(OUT_DIR, exist_ok=True)
     for p in [f"{STEP1}/primm_samples.tsv", f"{STEP2}/sample_host_rate.csv", f"{STEP3}/sample_alignment.csv", f"{STEP4}/sample_gg2_assignment.csv"]:
         if not os.path.exists(p):
@@ -143,6 +146,7 @@ def main():
         fh.write("\n## Per-variable counts\n\n" + body.split("\n", 1)[1])
 
     def cov(col):
+        """Number of rows of the harmonised table `h` with a non-empty value in column `col`."""
         return int((h[col] != "").sum())
     fields = ["cohort", "country", "treatment", "responder", "responder_pfs360", "pfs_days", "pfs_event", "os_days", "age", "sex", "bmi",
               "best_response", "ppi_h2ra", "abx_3m_prior", "ffq_pct_nova4", "time_point", "stool_date", "patient_id", "seq_batch",

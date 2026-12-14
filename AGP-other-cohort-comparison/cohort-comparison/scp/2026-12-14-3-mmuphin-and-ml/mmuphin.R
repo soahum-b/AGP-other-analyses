@@ -45,6 +45,8 @@ write.csv(data.frame(sample_id = colnames(X), cohort = meta$cohort, responder = 
 # discrete structure
 set.seed(20261214)
 dd <- discrete_discover(D = D1, batch = "cohort", data = meta, control = list(k_max = k_max, M = 30, verbose = FALSE, diagnostic_plot = NULL))
+# per cohort column j of the discrete_discover result: a long data frame with K = 2..k_max and the internal / external
+# mean and SE (adjusted distances)
 res <- do.call(rbind, lapply(seq_len(ncol(dd$internal_mean)), function(j) data.frame(
   cohort = colnames(dd$internal_mean)[j], K = seq_len(nrow(dd$internal_mean)) + 1,
   internal_mean = dd$internal_mean[, j], internal_se = dd$internal_se[, j], external_mean = dd$external_mean[, j], external_se = dd$external_se[, j])))
@@ -53,6 +55,7 @@ print(res)
 # the same on the UNadjusted distances, as a check that adjustment did not create structure
 set.seed(20261214)
 dd0 <- discrete_discover(D = D0, batch = "cohort", data = meta, control = list(k_max = k_max, M = 30, verbose = FALSE, diagnostic_plot = NULL))
+# per cohort column j of the unadjusted discrete_discover result: the same long data frame (unadjusted distances)
 res0 <- do.call(rbind, lapply(seq_len(ncol(dd0$internal_mean)), function(j) data.frame(
   cohort = colnames(dd0$internal_mean)[j], K = seq_len(nrow(dd0$internal_mean)) + 1,
   internal_mean = dd0$internal_mean[, j], internal_se = dd0$internal_se[, j], external_mean = dd0$external_mean[, j], external_se = dd0$external_se[, j])))

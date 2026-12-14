@@ -121,19 +121,25 @@ PATIENT = {
 
 
 def fmt(n):
+    """Format the integer `n` with thousands separators."""
     return f"{n:,}"
 
 
 def box(ax, x, y, w, h, text, fc, fs, bold_first=False, ls="-"):
+    """Draw a rounded box at (x, y) of size w x h on `ax` (face colour `fc`, edge line style `ls`) with `text` centred at font size `fs`; `bold_first` is accepted
+    but unused.
+    """
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.004,rounding_size=0.01", fc=fc, ec="#333333", lw=0.8, ls=ls))
     ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=fs, wrap=True, linespacing=1.25)
 
 
 def arrow(ax, x0, y0, x1, y1):
+    """Draw a filled-head arrow from (x0, y0) to (x1, y1) on `ax` in data coordinates."""
     ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle="-|>", mutation_scale=8, lw=0.8, color="#333333", shrinkA=0, shrinkB=0))
 
 
 def wrap(s, width):
+    """Wrap each newline-separated part of `s` to `width` characters with textwrap.fill and rejoin the parts with newlines."""
     import textwrap
     return "\n".join(textwrap.fill(part, width) for part in s.split("\n"))
 
@@ -176,6 +182,10 @@ def draw_linear_flow(ax, rows, title, width_in, height_in, x_main=0.02, w_main=0
 
 
 def draw_patient_flow(ax, title):
+    """Draw the melanoma-cohort flow diagram on `ax` (0-1 data coordinates): one column per cohort in PATIENT, one box per PATIENT_STAGES row with its n (runs /
+    stools / patients), the exclusion text beside each arrow and the strict pre-treatment note at the bottom; `title` top-left. When `ax` is the figure's only axes
+    it is stretched to the full figure.
+    """
     ax.set_position([0, 0, 1, 1]) if ax.get_figure().axes == [ax] else None
     ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
     ax.text(0.0, 0.995, title, fontsize=FS[0], ha="left", va="top")
@@ -217,6 +227,9 @@ def draw_patient_flow(ax, title):
 
 
 def flow_csv():
+    """Return a DataFrame with one row per box of the flow diagrams: the AGP cohorts from COUNTS (diagram 'agp') and the patient cohorts from PATIENT x
+    PATIENT_STAGES (diagram 'patients'), with n, exclusion, reason, FFQ note and source report.
+    """
     rows = []
     for coh, lst in COUNTS.items():
         for k, r in enumerate(lst):
@@ -231,6 +244,9 @@ def flow_csv():
 
 
 def main():
+    """Build participant_flow.csv from the hard-coded counts, draw the primary, branch, patient-cohort and combined flow figures (+ panels/README) and write
+    commands.sh, variable_codebook.md and report.md under OUT_DIR. Nothing is recomputed from data.
+    """
     os.makedirs(OUT_DIR, exist_ok=True)
     df = flow_csv()
     df.to_csv(os.path.join(OUT_DIR, "participant_flow.csv"), index=False)

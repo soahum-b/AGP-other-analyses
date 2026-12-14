@@ -55,11 +55,13 @@ COHORT = os.environ.get("AGP_COHORT", "primary")
 
 
 def year_bin(y):
+    """Map a collection year (any type) to its YEAR_BINS label; an unbinned all-digit year is returned as its own string, anything else as 'unknown'."""
     y = str(y)
     return YEAR_BINS.get(y, y if y.isdigit() else "unknown")
 
 
 def bh(p):
+    """Benjamini-Hochberg adjusted q-values for an array-like of p-values, returned in the input order and capped at 1."""
     p = np.asarray(p, dtype=float); n = len(p); order = np.argsort(p); ranked = np.empty(n)
     q = p[order] * n / (np.arange(n) + 1); q = np.minimum.accumulate(q[::-1])[::-1]
     ranked[order] = np.minimum(q, 1.0)
@@ -67,11 +69,15 @@ def bh(p):
 
 
 def genus_name(lineage):
+    """Genus label of a GG2 lineage string: its last rank, or 'unclassified <deepest named rank>' when the genus field is empty."""
     g = lineage.split(";")[-1]
     return g if g not in ("g__", "") else "unclassified " + [x for x in lineage.split(";") if x.split("__")[1]][-1]
 
 
 def design(md, exposure):
+    """Design matrix for the per-genus OLS from the metadata frame `md`: a constant, the `exposure` column as 'x', dummies for ffq_protocol and year_bin (first level
+    dropped), bloom_pct and log10_depth.
+    """
     X = pd.get_dummies(md[["ffq_protocol", "year_bin"]], drop_first=True, dtype=float)
     X["bloom_pct"] = md["bloom_pct"].astype(float); X["log10_depth"] = md["log10_depth"].astype(float)
     X.insert(0, "x", md[exposure].astype(float))
@@ -109,10 +115,17 @@ def summary_counts(res):
 
 
 def draw_figures(res, summ, n_kept, top, panels=False):
+    """Draw the volcano figure of both exposures (log2 ppm; step-26 defining genera outlined) and the forest of the top UPF hits with the CLR estimate beside, from
+    the results table `res`, the summary dict `summ`, the number of tested genera `n_kept` and the `top` hits table. Saves volcano_upf_hei and forest_top_hits
+    (png/svg/pdf) in OUT_DIR; panels=True also writes one volcano per exposure under OUT_DIR/panels/ with a README.
+    """
     # ---- figures ----
     plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "legend.fontsize": 7, "xtick.labelsize": 6, "ytick.labelsize": 6})
 
     def volcano_panel(ax, exposure, elab, unit):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
+        """Volcano of one `exposure` (log2 ppm results) on `ax`: grey non-significant, blue / red q < ALPHA by sign, step-26 defining genera outlined, the eight
+        smallest-p hits labelled, dashed line at the q threshold; `elab` and `unit` go into the title and x label. Closes over res, summ and n_kept.
+        """
         d = res[(res["exposure"] == exposure) & (res["transform"] == "log2ppm")].copy()
         d["nlp"] = -np.log10(d["p"].clip(lower=1e-300))
         sig = d["q_bh"] < ALPHA; dfn = d["step26_microbiotype_defining"] != ""
@@ -171,6 +184,11 @@ def draw_figures(res, summ, n_kept, top, panels=False):
 
 
 def main():
+    """Fit log2(ppm + 1) and CLR of every kept genus on UPF % energy and HEI total (OLS, HC3 SE, protocol / year / bloom / depth adjusted; closed form checked
+    against statsmodels), BH within exposure x transform, pick the top hits and draw the figures. Writes genus_associations.csv, genus_associations_wide.csv,
+    top_hits.csv, commands.sh, variable_codebook.md and report.md under OUT_DIR; --figures-only / --panels redraw from the saved tables. Exits if an input is missing
+    or the HC3 cross-check fails.
+    """
     for p in (COUNTS, FILTER, META, MWU26):
         if not os.path.exists(p):
             sys.exit(f"{p} not found")
@@ -287,6 +305,9 @@ def main():
 
     # ---- report ----
     def hit_table(exposure, direction):
+        """Markdown table lines of the top hits of `exposure` in `direction` ('up' / 'down'): effect with CI, p, q, prevalence, mean ppm, CLR estimate and step-26
+        annotation; ['(none)'] when empty. Closes over top.
+        """
         d = top[(top["exposure"] == exposure) & (top["direction"] == direction)]
         if not len(d):
             return ["(none)"]

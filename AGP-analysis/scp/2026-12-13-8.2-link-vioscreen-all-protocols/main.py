@@ -63,6 +63,8 @@ except ModuleNotFoundError:
 
 
 def check_inputs():
+    """Exit with a message if the step-8 table, the Nov2022 HEI table, the 2019 grams table or any Nov2022
+    grams/calories protocol file is missing."""
     paths = [INPUT, HEI, OLD_GRAMS] + [os.path.join(NOV, FILE.format(kind=k, p=p)) for p in PROTOCOLS for k in ("grams", "calories")]
     for path in paths:
         if not os.path.exists(path):
@@ -70,11 +72,13 @@ def check_inputs():
 
 
 def read_text_table(path):
+    """Read a gzipped TSV written by an earlier step, every column as text ("" = missing)."""
     with gzip.open(path, "rt") as fh:
         return pd.read_csv(fh, sep="\t", dtype=str, na_filter=False, quoting=csv.QUOTE_NONE, low_memory=False)
 
 
 def sha256(path):
+    """Hex SHA-256 of a file, read in 4 MiB blocks (first 16 characters go into the report)."""
     h = hashlib.sha256()
     with open(path, "rb") as fh:
         for block in iter(lambda: fh.read(4 * 1024 * 1024), b""):
@@ -89,12 +93,17 @@ def ids_of(path):
 
 
 def norm(name):
+    """Normalise a VioScreen food-column name for matching across exports: strip a trailing _foodCode_N, drop
+    accents, keep only lower-case letters and digits."""
     name = re.sub(r"_foodCode_\d+$", "", name)
     name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]", "", name.lower())
 
 
 def main():
+    """Assign every sample its Nov2022 protocol (ffq_protocol, ffq_nov2022, ffq_link_source, in_hei2010_nov2022;
+    has_ffq re-defined), check 2019-vs-V4 grams agreement, and write agp_metadata_healthy_min_depth_ffq.tsv.gz,
+    the variable codebook and report.md to OUT_DIR. No rows are removed."""
     check_inputs()
     table = read_text_table(INPUT)
     old_linked = table["has_ffq"].str.lower() == "true"

@@ -49,10 +49,14 @@ PALETTE = ["#4477AA", "#EE6677", "#228833", "#CCBB44", "#66CCEE", "#AA3377", "#B
 
 
 def snake(s):
+    """Convert a CamelCase HEI component name (e.g. 'TotalVegetables') to snake_case ('total_vegetables') for the hei_* column names."""
     return re.sub(r"(?<!^)(?=[A-Z])", "_", s).lower()
 
 
 def boxpanel(ax, groups, labels, colors, ylabel, title, p):
+    """Box plots of `groups` (one array per DMM component) on `ax`, ticks from `labels` with group sizes, boxes filled with `colors`, the median printed on each box,
+    y-axis `ylabel`, and `title` with the Kruskal-Wallis p `p` appended.
+    """
     ticklabels = [f"{l}\n({len(g):,})" for l, g in zip(labels, groups)]
     bp = ax.boxplot(groups, labels=ticklabels, showfliers=False, widths=0.6, patch_artist=True, medianprops=dict(color="black", lw=1.2))
     for patch, col in zip(bp["boxes"], colors):
@@ -67,6 +71,9 @@ def boxpanel(ax, groups, labels, colors, ylabel, title, p):
 
 
 def main():
+    """For each K in SHOW_K, draw the diet-by-DMM-component figure (UPF % energy, UPF % weight with and without beverages and HEI total box plots; HEI component heat
+    map) and, unless --figures-only, write diet_by_component.csv and report.md under OUT_DIR. --panels (or a full run) also writes every panel under OUT_DIR/panels/.
+    """
     panels = "--panels" in sys.argv[1:]   # 2026-12-14: also write every panel as a stand-alone figure under OUT_DIR/panels/ (implies --figures-only)
     figures_only = "--figures-only" in sys.argv[1:] or panels   # 2026-12-14: redraw the figures (png/svg/pdf) only; diet_by_component.csv and report untouched
     draw_panels = panels or not figures_only   # a full run writes the panels too; plain --figures-only redraws the combined figures only
@@ -96,6 +103,7 @@ def main():
         comps = sorted(df[col].unique(), key=lambda s: int(s[2:]))
         colors = [PALETTE[i % len(PALETTE)] for i in range(len(comps))]
         def by_comp(var):
+            """Values of column `var` for each DMM component of the current K as a list of arrays (NaN dropped); closes over df, col and comps."""
             return [df.loc[(df[col] == m) & df[var].notna(), var].values for m in comps]
         upf, upf_g, upf_gx, hei = by_comp("upf_pct_energy"), by_comp("upf_pct_grams"), by_comp("upf_pct_grams_excl_beverages"), by_comp("hei_total")
         p_upf, p_upf_g, p_upf_gx, p_hei = (kruskal(*g).pvalue for g in (upf, upf_g, upf_gx, hei))

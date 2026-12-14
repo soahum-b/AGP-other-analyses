@@ -68,6 +68,7 @@ PAL = {"UPMC-adjuvant": "#1f78b4", "UPMC-advanced": "#a6cee3", "PRIMM": "#e66101
 
 
 def style():
+    """Set the matplotlib rcParams shared by this step's figures (8 pt fonts, no top/right spines, 300 dpi tight saves). Mutates plt.rcParams."""
     plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "legend.fontsize": 7,
                          "xtick.labelsize": 6, "ytick.labelsize": 6, "axes.spines.top": False, "axes.spines.right": False,
                          "legend.frameon": False, "savefig.dpi": 300, "savefig.bbox": "tight"})
@@ -133,7 +134,11 @@ def build_groupings(A, shares):
 
 def draw_figures(cohorts, lab, shares, per, meta, G, panels=False):
     # ---- forest plots ----
+    """Write the forest figures under OUT: fig_forest_components_<ref>_K<K> for (primary, 2 / 4 / 10) and (noabx, 10), and fig_forest_upf_groupings;
+    with panels=True also one stand-alone forest per component / grouping under OUT/panels plus the panels README."""
     def forest(ax, g_per, g_meta, title, xlab="odds ratio of response (log scale)"):
+        """Forest plot on `ax`: one row per cohort from `g_per` (OR with CI, arrows beyond 0.01-100, square size ~ n) and the DL pooled diamond from
+        `g_meta`; rows without patients in the group or with a non-informative table get a text label instead."""
         items = []
         for co in cohorts:
             r = g_per[g_per["cohort"] == co]
@@ -218,6 +223,10 @@ def draw_figures(cohorts, lab, shares, per, meta, G, panels=False):
 
 
 def main():
+    """Run the step: read the step-1 assignments and shares, build the groupings, compute the per-cohort 2 x 2 ORs (or_per_cohort.csv), the DL
+    random-effects meta with the metafor cross-check (meta_random_effects.csv), the pole-score logistic regressions (pole_logistic.csv) and the PFS
+    Cox models (pfs_cox.csv), draw the forest figures and write report.md, the codebook and commands.sh under OUT. With --figures-only / --panels
+    only the figures are redrawn."""
     os.makedirs(OUT, exist_ok=True)
     style()
     A = pd.read_csv(f"{STEP1}/assignments_all_cohorts.csv", dtype={"responder": str, "baseline_strict": str}, na_filter=True)
@@ -352,6 +361,8 @@ def main():
           f"OR with Woolf 95% CI (0.5 added to every cell when one is zero), Fisher exact p; DerSimonian-Laird random effects across cohorts (hand-coded; max |pooled log OR - metafor::rma(method='DL')| = {max_diff:.1e}). A cohort enters a pooled estimate only when it has patients in both groups.", ""]
 
     def meta_table(ids, title, note=""):
+        """Markdown lines of one report table: per grouping id, the per-cohort OR (95% CI) with R/n in vs out and Fisher p, the pooled DL estimate,
+        and the strict-baseline pooled estimate."""
         out = [f"## {title}", ""] + ([note, ""] if note else [])
         out += ["| grouping | in vs out | " + " | ".join(f"{co} OR (95% CI) R/n in vs out" for co in cohorts) + " | pooled OR (95% CI) | p | k | tau2 | I2 | pooled, strict baseline |", "|---|---|" + "---|" * (len(cohorts) + 6)]
         for gid in ids:

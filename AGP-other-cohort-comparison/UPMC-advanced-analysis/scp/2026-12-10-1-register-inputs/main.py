@@ -57,6 +57,7 @@ FASTQ_PATTERN = re.compile(r"^(?P<batch>(?P<mfid>MF\d{4})\w*?)_Microbiota_reads_
 
 
 def sha256(path):
+    """Hex SHA-256 digest of the file at `path`, read in 1 MiB blocks."""
     h = hashlib.sha256()
     with open(path, "rb") as fh:
         for block in iter(lambda: fh.read(1 << 20), b""):
@@ -65,12 +66,15 @@ def sha256(path):
 
 
 def read_csv_text(path):
+    """Read a CSV with every column as text (utf-8-sig, no NA parsing), strip the column names and every cell; returns the DataFrame."""
     df = pd.read_csv(path, dtype=str, na_filter=False, encoding="utf-8-sig")
     df.columns = [c.strip() for c in df.columns]
     return df.apply(lambda s: s.str.strip())
 
 
 def inventory():
+    """Scan FASTQ_DIR for files matching FASTQ_PATTERN; returns (DataFrame with one row per sample: sample, mfid, fastq_r1/fastq_r2 absolute paths,
+    bytes_r1/bytes_r2) and the list of .fastq.gz / .fq.gz names that did not match."""
     rows, odd = {}, []
     for name in sorted(os.listdir(FASTQ_DIR)):
         m = FASTQ_PATTERN.match(name)
@@ -167,11 +171,13 @@ def main():
     per_patient = table[table["studyidcode"] != ""].groupby("studyidcode").size()
     gb = (table["bytes_r1"].astype(int) + table["bytes_r2"].astype(int)).sum() / 1e9
     def vc(col, n=10):
+        """Top-`n` value counts of `table[col]` (blank shown as '(blank)') formatted as 'value n, ...' for the report."""
         s = table[col].replace("", "(blank)").value_counts().head(n)
         return ", ".join(f"{k} {v:,}" for k, v in s.items())
     pat = table.drop_duplicates("studyidcode")
     pat = pat[pat["studyidcode"] != ""]
     def pvc(col, n=8):
+        """Top-`n` value counts of `pat[col]` (one row per patient; blank shown as '(blank)') formatted as 'value n, ...' for the report."""
         s = pat[col].replace("", "(blank)").value_counts().head(n)
         return ", ".join(f"{k} {v:,}" for k, v in s.items())
     lines = [

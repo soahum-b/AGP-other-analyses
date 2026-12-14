@@ -110,12 +110,14 @@ COL_R, COL_NR, COL_UNL = "#1b7837", "#762a83", "#4d4d4d"   # responder / non-res
 
 
 def style():
+    """Set the matplotlib rcParams shared by this step's figures (8 pt fonts, no top/right spines, 300 dpi tight saves). Mutates plt.rcParams."""
     plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "legend.fontsize": 7,
                          "xtick.labelsize": 6, "ytick.labelsize": 6, "axes.spines.top": False, "axes.spines.right": False,
                          "legend.frameon": False, "figure.dpi": 100, "savefig.dpi": 300, "savefig.bbox": "tight"})
 
 
 def find_one(pattern, what):
+    """Last (sorted) match of the glob `pattern`, printing a note naming `what` when several exist; None when nothing matches."""
     hits = sorted(glob.glob(pattern))
     if not hits:
         return None
@@ -125,6 +127,9 @@ def find_one(pattern, what):
 
 
 def load_cohort(name, root):
+    """Locate a cohort's step-4 genus table and step-6 baseline table under `root`; returns ((baseline DataFrame indexed by sample_id, genus counts of
+    those samples, genus path, baseline path), message) or (None, skip message). Exits on duplicate patients or sample ids missing from the genus
+    table; baseline_strict / responder_definition are set to '' when absent."""
     genus = find_one(f"{root}/metadata/*-4-greengenes2-genus/genus_gg2.tsv", f"{name} genus table")
     base = find_one(f"{root}/metadata/*-6-baseline-sample/baseline_sample.tsv", f"{name} baseline table")
     if genus is None or base is None:
@@ -172,6 +177,7 @@ def jsd_to_centroids(M, centroids):
         q = Q[k][None, :]
         m = (P + q) / 2
         def kl(a, b):
+            """Row-wise sum over features of a * log(a / b), counting zero where a == 0 (Kullback-Leibler term of the JS distance)."""
             with np.errstate(divide="ignore", invalid="ignore"):
                 t = a * np.log(a / b)
             return np.where(a > 0, t, 0.0).sum(axis=1)
@@ -180,6 +186,8 @@ def jsd_to_centroids(M, centroids):
 
 
 def agp_capture(ref_root, kept):
+    """From the reference's step-21 AGP genus table, return (median read depth, median, min and max fraction of reads falling in the `kept` lineages,
+    number of AGP samples)."""
     X = pd.read_csv(f"{ref_root}/{STEP21}", sep="\t", index_col=0)
     d = X.sum(axis=0)
     cap = X.loc[[f for f in kept if f in X.index]].sum(axis=0) / d
@@ -187,6 +195,7 @@ def agp_capture(ref_root, kept):
 
 
 def run_r(args):
+    """Run `Rscript assign.R` with `args` (stringified) and echo its stdout; exits (printing stderr) if it fails. Returns the stdout."""
     cmd = [RSCRIPT, "assign.R"] + [str(a) for a in args]
     print("  $", " ".join(cmd), flush=True)
     r = subprocess.run(cmd, capture_output=True, text=True)
@@ -210,9 +219,13 @@ def load_dir29():
 
 def draw_figures(AA, names, shares, dir29, panels=False):
     # ---- figures ----
+    """Write fig_tumap_cohorts (cohorts over the AGP t-UMAP) and fig_component_shares (primary-fit component shares per K) under OUT via save_figure;
+    with panels=True also one stand-alone panel per cohort / per K under OUT/panels plus the panels README."""
     agp_xy = pd.read_csv(f"{STEP26}/tumap_coordinates_clusters.csv")
 
     def cohort_panel(ax, name):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
+        """Draw one cohort's patients (responder / non-responder / unknown markers) over the grey AGP t-UMAP on `ax`, with title, axis arrows and no
+        ticks."""
         A = AA[AA["cohort"] == name]
         ax.scatter(agp_xy["tumap1"], agp_xy["tumap2"], s=2, c="#d9d9d9", linewidths=0, rasterized=True, label="AGP reference sample")
         lab = A["responder"].astype(str)
@@ -257,6 +270,8 @@ def draw_figures(AA, names, shares, dir29, panels=False):
     pal = {"AGP": "#9e9e9e", "UPMC-adjuvant": "#1f78b4", "UPMC-advanced": "#a6cee3", "PRIMM": "#e66101", "MDAnderson-16S": "#4daf4a", "MDAnderson-WGS": "#b2df8a"}
 
     def shares_panel(ax, K):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
+        """Grouped bars on `ax` of the primary-fit component shares at `K` for AGP and each cohort (dots mark 0 %; tick labels carry the step-29 UPF
+        direction); returns the group order."""
         g = shares[(shares["reference"] == "primary") & (shares["K"] == K)]
         comps = sorted(g["component"].unique(), key=lambda c: int(c[2:]))
         groups = ["AGP"] + names
@@ -304,6 +319,9 @@ def draw_figures(AA, names, shares, dir29, panels=False):
 
 
 def main():
+    """Run the step: load the cohorts, map them to each reference's feature set, call assign.R for the DMM posteriors and the t-UMAP projection,
+    assemble the assignment, share, depth-sensitivity, UPF-pole and chi-square tables, draw the figures and write report.md, the codebook and
+    commands.sh under OUT. With --figures-only / --panels only the figures are redrawn from the saved tables."""
     os.makedirs(WORK, exist_ok=True)
     style()
     if "--figures-only" in sys.argv[1:] or "--panels" in sys.argv[1:]:   # 2026-12-14: redraw both figures (png/svg/pdf) from the saved tables; DMM posteriors, t-UMAP and report untouched; --panels adds the single panels

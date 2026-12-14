@@ -60,6 +60,7 @@ NOV_NAMES = {"Total Vegetables": "TotalVegetables", "Greens and Beans": "GreensA
 
 
 def snake(s):
+    """Convert a CamelCase HEI component name (e.g. 'TotalVegetables') to snake_case ('total_vegetables') for the hei_* column names."""
     return re.sub(r"(?<!^)(?=[A-Z])", "_", s).lower()
 
 
@@ -75,6 +76,10 @@ def quartiles(values, mask):
 
 
 def main():
+    """Link HEI-2010 totals and components to the cohort metadata (step-20 table, else step-17): the Nov2022 per-sample HEI first, the 2019 per-survey scores as
+    fallback; check bounds and component sums, cut quartiles overall and within FFQ protocol. Writes agp_metadata_cohort_hei.tsv.gz, variable_codebook.md/.csv and
+    report.md under OUT_DIR; exits if an input or an expected column is missing.
+    """
     meta_path = META20 if os.path.exists(META20) else META17
     for p in (meta_path, HEI_NOV, SCORES, BOUNDS):
         if not os.path.exists(p):

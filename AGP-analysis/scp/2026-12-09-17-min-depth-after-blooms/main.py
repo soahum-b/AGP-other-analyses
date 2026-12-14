@@ -69,6 +69,7 @@ def read_text_table(path):
 
 
 def pct(part, whole):
+    """part as a percentage of whole; 0.0 when whole is 0."""
     return 0.0 if whole == 0 else 100.0 * part / whole
 
 

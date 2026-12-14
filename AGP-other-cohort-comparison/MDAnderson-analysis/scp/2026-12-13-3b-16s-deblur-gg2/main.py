@@ -95,6 +95,7 @@ export PATH={env_bin}:$PATH
 
 
 def write_sbatch():
+    """Write run.sbatch (JOB name, JOBS CPUs, qiime2 env) from the SBATCH template and create logs/; prints the submit command. Nothing is submitted."""
     os.makedirs("logs", exist_ok=True)
     with open("run.sbatch", "w") as fh:
         fh.write(SBATCH.format(job=JOB, jobs=JOBS, step_dir=os.path.abspath(os.getcwd()), python=os.path.join(ENV, "bin", "python"), env_bin=os.path.join(ENV, "bin"),
@@ -103,6 +104,8 @@ def write_sbatch():
 
 
 def run(cmd, log):
+    """Run `cmd` (argument list) with subprocess, writing the command line to `log` first; exits with the tail of stderr on a non-zero return code,
+    else returns stdout."""
     log.write(" ".join(cmd) + "\n"); log.flush()
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
@@ -111,6 +114,8 @@ def run(cmd, log):
 
 
 def export(qza, log):
+    """`qiime tools export` the artifact `qza` into <qza>.export (removed and recreated); exits unless exactly one file was exported, else returns
+    that file's path."""
     out = qza + ".export"
     shutil.rmtree(out, ignore_errors=True)
     run([QIIME, "tools", "export", "--input-path", qza, "--output-path", out], log)
@@ -121,6 +126,7 @@ def export(qza, log):
 
 
 def sha256_16(path):
+    """First 16 hex digits of the SHA-256 of the file at `path` (read in 1 MiB blocks)."""
     h = hashlib.sha256()
     with open(path, "rb") as fh:
         for block in iter(lambda: fh.read(1 << 20), b""):

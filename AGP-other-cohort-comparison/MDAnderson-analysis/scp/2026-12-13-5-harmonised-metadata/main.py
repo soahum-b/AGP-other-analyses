@@ -69,10 +69,13 @@ DSQ = ["dsqcalc", "dsqdairy", "dsqfib", "dsqfrt", "dsqfvlnf", "dsqssb", "dsqsug"
 
 
 def clean(s):
+    """Strip a string Series and blank out values whose upper-cased form is a source missing code (MISSING); returns the cleaned Series."""
     return s.astype(str).str.strip().map(lambda v: "" if v.strip().upper() in MISSING else v)
 
 
 def main():
+    """Build harmonised_metadata.tsv (one row per 16S sample or WGS run) from the step-1 BioSample attributes, the step-2 manifest and the step-3 / 3b
+    tables, then write variable_codebook.md/.csv, report.md and commands.sh under OUT_DIR. Exits if a required input is missing."""
     os.makedirs(OUT_DIR, exist_ok=True)
     for p in (STEP1, STEP2, f"{S3B}/sample_table.csv"):
         if not os.path.exists(p):
@@ -172,6 +175,7 @@ def main():
     pairs18 = int(((both == 2) & both.index.str.startswith("MDA2018")).sum())
     multi = h.groupby(["patient_id", "assay"]).size()
     def cov(col, frame):
+        """Number of rows of `frame` with a non-empty value in column `col`."""
         return int((frame[col] != "").sum())
     mapping = [
         ("sample_id", "16S: step 3b sample_table.csv:sample (run accession or Wargo alias); WGS: run accession", "as is"),

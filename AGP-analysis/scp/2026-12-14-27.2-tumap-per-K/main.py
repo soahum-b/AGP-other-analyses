@@ -14,6 +14,7 @@ try:
     from figio import save_figure
 except Exception:
     def save_figure(fig, path, dpi=200):
+        """Fallback when figio is unavailable: save `fig` as <path>.png, .svg and .pdf at `dpi` with tight bounding box."""
         for ext in ("png", "svg", "pdf"): fig.savefig(f"{path}.{ext}", dpi=dpi, bbox_inches="tight")
 STEP = "2026-12-14-27.2-tumap-per-K"
 OUT = f"../../metadata/{STEP}"; os.makedirs(OUT, exist_ok=True)
@@ -23,6 +24,9 @@ E = pd.read_csv("../../metadata/2026-12-13-29-cluster-upf-enrichment/enrichment_
 E = E[(E.contrast == "upf_energy")]
 E["survives"] = (E.q_bh < 0.05) & (E.cmh_p_ffq_protocol < 0.05) & (E.n >= 30)
 def direction(clustering, cl):
+    """Legend suffix for cluster `cl` of `clustering` from the step-29 table E: ' (UPF-enriched)' or ' (UPF-depleted)' when the cluster survives (q_BH and CMH p <
+    0.05, n >= 30), else ''.
+    """
     r = E[(E.clustering == clustering) & (E.cluster == cl)]
     if len(r) == 0 or not bool(r.survives.iloc[0]): return ""
     return " (UPF-enriched)" if float(r.odds_ratio.iloc[0]) > 1 else " (UPF-depleted)"
@@ -37,6 +41,9 @@ n = len(common); pal = plt.get_cmap("tab10").colors + plt.get_cmap("Set2").color
 plt.rcParams.update({"font.size": 11, "svg.fonttype": "none", "pdf.fonttype": 42})
 lines = [f"# Step 27.2 - t-UMAP per K\n\nSamples with coordinates and assignments: {n:,}. One panel per DMM K = 2..10 and one for Phenograph; component labels at medians; UPF % energy direction from step 29 (survivors only) in the legend.\n"]
 def draw(labels, title, fname, clustering):
+    """Scatter the t-UMAP (XY) coloured by `labels` (one per sample in `common`), label clusters of >= 30 samples at their medians, legend with n and the UPF
+    direction of `clustering`; save OUT/<fname>.png/.svg/.pdf and append a line to the report `lines`.
+    """
     fig, ax = plt.subplots(figsize=(9, 8))
     labs = pd.Series(labels, index=common).astype(str)
     order = sorted(labs.unique(), key=lambda s: (len(s), s))

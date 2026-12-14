@@ -46,12 +46,14 @@ FASTQ_PATTERN = re.compile(r"^(?P<erx>ERX\d+)_(?P<err>ERR\d+)_R(?P<read>[12])\.f
 
 
 def check_inputs():
+    """Exit with a message if the metadata file (METADATA) or the FASTQ folder (FASTQ_DIR) does not exist."""
     for path in (METADATA, FASTQ_DIR):
         if not os.path.exists(path):
             sys.exit(f"{path} not found - PRIMM_DIR={PRIMM_DIR}")
 
 
 def sha256(path):
+    """Hex SHA-256 digest of the file at `path`, read in 1 MiB blocks."""
     h = hashlib.sha256()
     with open(path, "rb") as fh:
         for block in iter(lambda: fh.read(1 << 20), b""):
@@ -136,6 +138,7 @@ def main():
 
     gb = (table["bytes_r1"].astype(int) + table["bytes_r2"].astype(int)).sum() / 1e9
     def counts(col):
+        """Value counts of `table[col]` over the samples with FASTQ files (blank shown as '(blank)') formatted as 'value n, ...' for the report."""
         vc = table.loc[table["has_fastq"].eq("True"), col].replace("", "(blank)").value_counts()
         return ", ".join(f"{k} {v:,}" for k, v in vc.items())
     lines = [

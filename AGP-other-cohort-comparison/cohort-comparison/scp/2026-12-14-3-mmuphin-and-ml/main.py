@@ -63,6 +63,7 @@ PAL = {"UPMC-adjuvant": "#1f78b4", "UPMC-advanced": "#a6cee3", "PRIMM": "#e66101
 
 
 def style():
+    """Set the matplotlib rcParams shared by this step's figures (8 pt fonts, no top/right spines, 300 dpi tight saves). Mutates plt.rcParams."""
     plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "legend.fontsize": 7,
                          "xtick.labelsize": 6, "ytick.labelsize": 6, "axes.spines.top": False, "axes.spines.right": False,
                          "legend.frameon": False, "savefig.dpi": 300, "savefig.bbox": "tight"})
@@ -85,6 +86,8 @@ def clr(R):
 
 
 def auc_ci(y, s, n_boot=2000, seed=SEED):
+    """ROC AUC of scores `s` for binary labels `y`, with a 95% CI from `n_boot` stratified bootstrap draws (resampling within each class); returns
+    (auc, lo, hi)."""
     from sklearn.metrics import roc_auc_score
     rng = np.random.default_rng(seed)
     y, s = np.asarray(y), np.asarray(s)
@@ -114,6 +117,9 @@ def merged_table(A, cohorts):
 
 
 def build_feature_sets(R, Rk, Ra):
+    """CLR feature matrices (samples x genera) for the classifier: clr_unadjusted from the prevalence-filtered relative abundances Rk,
+    clr_mmuphin_adjusted from the renormalised MMUPHin-adjusted table Ra, clr_agp_feature_set from R restricted to the AGP step-23 lineages plus
+    'other'; returns a dict."""
     ff = pd.read_csv(FF); agp_feats = ff.loc[ff["kept"], "lineage"].tolist()
     Ragp = R.reindex(agp_feats).fillna(0.0)
     Ragp.loc["other"] = 1 - Ragp.sum(axis=0)
@@ -146,6 +152,7 @@ def loco_forest(feature_sets, lab, cohorts):
 
 
 def roc_table(roc_store):
+    """Long DataFrame (feature_set, held_out_cohort, fpr, tpr) of the ROC curves in `roc_store` {(feature_set, cohort): (fpr, tpr, thresholds)}."""
     return pd.DataFrame([dict(feature_set=fs, held_out_cohort=held, fpr=float(f_), tpr=float(t_))
                          for (fs, held), (fpr, tpr, _) in roc_store.items() for f_, t_ in zip(fpr, tpr)])
 
@@ -176,7 +183,10 @@ def figures_only(A, cohorts, panels=False):
 
 def draw_figures(cohorts, pco, perm, ds, roc_store, loco, fsets, panels=False):
     # ---- figures ----
+    """Write fig_pcoa_before_after, fig_discrete_structure and fig_loco_roc under OUT via save_figure; with panels=True also one stand-alone panel per
+    stage / cohort / feature set under OUT/panels plus the panels README."""
     def pcoa_panel(ax, stage):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
+        """Scatter the per-cohort PCoA coordinates of `stage` ('before' / 'after' adjust_batch) on `ax`, titled with the cohort PERMANOVA R2."""
         for co in cohorts:
             s = pco[pco["cohort"] == co]
             ax.scatter(s[f"pco1_{stage}"], s[f"pco2_{stage}"], s=9, color=PAL[co], label=f"{co} (n = {len(s)})", linewidths=0, alpha=0.85)
@@ -202,6 +212,8 @@ def draw_figures(cohorts, pco, perm, ds, roc_store, loco, fsets, panels=False):
             save_panel(fig, OUT, "fig_pcoa_before_after", stage)
 
     def discrete_panel(ax, co):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
+        """Plot cohort `co`'s discrete_discover internal (prediction strength) and external validation means +/- SE against K on `ax`, with the 0.8
+        reference line."""
         d = ds[ds["cohort"] == co]
         ax.errorbar(d["K"], d["internal_mean"], yerr=d["internal_se"], color="#333333", marker="o", ms=3, lw=1, label="internal (prediction strength)")
         ax.errorbar(d["K"], d["external_mean"], yerr=d["external_se"], color=PAL[co], marker="s", ms=3, lw=1, label="external (predicted from other cohorts)")
@@ -227,6 +239,8 @@ def draw_figures(cohorts, pco, perm, ds, roc_store, loco, fsets, panels=False):
             save_panel(fig, OUT, "fig_discrete_structure", co)
 
     def roc_panel(ax, fs):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
+        """Plot the held-out ROC curve of every cohort for feature set `fs` on `ax`, labelled with the AUC (95% CI) from `loco`, plus the chance
+        diagonal."""
         for co in cohorts:
             if (fs, co) not in roc_store:
                 continue
@@ -258,6 +272,10 @@ def draw_figures(cohorts, pco, perm, ds, roc_store, loco, fsets, panels=False):
 
 
 def main():
+    """Run the step: merge the cohorts' genus tables (one sample per patient), call mmuphin.R (adjust_batch, PERMANOVA, discrete_discover), fit the
+    leave-one-cohort-out and within-cohort random forests and the all-cohort importance, draw the figures and write loco_auc.csv,
+    loco_roc_curves.csv, within_cohort_cv_auc.csv, rf_importance_top.csv, report.md, the codebook and commands.sh under OUT. With --figures-only /
+    --panels only the figures are redrawn."""
     os.makedirs(MM, exist_ok=True); os.makedirs(WORK, exist_ok=True)
     style()
     A = pd.read_csv(f"{STEP1}/assignments_all_cohorts.csv", index_col=0, dtype={"responder": str})

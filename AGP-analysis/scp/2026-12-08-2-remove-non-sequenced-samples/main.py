@@ -37,6 +37,8 @@ def read_text_table(path):
 
 
 def main():
+    """Keep the step-1 rows with sequenced == "True"; write agp_metadata_sequenced.tsv.gz, the variable codebook
+    and report.md (env_package of the kept rows) to OUT_DIR and print the counts."""
     table = read_text_table(INPUT)
     sequenced = table["sequenced"] == "True"
     kept = table[sequenced].copy()

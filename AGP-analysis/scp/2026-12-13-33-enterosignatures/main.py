@@ -73,11 +73,13 @@ PALETTE = ["#4477AA", "#EE6677", "#228833", "#CCBB44", "#AA3377", "#66CCEE", "#B
 
 
 def year_bin(y):
+    """Map a collection year (any type) to its YEAR_BINS label; an unbinned all-digit year is returned as its own string, anything else as 'unknown'."""
     y = str(y)
     return YEAR_BINS.get(y, y if y.isdigit() else "unknown")
 
 
 def bh(p):
+    """Benjamini-Hochberg adjusted q-values for an array-like of p-values, returned in the input order and capped at 1."""
     p = np.asarray(p, dtype=float); n = len(p); order = np.argsort(p); ranked = np.empty(n)
     q = p[order] * n / (np.arange(n) + 1); q = np.minimum.accumulate(q[::-1])[::-1]
     ranked[order] = np.minimum(q, 1.0)
@@ -85,6 +87,7 @@ def bh(p):
 
 
 def genus_name(lineage):
+    """Genus label of a GG2 lineage string: its last rank, or 'unclassified <deepest named rank>' when the genus field is empty."""
     g = lineage.split(";")[-1]
     return g if g not in ("g__", "") else "unclassified " + [x for x in lineage.split(";") if x.split("__")[1]][-1]
 
@@ -97,6 +100,11 @@ def short(g):
 
 
 def draw_figures(sw, names, published, topdf, dd, dmm, panels=False):
+    """Draw the three enterosignature figures from the weights table `sw`, the signature `names` and their `published` matches, the top-genera table `topdf`, the
+    weights-with-DMM-assignments frame `dd` and the Kruskal-Wallis table `dmm`: weights on the step-26 t-UMAP, top-10 genera per signature, weights by DMM component.
+    Saves tumap_signature_weights, signature_top_genera and signature_weights_by_dmm (png/svg/pdf) in OUT_DIR; panels=True also writes one panel per signature / K
+    under OUT_DIR/panels/ with a README.
+    """
     # ---- figures ----
     plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "legend.fontsize": 7, "xtick.labelsize": 6, "ytick.labelsize": 6})
     coords = pd.read_csv(COORDS, dtype={"sample_name": str}).set_index("sample_name")[["tumap1", "tumap2"]]
@@ -157,6 +165,9 @@ def draw_figures(sw, names, published, topdf, dd, dmm, panels=False):
             save_panel(fig, OUT_DIR, "signature_top_genera", n)
 
     def dmm_panel(ax, k):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
+        """Grouped bars of the median weight (IQR error bars) of every signature within each DMM component at K = `k` on `ax`, component sizes in the tick labels and
+        the Kruskal-Wallis p / epsilon-squared range in the title; closes over dd, names and dmm.
+        """
         col = f"K{k}"; comps = sorted(dd[col].unique(), key=lambda s: (len(s), s)); x = np.arange(len(comps)); w = 0.8 / K
         for i, n in enumerate(names):
             med = [dd.loc[dd[col] == cpt, n].median() for cpt in comps]
@@ -189,6 +200,11 @@ def draw_figures(sw, names, published, topdf, dd, dmm, panels=False):
 
 
 def main():
+    """Fit NMF (k in K_RANGE, keep K) on the step-26 genus fractions, name the signatures by their top genus and match them to the published five, relate the
+    per-sample weights to UPF / HEI (Spearman and adjusted OLS, BH) and to the step-25 DMM components (Kruskal-Wallis), and draw the figures. Writes
+    nmf_fit_by_k.csv, signature_genus_loadings.csv, signature_top_genera.csv, sample_signature_weights.csv, signature_vs_diet.csv, signature_vs_dmm.csv, commands.sh,
+    variable_codebook.md and report.md under OUT_DIR; --figures-only / --panels redraw from the saved tables.
+    """
     for p in (PPM26, COORDS, ASSIGN, META):
         if not os.path.exists(p):
             sys.exit(f"{p} not found")

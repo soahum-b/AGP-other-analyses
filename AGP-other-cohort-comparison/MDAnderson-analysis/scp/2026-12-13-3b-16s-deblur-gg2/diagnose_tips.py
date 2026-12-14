@@ -13,7 +13,9 @@ print("AGP GG2 ASVs", len(tips), "example", next(iter(tips))[:40], "len", len(ne
 deb = load_table("/ix1/ddavar/AGP/AGP-other-cohort-comparison/MDAnderson-analysis/metadata/2026-12-13-3b-16s-deblur-gg2/feature_table_deblur.biom")
 ids = list(deb.ids(axis="observation")); print("Deblur features", len(ids), "samples", len(deb.ids()), "reads", deb.sum(), "idlen", set(len(i) for i in ids[:50]))
 comp = str.maketrans("ACGTN", "TGCAN")
-def rc(s): return s.translate(comp)[::-1]
+def rc(s):
+    """Reverse complement of a DNA string (ACGTN alphabet)."""
+    return s.translate(comp)[::-1]
 reads = pd.Series(deb.sum(axis="observation"), index=ids)
 fwd = [i for i in ids if i in tips]; rev = [i for i in ids if rc(i) in tips]
 print("exact tips fwd", len(fwd), "reads", reads[fwd].sum(), "| revcomp tips", len(rev), "reads", reads[rev].sum())
@@ -26,6 +28,8 @@ print("prefix of AGP tips (first 12):", pd.Series([t[:12] for t in list(tips)[:2
 print("prefix of Deblur seqs (first 12):", pd.Series([i[:12] for i in ids]).value_counts().head(5).to_dict())
 # offsets from raw reads
 def kmers(fq, n=20000, L=150, maxoff=40):
+    """Over the first `n` reads of the gzipped FASTQ `fq`, count the L-mers at offsets 0..maxoff-1 (as read and reverse-complemented) that are AGP GG2
+    tips; returns (reads scanned, the four best (orientation, offset) -> hits)."""
     hits = {("fwd",k):0 for k in range(maxoff)}; hits.update({("rc",k):0 for k in range(maxoff)}); tot=0
     with gzip.open(fq,"rt") as fh:
         for i,l in enumerate(fh):
@@ -47,6 +51,8 @@ for name, fq in [("SRR16506871_R1","/ix1/ddavar/Public_Data/Soahum/MDACC_Fiber/f
     tot, best = kmers(fq); print(name, tot, best)
 # whole-read revcomp then prefix offsets
 def rc_prefix(fq, n=20000, L=150, maxoff=40):
+    """Reverse-complement each of the first `n` reads of `fq` first, then count the L-mers at offsets 0..maxoff-1 that are AGP GG2 tips; returns the
+    three best (offset, hits)."""
     hits={k:0 for k in range(maxoff)}; tot=0
     with gzip.open(fq,"rt") as fh:
         for i,l in enumerate(fh):

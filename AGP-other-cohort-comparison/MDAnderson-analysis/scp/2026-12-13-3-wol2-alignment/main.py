@@ -87,10 +87,12 @@ def read_samples():
 
 
 def paths(sample):
+    """(<ALN_DIR>/<sample>.sam.gz, <ALN_DIR>/<sample>.bowtie2.log): the alignment output and bowtie2 log of one WGS run."""
     return os.path.join(ALN_DIR, f"{sample}.sam.gz"), os.path.join(ALN_DIR, f"{sample}.bowtie2.log")
 
 
 def done(sample):
+    """True when the run's .sam.gz and bowtie2 log both exist and the log holds the 'overall alignment rate' line (bowtie2 finished)."""
     sam, log = paths(sample)
     return os.path.exists(sam) and os.path.exists(log) and "overall alignment rate" in open(log).read()
 
@@ -103,6 +105,8 @@ def pilot_rows(samples, n):
 
 
 def write_sbatch(pilot=None):
+    """Write run.sbatch as an array over the WGS runs not yet aligned (with --pilot N: the N runs pilot_rows picks across the read-depth range) and
+    create logs/; exits if the WoL2 index is missing or nothing is left. Prints the submit command and the pilot rows; nothing is submitted."""
     samples = read_samples()
     for f in (f"{INDEX}.1.bt2l", f"{INDEX}.rev.2.bt2l"):
         if not os.path.exists(f):
@@ -167,6 +171,8 @@ export TMPDIR="${{SLURM_SCRATCH:-/tmp}}"
 
 
 def write_gather_sbatch():
+    """Write gather.sbatch (GATHER_SBATCH template: the woltka classify + report gather as one job) and create logs/; prints the submit command.
+    Nothing is submitted."""
     os.makedirs("logs", exist_ok=True)
     with open("gather.sbatch", "w") as fh:
         fh.write(GATHER_SBATCH.format(job=JOB, step_dir=os.path.abspath(os.getcwd()), python=PYTHON, date=pd.Timestamp.now().strftime("%Y-%m-%d")))

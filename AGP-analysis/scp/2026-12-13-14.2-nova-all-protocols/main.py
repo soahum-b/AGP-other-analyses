@@ -65,6 +65,8 @@ except ModuleNotFoundError:
 
 
 def check_inputs():
+    """Exit with a message if the step-13 table, the all-protocols NOVA key or any Nov2022 grams/calories protocol
+    file is missing."""
     paths = [INPUT, KEY] + [os.path.join(NOV, FILE.format(kind=k, p=p)) for p in PROTOCOLS for k in ("grams", "calories")]
     for path in paths:
         if not os.path.exists(path):
@@ -72,6 +74,7 @@ def check_inputs():
 
 
 def read_text_table(path):
+    """Read a gzipped TSV written by an earlier step, every column as text ("" = missing)."""
     with gzip.open(path, "rt") as fh:
         return pd.read_csv(fh, sep="\t", dtype=str, na_filter=False, quoting=csv.QUOTE_NONE, low_memory=False)
 
@@ -102,10 +105,13 @@ def shares(intake, key, group_col, only=None):
 
 
 def fmt(series, nd=1):
+    """Numeric series -> text with nd decimals, blank where missing."""
     return series.round(nd).astype(str).replace({"nan": "", "<NA>": ""})
 
 
 def dist_row(s):
+    """One markdown table row (n, mean, p10, p25, p50, p75, p90) of the non-missing values of s; an empty row when
+    there are none."""
     q = s.dropna().describe(percentiles=[0.1, 0.25, 0.5, 0.75, 0.9])
     if q["count"] == 0:
         return "| 0 | | | | | | |"
@@ -113,6 +119,9 @@ def dist_row(s):
 
 
 def main():
+    """Score every ffq_nov2022 respondent with the all-protocols key (grams and kcal; primary / sensitivity /
+    high-confidence / excl. beverages); write agp_metadata_cohort_nova.tsv.gz, nova_food_contributions.csv,
+    upf_by_protocol.csv, a key copy, the variable codebook and report.md to OUT_DIR. No rows are removed."""
     check_inputs()
     table = read_text_table(INPUT)
     key = pd.read_csv(KEY, dtype={"food_code": str}).set_index("column")
@@ -144,6 +153,8 @@ def main():
     k_high = shares(K, key, "nova_group", only=highconf); k_nobev = shares(K, key, "nova_group", only=non_bev)
 
     def put(col, series, nd=1):
+        """Add column col to the outer table: series (indexed by sample_name) mapped onto every row, formatted
+        with nd decimals, blank where the sample has no value."""
         table[col] = fmt(pd.Series(table["sample_name"].map(series).values, index=table.index), nd)
     for g in (1, 2, 3, 4):
         put(f"nova{g}_g_day", g_prim[f"g{g}"])

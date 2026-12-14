@@ -120,6 +120,7 @@ def logistic_slope(n_by_q, r_by_q, scores=(1, 2, 3, 4), max_iter=100):
 
 
 def two_by_two(inside, flag):
+    """Cell counts (a, b, c, d) of the 2x2 table of two boolean Series: inside & flag, inside & ~flag, outside & flag, outside & ~flag."""
     a, b = int((inside & flag).sum()), int((inside & ~flag).sum())
     c, d = int((~inside & flag).sum()), int((~inside & ~flag).sum())
     return a, b, c, d
@@ -189,6 +190,7 @@ def per_cluster(df, label_col, qcol):
 
 
 def pretty(p):
+    """Display name of a clustering key: 'dmm_K4' -> 'DMM K4', 'phenograph' -> 'Phenograph'."""
     return p.replace("dmm_", "DMM ").replace("phenograph", "Phenograph")
 
 
@@ -252,12 +254,18 @@ def forest_two_tails(ax, res, title, label_size=7):
 
 
 def load_saved_tables():
+    """Read trend_per_cluster.csv and global_tests.csv from OUT_DIR (clustering, contrast and cluster as str) and return (per, glob) for a --figures-only redraw."""
     per = pd.read_csv(os.path.join(OUT_DIR, "trend_per_cluster.csv"), dtype={"clustering": str, "contrast": str, "cluster": str})
     glob = pd.read_csv(os.path.join(OUT_DIR, "global_tests.csv"), dtype={"clustering": str, "contrast": str})
     return per, glob
 
 
 def main():
+    """Rebuild the step-29 cohort, within-protocol quartiles and clusterings, test cluster membership across all four quartiles (Cochran-Armitage trend, logistic
+    slope, Q4-vs-rest and Q1-vs-rest OR with CMH on protocol) and compare with the saved step-29 Q4-vs-Q1 results. Writes trend_per_cluster.csv, global_tests.csv,
+    concordance.csv, the composition and two-tail forest figures (+ panels/README), commands.sh, variable_codebook.md and report.md under OUT_DIR; --figures-only
+    redraws from the saved tables.
+    """
     figures_only = "--figures-only" in sys.argv[1:]
     for p in (META, ASSIGN, COORDS):
         if not os.path.exists(p):
@@ -437,6 +445,9 @@ def main():
         fh.write("\n".join(codebook) + "\n")
 
     def gtable(cname):
+        """Markdown table lines of the global cluster x quartile tests of contrast `cname` for every clustering in `order`, with the counts of significant clusters
+        per test; closes over glob and order.
+        """
         g = glob[glob["contrast"] == cname].set_index("clustering").reindex(order)
         return ["| clustering | n | Q1 / Q2 / Q3 / Q4 | chi2 | df | p | V | clusters (n >= %d) | trend BH | Q4-vs-rest BH (+CMH) | Q1-vs-rest BH (+CMH) | step-29 BH | both | trend only | extremes only |" % MIN_N,
                 "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"] + \
@@ -445,6 +456,9 @@ def main():
                 f"{int(r.n_step29_bh)} | {int(r.n_both_trend_and_step29)} | {int(r.n_trend_only)} | {int(r.n_step29_only)} |" for i, r in g.iterrows() if not pd.isna(r.n)]
 
     def ctable(sub):
+        """Markdown table lines, one per row of the concordance subset `sub`: quartile composition, trend z / p / q, slope OR, both tail ORs, step-29 OR, direction
+        agreement and tail.
+        """
         return ["| contrast | clustering | cluster | n | % Q1 / Q2 / Q3 / Q4 | trend z | trend p | trend q | OR per quartile step (95% CI) | Q4-vs-rest OR (q; CMH p) | Q1-vs-rest OR (q; CMH p) | step-29 Q4-vs-Q1 OR (q) | direction agrees | tail |",
                 "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"] + \
                [f"| {r.contrast} | {r.clustering} | {r.cluster} | {int(r.n)} | {r.pct_Q1:.1f} / {r.pct_Q2:.1f} / {r.pct_Q3:.1f} / {r.pct_Q4:.1f} | {r.trend_z:+.2f} | {r.trend_p:.2g} | {r.trend_q_bh:.2g} | "

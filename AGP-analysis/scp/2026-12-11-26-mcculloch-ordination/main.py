@@ -76,12 +76,18 @@ export OMP_NUM_THREADS=1
 
 
 def write_sbatch():
+    """Write run.sbatch in the current step folder from the SBATCH template (THREADS, this folder's absolute path, PYTHON, today's date) and print the sbatch
+    command; nothing is submitted.
+    """
     with open("run.sbatch", "w") as fh:
         fh.write(SBATCH.format(threads=THREADS, step_dir=os.path.abspath(os.getcwd()), python=PYTHON, date=pd.Timestamp.now().strftime("%Y-%m-%d")))
     print("wrote run.sbatch - submit with: sbatch run.sbatch")
 
 
 def run(cmd, log):
+    """Run `cmd` with subprocess, writing the command line and then the last 20 lines of its stdout (prefixed '# R: ') to `log`; exit with the stdout/stderr tails on
+    a non-zero return code. Returns None.
+    """
     log.write(" ".join(cmd) + "\n"); log.flush()
     r = subprocess.run(cmd, capture_output=True, text=True)
     log.write("".join(f"# R: {l}\n" for l in r.stdout.strip().splitlines()[-20:]))
@@ -90,6 +96,7 @@ def run(cmd, log):
 
 
 def year_bin(y):
+    """Map a collection year (any type) to its YEAR_BINS label; an unbinned all-digit year is returned as its own string, anything else as 'unknown'."""
     y = str(y)
     return YEAR_BINS.get(y, y if y.isdigit() else "unknown")
 

@@ -87,6 +87,9 @@ export AGP_COHORT={cohort}
 
 
 def write_sbatch():
+    """Write run.sbatch in the current step folder from the SBATCH template (THREADS, this folder's absolute path, PYTHON, COHORT, today's date) and print the sbatch
+    command; nothing is submitted.
+    """
     with open("run.sbatch", "w") as fh:
         fh.write(SBATCH.format(threads=THREADS, step_dir=os.path.abspath(os.getcwd()), python=PYTHON, cohort=COHORT,
                                date=pd.Timestamp.now().strftime("%Y-%m-%d")))
@@ -94,11 +97,16 @@ def write_sbatch():
 
 
 def year_bin(y):
+    """Map a collection year (any type) to its YEAR_BINS label; an unbinned all-digit year is returned as its own string, anything else as 'unknown'."""
     y = str(y)
     return YEAR_BINS.get(y, y if y.isdigit() else "unknown")
 
 
 def quartiles_within_protocol(df, col):
+    """Quartile label ('Q1'..'Q4') of column `col` of `df`, cut within each ffq_protocol among the respondents with a value; '' for everyone else.
+
+    Returns a str Series aligned to df.
+    """
     v = pd.to_numeric(df[col], errors="coerce"); has = v.notna() & (df["ffq_protocol"] != "")
     q = pd.Series("", index=df.index, dtype=object)
     for p in sorted(df.loc[has, "ffq_protocol"].unique()):
@@ -109,6 +117,9 @@ def quartiles_within_protocol(df, col):
 
 
 def run(cmd, log):
+    """Run `cmd` with subprocess after writing the command line to `log`; exit with the stdout/stderr tails on a non-zero return code, otherwise return the captured
+    stdout.
+    """
     log.write(" ".join(cmd) + "\n"); log.flush()
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
@@ -117,6 +128,10 @@ def run(cmd, log):
 
 
 def draw_figure(res, metrics, n_used, panels=False):
+    """Draw permanova_upf_r2 from the stacked adonis2 table `res`: marginal R2 of the diet term of models A / B / C and of the technical covariates of model A, one
+    row per distance matrix in `metrics`; `n_used` goes into the title. Saves png/svg/pdf in OUT_DIR, with panels=True one panel per metric under OUT_DIR/panels/
+    with a README; returns the diet-term rows of `res`.
+    """
     # ---- figure: marginal R2 of every term, one row per distance matrix ----
     import matplotlib
     matplotlib.use("Agg")
@@ -181,6 +196,11 @@ def draw_figure(res, metrics, n_used, panels=False):
 
 
 def main():
+    """Build model_input.csv (respondents with UPF % energy, HEI total, a protocol and a known year), run permanova_upf.R for every distance matrix x model
+    (step-20/22 matrices in the primary cohort, Bray-Curtis on step-26 log2 ppm in every cohort), stack the results and draw the figure. Writes
+    permanova_<metric>_<model>.csv, permanova_upf_all.csv, commands.sh, variable_codebook.md and report.md under OUT_DIR; --report-only reuses existing per-model
+    CSVs, --figures-only / --panels redraw from permanova_upf_all.csv.
+    """
     for p in (META, PPM26, RSCRIPT, "permanova_upf.R"):
         if not os.path.exists(p):
             sys.exit(f"{p} not found")
@@ -267,6 +287,7 @@ def main():
 
     # ---- report ----
     def table(model):
+        """Markdown table lines of the marginal terms (Residual and Total dropped) of `model` for every metric: term, df, R2, F, p; closes over res and metrics."""
         d = res[(res["model"] == model) & (res["by"] == "margin") & (~res["term"].isin(["Residual", "Total"]))]
         rows = ["| metric | term | df | R2 | F | p |", "|---|---|---|---|---|---|"]
         for m in metrics:

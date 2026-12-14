@@ -23,7 +23,11 @@ half <- sample(c(TRUE, FALSE), nrow(ext), replace = TRUE)
 ext$half <- ifelse(half, "selection", "validation")
 cat(sprintf("FFQ respondents %d; UPF Q1+Q4 %d (selection %d, validation %d)\n", nrow(ffq), nrow(ext), sum(half), sum(!half)))
 
+# Cramer's V of a contingency table from the uncorrected chi-square statistic; 0 when either dimension has fewer than two levels.
 cramers_v <- function(tab) { if (any(dim(tab) < 2)) return(0); chi <- suppressWarnings(chisq.test(tab, correct = FALSE)$statistic); sqrt(as.numeric(chi) / (sum(tab) * (min(dim(tab)) - 1))) }
+# Diet alignment of one DMM solution: cross-tabulate the components of the samples in `sub` against UPF Q1 / Q4 and return a named
+# vector c(cramers_v, max_or, min_or, share_polarised, p_chisq); ORs are Q4:Q1 odds per component relative to the overall odds (0.5 added),
+# share_polarised = share of the Q1+Q4 samples sitting in the most Q4- and the most Q1-enriched component. Degenerate values when < 2 components.
 metrics_for <- function(assign, sub) {
   # assign: named vector sample -> component; sub: data frame with sample_name, upf_quartile
   comp <- assign[sub$sample_name]; ok <- !is.na(comp)

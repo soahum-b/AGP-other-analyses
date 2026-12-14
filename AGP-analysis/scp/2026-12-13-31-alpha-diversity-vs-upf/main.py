@@ -49,11 +49,13 @@ COLORS = {"V4": "#4477AA", "V5": "#EE6677", "mexico-V5": "#228833"}
 
 
 def year_bin(y):
+    """Map a collection year (any type) to its YEAR_BINS label; an unbinned all-digit year is returned as its own string, anything else as 'unknown'."""
     y = str(y)
     return YEAR_BINS.get(y, y if y.isdigit() else "unknown")
 
 
 def bh(p):
+    """Benjamini-Hochberg adjusted q-values for an array-like of p-values, returned in the input order and capped at 1."""
     p = np.asarray(p, dtype=float); n = len(p); order = np.argsort(p); ranked = np.empty(n)
     q = p[order] * n / (np.arange(n) + 1); q = np.minimum.accumulate(q[::-1])[::-1]
     ranked[order] = np.minimum(q, 1.0)
@@ -81,10 +83,17 @@ def fit(df, alpha, exposure, pooled):
 
 
 def draw_figures(resp, protocols, res, panels=False):
+    """Draw alpha_vs_upf (the four alpha metrics against UPF % energy, points by protocol with the adjusted slope per protocol) and alpha_vs_diet_heatmap
+    (standardised betas per exposure x stratum) from the respondent frame `resp`, the `protocols` list and the results table `res`. Saves png/svg/pdf in OUT_DIR;
+    panels=True also writes one panel per metric / exposure under OUT_DIR/panels/ with a README.
+    """
     # ---- figure 1: alpha vs UPF % energy, 4 panels, points by protocol, adjusted pooled slope drawn at covariate means ----
     plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "legend.fontsize": 7, "xtick.labelsize": 6, "ytick.labelsize": 6})
 
     def scatter_panel(ax, a, alab):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
+        """Scatter alpha metric `a` (label `alab`) against UPF % energy on `ax`, points coloured by protocol, each protocol's adjusted slope drawn through its means,
+        and the pooled rho / slope / q in the title; closes over resp, protocols and res.
+        """
         d = resp.dropna(subset=[a, "upf_pct_energy"])
         for p in protocols:
             m = d["ffq_protocol"] == p
@@ -122,6 +131,9 @@ def draw_figures(resp, protocols, res, panels=False):
     vmax = float(res["std_beta"].abs().max()) or 0.1
 
     def heat_panel(ax, e, elab):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
+        """Heat map of the standardised adjusted betas of exposure `e` on `ax` (alpha metrics x strata, '*' when q_BH < 0.05), titled `elab`; returns the image for a
+        colour bar. Closes over res, strata and vmax.
+        """
         mat = res[res["exposure"] == e].pivot(index="alpha_label", columns="stratum", values="std_beta").reindex(index=list(ALPHA.values()), columns=strata)
         pm = res[res["exposure"] == e].pivot(index="alpha_label", columns="stratum", values="slope_q_bh").reindex(index=list(ALPHA.values()), columns=strata)
         im = ax.imshow(mat.values.astype(float), cmap="RdBu_r", vmin=-vmax, vmax=vmax, aspect="auto")
@@ -152,6 +164,12 @@ def draw_figures(resp, protocols, res, panels=False):
 
 
 def main():
+    """Relate the four step-20 alpha metrics to UPF (% energy, % weight, % weight excl.
+
+    beverages) and HEI in FFQ respondents, per protocol and pooled (Spearman; OLS with HC3 SE, year / bloom / depth adjusted; BH per stratum), and draw the figures.
+    Writes alpha_vs_diet_input.csv, alpha_vs_diet.csv, commands.sh, variable_codebook.md and report.md under OUT_DIR; in a sensitivity branch (or without the alpha
+    columns) writes a not-run report.md only; --figures-only / --panels redraw from the saved tables.
+    """
     if "--figures-only" in sys.argv[1:] or "--panels" in sys.argv[1:]:   # 2026-12-14: redraw both figures (png/svg/pdf) from the saved tables; nothing else touched; --panels adds the single panels
         f_res, f_in = os.path.join(OUT_DIR, "alpha_vs_diet.csv"), os.path.join(OUT_DIR, "alpha_vs_diet_input.csv")
         if not (os.path.exists(f_res) and os.path.exists(f_in)):
@@ -216,6 +234,9 @@ def main():
 
     # ---- report ----
     def tab(stratum):
+        """Markdown table lines of the results of one `stratum`: per alpha metric x exposure, n, Spearman rho (p), adjusted slope with CI, p, q_BH and standardised
+        beta, '(n < 20)' when not fitted; closes over res.
+        """
         d = res[res["stratum"] == stratum]
         rows = ["| alpha metric | exposure | n | Spearman rho (p) | adjusted slope per 10 units (95% CI) | p | q_BH | std beta |", "|---|---|---|---|---|---|---|---|"]
         for r in d.itertuples():

@@ -11,6 +11,8 @@ suppressPackageStartupMessages({ library(DirichletMultinomial); library(uwot) })
 args <- commandArgs(trailingOnly = TRUE)
 mode <- args[1]; work <- args[2]; ref <- args[3]
 
+# read_counts(cohort, ref): the step-1 count matrix counts_<cohort>_<ref>.csv (written by main.py under work/) as a
+# samples x features numeric matrix, row names = sample ids.
 read_counts <- function(cohort, ref) {
   C <- read.csv(file.path(work, sprintf("counts_%s_%s.csv", cohort, ref)), row.names = 1, check.names = FALSE)
   as.matrix(C)
@@ -59,11 +61,16 @@ if (mode == "predict") {
       write.csv(data.frame(sample_id = rownames(NLE), NLE, check.names = FALSE), file.path(work, sprintf("nle_%s_%s_K%d_rescaled.csv", co, ref, K)), row.names = FALSE)
       # multinomial re-draws at the AGP depth: modal component over N_DRAW draws and its stability (share of draws agreeing with the mode)
       N_DRAW <- 25; set.seed(20261214 + K)
+      # one multinomial re-draw d: resample every sample's counts at the AGP depth from its proportions and return the
+      # argmax component of predict() for each sample (a vector of length n samples)
       draws <- sapply(seq_len(N_DRAW), function(d) {
+        # per sample p (a row of proportions): one multinomial draw of `depth` reads
         Xd <- t(apply(prop, 1, function(p) rmultinom(1, depth, p)))
         apply(predict(f, Xd), 1, which.max)
       })
+      # per sample v (its N_DRAW argmax components): the modal component as an integer
       modal <- apply(draws, 1, function(v) as.integer(names(which.max(table(v)))))
+      # per sample i: share of the N_DRAW draws that agree with its modal component (stability)
       stab <- sapply(seq_len(nrow(draws)), function(i) mean(draws[i, ] == modal[i]))
       write.csv(data.frame(sample_id = rownames(C), modal = paste0("MT", modal), stability = stab, n_draws = N_DRAW), file.path(work, sprintf("multinomial_%s_%s_K%d.csv", co, ref, K)), row.names = FALSE)
       cat(sprintf("  %s: n=%d; rescaled argmax sizes %s\n", co, nrow(C), paste(table(factor(apply(read.csv(file.path(work, sprintf("posterior_%s_%s_K%d_rescaled.csv", co, ref, K)), row.names = 1), 1, which.max), levels = seq_len(K))), collapse = "/")))

@@ -9,6 +9,7 @@ counts_path <- args[1]; filt_path <- args[2]; meta_path <- args[3]; out <- args[
 threads <- as.integer(args[5]); k_pg <- as.integer(args[6]); nperm <- as.integer(args[7])
 dir.create(out, showWarnings = FALSE, recursive = TRUE)
 
+# Adjusted Rand index (Hubert & Arabie 1985) of two labellings a and b of the same samples; 1 when the expected and maximum index coincide.
 ari <- function(a, b) { tab <- table(a, b); n <- sum(tab); sij <- sum(choose(tab, 2)); sa <- sum(choose(rowSums(tab), 2)); sb <- sum(choose(colSums(tab), 2))
   e <- sa * sb / choose(n, 2); m <- (sa + sb) / 2; if (m == e) 1 else (sij - e) / (m - e) }
 
@@ -90,6 +91,7 @@ if (length(feats) >= 2) {
   }
 }
 # tUMAP figures
+# Colour palette for a factor-like vector f: list(col = one rainbow colour per element, lev = the levels, colv = one colour per level), for plots and legends.
 pal <- function(f) { f <- factor(f); list(col = rainbow(nlevels(f), v = 0.8)[as.integer(f)], lev = levels(f), colv = rainbow(nlevels(f), v = 0.8)) }
 for (dev_ in c("pdf", "svg")) {   # 2026-12-14: every figure as PDF and SVG (text kept as text)
   f_ <- file.path(out, paste0("tumap_microbiotype_phenograph_upf.", dev_))

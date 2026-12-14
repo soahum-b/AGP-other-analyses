@@ -61,6 +61,7 @@ def ari(a, b):
 
 
 def cramers_v(ct):
+    """Cramer's V of a contingency table (DataFrame) from the uncorrected chi-square; 0.0 when either dimension has fewer than two levels."""
     if min(ct.shape) < 2:
         return 0.0
     chi2 = chi2_contingency(ct, correction=False)[0]
@@ -117,6 +118,10 @@ def legend_outside(ax, title):
 
 
 def main():
+    """Draw the t-UMAP figures for K = 2..10 (components by K; Phenograph, UPF and HEI quartiles, UPF continuous; UPF by weight) and, unless --figures-only, write
+    component_diet_by_K.csv, k_summary.csv and report.md under OUT_DIR. --panels (or a full run) also writes every panel as a stand-alone figure under
+    OUT_DIR/panels/.
+    """
     panels = "--panels" in sys.argv[1:]   # 2026-12-14: also write every panel as a stand-alone figure under OUT_DIR/panels/ (implies --figures-only)
     figures_only = "--figures-only" in sys.argv[1:] or panels   # 2026-12-14: redraw the three figures (png/svg/pdf) only; tables and report untouched
     draw_panels = panels or not figures_only   # a full run writes the panels too; plain --figures-only redraws the combined figures only
@@ -201,6 +206,9 @@ def main():
         n_all = len(df)
 
         def continuous_panel(ax, fig_, vcol, label, vmax, title):
+            """Scatter the t-UMAP on `ax` with all samples grey and respondents coloured by the continuous column `vcol` (viridis, 0..vmax), add a colour bar to
+            `fig_` labelled `label` and set `title`; closes over x, y and df.
+            """
             ax.scatter(x, y, s=1.2, c="#e6e6e6", linewidths=0, rasterized=True)
             m_ = df[vcol].notna()
             sc_ = ax.scatter(x[m_], y[m_], s=3, c=df.loc[m_, vcol], cmap="viridis", vmin=0, vmax=vmax, linewidths=0, rasterized=True)

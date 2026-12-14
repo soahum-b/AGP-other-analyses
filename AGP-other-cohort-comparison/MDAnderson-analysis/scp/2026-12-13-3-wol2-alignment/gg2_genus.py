@@ -59,6 +59,8 @@ export TMPDIR="${{SLURM_SCRATCH:-/tmp}}"
 
 
 def write_sbatch():
+    """Write gg2.sbatch (JOB name, qiime2 env) from the SBATCH template and create logs/; prints the submit command (to be run with a dependency on
+    the gather job). Nothing is submitted."""
     os.makedirs("logs", exist_ok=True)
     with open("gg2.sbatch", "w") as fh:
         fh.write(SBATCH.format(job=JOB, step_dir=os.path.abspath(os.getcwd()), python=os.path.join(ENV, "bin", "python"),
@@ -67,6 +69,8 @@ def write_sbatch():
 
 
 def run(cmd, log):
+    """Run `cmd` (argument list) with subprocess, writing the command line to `log` first; exits with the tail of stderr on a non-zero return code.
+    Returns nothing."""
     log.write(" ".join(cmd) + "\n"); log.flush()
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
@@ -74,6 +78,7 @@ def run(cmd, log):
 
 
 def export(qza, log):
+    """`qiime tools export` the artifact `qza` into <qza>.export (removed and recreated); returns the export directory."""
     out = qza + ".export"
     shutil.rmtree(out, ignore_errors=True)
     run([QIIME, "tools", "export", "--input-path", qza, "--output-path", out], log)

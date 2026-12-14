@@ -120,11 +120,16 @@ def stem(name):
 
 
 def header(path):
+    """Column names of the gzipped TSV `path`, read from its first line, without the leading #SampleID column."""
     with gzip.open(path, "rt") as fh:
         return fh.readline().rstrip("\n").split("\t")[1:]          # drop #SampleID
 
 
 def main():
+    """Build the all-protocol NOVA key: collect every column of the six Nov2022 grams / kcal protocol files, assign each a NOVA group by rule precedence (step-14
+    key, prefix inheritance, food-code inheritance, crosswalk v2, ASSIGNED) and write OUT (CSV) and README with the counts by rule and protocol and the items to
+    review. Exits on a column no rule covers or an ASSIGNED entry that matches no column.
+    """
     for f in (KEY, CROSSWALK):
         if not os.path.exists(f):
             sys.exit(f"{f} not found - run from scp/reference/nova_classification")
@@ -162,6 +167,7 @@ def main():
         v4_by_code_stem.setdefault((r["food_code"], r["stem"]), []).append((r["column"], k))
 
     def is_bev_keyword(c):
+        """True when the column name `c` contains any BEVERAGE_WORDS keyword (case-insensitive)."""
         low = c.lower()
         return any(w in low for w in BEVERAGE_WORDS)
 

@@ -63,6 +63,7 @@ export TMPDIR="${{SLURM_SCRATCH:-/tmp}}"
 
 
 def write_sbatch():
+    """Write run.sbatch for this step from the SBATCH template (step dir, qiime2-env python, date) and print the submit command. Nothing is submitted."""
     with open("run.sbatch", "w") as fh:
         fh.write(SBATCH.format(step_dir=os.path.abspath(os.getcwd()), python=os.path.join(ENV, "bin", "python"),
                                date=pd.Timestamp.now().strftime("%Y-%m-%d")))
@@ -70,6 +71,8 @@ def write_sbatch():
 
 
 def run(cmd, log):
+    """Run `cmd` (argument list) with subprocess, writing the command line to `log` first; exits with the tail of stderr on a non-zero return code.
+    Returns nothing."""
     log.write(" ".join(cmd) + "\n"); log.flush()
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
@@ -77,6 +80,7 @@ def run(cmd, log):
 
 
 def export(qza, log):
+    """`qiime tools export` the artifact `qza` into <qza>.export (removed and recreated); returns the export directory."""
     out = qza + ".export"
     shutil.rmtree(out, ignore_errors=True)
     run([QIIME, "tools", "export", "--input-path", qza, "--output-path", out], log)

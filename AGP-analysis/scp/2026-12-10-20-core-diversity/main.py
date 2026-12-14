@@ -91,6 +91,8 @@ crc-job-stats 2>/dev/null || true
 
 
 def write_sbatch():
+    """Write run.sbatch in the current step folder from the SBATCH template (THREADS CPUs, this folder, the env
+    python, today's date) and print the submit command. Nothing is submitted."""
     with open("run.sbatch", "w") as fh:
         fh.write(SBATCH.format(threads=THREADS, step_dir=os.path.abspath(os.getcwd()), python=os.path.join(ENV, "bin", "python"),
                                date=pd.Timestamp.now().strftime("%Y-%m-%d")))
@@ -98,6 +100,8 @@ def write_sbatch():
 
 
 def check_inputs():
+    """Exit with a message if the step-19 rarefied table, the GG2 phylogeny artifact, the step-17 metadata or the
+    qiime binary is missing."""
     for path, what in [(TABLE, "step 19"), (PHYLOGENY, "step 18 (reference download)"), (META, "step 17")]:
         if not os.path.exists(path):
             sys.exit(f"{path} not found - run {what} first, and run this from scp/{STEP}")
@@ -106,6 +110,7 @@ def check_inputs():
 
 
 def run(cmd, log):
+    """Append the command line to log, run it with subprocess and exit with the tail of its stderr if it fails."""
     log.write(" ".join(cmd) + "\n"); log.flush()
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
@@ -113,6 +118,8 @@ def run(cmd, log):
 
 
 def export(qza, log):
+    """qiime tools export the artifact qza into a fresh folder "<qza>.export" and return that folder path; the
+    caller removes it. Commands go to log."""
     out = qza + ".export"
     shutil.rmtree(out, ignore_errors=True)
     run([QIIME, "tools", "export", "--input-path", qza, "--output-path", out], log)
@@ -120,6 +127,7 @@ def export(qza, log):
 
 
 def read_text_table(path):
+    """Read a gzipped TSV written by an earlier step, every column as text ("" = missing)."""
     with gzip.open(path, "rt") as fh:
         return pd.read_csv(fh, sep="\t", dtype=str, na_filter=False, quoting=csv.QUOTE_NONE, low_memory=False)
 
@@ -147,6 +155,9 @@ def shear_tree(asv_ids, log):
 
 
 def main():
+    """Compute the four alpha metrics and four beta distance matrices (+ PCoA) of the step-19 table on the sheared
+    GG2 tree, reusing existing artifacts; write tree_cohort.qza, qiime_metadata.tsv, alpha/, beta/, the alpha
+    and PCoA CSVs, agp_metadata_cohort_diversity.tsv.gz, the codebook, commands.sh and report.md to OUT_DIR."""
     check_inputs()
     for sub in ("alpha", "beta"):
         os.makedirs(os.path.join(OUT_DIR, sub), exist_ok=True)
@@ -237,6 +248,7 @@ def main():
 
     # 8. report
     def dist(col):
+        """The min / p10 / median / p90 / max of alpha metric col as one " | "-joined markdown cell string."""
         q = alpha[col].dropna().quantile([0, 0.1, 0.5, 0.9, 1])
         return " | ".join(f"{v:,.2f}" for v in q)
     lines = [

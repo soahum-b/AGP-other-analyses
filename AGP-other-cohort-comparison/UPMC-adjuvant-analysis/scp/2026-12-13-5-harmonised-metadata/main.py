@@ -89,6 +89,7 @@ def df_to_md(df):
 
 
 def is_missing(v):
+    """True when `v`, stripped and upper-cased, is one of the source missing codes (MISSING)."""
     return str(v).strip().upper() in MISSING
 
 
@@ -98,15 +99,19 @@ def clean(s):
 
 
 def to_date(s):
+    """Parse a m/d/yy string Series (cleaned of missing codes) to datetimes; unparsable values become NaT."""
     return pd.to_datetime(clean(s), format="%m/%d/%y", errors="coerce")
 
 
 def yes_no(s):
+    """Recode a Yes/No (also 1/0, True/False) string Series to '1' / '0'; anything else becomes ''."""
     m = {"YES": "1", "NO": "0", "1": "1", "0": "0", "TRUE": "1", "FALSE": "0"}
     return clean(s).str.upper().map(lambda v: m.get(v, ""))
 
 
 def regimen(label):
+    """Map a master-table Rx_primary label to (treatment, treatment_detail, treatment_line): the line prefix is parsed with LINE_RE, the class looked
+    up in REGIMEN ('other', 'unmapped source label' when absent); a missing code gives ('', '', '')."""
     raw = str(label).strip()
     if is_missing(raw):
         return "", "", ""
@@ -124,6 +129,8 @@ def regimen(label):
 
 
 def main():
+    """Build harmonised_metadata.tsv (one row per FASTQ pair) from the step-1 sample table, the raw FFQ table and the step-2/3/4 QC tables, then write
+    variable_codebook.md/.csv, report.md and commands.sh under OUT_DIR. Exits if a required input is missing."""
     os.makedirs(OUT_DIR, exist_ok=True)
     for p in [f"{STEP1}/upmc_samples.tsv", f"{RAW1}/metadata_with_UPF_2group_1030.csv", f"{STEP2}/sample_host_rate.csv",
               f"{STEP3}/sample_alignment.csv", f"{STEP4}/sample_gg2_assignment.csv"]:
@@ -301,6 +308,7 @@ def main():
 
     # --- report
     def cov(col, frame):
+        """Number of rows of `frame` with a non-empty value in column `col`."""
         return int((frame[col] != "").sum())
     fields_p = ["treatment", "responder", "response_12m", "response_24m", "pfs_days", "pfs_event", "os_days", "os_event", "age", "sex", "bmi",
                 "best_response", "stage", "abx_3m_prior", "ppi_h2ra", "irae_any", "adi_national", "sdi", "has_ffq", "ffq_pct_nova4"]

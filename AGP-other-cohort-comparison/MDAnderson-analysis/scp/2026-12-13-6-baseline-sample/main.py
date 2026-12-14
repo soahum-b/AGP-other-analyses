@@ -65,6 +65,9 @@ def link_tree(assay, src):
 
 
 def main():
+    """Read the step-5 harmonised table, exit if any patient-assay combination has more than one sample, add the baseline / on_icb / has_response /
+    has_pfs flags, and write baseline_sample.tsv, the per-assay tables and id lists, the assay-tree links, the codebook, report.md and commands.sh
+    under OUT_DIR."""
     if not os.path.exists(STEP5):
         sys.exit(f"{STEP5} not found - run step 5 first")
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -94,6 +97,8 @@ def main():
                             title="MD Anderson baseline sample per patient per assay - codebook", subset=out["assay"].eq("16S"), subset_label="16S")
 
     def block(frame):
+        """Counts for one report row of `frame`: patients, treated, on ICB, with responder, with PFS, with DSQ, with fiber_cat, with both assays
+        (dict)."""
         return {"patients": len(frame), "treated": int((frame["treated"] == "1").sum()), "on_icb": int((frame["on_icb"] == "1").sum()),
                 "responder": int((frame["has_response"] == "1").sum()), "pfs": int((frame["has_pfs"] == "1").sum()),
                 "dsq": int((frame["has_dsq"] == "1").sum()), "fiber_cat": int((frame["fiber_cat"] != "").sum()), "both": int((frame["has_both_assays"] == "1").sum())}

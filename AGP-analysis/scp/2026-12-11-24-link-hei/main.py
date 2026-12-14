@@ -45,6 +45,7 @@ COMPONENTS = ["TotalVegetables", "GreensAndBeans", "TotalFruit", "WholeFruit", "
 
 
 def snake(s):
+    """Convert a CamelCase HEI component name (e.g. 'TotalVegetables') to snake_case ('total_vegetables') for the hei_* column names."""
     return re.sub(r"(?<!^)(?=[A-Z])", "_", s).lower()
 
 

@@ -80,6 +80,7 @@ NOV_NAMES = {"Total Vegetables": "TotalVegetables", "Greens and Beans": "GreensA
 
 
 def snake(s):
+    """Convert a CamelCase HEI component name (e.g. 'TotalVegetables') to snake_case ('total_vegetables') for the hei_* column names."""
     return re.sub(r"(?<!^)(?=[A-Z])", "_", s).lower()
 
 
@@ -95,6 +96,10 @@ def quartiles(values, mask):
 
 
 def main():
+    """Step 24.2 with the step-14.2 NOVA / UPF columns replaced by the step-14.3 (reviewed key) values before HEI linkage: checks that the respondent set is
+    unchanged and V4 / V5 values untouched, then links HEI and cuts quartiles exactly as step 24.2. Writes agp_metadata_cohort_hei.tsv.gz,
+    upf_replacement_by_protocol.csv, variable_codebook.md/.csv and report.md under OUT_DIR; exits on a missing input or a failed check.
+    """
     meta_path = META20 if os.path.exists(META20) else META17
     for p in (meta_path, HEI_NOV, SCORES, BOUNDS, NOVA143):
         if not os.path.exists(p):

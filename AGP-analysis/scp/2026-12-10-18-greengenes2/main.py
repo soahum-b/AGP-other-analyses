@@ -112,6 +112,7 @@ def check_inputs():
 
 
 def sha256(path):
+    """Hex SHA-256 of a file, read in 1 MiB blocks (recorded in the report for the downloaded references)."""
     h = hashlib.sha256()
     with open(path, "rb") as fh:
         for block in iter(lambda: fh.read(1 << 20), b""):
@@ -276,6 +277,7 @@ def main():
         ok = tax["Taxon"].map(lambda t: rank_resolved(t, prefix))
         resolution.append((rank, int(ok.sum()), 100 * ok.mean(), 100 * asv_reads[ok].sum() / total_after))
     def level(t, prefix):
+        """The "<prefix>..." label of a "; "-joined GG2 taxon string, or the bare prefix when that rank is absent."""
         return next((p for p in t.split("; ") if p.startswith(prefix)), prefix)
     phyla = asv_reads.groupby(tax["Taxon"].map(lambda t: level(t, "p__"))).sum().sort_values(ascending=False)
     genera = asv_reads.groupby(tax["Taxon"].map(lambda t: level(t, "g__"))).sum().sort_values(ascending=False)

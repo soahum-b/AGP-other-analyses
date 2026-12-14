@@ -29,6 +29,10 @@ MARK = "## Review of 2026-12-13 (v3)"
 
 
 def main():
+    """Apply the reviewer's NOVA decisions (REVIEW) to the 45 'assigned-2026-12-13' columns of the v2 key (V2): set nova_group and nova_group_sensitivity to each
+    decision, write the v3 key (V3) and nova_v3_changes_2026-12-13.csv, and append the change table to README (replacing everything from MARK on). Exits when the
+    reviewed columns do not match the key, a decision is not a NOVA group, or the two v2 group columns disagree.
+    """
     key = pd.read_csv(V2, dtype=str, keep_default_na=False)
     rev = pd.read_csv(REVIEW, dtype=str, keep_default_na=False)
     missing = sorted(set(rev["column"]) - set(key["column"]))

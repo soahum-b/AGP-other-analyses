@@ -38,6 +38,8 @@ def read_text_table(path):
 
 
 def main():
+    """Keep the step-3 rows with env_package == "human-gut"; write agp_metadata_stool.tsv.gz, the variable
+    codebook and report.md (dropped body sites, stool samples per participant) to OUT_DIR and print the counts."""
     table = read_text_table(INPUT)
     stool = table["env_package"] == "human-gut"
     kept = table[stool].copy()

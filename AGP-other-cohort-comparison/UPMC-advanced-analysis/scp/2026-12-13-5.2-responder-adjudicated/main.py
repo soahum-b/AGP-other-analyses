@@ -69,6 +69,10 @@ def adjudicate(raw):
 
 
 def main():
+    """Replace `responder` in the step-5 harmonised table with the PI-adjudicated label (ADJUDICATED_COL of the master sheet, joined on patient_id =
+    STUDYIDCODE), keep the landmark label as responder_landmark, copy the previous outputs to previous/<timestamp>/, and write
+    harmonised_metadata.tsv, the codebook, report.md and commands.sh under OUT_DIR. Exits on a missing input or column, duplicate STUDYIDCODE, or
+    step-5 patients absent from the sheet."""
     for p in (STEP5, SHEET):
         if not os.path.exists(p):
             sys.exit(f"{p} not found")

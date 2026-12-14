@@ -69,6 +69,9 @@ export OMP_NUM_THREADS=1
 
 
 def write_sbatch():
+    """Write run.sbatch in the current step folder from the SBATCH template (THREADS, this folder's absolute path, the ENV python, today's date) and print the sbatch
+    command; nothing is submitted.
+    """
     with open("run.sbatch", "w") as fh:
         fh.write(SBATCH.format(threads=THREADS, step_dir=os.path.abspath(os.getcwd()), python=os.path.join(ENV, "bin", "python"),
                                date=pd.Timestamp.now().strftime("%Y-%m-%d")))
@@ -76,6 +79,9 @@ def write_sbatch():
 
 
 def run(cmd, log):
+    """Run `cmd` with subprocess after writing the command line to `log`; exit with the stdout/stderr tails on a non-zero return code, otherwise return the captured
+    stdout.
+    """
     log.write(" ".join(cmd) + "\n"); log.flush()
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
