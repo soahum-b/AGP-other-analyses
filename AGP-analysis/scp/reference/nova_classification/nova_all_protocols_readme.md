@@ -251,3 +251,22 @@ Built by `build_nova_all_protocols.py` from `nova_foodgroups.csv` (the step-14 k
 | White_flour_tortillas_foodCode_120761 | 3 | Commercial flour tortillas contain dough conditioners/preservatives, industrially formulated |
 | Whole_milk__Hot_chocolate__foodCode_120793 | 4 | Whole milk is group 1; hot chocolate mix is ultra-processed |
 | Whole_milk__Latte__cappuccino_and_mocha__foodCode_120817 | 3 | Bundles plain whole milk with prepared café drinks spanning groups |
+
+## Review of 2026-12-13 (v3)
+
+`nova_all_protocols_v3.csv` = this key with the reviewer's decisions applied (`nova_assignments_reviewed_2026-12-13.csv`: 25 of the 45 assigned columns carry an explicit decision, 10 differ from v2). nova_group and nova_group_sensitivity are both set to the decision; confidence, high-confidence set and beverage flag are unchanged. Columns added: reviewer_decision_2026-12-13, reviewer_comment. Used from step 14.3 on; steps 14.2 / 24.2 keep the v2 values. All changed columns are mexico-V5-only, so V4 and V5 UPF values are identical under v2 and v3.
+
+| review_id | column | protocols | NOVA v2 | NOVA v3 | reviewer comment | v2 rationale |
+|---|---|---|---|---|---|---|
+| 6 | Pozole___beef/pork_soup/stew_foodCode_120862 | mexico-V5 | 1 | 3 | as it is processed meat | traditional home-cooked dish; hominy would be 3 on its own |
+| 7 | Hot_chilies/peppers__fresh__packaged__or_canned__foodCode_120865 | mexico-V5 | 1 | 4 | packaged food and canned | fresh dominates; canned chilies in brine would be 3 |
+| 9 | Vegetable_pancakes_foodCode_120866 | mexico-V5 | 1 | 3 | pancake with pre mixed stuff | home-prepared dish from NOVA 1/2 ingredients |
+| 10 | Fried_plantain_foodCode_120871 | mexico-V5 | 1 | 4 | processed and reused plantian | fruit fried in oil (NOVA 1 + 2 culinary preparation) |
+| 32 | Vegetable_shortening__Fat_used_in_cooking__foodCode_120246 | mexico-V5 | 2 | 1 | processed fat | culinary fat (NOVA 2); hydrogenated shortenings are also listed as NOVA 4 markers |
+| 35 | Semi_skimmed_milk__Hot_chocolate__foodCode_140003 | mexico-V5 | 3 | 1 | pre mixed / homogenized milk | as the V4 latte / mocha / hot chocolate lines (3, low) |
+| 38 | Japanese_nuts_foodCode_120843 | mexico-V5 | 4 | 1 | un processed and natural ingredients ( 1) | flour-coated, flavoured peanuts (cacahuates japoneses) are an industrial snack |
+| 39 | Yogurt_drink___with_fruit__whole_milk__foodCode_120846 | mexico-V5 | 4 | 1 | un processed and natural ingredients ( 1) | sweetened/flavoured dairy drinks |
+| 44 | Atole_made_with_nondairy_milk_and_water_foodCode_120858 | mexico-V5 | 4 | 1 | as it is from plant based souces | as atole with nondairy milk |
+| 45 | Atole_with_nondairy_milk_foodCode_120857 | mexico-V5 | 4 | 1 | home made | plant-based milks are formulated products (same as fortified soy / rice milk in the V4 key) |
+
+- review_id 32 (Vegetable_shortening__Fat_used_in_cooking__foodCode_120246): the comment says "processed fat" but the decision is NOVA 1; the decision was applied as written - confirm with the reviewer.

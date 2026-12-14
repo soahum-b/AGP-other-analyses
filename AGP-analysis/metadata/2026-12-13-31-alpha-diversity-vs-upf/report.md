@@ -8,21 +8,21 @@ Spearman is unadjusted. OLS: `alpha ~ exposure + C(year_bin) + bloom_pct + log10
 
 | alpha metric | exposure | n | Spearman rho (p) | adjusted slope per 10 units (95% CI) | p | q_BH | std beta |
 |---|---|---|---|---|---|---|---|
-| observed ASVs | UPF % energy | 2,455 | -0.173 (7.3e-18) | -3.19 (-4.42 to -1.96) | 3.6e-07 | 5.8e-06 | -0.106 |
-| observed ASVs | UPF % food weight | 2,455 | -0.167 (9.5e-17) | -4.87 (-6.86 to -2.88) | 1.6e-06 | 8.5e-06 | -0.100 |
-| observed ASVs | UPF % food weight, no beverages | 2,455 | -0.160 (1.8e-15) | -4.27 (-5.97 to -2.57) | 8.2e-07 | 6.6e-06 | -0.107 |
+| observed ASVs | UPF % energy | 2,455 | -0.172 (9.4e-18) | -3.15 (-4.38 to -1.92) | 5.2e-07 | 8.3e-06 | -0.105 |
+| observed ASVs | UPF % food weight | 2,455 | -0.165 (2.3e-16) | -4.83 (-6.82 to -2.83) | 2.2e-06 | 1.1e-05 | -0.099 |
+| observed ASVs | UPF % food weight, no beverages | 2,455 | -0.156 (7.5e-15) | -4.21 (-5.91 to -2.51) | 1.2e-06 | 9.8e-06 | -0.106 |
 | observed ASVs | HEI-2010 total | 2,455 | +0.041 (0.043) | +2.38 (+0.922 to +3.84) | 0.0014 | 0.002 | +0.062 |
-| Shannon | UPF % energy | 2,455 | -0.136 (1.3e-11) | -0.0492 (-0.0774 to -0.0211) | 0.0006 | 0.00096 | -0.073 |
-| Shannon | UPF % food weight | 2,455 | -0.138 (7.6e-12) | -0.0885 (-0.134 to -0.0429) | 0.00014 | 0.00033 | -0.081 |
-| Shannon | UPF % food weight, no beverages | 2,455 | -0.126 (4e-10) | -0.0682 (-0.107 to -0.0295) | 0.00055 | 0.00096 | -0.076 |
+| Shannon | UPF % energy | 2,455 | -0.136 (1.4e-11) | -0.0489 (-0.0772 to -0.0207) | 0.00067 | 0.0011 | -0.072 |
+| Shannon | UPF % food weight | 2,455 | -0.136 (1.4e-11) | -0.088 (-0.134 to -0.0422) | 0.00017 | 0.00038 | -0.080 |
+| Shannon | UPF % food weight, no beverages | 2,455 | -0.123 (1e-09) | -0.0674 (-0.106 to -0.0286) | 0.00067 | 0.0011 | -0.075 |
 | Shannon | HEI-2010 total | 2,455 | +0.040 (0.047) | +0.0419 (+0.00654 to +0.0773) | 0.02 | 0.025 | +0.048 |
-| Pielou evenness | UPF % energy | 2,455 | -0.104 (2.5e-07) | -0.00326 (-0.00625 to -0.000267) | 0.033 | 0.035 | -0.046 |
-| Pielou evenness | UPF % food weight | 2,455 | -0.109 (6.1e-08) | -0.00665 (-0.0114 to -0.00187) | 0.0064 | 0.0086 | -0.058 |
-| Pielou evenness | UPF % food weight, no beverages | 2,455 | -0.096 (2e-06) | -0.00472 (-0.00877 to -0.000673) | 0.022 | 0.025 | -0.051 |
+| Pielou evenness | UPF % energy | 2,455 | -0.104 (2.3e-07) | -0.00326 (-0.00626 to -0.000257) | 0.033 | 0.036 | -0.046 |
+| Pielou evenness | UPF % food weight | 2,455 | -0.108 (8.5e-08) | -0.00663 (-0.0114 to -0.00183) | 0.0068 | 0.0091 | -0.058 |
+| Pielou evenness | UPF % food weight, no beverages | 2,455 | -0.093 (3.5e-06) | -0.00468 (-0.00874 to -0.000619) | 0.024 | 0.027 | -0.050 |
 | Pielou evenness | HEI-2010 total | 2,455 | +0.039 (0.055) | +0.00308 (-0.000737 to +0.0069) | 0.11 | 0.11 | +0.034 |
-| Faith's PD | UPF % energy | 2,455 | -0.137 (9e-12) | -86.2 (-127 to -45) | 4.2e-05 | 0.00011 | -0.086 |
-| Faith's PD | UPF % food weight | 2,455 | -0.130 (8.8e-11) | -145 (-212 to -76.6) | 3e-05 | 9.7e-05 | -0.089 |
-| Faith's PD | UPF % food weight, no beverages | 2,455 | -0.131 (8.3e-11) | -125 (-181 to -67.8) | 1.7e-05 | 6.7e-05 | -0.094 |
+| Faith's PD | UPF % energy | 2,455 | -0.137 (1.1e-11) | -85.1 (-126 to -43.8) | 5.4e-05 | 0.00014 | -0.085 |
+| Faith's PD | UPF % food weight | 2,455 | -0.128 (1.8e-10) | -143 (-211 to -74.8) | 4e-05 | 0.00013 | -0.088 |
+| Faith's PD | UPF % food weight, no beverages | 2,455 | -0.127 (2.9e-10) | -122 (-179 to -65.6) | 2.4e-05 | 9.8e-05 | -0.093 |
 | Faith's PD | HEI-2010 total | 2,455 | +0.048 (0.017) | +90 (+40.5 to +140) | 0.00037 | 0.00074 | +0.070 |
 
 ## Within protocol V4
@@ -71,39 +71,39 @@ Spearman is unadjusted. OLS: `alpha ~ exposure + C(year_bin) + bloom_pct + log10
 
 | alpha metric | exposure | n | Spearman rho (p) | adjusted slope per 10 units (95% CI) | p | q_BH | std beta |
 |---|---|---|---|---|---|---|---|
-| observed ASVs | UPF % energy | 185 | -0.146 (0.047) | -5.36 (-10.4 to -0.291) | 0.038 | 0.068 | -0.168 |
-| observed ASVs | UPF % food weight | 185 | -0.124 (0.093) | -5.93 (-11.2 to -0.672) | 0.027 | 0.062 | -0.166 |
-| observed ASVs | UPF % food weight, no beverages | 185 | -0.171 (0.02) | -8.31 (-14.3 to -2.31) | 0.0067 | 0.053 | -0.210 |
-| observed ASVs | HEI-2010 total | 185 | +0.193 (0.0085) | +7.08 (+2.04 to +12.1) | 0.0059 | 0.053 | +0.197 |
-| Shannon | UPF % energy | 185 | -0.158 (0.032) | -0.103 (-0.211 to +0.00456) | 0.06 | 0.081 | -0.156 |
-| Shannon | UPF % food weight | 185 | -0.143 (0.053) | -0.107 (-0.205 to -0.00985) | 0.031 | 0.062 | -0.145 |
-| Shannon | UPF % food weight, no beverages | 185 | -0.141 (0.056) | -0.126 (-0.251 to -0.0015) | 0.047 | 0.074 | -0.153 |
-| Shannon | HEI-2010 total | 185 | +0.218 (0.0028) | +0.143 (+0.0288 to +0.257) | 0.014 | 0.062 | +0.191 |
-| Pielou evenness | UPF % energy | 185 | -0.146 (0.047) | -0.00934 (-0.0208 to +0.00217) | 0.11 | 0.12 | -0.136 |
-| Pielou evenness | UPF % food weight | 185 | -0.144 (0.05) | -0.00855 (-0.0183 to +0.00124) | 0.087 | 0.099 | -0.111 |
-| Pielou evenness | UPF % food weight, no beverages | 185 | -0.115 (0.12) | -0.00932 (-0.0222 to +0.00355) | 0.16 | 0.16 | -0.109 |
-| Pielou evenness | HEI-2010 total | 185 | +0.222 (0.0024) | +0.0124 (-3.16e-05 to +0.0249) | 0.051 | 0.074 | +0.160 |
-| Faith's PD | UPF % energy | 185 | -0.133 (0.072) | -159 (-332 to +12.8) | 0.07 | 0.086 | -0.149 |
-| Faith's PD | UPF % food weight | 185 | -0.122 (0.098) | -198 (-372 to -24) | 0.026 | 0.062 | -0.165 |
-| Faith's PD | UPF % food weight, no beverages | 185 | -0.150 (0.042) | -244 (-450 to -37.8) | 0.02 | 0.062 | -0.184 |
-| Faith's PD | HEI-2010 total | 185 | +0.166 (0.024) | +201 (+32.2 to +369) | 0.02 | 0.062 | +0.166 |
+| observed ASVs | UPF % energy | 185 | -0.136 (0.065) | -4.85 (-10.1 to +0.408) | 0.071 | 0.11 | -0.147 |
+| observed ASVs | UPF % food weight | 185 | -0.111 (0.13) | -5.65 (-11.1 to -0.241) | 0.041 | 0.09 | -0.154 |
+| observed ASVs | UPF % food weight, no beverages | 185 | -0.155 (0.035) | -7.65 (-14 to -1.31) | 0.018 | 0.078 | -0.187 |
+| observed ASVs | HEI-2010 total | 185 | +0.193 (0.0085) | +7.08 (+2.04 to +12.1) | 0.0059 | 0.078 | +0.197 |
+| Shannon | UPF % energy | 185 | -0.152 (0.039) | -0.101 (-0.215 to +0.0134) | 0.084 | 0.11 | -0.147 |
+| Shannon | UPF % food weight | 185 | -0.138 (0.062) | -0.105 (-0.205 to -0.00469) | 0.04 | 0.09 | -0.137 |
+| Shannon | UPF % food weight, no beverages | 185 | -0.126 (0.088) | -0.117 (-0.248 to +0.0136) | 0.079 | 0.11 | -0.138 |
+| Shannon | HEI-2010 total | 185 | +0.218 (0.0028) | +0.143 (+0.0288 to +0.257) | 0.014 | 0.078 | +0.191 |
+| Pielou evenness | UPF % energy | 185 | -0.148 (0.044) | -0.00964 (-0.0219 to +0.00257) | 0.12 | 0.13 | -0.136 |
+| Pielou evenness | UPF % food weight | 185 | -0.147 (0.047) | -0.00853 (-0.0184 to +0.00137) | 0.091 | 0.11 | -0.108 |
+| Pielou evenness | UPF % food weight, no beverages | 185 | -0.107 (0.15) | -0.00893 (-0.0223 to +0.0044) | 0.19 | 0.19 | -0.101 |
+| Pielou evenness | HEI-2010 total | 185 | +0.222 (0.0024) | +0.0124 (-3.16e-05 to +0.0249) | 0.051 | 0.09 | +0.160 |
+| Faith's PD | UPF % energy | 185 | -0.125 (0.09) | -145 (-324 to +34.1) | 0.11 | 0.13 | -0.131 |
+| Faith's PD | UPF % food weight | 185 | -0.112 (0.13) | -189 (-368 to -9.41) | 0.039 | 0.09 | -0.153 |
+| Faith's PD | UPF % food weight, no beverages | 185 | -0.133 (0.07) | -217 (-433 to -0.842) | 0.049 | 0.09 | -0.158 |
+| Faith's PD | HEI-2010 total | 185 | +0.166 (0.024) | +201 (+32.2 to +369) | 0.02 | 0.078 | +0.166 |
 
 ## Pooled associations with q_BH < 0.05: 15
 
-- observed ASVs vs UPF % energy: slope -3.19 per 10 units (95% CI -4.42 to -1.96), p = 3.6e-07, q = 5.8e-06, rho = -0.173
-- observed ASVs vs UPF % food weight: slope -4.87 per 10 units (95% CI -6.86 to -2.88), p = 1.6e-06, q = 8.5e-06, rho = -0.167
-- observed ASVs vs UPF % food weight, no beverages: slope -4.27 per 10 units (95% CI -5.97 to -2.57), p = 8.2e-07, q = 6.6e-06, rho = -0.160
+- observed ASVs vs UPF % energy: slope -3.15 per 10 units (95% CI -4.38 to -1.92), p = 5.2e-07, q = 8.3e-06, rho = -0.172
+- observed ASVs vs UPF % food weight: slope -4.83 per 10 units (95% CI -6.82 to -2.83), p = 2.2e-06, q = 1.1e-05, rho = -0.165
+- observed ASVs vs UPF % food weight, no beverages: slope -4.21 per 10 units (95% CI -5.91 to -2.51), p = 1.2e-06, q = 9.8e-06, rho = -0.156
 - observed ASVs vs HEI-2010 total: slope +2.38 per 10 units (95% CI +0.922 to +3.84), p = 0.0014, q = 0.002, rho = +0.041
-- Shannon vs UPF % energy: slope -0.0492 per 10 units (95% CI -0.0774 to -0.0211), p = 0.0006, q = 0.00096, rho = -0.136
-- Shannon vs UPF % food weight: slope -0.0885 per 10 units (95% CI -0.134 to -0.0429), p = 0.00014, q = 0.00033, rho = -0.138
-- Shannon vs UPF % food weight, no beverages: slope -0.0682 per 10 units (95% CI -0.107 to -0.0295), p = 0.00055, q = 0.00096, rho = -0.126
+- Shannon vs UPF % energy: slope -0.0489 per 10 units (95% CI -0.0772 to -0.0207), p = 0.00067, q = 0.0011, rho = -0.136
+- Shannon vs UPF % food weight: slope -0.088 per 10 units (95% CI -0.134 to -0.0422), p = 0.00017, q = 0.00038, rho = -0.136
+- Shannon vs UPF % food weight, no beverages: slope -0.0674 per 10 units (95% CI -0.106 to -0.0286), p = 0.00067, q = 0.0011, rho = -0.123
 - Shannon vs HEI-2010 total: slope +0.0419 per 10 units (95% CI +0.00654 to +0.0773), p = 0.02, q = 0.025, rho = +0.040
-- Pielou evenness vs UPF % energy: slope -0.00326 per 10 units (95% CI -0.00625 to -0.000267), p = 0.033, q = 0.035, rho = -0.104
-- Pielou evenness vs UPF % food weight: slope -0.00665 per 10 units (95% CI -0.0114 to -0.00187), p = 0.0064, q = 0.0086, rho = -0.109
-- Pielou evenness vs UPF % food weight, no beverages: slope -0.00472 per 10 units (95% CI -0.00877 to -0.000673), p = 0.022, q = 0.025, rho = -0.096
-- Faith's PD vs UPF % energy: slope -86.2 per 10 units (95% CI -127 to -45), p = 4.2e-05, q = 0.00011, rho = -0.137
-- Faith's PD vs UPF % food weight: slope -145 per 10 units (95% CI -212 to -76.6), p = 3e-05, q = 9.7e-05, rho = -0.130
-- Faith's PD vs UPF % food weight, no beverages: slope -125 per 10 units (95% CI -181 to -67.8), p = 1.7e-05, q = 6.7e-05, rho = -0.131
+- Pielou evenness vs UPF % energy: slope -0.00326 per 10 units (95% CI -0.00626 to -0.000257), p = 0.033, q = 0.036, rho = -0.104
+- Pielou evenness vs UPF % food weight: slope -0.00663 per 10 units (95% CI -0.0114 to -0.00183), p = 0.0068, q = 0.0091, rho = -0.108
+- Pielou evenness vs UPF % food weight, no beverages: slope -0.00468 per 10 units (95% CI -0.00874 to -0.000619), p = 0.024, q = 0.027, rho = -0.093
+- Faith's PD vs UPF % energy: slope -85.1 per 10 units (95% CI -126 to -43.8), p = 5.4e-05, q = 0.00014, rho = -0.137
+- Faith's PD vs UPF % food weight: slope -143 per 10 units (95% CI -211 to -74.8), p = 4e-05, q = 0.00013, rho = -0.128
+- Faith's PD vs UPF % food weight, no beverages: slope -122 per 10 units (95% CI -179 to -65.6), p = 2.4e-05, q = 9.8e-05, rho = -0.127
 - Faith's PD vs HEI-2010 total: slope +90 per 10 units (95% CI +40.5 to +140), p = 0.00037, q = 0.00074, rho = +0.048
 
 Figures: `alpha_vs_upf.png` (4 panels, UPF % energy), `alpha_vs_diet_heatmap.png` (standardised betas, every exposure and stratum).

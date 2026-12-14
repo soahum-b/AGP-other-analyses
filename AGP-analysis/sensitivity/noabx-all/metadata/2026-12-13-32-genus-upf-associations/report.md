@@ -2,70 +2,70 @@
 
 Genera tested: 268 (step-23 feature set, prevalence >= 10%; of 3,372 level-6 lineages). Cohort samples 15,478. Respondents fitted: UPF 3,566, HEI 3,566.
 
-Model per genus: `y ~ exposure + C(ffq_protocol) + C(year_bin) + bloom_pct + log10_depth`, HC3 SE; y = log2(ppm + 1) (primary) or CLR (sensitivity); effect per 10 % of energy (UPF) or 10 points (HEI); BH across genera. Hit = q_BH < 0.05. The fits are vectorised closed-form OLS with HC3 standard errors, checked against statsmodels on one genus per exposure x transform: upf_pct_energy/log2ppm: statsmodels OLS(HC3) on g__Phocaeicola_A beta 0.00112257 / se 0.00360091 = closed form 0.00112257 / 0.00360091; upf_pct_energy/clr: statsmodels OLS(HC3) on g__Phocaeicola_A beta 0.00339223 / se 0.00209639 = closed form 0.00339223 / 0.00209639; hei_total/log2ppm: statsmodels OLS(HC3) on g__Phocaeicola_A beta -0.0084076 / se 0.00453535 = closed form -0.0084076 / 0.00453535; hei_total/clr: statsmodels OLS(HC3) on g__Phocaeicola_A beta -0.00791258 / se 0.00255686 = closed form -0.00791258 / 0.00255686.
+Model per genus: `y ~ exposure + C(ffq_protocol) + C(year_bin) + bloom_pct + log10_depth`, HC3 SE; y = log2(ppm + 1) (primary) or CLR (sensitivity); effect per 10 % of energy (UPF) or 10 points (HEI); BH across genera. Hit = q_BH < 0.05. The fits are vectorised closed-form OLS with HC3 standard errors, checked against statsmodels on one genus per exposure x transform: upf_pct_energy/log2ppm: statsmodels OLS(HC3) on g__Phocaeicola_A beta 0.000979544 / se 0.00361263 = closed form 0.000979544 / 0.00361263; upf_pct_energy/clr: statsmodels OLS(HC3) on g__Phocaeicola_A beta 0.00327095 / se 0.0021014 = closed form 0.00327095 / 0.0021014; hei_total/log2ppm: statsmodels OLS(HC3) on g__Phocaeicola_A beta -0.0084076 / se 0.00453535 = closed form -0.0084076 / 0.00453535; hei_total/clr: statsmodels OLS(HC3) on g__Phocaeicola_A beta -0.00791258 / se 0.00255686 = closed form -0.00791258 / 0.00255686.
 
 ## Counts
 
 | exposure | transform | n | q < 0.05 | higher with exposure | lower with exposure |
 |---|---|---|---|---|---|
-| upf_pct_energy | log2ppm | 3,566 | 143 | 36 | 107 |
+| upf_pct_energy | log2ppm | 3,566 | 142 | 37 | 105 |
 | upf_pct_energy | clr | 3,566 | 147 | 83 | 64 |
 | hei_total | log2ppm | 3,566 | 143 | 93 | 50 |
 | hei_total | clr | 3,566 | 173 | 75 | 98 |
 
-- UPF vs HEI (log2 ppm): Spearman of the per-genus effects rho = -0.702; genera significant for both 100, of which with opposite sign 95.
-- log2 ppm vs CLR (UPF): Spearman of the effects rho = +0.989; significant on both transforms 100.
-- Overlap with the step-26 microbiotype-defining genera: 194 of the 268 tested genera define a microbiotype (MWU q < 0.01, |log2FC| >= 1); 116 of the 143 UPF hits are among them (hypergeometric p = 0.0005).
+- UPF vs HEI (log2 ppm): Spearman of the per-genus effects rho = -0.702; genera significant for both 102, of which with opposite sign 97.
+- log2 ppm vs CLR (UPF): Spearman of the effects rho = +0.988; significant on both transforms 101.
+- Overlap with the step-26 microbiotype-defining genera: 194 of the 268 tested genera define a microbiotype (MWU q < 0.01, |log2FC| >= 1); 115 of the 142 UPF hits are among them (hypergeometric p = 0.00066).
 
 ## UPF % energy: top 20 genera higher with UPF (log2 ppm, q < 0.05)
 
 | genus | effect per 10 units (95% CI) | p | q_BH | prevalence | mean ppm | CLR effect (q) | step-26 defining |
 |---|---|---|---|---|---|---|---|
-| g__Bifidobacterium_388775 | +0.532 (+0.409 to +0.656) | 4.6e-17 | 2.5e-15 | 79% | 12,863 | +0.265 (4.1e-20) | UPF-low- |
-| g__Clostridium_A_51961 | +0.421 (+0.320 to +0.522) | 3.4e-16 | 1.3e-14 | 37% | 346 | +0.157 (2.2e-20) | - |
-| g__Hominenteromicrobium | +0.414 (+0.306 to +0.522) | 7.8e-14 | 1.6e-12 | 58% | 728 | +0.183 (4.2e-22) | UPF-high-;UPF-low+ |
-| g__Acidaminococcus | +0.237 (+0.152 to +0.321) | 4.4e-08 | 4e-07 | 12% | 540 | +0.116 (2.9e-10) | - |
-| g__Acutalibacter | +0.235 (+0.147 to +0.322) | 1.5e-07 | 1.2e-06 | 25% | 200 | +0.095 (2e-11) | UPF-low+ |
-| g__Anaeromassilibacillus | +0.238 (+0.147 to +0.328) | 3e-07 | 2.3e-06 | 33% | 192 | +0.102 (3.1e-12) | - |
-| g__Eisenbergiella | +0.261 (+0.159 to +0.363) | 5.2e-07 | 3.8e-06 | 80% | 2,638 | +0.141 (1.8e-11) | UPF-low+ |
-| g__Soleaferrea | +0.135 (+0.082 to +0.189) | 7.7e-07 | 5.3e-06 | 10% | 23 | +0.063 (7e-14) | UPF-low+ |
-| g__Dialister_37762 | +0.357 (+0.213 to +0.501) | 1.2e-06 | 7.9e-06 | 61% | 9,923 | +0.178 (9.7e-08) | - |
-| g__Ruminococcus_B | +0.246 (+0.139 to +0.352) | 6.4e-06 | 3.3e-05 | 34% | 1,281 | +0.108 (1.2e-06) | neutral-;UPF-high+;UPF-low- |
-| g__Mediterraneibacter_A_155507 | +0.167 (+0.092 to +0.243) | 1.4e-05 | 6.6e-05 | 93% | 6,455 | +0.099 (6.8e-08) | - |
-| g__Clostridium_AQ | +0.154 (+0.083 to +0.226) | 2.4e-05 | 0.00011 | 17% | 165 | +0.066 (2.3e-07) | - |
-| g__Enterocloster | +0.172 (+0.092 to +0.252) | 2.7e-05 | 0.00012 | 88% | 3,370 | +0.106 (1.7e-08) | neutral-;UPF-high+ |
-| g__Eubacterium_G_180878 | +0.219 (+0.117 to +0.322) | 2.7e-05 | 0.00012 | 76% | 1,373 | +0.123 (1.4e-10) | UPF-low+ |
-| g__Agathobacter_164117 | +0.205 (+0.108 to +0.301) | 3.3e-05 | 0.00014 | 94% | 28,414 | +0.149 (7.6e-09) | - |
-| g__Longicatena | +0.157 (+0.081 to +0.233) | 5.1e-05 | 0.00021 | 12% | 158 | +0.072 (9.4e-07) | - |
-| g__Streptococcus | +0.223 (+0.112 to +0.334) | 8.2e-05 | 0.00031 | 74% | 2,811 | +0.112 (1.1e-06) | - |
-| g__Otoolea_135853 | +0.152 (+0.076 to +0.227) | 8.8e-05 | 0.00032 | 18% | 189 | +0.072 (4.5e-07) | UPF-high+ |
-| g__UMGS1071 | +0.190 (+0.084 to +0.296) | 0.00047 | 0.0015 | 62% | 669 | +0.076 (6.3e-05) | neutral-;UPF-high+ |
-| g__Porphyromonas_A | +0.184 (+0.078 to +0.291) | 0.00069 | 0.0021 | 33% | 1,069 | +0.091 (1.7e-05) | - |
+| g__Bifidobacterium_388775 | +0.532 (+0.408 to +0.656) | 5.8e-17 | 3.1e-15 | 79% | 12,863 | +0.265 (6.4e-20) | UPF-low- |
+| g__Clostridium_A_51961 | +0.422 (+0.321 to +0.523) | 3.2e-16 | 1.2e-14 | 37% | 346 | +0.157 (2.4e-20) | - |
+| g__Hominenteromicrobium | +0.416 (+0.308 to +0.525) | 6.9e-14 | 1.4e-12 | 58% | 728 | +0.184 (4e-22) | UPF-high-;UPF-low+ |
+| g__Acidaminococcus | +0.238 (+0.153 to +0.323) | 4.4e-08 | 4.1e-07 | 12% | 540 | +0.116 (3.5e-10) | - |
+| g__Acutalibacter | +0.236 (+0.149 to +0.324) | 1.4e-07 | 1.1e-06 | 25% | 200 | +0.095 (2.1e-11) | UPF-low+ |
+| g__Anaeromassilibacillus | +0.237 (+0.146 to +0.328) | 3.5e-07 | 2.7e-06 | 33% | 192 | +0.101 (4.2e-12) | - |
+| g__Eisenbergiella | +0.263 (+0.161 to +0.365) | 4.4e-07 | 3.2e-06 | 80% | 2,638 | +0.142 (1.5e-11) | UPF-low+ |
+| g__Soleaferrea | +0.134 (+0.080 to +0.187) | 1e-06 | 7e-06 | 10% | 23 | +0.062 (1.2e-13) | UPF-low+ |
+| g__Dialister_37762 | +0.354 (+0.210 to +0.499) | 1.5e-06 | 1e-05 | 61% | 9,923 | +0.176 (1.4e-07) | - |
+| g__Ruminococcus_B | +0.249 (+0.142 to +0.356) | 4.9e-06 | 2.5e-05 | 34% | 1,281 | +0.109 (1e-06) | neutral-;UPF-high+;UPF-low- |
+| g__Mediterraneibacter_A_155507 | +0.169 (+0.094 to +0.245) | 1.2e-05 | 5.7e-05 | 93% | 6,455 | +0.100 (5.6e-08) | - |
+| g__Enterocloster | +0.173 (+0.093 to +0.253) | 2.5e-05 | 0.00011 | 88% | 3,370 | +0.106 (1.7e-08) | neutral-;UPF-high+ |
+| g__Clostridium_AQ | +0.154 (+0.082 to +0.226) | 2.6e-05 | 0.00011 | 17% | 165 | +0.066 (2.5e-07) | - |
+| g__Eubacterium_G_180878 | +0.220 (+0.117 to +0.322) | 2.8e-05 | 0.00012 | 76% | 1,373 | +0.123 (1.7e-10) | UPF-low+ |
+| g__Agathobacter_164117 | +0.206 (+0.109 to +0.303) | 3.3e-05 | 0.00014 | 94% | 28,414 | +0.149 (7.9e-09) | - |
+| g__Longicatena | +0.158 (+0.082 to +0.234) | 5e-05 | 0.0002 | 12% | 158 | +0.072 (1e-06) | - |
+| g__Streptococcus | +0.224 (+0.113 to +0.336) | 7.8e-05 | 0.00031 | 74% | 2,811 | +0.112 (1.1e-06) | - |
+| g__Otoolea_135853 | +0.152 (+0.076 to +0.228) | 9.5e-05 | 0.00035 | 18% | 189 | +0.071 (5.6e-07) | UPF-high+ |
+| g__UMGS1071 | +0.194 (+0.088 to +0.301) | 0.00035 | 0.0011 | 62% | 669 | +0.078 (4.9e-05) | neutral-;UPF-high+ |
+| g__Porphyromonas_A | +0.184 (+0.077 to +0.291) | 0.00073 | 0.0022 | 33% | 1,069 | +0.091 (1.9e-05) | - |
 
 ## UPF % energy: top 20 genera lower with UPF
 
 | genus | effect per 10 units (95% CI) | p | q_BH | prevalence | mean ppm | CLR effect (q) | step-26 defining |
 |---|---|---|---|---|---|---|---|
-| g__G11 | -0.630 (-0.742 to -0.519) | 4.8e-28 | 1.3e-25 | 34% | 1,379 | -0.220 (1.1e-21) | UPF-high-;UPF-low+ |
-| g__CAG-269 | -0.681 (-0.817 to -0.546) | 1.2e-22 | 1.7e-20 | 68% | 7,990 | -0.257 (3.7e-19) | UPF-high-;UPF-low+ |
-| g__Eubacterium_J | -0.528 (-0.643 to -0.412) | 6.2e-19 | 5.5e-17 | 53% | 1,080 | -0.175 (2.2e-18) | UPF-high-;UPF-low+ |
-| g__Jutongia | -0.431 (-0.528 to -0.334) | 4.5e-18 | 3e-16 | 23% | 453 | -0.135 (1.2e-13) | UPF-high-;UPF-low+ |
-| g__Suilimivivens | -0.420 (-0.518 to -0.322) | 7.4e-17 | 3.3e-15 | 32% | 466 | -0.114 (4.5e-12) | UPF-high-;UPF-low+ |
-| g__UBA3402 | -0.431 (-0.536 to -0.326) | 1.2e-15 | 4.1e-14 | 57% | 537 | -0.129 (5.4e-13) | UPF-high-;UPF-low+ |
-| unclassified f__UBA660 | -0.446 (-0.558 to -0.335) | 5.2e-15 | 1.5e-13 | 32% | 835 | -0.135 (1e-10) | UPF-high-;UPF-low+ |
-| g__Muricoprocola | -0.347 (-0.433 to -0.260) | 5.7e-15 | 1.5e-13 | 26% | 176 | -0.088 (1.8e-10) | UPF-high-;UPF-low+ |
-| g__RUG13038 | -0.363 (-0.453 to -0.272) | 6.1e-15 | 1.5e-13 | 21% | 714 | -0.105 (5e-09) | UPF-high-;UPF-low+ |
-| g__CAG-194 | -0.276 (-0.347 to -0.206) | 2.2e-14 | 4.8e-13 | 14% | 80 | -0.065 (5.8e-08) | UPF-high-;UPF-low+ |
-| g__COE1 | -0.430 (-0.543 to -0.317) | 1.1e-13 | 2.1e-12 | 38% | 1,168 | -0.130 (4.4e-09) | UPF-high-;UPF-low+ |
-| unclassified f__CAG-508 | -0.528 (-0.667 to -0.389) | 1.2e-13 | 2.1e-12 | 49% | 4,322 | -0.184 (1.9e-10) | UPF-high-;UPF-low+ |
-| g__Eubacterium_R | -0.451 (-0.575 to -0.327) | 1.2e-12 | 2e-11 | 48% | 1,479 | -0.133 (3.7e-08) | UPF-high-;UPF-low+ |
-| g__Laedolimicola | -0.368 (-0.469 to -0.266) | 1.6e-12 | 2.5e-11 | 55% | 413 | -0.087 (1.3e-07) | UPF-high-;UPF-low+ |
-| g__Pararoseburia | -0.327 (-0.419 to -0.236) | 2.5e-12 | 3.7e-11 | 22% | 184 | -0.075 (3.2e-06) | UPF-high-;UPF-low+ |
-| g__Angelakisella | -0.418 (-0.537 to -0.299) | 6.7e-12 | 9.5e-11 | 39% | 1,265 | -0.124 (2.3e-08) | UPF-high-;UPF-low+ |
-| g__SFMI01 | -0.476 (-0.617 to -0.334) | 5.6e-11 | 7.4e-10 | 65% | 11,087 | -0.189 (3.3e-10) | UPF-high-;UPF-low+ |
-| g__Acetatifactor | -0.353 (-0.461 to -0.245) | 1.7e-10 | 2.2e-09 | 84% | 8,318 | -0.152 (1.8e-10) | UPF-high-;UPF-low+ |
-| g__Oxalobacter | -0.302 (-0.396 to -0.208) | 3.5e-10 | 4.3e-09 | 29% | 200 | -0.069 (3.1e-06) | UPF-high-;UPF-low+ |
-| g__Limivicinus | -0.398 (-0.523 to -0.274) | 3.9e-10 | 4.6e-09 | 74% | 4,857 | -0.165 (2.5e-11) | UPF-high-;UPF-low+ |
+| g__G11 | -0.630 (-0.742 to -0.518) | 6e-28 | 1.6e-25 | 34% | 1,379 | -0.220 (8.4e-22) | UPF-high-;UPF-low+ |
+| g__CAG-269 | -0.680 (-0.816 to -0.544) | 2e-22 | 2.7e-20 | 68% | 7,990 | -0.256 (6.3e-19) | UPF-high-;UPF-low+ |
+| g__Eubacterium_J | -0.528 (-0.644 to -0.412) | 7.1e-19 | 6.4e-17 | 53% | 1,080 | -0.175 (2.4e-18) | UPF-high-;UPF-low+ |
+| g__Jutongia | -0.426 (-0.523 to -0.329) | 1.2e-17 | 7.7e-16 | 23% | 453 | -0.134 (2.5e-13) | UPF-high-;UPF-low+ |
+| g__Suilimivivens | -0.419 (-0.517 to -0.320) | 1e-16 | 4.6e-15 | 32% | 466 | -0.114 (5.2e-12) | UPF-high-;UPF-low+ |
+| g__UBA3402 | -0.428 (-0.533 to -0.322) | 2.3e-15 | 7.6e-14 | 57% | 537 | -0.129 (9.1e-13) | UPF-high-;UPF-low+ |
+| g__Muricoprocola | -0.346 (-0.433 to -0.260) | 6.4e-15 | 1.9e-13 | 26% | 176 | -0.088 (1.8e-10) | UPF-high-;UPF-low+ |
+| g__RUG13038 | -0.362 (-0.452 to -0.271) | 7.1e-15 | 1.9e-13 | 21% | 714 | -0.105 (5.1e-09) | UPF-high-;UPF-low+ |
+| unclassified f__UBA660 | -0.440 (-0.552 to -0.329) | 1.3e-14 | 3.1e-13 | 32% | 835 | -0.132 (2.3e-10) | UPF-high-;UPF-low+ |
+| g__CAG-194 | -0.276 (-0.347 to -0.206) | 2e-14 | 4.4e-13 | 14% | 80 | -0.065 (4.5e-08) | UPF-high-;UPF-low+ |
+| g__COE1 | -0.432 (-0.545 to -0.318) | 1e-13 | 1.9e-12 | 38% | 1,168 | -0.131 (3.4e-09) | UPF-high-;UPF-low+ |
+| unclassified f__CAG-508 | -0.522 (-0.661 to -0.383) | 2.4e-13 | 4.2e-12 | 49% | 4,322 | -0.181 (3.6e-10) | UPF-high-;UPF-low+ |
+| g__Eubacterium_R | -0.451 (-0.575 to -0.327) | 1.3e-12 | 2.1e-11 | 48% | 1,479 | -0.133 (4e-08) | UPF-high-;UPF-low+ |
+| g__Laedolimicola | -0.367 (-0.469 to -0.265) | 2e-12 | 3.2e-11 | 55% | 413 | -0.087 (1.7e-07) | UPF-high-;UPF-low+ |
+| g__Pararoseburia | -0.325 (-0.416 to -0.233) | 3.8e-12 | 5.7e-11 | 22% | 184 | -0.075 (4e-06) | UPF-high-;UPF-low+ |
+| g__Angelakisella | -0.418 (-0.537 to -0.299) | 7.5e-12 | 1.1e-10 | 39% | 1,265 | -0.124 (2.2e-08) | UPF-high-;UPF-low+ |
+| g__SFMI01 | -0.475 (-0.617 to -0.333) | 6.9e-11 | 9.3e-10 | 65% | 11,087 | -0.189 (4e-10) | UPF-high-;UPF-low+ |
+| g__Acetatifactor | -0.355 (-0.463 to -0.246) | 1.6e-10 | 2.1e-09 | 84% | 8,318 | -0.153 (1.6e-10) | UPF-high-;UPF-low+ |
+| g__Oxalobacter | -0.303 (-0.397 to -0.208) | 3.6e-10 | 4.4e-09 | 29% | 200 | -0.069 (2.8e-06) | UPF-high-;UPF-low+ |
+| g__Limivicinus | -0.400 (-0.525 to -0.275) | 3.9e-10 | 4.6e-09 | 74% | 4,857 | -0.166 (2.1e-11) | UPF-high-;UPF-low+ |
 
 ## HEI-2010: top 20 genera higher with HEI
 

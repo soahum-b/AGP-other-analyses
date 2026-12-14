@@ -7,7 +7,7 @@
 ## Counts
 - samples: 42,464   columns: 1,402
 - unique host_subject_id: 30,811
-- sequenced (>=1 prep): 36490   of which non-control: 31789
+- sequenced (>=1 prep): 36586   of which non-control: 31869
 - blanks / controls: 5,130
 - cells that were a missing code: 25,194,281
 - columns with no data: 762 of 1,405
@@ -71,9 +71,9 @@
 | Vegan | 829 |
 
 ## Outputs
-- /Users/soahum/.claude-science/orgs/b2a12749-be9b-47f9-8aaf-51f78dadc583/workspaces/36be53ac-12b5-4f20-959c-da807a55ac8e/mock6/AGP-analysis/metadata/2026-12-08-1-clean-meta-data/agp_metadata_clean.tsv.gz
-- /Users/soahum/.claude-science/orgs/b2a12749-be9b-47f9-8aaf-51f78dadc583/workspaces/36be53ac-12b5-4f20-959c-da807a55ac8e/mock6/AGP-analysis/metadata/2026-12-08-1-clean-meta-data/column_inventory.csv
-- /Users/soahum/.claude-science/orgs/b2a12749-be9b-47f9-8aaf-51f78dadc583/workspaces/36be53ac-12b5-4f20-959c-da807a55ac8e/mock6/AGP-analysis/metadata/2026-12-08-1-clean-meta-data/missing_code_counts.csv
-- /Users/soahum/.claude-science/orgs/b2a12749-be9b-47f9-8aaf-51f78dadc583/workspaces/36be53ac-12b5-4f20-959c-da807a55ac8e/mock6/AGP-analysis/metadata/2026-12-08-1-clean-meta-data/variable_codebook.md
-- /Users/soahum/.claude-science/orgs/b2a12749-be9b-47f9-8aaf-51f78dadc583/workspaces/36be53ac-12b5-4f20-959c-da807a55ac8e/mock6/AGP-analysis/metadata/2026-12-08-1-clean-meta-data/variable_codebook.csv
+- /ix1/ddavar/AGP/AGP-analysis/metadata/2026-12-08-1-clean-meta-data/agp_metadata_clean.tsv.gz
+- /ix1/ddavar/AGP/AGP-analysis/metadata/2026-12-08-1-clean-meta-data/column_inventory.csv
+- /ix1/ddavar/AGP/AGP-analysis/metadata/2026-12-08-1-clean-meta-data/missing_code_counts.csv
+- /ix1/ddavar/AGP/AGP-analysis/metadata/2026-12-08-1-clean-meta-data/variable_codebook.md
+- /ix1/ddavar/AGP/AGP-analysis/metadata/2026-12-08-1-clean-meta-data/variable_codebook.csv
 - variable codebook covers 643 populated variables; 762 empty variables listed at its end

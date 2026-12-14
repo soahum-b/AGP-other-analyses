@@ -3,12 +3,12 @@
 ## Flow
 | stage | samples |
 |---|---|
-| human samples from step 3 | 31,736 |
+| human samples from step 3 | 31,816 |
 | dropped: not stool | -4,611 |
-| **kept: human stool samples** | **27,125** |
+| **kept: human stool samples** | **27,205** |
 
-- unique participants (host_subject_id): 23,708
-- participants with more than one stool sample: 1,465
+- unique participants (host_subject_id): 23,772
+- participants with more than one stool sample: 1,475
 - variables with data: 569; empty: 836
 
 ## Dropped body sites
@@ -34,19 +34,19 @@
 ## Stool samples per participant
 | samples per participant | participants |
 |---|---|
-| 1 | 22,243 |
-| 2 | 926 |
-| 3 | 218 |
-| 4 | 170 |
+| 1 | 22,297 |
+| 2 | 934 |
+| 3 | 219 |
+| 4 | 171 |
 | 5 | 63 |
 | 6 | 25 |
-| 7 | 15 |
+| 7 | 14 |
 | 8 | 4 |
 | 9 | 3 |
-| 10 | 8 |
+| 10 | 9 |
 | >10 | 33 |
 
 ## Outputs
-- /Users/soahum/.claude-science/orgs/b2a12749-be9b-47f9-8aaf-51f78dadc583/workspaces/36be53ac-12b5-4f20-959c-da807a55ac8e/mock6/AGP-analysis/metadata/2026-12-09-4-human-stool-samples/agp_metadata_stool.tsv.gz
-- /Users/soahum/.claude-science/orgs/b2a12749-be9b-47f9-8aaf-51f78dadc583/workspaces/36be53ac-12b5-4f20-959c-da807a55ac8e/mock6/AGP-analysis/metadata/2026-12-09-4-human-stool-samples/variable_codebook.md
-- /Users/soahum/.claude-science/orgs/b2a12749-be9b-47f9-8aaf-51f78dadc583/workspaces/36be53ac-12b5-4f20-959c-da807a55ac8e/mock6/AGP-analysis/metadata/2026-12-09-4-human-stool-samples/variable_codebook.csv
+- /ix1/ddavar/AGP/AGP-analysis/metadata/2026-12-09-4-human-stool-samples/agp_metadata_stool.tsv.gz
+- /ix1/ddavar/AGP/AGP-analysis/metadata/2026-12-09-4-human-stool-samples/variable_codebook.md
+- /ix1/ddavar/AGP/AGP-analysis/metadata/2026-12-09-4-human-stool-samples/variable_codebook.csv

@@ -3,18 +3,18 @@
 ## Flow
 | stage | samples |
 |---|---|
-| sequenced samples from step 2 | 36,490 |
-| dropped: not a human sample (misc environment 4,701; air 39) | -4,740 |
+| sequenced samples from step 2 | 36,586 |
+| dropped: not a human sample (misc environment 4,717; air 39) | -4,756 |
 | dropped: no host_subject_id | -14 |
-| **kept: human samples with a participant ID** | **31,736** |
+| **kept: human samples with a participant ID** | **31,816** |
 
-- unique participants (host_subject_id): 24,374
+- unique participants (host_subject_id): 24,436
 - variables with data: 572; empty: 833
 
 ## sample_type of kept samples
 | sample_type | n |
 |---|---|
-| Stool | 27,125 |
+| Stool | 27,205 |
 | Mouth | 2,269 |
 | Forehead | 578 |
 | skin of cheek | 350 |
@@ -33,6 +33,6 @@
 | Blood (skin prick) | 5 |
 
 ## Outputs
-- /Users/soahum/.claude-science/orgs/b2a12749-be9b-47f9-8aaf-51f78dadc583/workspaces/36be53ac-12b5-4f20-959c-da807a55ac8e/mock6/AGP-analysis/metadata/2026-12-09-3-human-only-sample/agp_metadata_human.tsv.gz
-- /Users/soahum/.claude-science/orgs/b2a12749-be9b-47f9-8aaf-51f78dadc583/workspaces/36be53ac-12b5-4f20-959c-da807a55ac8e/mock6/AGP-analysis/metadata/2026-12-09-3-human-only-sample/variable_codebook.md
-- /Users/soahum/.claude-science/orgs/b2a12749-be9b-47f9-8aaf-51f78dadc583/workspaces/36be53ac-12b5-4f20-959c-da807a55ac8e/mock6/AGP-analysis/metadata/2026-12-09-3-human-only-sample/variable_codebook.csv
+- /ix1/ddavar/AGP/AGP-analysis/metadata/2026-12-09-3-human-only-sample/agp_metadata_human.tsv.gz
+- /ix1/ddavar/AGP/AGP-analysis/metadata/2026-12-09-3-human-only-sample/variable_codebook.md
+- /ix1/ddavar/AGP/AGP-analysis/metadata/2026-12-09-3-human-only-sample/variable_codebook.csv

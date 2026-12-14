@@ -35,7 +35,7 @@ Annotated values stripped to their leading digit: none. Non-missing values witho
 
 Landmark label: R 35, NR 9, unlabelled 23. Adjudicated: R 48, NR 14, unlabelled 5.
 
-Previous round snapshot: /ix1/ddavar/AGP/AGP-other-cohort-comparison/UPMC-adjuvant-analysis/metadata/2026-12-13-5.2-responder-adjudicated/previous/2026-12-13T214931.
+Previous round snapshot: /ix1/ddavar/AGP/AGP-other-cohort-comparison/UPMC-adjuvant-analysis/metadata/2026-12-13-5.2-responder-adjudicated/previous/2026-12-13T215837.
 
 ## Outputs
 - /ix1/ddavar/AGP/AGP-other-cohort-comparison/UPMC-adjuvant-analysis/metadata/2026-12-13-5.2-responder-adjudicated/harmonised_metadata.tsv (patient-level; stays on the cluster)

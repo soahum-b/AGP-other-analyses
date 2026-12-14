@@ -35,7 +35,7 @@ Annotated values stripped to their leading digit: `0 (treat as PD-1 NR)`. Non-mi
 
 Landmark label: R 86, NR 45, unlabelled 9. Adjudicated: R 86, NR 49, unlabelled 5.
 
-Previous round snapshot: /ix1/ddavar/AGP/AGP-other-cohort-comparison/UPMC-advanced-analysis/metadata/2026-12-13-5.2-responder-adjudicated/previous/2026-12-13T214933.
+Previous round snapshot: /ix1/ddavar/AGP/AGP-other-cohort-comparison/UPMC-advanced-analysis/metadata/2026-12-13-5.2-responder-adjudicated/previous/2026-12-13T215837.
 
 ## Outputs
 - /ix1/ddavar/AGP/AGP-other-cohort-comparison/UPMC-advanced-analysis/metadata/2026-12-13-5.2-responder-adjudicated/harmonised_metadata.tsv (patient-level; stays on the cluster)

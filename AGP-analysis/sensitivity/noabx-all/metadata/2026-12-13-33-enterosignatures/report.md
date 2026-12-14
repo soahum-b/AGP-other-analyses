@@ -18,21 +18,21 @@ Signatures are named by their top genus and matched to the published five (ES-Ba
 
 | exposure | signature | n | Spearman rho (p, q) | adjusted slope per 10 units (95% CI), p, q |
 |---|---|---|---|---|
-| UPF % energy | ES-Phocaeicola_A | 3,566 | +0.018 (0.29, 0.29) | -0.0009 (-0.0048 to +0.0030), p = 0.66, q = 0.76 |
-| UPF % energy | ES-Prevotella | 3,566 | -0.020 (0.22, 0.28) | -0.0026 (-0.0075 to +0.0024), p = 0.31, q = 0.51 |
-| UPF % energy | ES-Bacteroides_H | 3,566 | +0.072 (1.5e-05, 2.5e-05) | +0.0077 (+0.0032 to +0.0122), p = 0.00079, q = 0.004 |
-| UPF % energy | ES-Faecalibacterium | 3,566 | -0.098 (5e-09, 2.5e-08) | -0.0048 (-0.0102 to +0.0007), p = 0.088, q = 0.22 |
-| UPF % energy | ES-Akkermansia | 3,566 | -0.076 (6.1e-06, 1.5e-05) | +0.0005 (-0.0027 to +0.0037), p = 0.76, q = 0.76 |
-| UPF % food weight | ES-Phocaeicola_A | 3,566 | -0.009 (0.59, 0.64) | - |
-| UPF % food weight | ES-Prevotella | 3,566 | +0.008 (0.64, 0.64) | - |
-| UPF % food weight | ES-Bacteroides_H | 3,566 | +0.040 (0.016, 0.026) | - |
-| UPF % food weight | ES-Faecalibacterium | 3,566 | -0.088 (1.6e-07, 4.1e-07) | - |
-| UPF % food weight | ES-Akkermansia | 3,566 | -0.096 (9e-09, 4.5e-08) | - |
-| UPF % food weight, no beverages | ES-Phocaeicola_A | 3,565 | +0.001 (0.95, 0.95) | - |
-| UPF % food weight, no beverages | ES-Prevotella | 3,565 | +0.006 (0.74, 0.92) | - |
-| UPF % food weight, no beverages | ES-Bacteroides_H | 3,565 | +0.039 (0.019, 0.031) | - |
-| UPF % food weight, no beverages | ES-Faecalibacterium | 3,565 | -0.077 (4.2e-06, 1e-05) | - |
-| UPF % food weight, no beverages | ES-Akkermansia | 3,565 | -0.088 (1.3e-07, 6.3e-07) | - |
+| UPF % energy | ES-Phocaeicola_A | 3,566 | +0.017 (0.3, 0.3) | -0.0010 (-0.0049 to +0.0029), p = 0.62, q = 0.76 |
+| UPF % energy | ES-Prevotella | 3,566 | -0.021 (0.21, 0.26) | -0.0026 (-0.0076 to +0.0023), p = 0.29, q = 0.49 |
+| UPF % energy | ES-Bacteroides_H | 3,566 | +0.073 (1.3e-05, 2.2e-05) | +0.0077 (+0.0032 to +0.0123), p = 0.00078, q = 0.0039 |
+| UPF % energy | ES-Faecalibacterium | 3,566 | -0.097 (5.7e-09, 2.9e-08) | -0.0046 (-0.0101 to +0.0009), p = 0.1, q = 0.25 |
+| UPF % energy | ES-Akkermansia | 3,566 | -0.076 (5.9e-06, 1.5e-05) | +0.0005 (-0.0027 to +0.0037), p = 0.76, q = 0.76 |
+| UPF % food weight | ES-Phocaeicola_A | 3,566 | -0.012 (0.46, 0.56) | - |
+| UPF % food weight | ES-Prevotella | 3,566 | +0.010 (0.56, 0.56) | - |
+| UPF % food weight | ES-Bacteroides_H | 3,566 | +0.038 (0.025, 0.041) | - |
+| UPF % food weight | ES-Faecalibacterium | 3,566 | -0.085 (4e-07, 9.9e-07) | - |
+| UPF % food weight | ES-Akkermansia | 3,566 | -0.098 (4.5e-09, 2.3e-08) | - |
+| UPF % food weight, no beverages | ES-Phocaeicola_A | 3,565 | -0.005 (0.76, 0.76) | - |
+| UPF % food weight, no beverages | ES-Prevotella | 3,565 | +0.010 (0.55, 0.69) | - |
+| UPF % food weight, no beverages | ES-Bacteroides_H | 3,565 | +0.034 (0.041, 0.069) | - |
+| UPF % food weight, no beverages | ES-Faecalibacterium | 3,565 | -0.072 (1.6e-05, 4.1e-05) | - |
+| UPF % food weight, no beverages | ES-Akkermansia | 3,565 | -0.092 (4.3e-08, 2.2e-07) | - |
 | HEI-2010 total | ES-Phocaeicola_A | 3,566 | -0.004 (0.79, 0.92) | -0.0077 (-0.0127 to -0.0027), p = 0.0025, q = 0.0042 |
 | HEI-2010 total | ES-Prevotella | 3,566 | +0.002 (0.92, 0.92) | +0.0055 (-0.0007 to +0.0117), p = 0.084, q = 0.1 |
 | HEI-2010 total | ES-Bacteroides_H | 3,566 | -0.034 (0.042, 0.07) | -0.0100 (-0.0155 to -0.0044), p = 0.00042, q = 0.001 |
@@ -45,21 +45,21 @@ Read the pooled Spearman against the adjusted slope and the within-protocol tabl
 
 | exposure | signature | V4 rho (p) | V5 rho (p) | mexico-V5 rho (p) |
 |---|---|---|---|---|
-| UPF % energy | ES-Phocaeicola_A | -0.030 (0.16) | +0.017 (0.58) | +0.102 (0.078) |
-| UPF % energy | ES-Prevotella | -0.028 (0.19) | -0.060 (0.057) | +0.012 (0.84) |
-| UPF % energy | ES-Bacteroides_H | +0.037 (0.083) | +0.056 (0.075) | -0.070 (0.23) |
-| UPF % energy | ES-Faecalibacterium | -0.038 (0.074) | -0.013 (0.68) | -0.020 (0.73) |
-| UPF % energy | ES-Akkermansia | -0.017 (0.43) | -0.037 (0.24) | -0.159 (0.0059) |
-| UPF % food weight | ES-Phocaeicola_A | -0.036 (0.091) | -0.004 (0.91) | +0.082 (0.16) |
-| UPF % food weight | ES-Prevotella | -0.025 (0.23) | -0.029 (0.35) | +0.051 (0.38) |
-| UPF % food weight | ES-Bacteroides_H | +0.009 (0.66) | +0.054 (0.083) | -0.083 (0.15) |
-| UPF % food weight | ES-Faecalibacterium | -0.029 (0.16) | -0.019 (0.55) | -0.070 (0.23) |
-| UPF % food weight | ES-Akkermansia | -0.041 (0.053) | -0.008 (0.8) | -0.136 (0.018) |
-| UPF % food weight, no beverages | ES-Phocaeicola_A | -0.023 (0.27) | +0.009 (0.76) | +0.151 (0.009) |
+| UPF % energy | ES-Phocaeicola_A | -0.030 (0.16) | +0.017 (0.58) | +0.091 (0.12) |
+| UPF % energy | ES-Prevotella | -0.028 (0.19) | -0.060 (0.057) | +0.003 (0.96) |
+| UPF % energy | ES-Bacteroides_H | +0.037 (0.083) | +0.056 (0.075) | -0.068 (0.24) |
+| UPF % energy | ES-Faecalibacterium | -0.038 (0.074) | -0.013 (0.68) | -0.001 (0.98) |
+| UPF % energy | ES-Akkermansia | -0.017 (0.43) | -0.037 (0.24) | -0.167 (0.0037) |
+| UPF % food weight | ES-Phocaeicola_A | -0.036 (0.091) | -0.004 (0.91) | +0.065 (0.26) |
+| UPF % food weight | ES-Prevotella | -0.025 (0.23) | -0.029 (0.35) | +0.054 (0.35) |
+| UPF % food weight | ES-Bacteroides_H | +0.009 (0.66) | +0.054 (0.083) | -0.099 (0.087) |
+| UPF % food weight | ES-Faecalibacterium | -0.029 (0.16) | -0.019 (0.55) | -0.054 (0.35) |
+| UPF % food weight | ES-Akkermansia | -0.041 (0.053) | -0.008 (0.8) | -0.142 (0.014) |
+| UPF % food weight, no beverages | ES-Phocaeicola_A | -0.023 (0.27) | +0.009 (0.76) | +0.130 (0.024) |
 | UPF % food weight, no beverages | ES-Prevotella | -0.013 (0.54) | -0.031 (0.33) | -0.016 (0.79) |
-| UPF % food weight, no beverages | ES-Bacteroides_H | +0.026 (0.21) | +0.016 (0.6) | -0.004 (0.95) |
-| UPF % food weight, no beverages | ES-Faecalibacterium | -0.044 (0.036) | +0.004 (0.91) | -0.043 (0.45) |
-| UPF % food weight, no beverages | ES-Akkermansia | -0.035 (0.095) | -0.031 (0.32) | -0.202 (0.00042) |
+| UPF % food weight, no beverages | ES-Bacteroides_H | +0.026 (0.21) | +0.016 (0.6) | -0.022 (0.71) |
+| UPF % food weight, no beverages | ES-Faecalibacterium | -0.044 (0.036) | +0.004 (0.91) | -0.017 (0.77) |
+| UPF % food weight, no beverages | ES-Akkermansia | -0.035 (0.095) | -0.031 (0.32) | -0.201 (0.00045) |
 | HEI-2010 total | ES-Phocaeicola_A | -0.086 (4.2e-05) | +0.010 (0.75) | +0.113 (0.051) |
 | HEI-2010 total | ES-Prevotella | +0.031 (0.14) | +0.060 (0.054) | -0.122 (0.034) |
 | HEI-2010 total | ES-Bacteroides_H | -0.073 (0.00052) | -0.063 (0.043) | +0.148 (0.01) |

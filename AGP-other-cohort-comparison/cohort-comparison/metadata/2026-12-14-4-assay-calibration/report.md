@@ -224,4 +224,3 @@ The agreement and displacement tables measure how far the two assays move the sa
 - /ix1/ddavar/AGP/AGP-other-cohort-comparison/cohort-comparison/metadata/2026-12-14-4-assay-calibration/variable_codebook.md
 - /ix1/ddavar/AGP/AGP-other-cohort-comparison/cohort-comparison/metadata/2026-12-14-4-assay-calibration/variable_codebook.csv
 - /ix1/ddavar/AGP/AGP-other-cohort-comparison/cohort-comparison/metadata/2026-12-14-4-assay-calibration/commands.sh
-

@@ -10,14 +10,14 @@ Distance matrices: steps 19/20/22 are not run in this sensitivity branch, so the
 
 | metric | A: upf_pct_energy R2 (p) | B: upf_q4 R2 (p) | C: hei_total R2 (p) | whole model A R2 (p) |
 |---|---|---|---|---|
-| genus_bray_log2ppm | 0.572% (0.001) | 0.439% (0.001) | 0.619% (0.001) | 8.62% (0.001) |
+| genus_bray_log2ppm | 0.568% (0.001) | 0.445% (0.001) | 0.619% (0.001) | 8.62% (0.001) |
 
 ## Model A_upf_continuous: all marginal terms
 
 | metric | term | df | R2 | F | p |
 |---|---|---|---|---|---|
-| genus_bray_log2ppm | upf_pct_energy | 1 | 0.572% | 22.22 | 0.001 |
-| genus_bray_log2ppm | ffq_protocol | 2 | 0.487% | 9.46 | 0.001 |
+| genus_bray_log2ppm | upf_pct_energy | 1 | 0.568% | 22.09 | 0.001 |
+| genus_bray_log2ppm | ffq_protocol | 2 | 0.485% | 9.42 | 0.001 |
 | genus_bray_log2ppm | year_bin | 9 | 1.292% | 5.58 | 0.001 |
 | genus_bray_log2ppm | bloom_pct | 1 | 0.644% | 25.04 | 0.001 |
 | genus_bray_log2ppm | log10_depth | 1 | 1.710% | 66.46 | 0.001 |
@@ -26,11 +26,11 @@ Distance matrices: steps 19/20/22 are not run in this sensitivity branch, so the
 
 | metric | term | df | R2 | F | p |
 |---|---|---|---|---|---|
-| genus_bray_log2ppm | upf_q4 | 1 | 0.439% | 17.04 | 0.001 |
-| genus_bray_log2ppm | ffq_protocol | 2 | 0.507% | 9.84 | 0.001 |
-| genus_bray_log2ppm | year_bin | 9 | 1.297% | 5.59 | 0.001 |
+| genus_bray_log2ppm | upf_q4 | 1 | 0.445% | 17.27 | 0.001 |
+| genus_bray_log2ppm | ffq_protocol | 2 | 0.504% | 9.77 | 0.001 |
+| genus_bray_log2ppm | year_bin | 9 | 1.294% | 5.58 | 0.001 |
 | genus_bray_log2ppm | bloom_pct | 1 | 0.644% | 24.97 | 0.001 |
-| genus_bray_log2ppm | log10_depth | 1 | 1.705% | 66.17 | 0.001 |
+| genus_bray_log2ppm | log10_depth | 1 | 1.705% | 66.16 | 0.001 |
 
 ## Model C_hei_continuous: all marginal terms
 
@@ -46,8 +46,8 @@ Distance matrices: steps 19/20/22 are not run in this sensitivity branch, so the
 
 | metric | model | df | R2 | F | p |
 |---|---|---|---|---|---|
-| genus_bray_log2ppm | A_upf_continuous | 14 | 8.62% | 23.92 | 0.001 |
-| genus_bray_log2ppm | B_upf_q4_vs_rest | 14 | 8.49% | 23.52 | 0.001 |
+| genus_bray_log2ppm | A_upf_continuous | 14 | 8.62% | 23.91 | 0.001 |
+| genus_bray_log2ppm | B_upf_q4_vs_rest | 14 | 8.49% | 23.54 | 0.001 |
 | genus_bray_log2ppm | C_hei_continuous | 14 | 8.67% | 24.06 | 0.001 |
 
 R2 is the share of the distance variation attributable to the term after the other terms (marginal). The diet terms are compared with the technical covariates in the same model (figure). Nothing here is causal: it is the size of the diet-composition association in respondents after protocol, era, bloom and depth adjustment.
