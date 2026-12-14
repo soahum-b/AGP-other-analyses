@@ -116,13 +116,13 @@ def run(cmd, log):
     return r.stdout
 
 
-def draw_figure(res, metrics, n_used):
+def draw_figure(res, metrics, n_used, panels=False):
     # ---- figure: marginal R2 of every term, one row per distance matrix ----
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     sys.path.insert(0, "../lib")
-    from figio import save_figure   # 2026-12-14: PNG + SVG + PDF per figure
+    from figio import save_figure, panel_figure, save_panel, write_panels_readme, panel_count   # 2026-12-14: PNG + SVG + PDF per figure; panels
     plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "legend.fontsize": 7, "xtick.labelsize": 6, "ytick.labelsize": 7})
     diet = res[(res["by"] == "margin") & (res["term"] == res["diet_term"])].copy()
     tech = res[(res["by"] == "margin") & (res["term"].isin(["ffq_protocol", "year_bin", "bloom_pct", "log10_depth"])) & (res["model"] == "A_upf_continuous")]
@@ -150,6 +150,33 @@ def draw_figure(res, metrics, n_used):
     for sp in ("top", "right"):
         ax.spines[sp].set_visible(False)
     save_figure(fig, os.path.join(OUT_DIR, "permanova_upf_r2"), dpi=200); plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone panel per distance matrix (OUT_DIR/panels/permanova_upf_r2__<metric>); same numbers, same marks
+        for m in metrics:
+            fig, ax = panel_figure((5.6, 3.2))
+            terms = [(model, lab, col, mk, True) for model, (col, mk, lab) in DIET_STYLE.items()] + [(term, f"{term} (model A)", "#7f7f7f", mk, False) for term, mk in TECH_STYLE.items()]
+            yy = np.arange(len(terms))[::-1]
+            vals = []
+            for yi, (key, lab, col, mk, is_diet) in zip(yy, terms):
+                if is_diet:
+                    r = diet[(diet["metric"] == m) & (diet["model"] == key)].iloc[0]
+                else:
+                    r = tech[(tech["metric"] == m) & (tech["term"] == key)].iloc[0]
+                vals.append(100 * r["R2"])
+                ax.plot([0, 100 * r["R2"]], [yi, yi], color=col, lw=0.8, alpha=0.6)
+                ax.plot(100 * r["R2"], yi, mk, color=col, mfc=col if is_diet else "none", ms=6, mew=0.9, ls="none")
+                ax.text(100 * r["R2"] + 0.012 * xspan, yi, f"{100 * r['R2']:.2f}%" + ("" if r["p"] < 0.05 else f" (p = {r['p']:.2f})"), fontsize=6, color=col, va="center", ha="left")
+            ax.set_yticks(yy); ax.set_yticklabels([lab for _, lab, *_ in terms])
+            ax.set_xlim(0, max(vals) * 1.35 if max(vals) > 0 else 1); ax.axvline(0, color="k", lw=0.5)
+            ax.set_xlabel("marginal R2 (% of distance variation), adonis2 by = margin, 999 permutations")
+            mlab = m.replace("_", " ").replace("genus bray log2ppm", "Bray-Curtis, genus log2 ppm")
+            dm = diet[diet["metric"] == m]
+            ax.set_title(f"{mlab}: diet terms explain {100 * dm['R2'].min():.2f}-{100 * dm['R2'].max():.2f}% of community distance after adjustment\n"
+                         f"filled = diet term (its own model), open grey = technical covariate (model A); {n_used:,} respondents, {COHORT} cohort", loc="left")
+            for sp in ("top", "right"):
+                ax.spines[sp].set_visible(False)
+            save_panel(fig, OUT_DIR, "permanova_upf_r2", m)
+        readme = write_panels_readme(OUT_DIR, STEP)
+        print(f"panels: {panel_count(OUT_DIR)} written under {os.path.dirname(readme)}")
     return diet
 
 
@@ -158,9 +185,9 @@ def main():
         if not os.path.exists(p):
             sys.exit(f"{p} not found")
     os.makedirs(OUT_DIR, exist_ok=True)
-    if "--figures-only" in sys.argv[1:]:   # 2026-12-14: redraw permanova_upf_r2 (png/svg/pdf) from the saved table; nothing else touched
+    if "--figures-only" in sys.argv[1:] or "--panels" in sys.argv[1:]:   # 2026-12-14: redraw permanova_upf_r2 (png/svg/pdf) from the saved table; nothing else touched; --panels adds one figure per metric under panels/
         res = pd.read_csv(os.path.join(OUT_DIR, "permanova_upf_all.csv"))
-        draw_figure(res, list(dict.fromkeys(res["metric"])), int(res["n_samples"].iloc[0]))
+        draw_figure(res, list(dict.fromkeys(res["metric"])), int(res["n_samples"].iloc[0]), panels="--panels" in sys.argv[1:])
         print(f"--figures-only: redrew permanova_upf_r2 as png/svg/pdf from {OUT_DIR}/permanova_upf_all.csv; PERMANOVA tables, codebook and report untouched")
         return
     report_only = "--report-only" in sys.argv[1:]
@@ -219,7 +246,7 @@ def main():
     n_used = int(res["n_samples"].iloc[0])
 
     metrics = list(sources)
-    diet = draw_figure(res, metrics, n_used)
+    diet = draw_figure(res, metrics, n_used, panels=True)   # a full run writes the per-metric panels too (2026-12-14)
 
     # ---- codebook for model_input.csv ----
     prot = mi["ffq_protocol"].value_counts(); yb = mi["year_bin"].value_counts().sort_index(); q4 = mi["upf_q4"].value_counts()

@@ -34,7 +34,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 sys.path.insert(0, "../lib")
-from figio import save_figure  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure)
+from figio import save_figure, panel_figure, save_panel, write_panels_readme, panel_count  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure; panels)
 import numpy as np
 import pandas as pd
 from scipy.stats import kruskal, chi2_contingency
@@ -85,7 +85,9 @@ def scatter(ax, x, y, labels, palette, title, order=None, label_medians=True):
 
 
 def main():
-    figures_only = "--figures-only" in sys.argv[1:]   # 2026-12-14: redraw the three figures (png/svg/pdf) only; tables and report untouched
+    panels = "--panels" in sys.argv[1:]   # 2026-12-14: also write every panel as a stand-alone figure under OUT_DIR/panels/ (implies --figures-only)
+    figures_only = "--figures-only" in sys.argv[1:] or panels   # 2026-12-14: redraw the three figures (png/svg/pdf) only; tables and report untouched
+    draw_panels = panels or not figures_only   # a full run writes the panels too; plain --figures-only redraws the combined figures only
     for p in (COORDS, ASSIGN, META):
         if not os.path.exists(p):
             sys.exit(f"{p} not found - run steps 25 and 26 first")
@@ -161,6 +163,53 @@ def main():
     axes[0].legend(frameon=False, markerscale=6, loc="lower left", fontsize=6)
     fig.tight_layout()
     f3 = os.path.join(OUT_DIR, "tumap_upf_weight.png"); save_figure(fig, f3[:-4], dpi=200); plt.close(fig)
+
+    # ---- 2026-12-14: the same panels one by one (OUT_DIR/panels/<combined>__<panel>.{png,svg,pdf}); nothing recomputed ----
+    if draw_panels:
+        n_all = len(df)
+
+        def continuous_panel(ax, fig_, vcol, label, vmax, title):
+            ax.scatter(x, y, s=1.2, c="#e6e6e6", linewidths=0, rasterized=True)
+            m_ = df[vcol].notna()
+            sc_ = ax.scatter(x[m_], y[m_], s=3, c=df.loc[m_, vcol], cmap="viridis", vmin=0, vmax=vmax, linewidths=0, rasterized=True)
+            cb_ = fig_.colorbar(sc_, ax=ax, fraction=0.04, pad=0.02); cb_.set_label(f"{label} (capped at {vmax})")
+            ax.set_title(title, loc="left"); ax.set_xticks([]); ax.set_yticks([])
+            for sp in ax.spines.values():
+                sp.set_visible(False)
+
+        for k in kk:   # tumap_components_by_K: one panel per K
+            fig, ax = panel_figure((4.6, 4.4))
+            scatter(ax, x, y, df[f"K{k}"], PALETTE, f"DMM components at K = {k} on the t-UMAP of log2 genus ppm\nAGP, n = {n_all:,}; labels at component medians")
+            ax.legend(frameon=False, markerscale=6, fontsize=6, loc="lower left", title="component (n)", title_fontsize=6)
+            save_panel(fig, OUT_DIR, "tumap_components_by_K", f"K{k}")
+        # tumap_phenograph_upf_hei
+        fig, ax = panel_figure((4.6, 4.4))
+        scatter(ax, x, y, df["phenograph"].astype(str), PALETTE, f"Phenograph clusters (k = 30) on the t-UMAP\nAGP, n = {n_all:,}; labels at cluster medians")
+        save_panel(fig, OUT_DIR, "tumap_phenograph_upf_hei", "phenograph")
+        fig, ax = panel_figure((4.6, 4.4))
+        scatter(ax, x, y, df["upf_quartile"].fillna(""), QUART, f"UPF % energy quartile (within FFQ protocol) on the t-UMAP\nFFQ respondents n = {int(has.sum()):,}; grey = no FFQ", order=["Q1", "Q2", "Q3", "Q4"], label_medians=False)
+        ax.legend(frameon=False, markerscale=6, loc="lower left", fontsize=6, title="UPF quartile (n)", title_fontsize=6)
+        save_panel(fig, OUT_DIR, "tumap_phenograph_upf_hei", "upf_energy_quartile")
+        fig, ax = panel_figure((4.6, 4.4))
+        scatter(ax, x, y, df["hei_quartile"].fillna(""), QUART, f"HEI-2010 quartile on the t-UMAP\nrespondents n = {int(hh.sum()):,}; grey = no FFQ", order=["Q1", "Q2", "Q3", "Q4"], label_medians=False)
+        ax.legend(frameon=False, markerscale=6, loc="lower left", fontsize=6, title="HEI quartile (n)", title_fontsize=6)
+        save_panel(fig, OUT_DIR, "tumap_phenograph_upf_hei", "hei_quartile")
+        fig, ax = panel_figure((5.0, 4.4))
+        continuous_panel(ax, fig, "upf", "UPF, % energy", 60, f"UPF % energy, continuous, on the t-UMAP\nrespondents n = {int(df['upf'].notna().sum()):,}; grey = no FFQ")
+        save_panel(fig, OUT_DIR, "tumap_phenograph_upf_hei", "upf_energy_continuous")
+        # tumap_upf_weight
+        for name, label, vmax in [("weight", "UPF, % of food weight", 20), ("weight_excl_beverages", "UPF, % of food weight excl. beverages", 40)]:
+            qcol, vcol = f"upfq_{name}", f"upf_{name}"
+            hq = df[qcol] != ""
+            fig, ax = panel_figure((4.6, 4.4))
+            scatter(ax, x, y, df[qcol], QUART, f"{label}: quartile (within FFQ protocol) on the t-UMAP\nrespondents n = {int(hq.sum()):,}; grey = no FFQ", order=["Q1", "Q2", "Q3", "Q4"], label_medians=False)
+            ax.legend(frameon=False, markerscale=6, loc="lower left", fontsize=6, title="quartile (n)", title_fontsize=6)
+            save_panel(fig, OUT_DIR, "tumap_upf_weight", f"{name}_quartile")
+            fig, ax = panel_figure((5.0, 4.4))
+            continuous_panel(ax, fig, vcol, label, vmax, f"{label}, continuous, on the t-UMAP\nrespondents n = {int(df[vcol].notna().sum()):,}; grey = no FFQ")
+            save_panel(fig, OUT_DIR, "tumap_upf_weight", f"{name}_continuous")
+        readme = write_panels_readme(OUT_DIR, STEP)
+        print(f"panels: {panel_count(OUT_DIR)} written under {os.path.dirname(readme)}")
 
     if figures_only:
         print(f"--figures-only: redrew {os.path.basename(f1)}, {os.path.basename(f2)}, {os.path.basename(f3)} as png/svg/pdf in {OUT_DIR}; tables and report untouched")

@@ -57,7 +57,7 @@ import matplotlib.pyplot as plt
 STEP = os.path.basename(os.getcwd())
 sys.path.insert(0, "../lib")
 from codebook.main import write_variable_codebook  # noqa: E402
-from figio import save_figure  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure)
+from figio import save_figure, panel_figure, save_panel, write_panels_readme, panel_count  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure; panels)
 
 OUT = f"../../metadata/{STEP}"
 STEP1 = "../../metadata/2026-12-14-1-assign-to-agp-reference"
@@ -131,7 +131,7 @@ def build_groupings(A, shares):
     return G
 
 
-def draw_figures(cohorts, lab, shares, per, meta, G):
+def draw_figures(cohorts, lab, shares, per, meta, G, panels=False):
     # ---- forest plots ----
     def forest(ax, g_per, g_meta, title, xlab="odds ratio of response (log scale)"):
         items = []
@@ -183,6 +183,16 @@ def draw_figures(cohorts, lab, shares, per, meta, G):
         fig.suptitle(f"Responder odds by AGP DMM component, {ref} fit, K = {K}; all labelled patients, one earliest stool each", x=0.01, ha="left", fontsize=8)
         fig.tight_layout(rect=(0, 0, 1, 0.97))
         save_figure(fig, f"{OUT}/fig_forest_components_{ref}_K{K}", dpi=300); plt.close(fig)
+        if panels:   # 2026-12-14: one stand-alone forest per component (OUT/panels/fig_forest_components_<ref>_K<K>__<component>)
+            for gid in ids:
+                c = gid.split("_")[-1]
+                s29 = shares[(shares["reference"] == ref) & (shares["K"] == K) & (shares["component"] == c)].iloc[0]
+                tag = f" [{s29['step29_direction_bh']}]" if ref == "primary" and s29["step29_direction_bh"] not in ("", "n.s.") and isinstance(s29["step29_direction_bh"], str) else ""
+                tag += f" [{s29['upf_label_noabx_K10']}]" if ref == "noabx" and K == 10 and isinstance(s29["upf_label_noabx_K10"], str) and s29["upf_label_noabx_K10"] != "neutral" else ""
+                fig, ax = panel_figure((5.4, 2.6))
+                forest(ax, per[(per["grouping"] == gid) & (per["set"] == "all_labelled")], meta[(meta["grouping"] == gid) & (meta["set"] == "all_labelled")],
+                       f"Responder odds in AGP DMM component {c}{tag} vs the rest ({ref} fit, K = {K})\nall labelled patients, one earliest stool each; R/n in vs out; square size ~ n; diamond = DL pooled")
+                save_panel(fig, OUT, f"fig_forest_components_{ref}_K{K}", c)
 
     upf_ids = ["step29_K2", "step29_K4", "step29_K10", "upf_pole_noabx", "upf_pole_jsd_noabx", "upf_pole_primary"]  # the _bh and hard-label groupings are empty/one-sided in every cohort (table only)
     fig, axes = plt.subplots(int(np.ceil(len(upf_ids) / 2)), 2, figsize=(10.4, 1.75 * int(np.ceil(len(upf_ids) / 2)) + 0.6), squeeze=False)
@@ -195,6 +205,16 @@ def draw_figures(cohorts, lab, shares, per, meta, G):
     fig.suptitle("Is response enriched in UPF-depleted / UPF-low-like communities? OR > 1 = yes; all labelled patients", x=0.01, ha="left", fontsize=8)
     fig.tight_layout(rect=(0, 0, 1, 0.97))
     save_figure(fig, f"{OUT}/fig_forest_upf_groupings", dpi=300); plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone forest per UPF grouping (OUT/panels/fig_forest_upf_groupings__<grouping>)
+        for gid in upf_ids:
+            fam, lin, lout, _ = G[gid]
+            fig, ax = panel_figure((5.4, 2.6))
+            forest(ax, per[(per["grouping"] == gid) & (per["set"] == "all_labelled")], meta[(meta["grouping"] == gid) & (meta["set"] == "all_labelled")],
+                   f"Is response enriched in UPF-depleted / UPF-low-like communities? {lin} vs {lout}\nOR > 1 = yes; all labelled patients, one earliest stool each; square size ~ n; diamond = DL pooled",
+                   xlab="odds ratio of response, UPF-depleted/low-like vs enriched/high-like (log scale)")
+            save_panel(fig, OUT, "fig_forest_upf_groupings", gid)
+        readme = write_panels_readme(OUT, STEP)
+        print(f"panels: {panel_count(OUT)} written under {os.path.dirname(readme)}")
 
 
 def main():
@@ -212,8 +232,8 @@ def main():
     G = build_groupings(lab, shares)
     for gid in G:
         G[gid] = G[gid][:3] + (pd.Series(G[gid][3], index=lab.index),)
-    if "--figures-only" in sys.argv[1:]:   # 2026-12-14: redraw the forest plots (png/svg/pdf) from the saved tables; statistics and report untouched
-        draw_figures(cohorts, lab, shares, pd.read_csv(f"{OUT}/or_per_cohort.csv"), pd.read_csv(f"{OUT}/meta_random_effects.csv"), G)
+    if "--figures-only" in sys.argv[1:] or "--panels" in sys.argv[1:]:   # 2026-12-14: redraw the forest plots (png/svg/pdf) from the saved tables; statistics and report untouched; --panels adds the single panels
+        draw_figures(cohorts, lab, shares, pd.read_csv(f"{OUT}/or_per_cohort.csv"), pd.read_csv(f"{OUT}/meta_random_effects.csv"), G, panels="--panels" in sys.argv[1:])
         print(f"--figures-only: redrew the five forest figures as png/svg/pdf in {OUT}; tables and report untouched"); return
 
     # ---- per cohort 2 x 2 and OR ----
@@ -321,7 +341,7 @@ def main():
     cox = pd.DataFrame(crow)
     cox.to_csv(f"{OUT}/pfs_cox.csv", index=False)
 
-    draw_figures(cohorts, lab, shares, per, meta, G)
+    draw_figures(cohorts, lab, shares, per, meta, G, panels=True)   # a full run writes the panels too (2026-12-14)
 
     # ---- report ----
     L = ["# Cohort comparison step 2 - response by AGP microbiotype", ""]

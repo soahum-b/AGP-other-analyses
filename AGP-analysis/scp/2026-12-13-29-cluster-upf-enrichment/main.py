@@ -53,7 +53,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 sys.path.insert(0, "../lib")
-from figio import save_figure  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure)
+from figio import save_figure, panel_figure, save_panel, write_panels_readme, panel_count  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure; panels)
 import numpy as np
 import pandas as pd
 from scipy.stats import chi2, chi2_contingency, fisher_exact, norm
@@ -242,7 +242,9 @@ def load_saved_tables():
 
 
 def main():
-    figures_only = "--figures-only" in sys.argv[1:]
+    panels = "--panels" in sys.argv[1:]   # 2026-12-14: also write every panel as a stand-alone figure under OUT_DIR/panels/ (implies --figures-only)
+    figures_only = "--figures-only" in sys.argv[1:] or panels
+    draw_panels = panels or not figures_only   # a full run writes the panels too; plain --figures-only redraws the combined figures only
     for p in (META, ASSIGN, COORDS):
         if not os.path.exists(p):
             sys.exit(f"{p} not found - run steps 25 and 26 first")
@@ -297,6 +299,20 @@ def main():
 
     # forest plots
     plt.rcParams.update({"font.size": 7})
+
+    def pretty(p):
+        return p.replace("dmm_", "DMM ").replace("phenograph", "Phenograph")
+
+    def forest_panel(comb, cname, clabel, p, suffix=""):
+        """2026-12-14: one forest (one clustering x one contrast) as a stand-alone figure under OUT_DIR/panels/<comb>__<p><suffix>."""
+        res = per[(per["clustering"] == p) & (per["contrast"] == cname)]
+        g = glob[(glob["clustering"] == p) & (glob["contrast"] == cname)].iloc[0]
+        fig, ax = panel_figure((7.4, max(2.4, 0.28 * len(res) + 1.3)))
+        forest(ax, res, g["baseline_q4_share"],
+               f"{clabel} Q4 vs Q1 (quartiles within FFQ protocol), {pretty(p)}: chi-square {g['chi2']:.1f}, df {int(g['df'])}, p = {g['p']:.2g}, V = {g['cramers_v']:.3f}\n"
+               f"{contrast_header(glob, cname, [p])} (dashed); red / blue = q_BH < {ALPHA} and CMH-on-protocol p < {ALPHA} (enriched / depleted); grey = n < {MIN_N}")
+        save_panel(fig, OUT_DIR, comb, p + suffix)
+
     for cname, (col, clabel) in CONTRASTS.items():
         panels = [p for p in FOREST_PANELS if ((per["clustering"] == p) & (per["contrast"] == cname)).any()]
         if not panels:
@@ -313,6 +329,9 @@ def main():
         fig.suptitle(f"{clabel} Q4 vs Q1, quartiles within FFQ protocol ({contrast_header(glob, cname, panels)}, dashed).\n"
                      f"Red / blue = q_BH < {ALPHA} and CMH-on-protocol p < {ALPHA} (enriched / depleted); grey = n < {MIN_N}", fontsize=7, x=0.01, ha="left")
         save_figure(fig, os.path.join(OUT_DIR, f"forest_{cname}"), dpi=200); plt.close(fig)
+        if draw_panels:
+            for p in panels:
+                forest_panel(f"forest_{cname}", cname, clabel, p)
 
     # forest plots, every clustering (K = 2..10 then Phenograph), one tall figure per contrast
     for cname, (col, clabel) in CONTRASTS.items():
@@ -331,42 +350,58 @@ def main():
         fig.suptitle(f"{clabel} Q4 vs Q1 ({contrast_header(glob, cname, panels)}), every clustering from K = 2 to Phenograph.\n"
                      f"Red / blue = q_BH < {ALPHA} and CMH-on-protocol p < {ALPHA}; grey = n < {MIN_N}", fontsize=7, x=0.01, ha="left")
         save_figure(fig, os.path.join(OUT_DIR, f"forest_{cname}_allK"), dpi=200); plt.close(fig)
+        if draw_panels:
+            for p in panels:
+                forest_panel(f"forest_{cname}_allK", cname, clabel, p)
 
     # the result on the embedding: whole clusters coloured (every sample of an enriched cluster, Q1 and Q4 members alike),
     # as in the earlier enterotype figure - the finding is about a cluster's composition, not about diet-pure regions
     coords = pd.read_csv(COORDS, dtype={"sample_name": str})[["sample_name", "tumap1", "tumap2"]]
     emb = df.merge(coords, on="sample_name", how="inner")
+
+    def enriched_map_panel(ax, pn, cname):
+        """One clustering of one contrast on the t-UMAP: surviving clusters coloured whole (the former inline loop body, 2026-12-14)."""
+        res = per[(per["clustering"] == pn) & (per["contrast"] == cname)]
+        g = glob[(glob["clustering"] == pn) & (glob["contrast"] == cname)].iloc[0]
+        surv = res[(res["q_bh"] < ALPHA) & (res["cmh_p_ffq_protocol"] < ALPHA) & (res["n"] >= MIN_N)]
+        lab = emb[clusterings[pn]].astype(str)
+        ax.scatter(emb["tumap1"], emb["tumap2"], s=1.2, c="#d9d9d9", linewidths=0, rasterized=True)
+        lines = []
+        for r_ in surv.sort_values("odds_ratio", ascending=False).itertuples():
+            m = (lab == str(r_.cluster)).to_numpy()
+            colr = "#b2182b" if r_.odds_ratio > 1 else "#2166ac"
+            ax.scatter(emb.loc[m, "tumap1"], emb.loc[m, "tumap2"], s=1.6, c=colr, linewidths=0, rasterized=True)
+            cx, cy = emb.loc[m, "tumap1"].median(), emb.loc[m, "tumap2"].median()
+            ax.text(cx, cy, str(r_.cluster), fontsize=7, fontweight="bold", ha="center", va="center",
+                    bbox=dict(boxstyle="round,pad=0.15", fc="white", ec=colr, lw=0.6, alpha=0.9))
+            lines.append(f"{r_.cluster}: n = {int(m.sum()):,}; Q4 {100 * r_.q4_share:.1f}% / Q1 {100 * r_.q1_share:.1f}%; OR {r_.odds_ratio:.2f}, q = {r_.q_bh:.1e}")
+        ax.set_title(f"{pn.replace('dmm_', 'DMM ').replace('phenograph', 'Phenograph')} - chi-square p = {g['p']:.1e}, V = {g['cramers_v']:.2f}", fontsize=7.5, loc="left")
+        ax.text(0.01, 0.01, "\n".join(lines) if lines else "no cluster survives", transform=ax.transAxes, fontsize=6, va="bottom", ha="left")
+        ax.set_xticks([]); ax.set_yticks([]); ax.set_xlabel("t-UMAP 1", fontsize=7); ax.set_ylabel("t-UMAP 2", fontsize=7)
+        x0, x1 = emb["tumap1"].quantile([0.001, 0.999]); y0, y1 = emb["tumap2"].quantile([0.001, 0.999])
+        ax.set_xlim(x0 - 0.05 * (x1 - x0), x1 + 0.05 * (x1 - x0)); ax.set_ylim(y0 - 0.25 * (y1 - y0), y1 + 0.08 * (y1 - y0))
+        for sp in ax.spines.values():
+            sp.set_linewidth(0.6)
+
     for cname, (col, clabel) in CONTRASTS.items():
         panels = [p for p in FOREST_PANELS if ((per["clustering"] == p) & (per["contrast"] == cname)).any()]
         if not panels:
             continue
         fig, axes = plt.subplots(1, len(panels), figsize=(3.4 * len(panels), 3.2), constrained_layout=True)
         for ax, pn in zip(np.atleast_1d(axes), panels):
-            res = per[(per["clustering"] == pn) & (per["contrast"] == cname)]
-            g = glob[(glob["clustering"] == pn) & (glob["contrast"] == cname)].iloc[0]
-            surv = res[(res["q_bh"] < ALPHA) & (res["cmh_p_ffq_protocol"] < ALPHA) & (res["n"] >= MIN_N)]
-            lab = emb[clusterings[pn]].astype(str)
-            ax.scatter(emb["tumap1"], emb["tumap2"], s=1.2, c="#d9d9d9", linewidths=0, rasterized=True)
-            lines = []
-            for r_ in surv.sort_values("odds_ratio", ascending=False).itertuples():
-                m = (lab == str(r_.cluster)).to_numpy()
-                colr = "#b2182b" if r_.odds_ratio > 1 else "#2166ac"
-                ax.scatter(emb.loc[m, "tumap1"], emb.loc[m, "tumap2"], s=1.6, c=colr, linewidths=0, rasterized=True)
-                cx, cy = emb.loc[m, "tumap1"].median(), emb.loc[m, "tumap2"].median()
-                ax.text(cx, cy, str(r_.cluster), fontsize=7, fontweight="bold", ha="center", va="center",
-                        bbox=dict(boxstyle="round,pad=0.15", fc="white", ec=colr, lw=0.6, alpha=0.9))
-                lines.append(f"{r_.cluster}: n = {int(m.sum()):,}; Q4 {100 * r_.q4_share:.1f}% / Q1 {100 * r_.q1_share:.1f}%; OR {r_.odds_ratio:.2f}, q = {r_.q_bh:.1e}")
-            ax.set_title(f"{pn.replace('dmm_', 'DMM ').replace('phenograph', 'Phenograph')} - chi-square p = {g['p']:.1e}, V = {g['cramers_v']:.2f}", fontsize=7.5, loc="left")
-            ax.text(0.01, 0.01, "\n".join(lines) if lines else "no cluster survives", transform=ax.transAxes, fontsize=6, va="bottom", ha="left")
-            ax.set_xticks([]); ax.set_yticks([]); ax.set_xlabel("t-UMAP 1", fontsize=7); ax.set_ylabel("t-UMAP 2", fontsize=7)
-            x0, x1 = emb["tumap1"].quantile([0.001, 0.999]); y0, y1 = emb["tumap2"].quantile([0.001, 0.999])
-            ax.set_xlim(x0 - 0.05 * (x1 - x0), x1 + 0.05 * (x1 - x0)); ax.set_ylim(y0 - 0.25 * (y1 - y0), y1 + 0.08 * (y1 - y0))
-            for sp in ax.spines.values():
-                sp.set_linewidth(0.6)
+            enriched_map_panel(ax, pn, cname)
         fig.suptitle(f"{clabel}: clusters enriched (red) or depleted (blue) for Q4 vs Q1 (q_BH < {ALPHA}, CMH-on-protocol p < {ALPHA}) on the step-26 t-UMAP, "
                      f"n = {len(emb):,} samples on the map.\nWhole clusters are coloured, Q1 and Q4 members alike; contrast set {contrast_header(glob, cname, panels)}.",
                      fontsize=7, x=0.01, ha="left")
         save_figure(fig, os.path.join(OUT_DIR, f"tumap_enriched_clusters_{cname}"), dpi=200); plt.close(fig)
+        if draw_panels:
+            for pn in panels:
+                fig, ax = panel_figure((4.6, 4.4))
+                enriched_map_panel(ax, pn, cname)
+                ax.set_title(f"{clabel} Q4 vs Q1, {pretty(pn)}: clusters enriched (red) or depleted (blue), whole clusters coloured\n"
+                             f"chi-square p = {glob[(glob['clustering'] == pn) & (glob['contrast'] == cname)].iloc[0]['p']:.1e}; q_BH < {ALPHA} and CMH-on-protocol p < {ALPHA}; "
+                             f"{contrast_header(glob, cname, [pn])}; n = {len(emb):,} on the map", fontsize=7, loc="left")
+                save_panel(fig, OUT_DIR, f"tumap_enriched_clusters_{cname}", pn)
 
     # forest + map side by side for every clustering (one row per K, then Phenograph)
     def map_panel(ax, pn, cname, res, g, label_size=6):
@@ -428,6 +463,25 @@ def main():
                      f"Red / blue = q_BH < {ALPHA} and CMH-on-protocol p < {ALPHA} (enriched / depleted); grey = n < {MIN_N} in the forest, not surviving on the map",
                      fontsize=7, x=0.01, ha="left")
         save_figure(fig, os.path.join(OUT_DIR, f"forest_tumap_{cname}_allK"), dpi=200); plt.close(fig)
+        if draw_panels:   # 2026-12-14: forest, surviving-clusters map and labelled map of every clustering as stand-alone figures
+            comb = f"forest_tumap_{cname}_allK"
+            for pn in panels:
+                res = per[(per["clustering"] == pn) & (per["contrast"] == cname)]
+                g = glob[(glob["clustering"] == pn) & (glob["contrast"] == cname)].iloc[0]
+                n_surv = int(((res["q_bh"] < ALPHA) & (res["cmh_p_ffq_protocol"] < ALPHA) & (res["n"] >= MIN_N)).sum())
+                forest_panel(comb, cname, clabel, pn, suffix="_forest")
+                fig, ax = panel_figure((4.6, 4.4))
+                map_panel(ax, pn, cname, res, g, label_size=7)
+                ax.set_title(f"{clabel} Q4 vs Q1, {pretty(pn)}: {n_surv} of {len(res)} clusters survive (q_BH < {ALPHA}, CMH-on-protocol p < {ALPHA})\n"
+                             f"whole clusters coloured, red = enriched, blue = depleted; grey = not surviving; n = {len(emb):,} samples on the step-26 t-UMAP", fontsize=7, loc="left")
+                ax.set_xlabel("t-UMAP 1", fontsize=7); ax.set_ylabel("t-UMAP 2", fontsize=7)
+                save_panel(fig, OUT_DIR, comb, pn + "_surviving_map")
+                fig, ax = panel_figure((4.6, 4.4))
+                all_clusters_panel(ax, pn, label_size=7)
+                ax.set_title(f"{pretty(pn)}: all {len(res)} clusters of this solution on the step-26 t-UMAP, labelled at their medians\n"
+                             f"(clusters with n >= {MIN_N} contrast samples labelled; n = {len(emb):,} samples; {clabel} contrast)", fontsize=7, loc="left")
+                ax.set_xlabel("t-UMAP 1", fontsize=7); ax.set_ylabel("t-UMAP 2", fontsize=7)
+                save_panel(fig, OUT_DIR, comb, pn + "_all_clusters_map")
 
     # summary across K
     fig, axes = plt.subplots(1, 3, figsize=(9.5, 3.0), constrained_layout=True)
@@ -449,6 +503,34 @@ def main():
     axes[0].legend(fontsize=6, frameon=False)
     fig.suptitle("Less to more microbiotypes: DMM K = 2..10 and Phenograph (PG) against the diet extremes", fontsize=8)
     save_figure(fig, os.path.join(OUT_DIR, "enrichment_by_K"), dpi=200); plt.close(fig)
+    if draw_panels:   # 2026-12-14: the three summary panels one by one
+        for pname, ttl in [("cramers_v", "Cluster x diet-extreme association (Cramer's V) by clustering\nDMM K = 2..10 and Phenograph (PG); one line per contrast"),
+                           ("odds_ratio_extremes", f"Most extreme per-cluster odds ratios (Q4 vs Q1) by clustering\nclusters with n >= {MIN_N}; up-triangle = max, down-triangle = min"),
+                           ("surviving_clusters", f"Clusters surviving q_BH < {ALPHA} and CMH-on-protocol p < {ALPHA}, by clustering\none line per contrast")]:
+            fig, ax = panel_figure((4.8, 3.4))
+            for cname, (col, clabel) in CONTRASTS.items():
+                g = glob[glob["contrast"] == cname].set_index("clustering").reindex(order)
+                if pname == "cramers_v":
+                    ax.plot(xs, g["cramers_v"], "o-", ms=3.5, lw=1, label=clabel)
+                elif pname == "odds_ratio_extremes":
+                    ax.plot(xs, g["max_or_informative"], "^-", ms=3.5, lw=1, label=f"{clabel} max")
+                    ax.plot(xs, g["min_or_informative"], "v--", ms=3.5, lw=1, color=ax.lines[-1].get_color(), label=f"{clabel} min")
+                else:
+                    ax.plot(xs, g["n_surviving_protocol_cmh"], "s-", ms=3.5, lw=1, label=clabel)
+            if pname == "cramers_v":
+                ax.set_ylabel("Cramer's V (cluster x Q1/Q4)")
+            elif pname == "odds_ratio_extremes":
+                ax.set_ylabel("odds ratio, Q4 vs Q1 (clusters with n >= %d)" % MIN_N); ax.axhline(1, color="k", lw=0.6); ax.set_yscale("log")
+            else:
+                ax.set_ylabel("clusters with q_BH < %.2f and CMH p < %.2f" % (ALPHA, ALPHA))
+            ax.set_xticks(xs); ax.set_xticklabels(labels, fontsize=6); ax.tick_params(axis="y", labelsize=6); ax.set_xlabel("clustering")
+            for s in ("top", "right"):
+                ax.spines[s].set_visible(False)
+            ax.legend(fontsize=6, frameon=False, ncol=2 if pname == "odds_ratio_extremes" else 1)
+            ax.set_title(ttl, fontsize=8, loc="left")
+            save_panel(fig, OUT_DIR, "enrichment_by_K", pname)
+        readme = write_panels_readme(OUT_DIR, STEP)
+        print(f"panels: {panel_count(OUT_DIR)} written under {os.path.dirname(readme)}")
 
     # report (skipped under --figures-only: nothing in it changes)
     if figures_only:

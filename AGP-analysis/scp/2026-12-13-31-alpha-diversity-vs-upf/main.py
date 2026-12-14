@@ -30,7 +30,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 sys.path.insert(0, "../lib")
-from figio import save_figure  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure)
+from figio import save_figure, panel_figure, save_panel, write_panels_readme, panel_count  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure; panels)
 import numpy as np
 import pandas as pd
 import statsmodels.formula.api as smf
@@ -80,11 +80,11 @@ def fit(df, alpha, exposure, pooled):
     return out
 
 
-def draw_figures(resp, protocols, res):
+def draw_figures(resp, protocols, res, panels=False):
     # ---- figure 1: alpha vs UPF % energy, 4 panels, points by protocol, adjusted pooled slope drawn at covariate means ----
     plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "legend.fontsize": 7, "xtick.labelsize": 6, "ytick.labelsize": 6})
-    fig, axes = plt.subplots(2, 2, figsize=(8.0, 6.4), constrained_layout=True)
-    for ax, (a, alab) in zip(axes.ravel(), ALPHA.items()):
+
+    def scatter_panel(ax, a, alab):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
         d = resp.dropna(subset=[a, "upf_pct_energy"])
         for p in protocols:
             m = d["ffq_protocol"] == p
@@ -101,16 +101,27 @@ def draw_figures(resp, protocols, res):
         ax.set_xlabel("UPF, % of energy (NOVA 4)"); ax.set_ylabel(alab + " (1,250 reads)"); ax.margins(0.04)
         for s in ("top", "right"):
             ax.spines[s].set_visible(False)
+
+    fig, axes = plt.subplots(2, 2, figsize=(8.0, 6.4), constrained_layout=True)
+    for ax, (a, alab) in zip(axes.ravel(), ALPHA.items()):
+        scatter_panel(ax, a, alab)
     axes[0, 0].legend(fontsize=7, frameon=False, markerscale=2.5, title="FFQ protocol (line = adjusted slope)", title_fontsize=7)
     for i, ax in enumerate(axes.ravel()):
         ax.text(-0.14, 1.08, "abcd"[i], transform=ax.transAxes, fontsize=10, fontweight="bold", va="bottom", ha="left")
     save_figure(fig, os.path.join(OUT_DIR, "alpha_vs_upf"), dpi=200); plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone figure per alpha metric (OUT_DIR/panels/alpha_vs_upf__<metric>)
+        for a, alab in ALPHA.items():
+            fig, ax = panel_figure((4.4, 3.6))
+            scatter_panel(ax, a, alab)
+            ax.set_title(ax.get_title(loc="left") + f"; {COHORT} cohort", fontsize=8, loc="left")
+            ax.legend(fontsize=7, frameon=False, markerscale=2.5, title="FFQ protocol (line = adjusted slope)", title_fontsize=7)
+            save_panel(fig, OUT_DIR, "alpha_vs_upf", a.replace("_d1250", ""))
 
     # ---- figure 2: heat map of standardised adjusted betas ----
     strata = protocols + ["pooled"]
-    fig, axes = plt.subplots(1, len(EXPOSURES), figsize=(2.3 * len(EXPOSURES) + 0.8, 2.6), constrained_layout=True, sharey=True)
     vmax = float(res["std_beta"].abs().max()) or 0.1
-    for ax, (e, elab) in zip(np.atleast_1d(axes), EXPOSURES.items()):
+
+    def heat_panel(ax, e, elab):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
         mat = res[res["exposure"] == e].pivot(index="alpha_label", columns="stratum", values="std_beta").reindex(index=list(ALPHA.values()), columns=strata)
         pm = res[res["exposure"] == e].pivot(index="alpha_label", columns="stratum", values="slope_q_bh").reindex(index=list(ALPHA.values()), columns=strata)
         im = ax.imshow(mat.values.astype(float), cmap="RdBu_r", vmin=-vmax, vmax=vmax, aspect="auto")
@@ -121,18 +132,32 @@ def draw_figures(resp, protocols, res):
                     ax.text(j, i, f"{v:+.2f}" + ("*" if pd.notna(q) and q < 0.05 else ""), ha="center", va="center", fontsize=6)
         ax.set_xticks(range(len(strata))); ax.set_xticklabels(strata, rotation=45, ha="right", fontsize=6)
         ax.set_yticks(range(len(ALPHA))); ax.set_yticklabels(list(ALPHA.values()), fontsize=6); ax.set_title(elab, fontsize=7)
+        return im
+
+    fig, axes = plt.subplots(1, len(EXPOSURES), figsize=(2.3 * len(EXPOSURES) + 0.8, 2.6), constrained_layout=True, sharey=True)
+    for ax, (e, elab) in zip(np.atleast_1d(axes), EXPOSURES.items()):
+        im = heat_panel(ax, e, elab)
     cb_ = fig.colorbar(im, ax=np.atleast_1d(axes).tolist(), shrink=0.8); cb_.set_label("standardised beta\n(SD alpha per SD exposure)", fontsize=7); cb_.ax.tick_params(labelsize=6)
     fig.suptitle("Alpha diversity falls with UPF and rises with HEI in the pooled and V4 strata; V5 is near zero (adjusted standardised beta; * q_BH < 0.05)", fontsize=8, x=0.01, ha="left")
     save_figure(fig, os.path.join(OUT_DIR, "alpha_vs_diet_heatmap"), dpi=200); plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone heat map per exposure (OUT_DIR/panels/alpha_vs_diet_heatmap__<exposure>), each with its own colour bar
+        for e, elab in EXPOSURES.items():
+            fig, ax = panel_figure((3.6, 3.0))
+            im = heat_panel(ax, e, elab)
+            ax.set_title(f"Alpha diversity vs {elab}, per FFQ protocol and pooled\nadjusted standardised beta; * q_BH < 0.05; {COHORT} cohort", fontsize=8, loc="left")
+            cb_ = fig.colorbar(im, ax=ax, shrink=0.8); cb_.set_label("standardised beta\n(SD alpha per SD exposure)", fontsize=7); cb_.ax.tick_params(labelsize=6)
+            save_panel(fig, OUT_DIR, "alpha_vs_diet_heatmap", e)
+        readme = write_panels_readme(OUT_DIR, STEP)
+        print(f"panels: {panel_count(OUT_DIR)} written under {os.path.dirname(readme)}")
 
 
 def main():
-    if "--figures-only" in sys.argv[1:]:   # 2026-12-14: redraw both figures (png/svg/pdf) from the saved tables; nothing else touched
+    if "--figures-only" in sys.argv[1:] or "--panels" in sys.argv[1:]:   # 2026-12-14: redraw both figures (png/svg/pdf) from the saved tables; nothing else touched; --panels adds the single panels
         f_res, f_in = os.path.join(OUT_DIR, "alpha_vs_diet.csv"), os.path.join(OUT_DIR, "alpha_vs_diet_input.csv")
         if not (os.path.exists(f_res) and os.path.exists(f_in)):
             print(f"--figures-only: {f_res} not found (step 31 is primary-cohort only; cohort {COHORT}); nothing to redraw"); return
         res, resp = pd.read_csv(f_res), pd.read_csv(f_in)
-        draw_figures(resp, sorted(resp["ffq_protocol"].astype(str).unique()), res)
+        draw_figures(resp, sorted(resp["ffq_protocol"].astype(str).unique()), res, panels="--panels" in sys.argv[1:])
         print(f"--figures-only: redrew alpha_vs_upf and alpha_vs_diet_heatmap as png/svg/pdf in {OUT_DIR}; tables, codebook and report untouched"); return
     if not os.path.exists(META):
         sys.exit(f"{META} not found")
@@ -171,7 +196,7 @@ def main():
         res.loc[m2, "spearman_q_bh"] = bh(res.loc[m2, "spearman_p"])
     res.to_csv(os.path.join(OUT_DIR, "alpha_vs_diet.csv"), index=False)
 
-    draw_figures(resp, protocols, res)
+    draw_figures(resp, protocols, res, panels=True)   # a full run writes the panels too (2026-12-14)
 
     # ---- codebook ----
     cb = [f"# Variable codebook - step {STEP}", "", "## alpha_vs_diet.csv (one row per alpha metric x exposure x stratum)", "",

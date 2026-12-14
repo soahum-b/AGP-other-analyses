@@ -34,7 +34,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 sys.path.insert(0, "../lib")
-from figio import save_figure  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure)
+from figio import save_figure, panel_figure, save_panel, write_panels_readme, panel_count  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure; panels)
 import numpy as np
 import pandas as pd
 import statsmodels.api as sm
@@ -108,11 +108,11 @@ def summary_counts(res):
     return summ
 
 
-def draw_figures(res, summ, n_kept, top):
+def draw_figures(res, summ, n_kept, top, panels=False):
     # ---- figures ----
     plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "legend.fontsize": 7, "xtick.labelsize": 6, "ytick.labelsize": 6})
-    fig, axes = plt.subplots(1, 2, figsize=(8.0, 4.2), layout="constrained")
-    for ax, (exposure, (elab, unit)), letter in zip(axes, EXPOSURES.items(), "ab"):
+
+    def volcano_panel(ax, exposure, elab, unit):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
         d = res[(res["exposure"] == exposure) & (res["transform"] == "log2ppm")].copy()
         d["nlp"] = -np.log10(d["p"].clip(lower=1e-300))
         sig = d["q_bh"] < ALPHA; dfn = d["step26_microbiotype_defining"] != ""
@@ -130,12 +130,25 @@ def draw_figures(res, summ, n_kept, top):
         s_ = summ[(exposure, "log2ppm")]
         ax.set_title(f"{elab}: {s_['sig']} of {n_kept} genera at q < {ALPHA}\n({s_['up']} higher, {s_['down']} lower with the exposure; n = {s_['n']:,})", loc="left")
         ax.set_xlabel(f"change in log2(ppm + 1) {unit}"); ax.set_ylabel("-log10 p (OLS, HC3)"); ax.margins(0.05)
-        ax.text(-0.1, 1.06, letter, transform=ax.transAxes, fontsize=10, fontweight="bold")
         for s in ("top", "right"):
             ax.spines[s].set_visible(False)
+
+    fig, axes = plt.subplots(1, 2, figsize=(8.0, 4.2), layout="constrained")
+    for ax, (exposure, (elab, unit)), letter in zip(axes, EXPOSURES.items(), "ab"):
+        volcano_panel(ax, exposure, elab, unit)
+        ax.text(-0.1, 1.06, letter, transform=ax.transAxes, fontsize=10, fontweight="bold")
     h_, l_ = axes[0].get_legend_handles_labels()
     fig.legend(h_, l_, frameon=False, loc="outside lower center", ncol=4, fontsize=7)
     save_figure(fig, os.path.join(OUT_DIR, "volcano_upf_hei"), dpi=200); plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone volcano per exposure (OUT_DIR/panels/volcano_upf_hei__<exposure>); forest_top_hits is a single panel already
+        for exposure, (elab, unit) in EXPOSURES.items():
+            fig, ax = panel_figure((4.6, 4.4))
+            volcano_panel(ax, exposure, elab, unit)
+            ax.set_title(ax.get_title(loc="left") + f"; {COHORT} cohort", loc="left")
+            ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.16), ncol=2, fontsize=6)
+            save_panel(fig, OUT_DIR, "volcano_upf_hei", exposure)
+        readme = write_panels_readme(OUT_DIR, STEP)
+        print(f"panels: {panel_count(OUT_DIR)} written under {os.path.dirname(readme)}")
 
     # forest of the UPF hits (top 20 each direction), log2 ppm with CLR estimate beside
     tu = top[top["exposure"] == "upf_pct_energy"].sort_values("beta_per_10")
@@ -162,11 +175,11 @@ def main():
         if not os.path.exists(p):
             sys.exit(f"{p} not found")
     os.makedirs(OUT_DIR, exist_ok=True)
-    if "--figures-only" in sys.argv[1:]:   # 2026-12-14: redraw both figures (png/svg/pdf) from the saved tables; nothing else touched
+    if "--figures-only" in sys.argv[1:] or "--panels" in sys.argv[1:]:   # 2026-12-14: redraw both figures (png/svg/pdf) from the saved tables; nothing else touched; --panels adds the single volcano panels
         res = pd.read_csv(os.path.join(OUT_DIR, "genus_associations.csv")); top = pd.read_csv(os.path.join(OUT_DIR, "top_hits.csv"))
         for d_ in (res, top):
             d_["step26_microbiotype_defining"] = d_["step26_microbiotype_defining"].fillna("").astype(str)
-        draw_figures(res, summary_counts(res), int(res["lineage"].nunique()), top)
+        draw_figures(res, summary_counts(res), int(res["lineage"].nunique()), top, panels="--panels" in sys.argv[1:])
         print(f"--figures-only: redrew volcano_upf_hei and forest_top_hits as png/svg/pdf in {OUT_DIR}; tables, codebook and report untouched"); return
     with open(os.path.join(OUT_DIR, "commands.sh"), "w") as fh:
         fh.write(f"# commands run by scp/{STEP}/main.py (AGP_COHORT={COHORT})\ncd scp/{STEP} && MPLBACKEND=Agg python main.py\n")
@@ -256,7 +269,7 @@ def main():
     n_ov = int(((u["q_bh"] < ALPHA) & (u["step26_microbiotype_defining"] != "")).sum())
     p_hyper = hypergeom.sf(n_ov - 1, n_kept, n_def, n_hit) if n_hit else np.nan
 
-    draw_figures(res, summ, n_kept, top)
+    draw_figures(res, summ, n_kept, top, panels=True)   # a full run writes the panels too (2026-12-14)
 
     # ---- codebook ----
     cb = [f"# Variable codebook - step {STEP}", "", "## genus_associations.csv (one row per genus x exposure x transform)", "", "| column | meaning |", "|---|---|",

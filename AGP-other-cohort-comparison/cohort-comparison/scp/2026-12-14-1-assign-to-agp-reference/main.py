@@ -80,7 +80,7 @@ try:
     from codebook.main import write_variable_codebook
 except ModuleNotFoundError:
     sys.exit("../lib/codebook/main.py not found - create the symlink scp/lib -> ../../lib and run from scp/<step>")
-from figio import save_figure  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure)
+from figio import save_figure, panel_figure, save_panel, write_panels_readme, panel_count  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure; panels)
 
 OUT = f"../../metadata/{STEP}"
 WORK = os.path.join(OUT, "work")
@@ -208,11 +208,11 @@ def load_dir29():
              e29[["K", "cluster", "direction", "direction_sig", "odds_ratio", "or_lo", "or_hi", "q_bh"]].itertuples(index=False)}
 
 
-def draw_figures(AA, names, shares, dir29):
+def draw_figures(AA, names, shares, dir29, panels=False):
     # ---- figures ----
     agp_xy = pd.read_csv(f"{STEP26}/tumap_coordinates_clusters.csv")
-    fig, axes = plt.subplots(1, len(names), figsize=(2.9 * len(names), 3.4), squeeze=False)
-    for ax, name in zip(axes[0], names):
+
+    def cohort_panel(ax, name):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
         A = AA[AA["cohort"] == name]
         ax.scatter(agp_xy["tumap1"], agp_xy["tumap2"], s=2, c="#d9d9d9", linewidths=0, rasterized=True, label="AGP reference sample")
         lab = A["responder"].astype(str)
@@ -232,6 +232,10 @@ def draw_figures(AA, names, shares, dir29):
         ax.text(0.19, 0.02, "t-UMAP 1", fontsize=6, transform=ax.transAxes, va="center")
         ax.text(0.02, 0.19, "t-UMAP 2", fontsize=6, transform=ax.transAxes, ha="center", rotation=90, va="bottom")
         ax.margins(0.04)
+
+    fig, axes = plt.subplots(1, len(names), figsize=(2.9 * len(names), 3.4), squeeze=False)
+    for ax, name in zip(axes[0], names):
+        cohort_panel(ax, name)
     h, l = axes[0][0].get_legend_handles_labels()
     for ax in axes[0][1:]:
         for hh, ll in zip(*ax.get_legend_handles_labels()):
@@ -242,10 +246,17 @@ def draw_figures(AA, names, shares, dir29):
     fig.tight_layout(rect=(0, 0.05, 1, 0.96))
     save_figure(fig, f"{OUT}/fig_tumap_cohorts", dpi=300)
     plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone map per cohort (OUT/panels/fig_tumap_cohorts__<cohort>)
+        for name in names:
+            fig, ax = panel_figure((4.4, 4.2))
+            cohort_panel(ax, name)
+            ax.set_title(f"{name} projected onto the AGP t-UMAP: " + ax.get_title(loc="left").split(": ", 1)[1] + f"\nAGP reference n = {len(agp_xy):,} (grey); one earliest stool per patient", loc="left")
+            ax.legend(loc="lower right", markerscale=1.3, handletextpad=0.3)
+            save_panel(fig, OUT, "fig_tumap_cohorts", name)
 
     pal = {"AGP": "#9e9e9e", "UPMC-adjuvant": "#1f78b4", "UPMC-advanced": "#a6cee3", "PRIMM": "#e66101", "MDAnderson-16S": "#4daf4a", "MDAnderson-WGS": "#b2df8a"}
-    fig, axes = plt.subplots(len(KS), 1, figsize=(7.5, 1.9 * len(KS)), sharex=False)
-    for ax, K in zip(axes, KS):
+
+    def shares_panel(ax, K):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
         g = shares[(shares["reference"] == "primary") & (shares["K"] == K)]
         comps = sorted(g["component"].unique(), key=lambda c: int(c[2:]))
         groups = ["AGP"] + names
@@ -270,21 +281,36 @@ def draw_figures(AA, names, shares, dir29):
         ax.set_title(f"K = {K}: the melanoma cohorts concentrate in a few AGP components", loc="left")
         ax.margins(x=0.02)
         ax.set_ylim(0, max(ax.get_ylim()[1], 10) * 1.12)
+        return groups
+
+    fig, axes = plt.subplots(len(KS), 1, figsize=(7.5, 1.9 * len(KS)), sharex=False)
+    for ax, K in zip(axes, KS):
+        groups = shares_panel(ax, K)
         if K == KS[0]:
             ax.legend(ncol=len(groups), loc="upper right", title=None)
     axes[-1].set_xlabel("AGP DMM component, primary fit (UPF+ / UPF-: Q4-vs-Q1 enrichment / depletion surviving BH in AGP step 29; dot = 0 %)")
     fig.tight_layout()
     save_figure(fig, f"{OUT}/fig_component_shares", dpi=300)
+    plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone bar chart per K (OUT/panels/fig_component_shares__K<K>)
+        for K in KS:
+            fig, ax = panel_figure((max(5.0, 0.7 * K + 2.5), 3.0))
+            groups = shares_panel(ax, K)
+            ax.legend(ncol=min(len(groups), 3), loc="upper right", title=None)
+            ax.set_xlabel("AGP DMM component, primary fit (UPF+ / UPF-: Q4-vs-Q1 enrichment / depletion surviving BH in AGP step 29; dot = 0 %)")
+            save_panel(fig, OUT, "fig_component_shares", f"K{K}")
+        readme = write_panels_readme(OUT, STEP)
+        print(f"panels: {panel_count(OUT)} written under {os.path.dirname(readme)}")
 
 
 def main():
     os.makedirs(WORK, exist_ok=True)
     style()
-    if "--figures-only" in sys.argv[1:]:   # 2026-12-14: redraw both figures (png/svg/pdf) from the saved tables; DMM posteriors, t-UMAP and report untouched
+    if "--figures-only" in sys.argv[1:] or "--panels" in sys.argv[1:]:   # 2026-12-14: redraw both figures (png/svg/pdf) from the saved tables; DMM posteriors, t-UMAP and report untouched; --panels adds the single panels
         AA = pd.read_csv(f"{OUT}/assignments_all_cohorts.csv", index_col=0, dtype={"responder": str})
         AA["responder"] = AA["responder"].fillna("").astype(str).str.replace(".0", "", regex=False)
         names = [n for n in COHORTS if n in set(AA["cohort"])]
-        draw_figures(AA, names, pd.read_csv(f"{OUT}/component_shares.csv"), load_dir29())
+        draw_figures(AA, names, pd.read_csv(f"{OUT}/component_shares.csv"), load_dir29(), panels="--panels" in sys.argv[1:])
         print(f"--figures-only: redrew fig_tumap_cohorts and fig_component_shares as png/svg/pdf in {OUT}; tables and report untouched"); return
     lines = ["# Cohort comparison step 1 - assignment of the melanoma cohorts to the AGP reference (DMM posteriors, t-UMAP projection)", ""]
 
@@ -449,8 +475,8 @@ def main():
     gof.to_csv(f"{OUT}/composition_vs_agp_chisq.csv", index=False)
 
     names = list(cohorts)
-    draw_figures(AA, names, shares, dir29)
-    plt.close(fig)
+    draw_figures(AA, names, shares, dir29, panels=True)   # a full run writes the panels too (2026-12-14)
+    plt.close("all")   # 2026-12-14: was plt.close(fig) - `fig` is local to draw_figures since the figio change, so a full run would have raised NameError here
 
     # ---- report ----
     lines += [f"Cohorts placed: {', '.join(f'{n} ({len(cohorts[n][0])} patients)' for n in names)}. "

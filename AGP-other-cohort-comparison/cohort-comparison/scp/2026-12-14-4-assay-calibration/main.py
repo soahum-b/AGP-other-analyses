@@ -61,7 +61,7 @@ import matplotlib.pyplot as plt
 STEP = os.path.basename(os.getcwd())
 sys.path.insert(0, "../lib")
 from codebook.main import write_variable_codebook  # noqa: E402
-from figio import save_figure  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure)
+from figio import save_figure, panel_figure, save_panel, write_panels_readme, panel_count  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure; panels)
 
 OUT = f"../../metadata/{STEP}"
 STEP1 = "../../metadata/2026-12-14-1-assign-to-agp-reference"
@@ -92,7 +92,7 @@ def dl_meta(y, v):
                 I2=max(0.0, (Q - (k - 1)) / Q) if (k > 1 and Q > 0) else 0.0)
 
 
-def draw_figures(P, XY, d_rand_med, S, edge_def, V, agree):
+def draw_figures(P, XY, d_rand_med, S, edge_def, V, agree, panels=False):
     # ---- figures ----
     # 2026-12-14 (user request): the same-stool pairs as three figures on identical axes - (a) 16S profiles only, (b) WGS profiles only,
     # (c) both with the grey segments joining the two profiles of one stool; fig_pairs_tumap keeps the combined view under its old name.
@@ -133,8 +133,8 @@ def draw_figures(P, XY, d_rand_med, S, edge_def, V, agree):
     pairs_panel("pairs", f"{OUT}/fig_pairs_tumap_pairs")
 
     pal = {"AGP": "#9e9e9e", "MDA paired 16S": COL16, "MDA paired WGS": COLW, "UPMC+PRIMM (shotgun)": "#1f78b4"}
-    fig, axes = plt.subplots(len(KS), 1, figsize=(7.5, 1.9 * len(KS)))
-    for ax, K in zip(axes, KS):
+
+    def shares_panel(ax, K):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
         g = S[(S["reference"] == "primary") & (S["K"] == K)]
         comps = [f"MT{i}" for i in range(1, K + 1)]; grps = list(pal); w = 0.8 / len(grps); x = np.arange(K)
         for gi_, gname in enumerate(grps):
@@ -147,31 +147,66 @@ def draw_figures(P, XY, d_rand_med, S, edge_def, V, agree):
         ax.set_ylabel("% of samples"); ax.margins(x=0.02); ax.set_ylim(0, max(ax.get_ylim()[1], 10) * 1.12)
         vrow = V[(V["reference"] == "primary") & (V["K"] == K)].iloc[0]
         ax.set_title(f"K = {K}: edge share AGP {100 * vrow['agp_edge_share']:.0f}%, paired 16S {100 * vrow['paired_16s_edge_share']:.0f}%, paired WGS {100 * vrow['paired_wgs_edge_share']:.0f}% - {vrow['verdict'].split(' (')[0]}", loc="left")
+        return grps
+
+    fig, axes = plt.subplots(len(KS), 1, figsize=(7.5, 1.9 * len(KS)))
+    for ax, K in zip(axes, KS):
+        grps = shares_panel(ax, K)
         if K == KS[0]: ax.legend(ncol=len(grps), loc="upper right")
     axes[-1].set_xlabel("AGP DMM component, primary fit ('edge' = pooled shotgun share > 2x AGP share; dot = 0 %)")
     fig.tight_layout(); save_figure(fig, f"{OUT}/fig_shares_by_assay", dpi=300); plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone bar chart per K (OUT/panels/fig_shares_by_assay__K<K>)
+        for K in KS:
+            fig, ax = panel_figure((max(5.0, 0.7 * K + 2.5), 3.0))
+            grps = shares_panel(ax, K)
+            ax.set_title(f"Component shares by assay, AGP primary DMM fit, K = {K}\n" + ax.get_title(loc="left"), loc="left")
+            ax.legend(ncol=2, loc="upper right")
+            ax.set_xlabel("AGP DMM component, primary fit ('edge' = pooled shotgun share > 2x AGP share; dot = 0 %)")
+            save_panel(fig, OUT, "fig_shares_by_assay", f"K{K}")
+
+    AGREE_STYLE = [("primary", "#1f78b4", "o"), ("noabx", "#e66101", "s")]
+
+    def agreement_panel(ax, refs):   # 2026-12-14: the former body, shared by the combined figure (both fits) and the per-fit panels
+        for ref, col, mk in [s for s in AGREE_STYLE if s[0] in refs]:
+            g = agree[agree["reference"] == ref]
+            ax.plot(g["K"], 100 * g["percent_agreement"], color=col, marker=mk, ms=4, lw=1, label=f"{ref} fit: % agreement")
+            ax.plot(g["K"], 100 * g["expected_agreement"], color=col, marker=mk, ms=3, lw=0.8, ls=":", mfc="white", label=f"{ref} fit: expected by chance")
+        ax.set_xticks(KS); ax.set_xlabel("number of DMM components K"); ax.set_ylabel("% of pairs with the same component"); ax.set_ylim(0, 100)
+        ax.set_title(f"Agreement of 16S and WGS assignments of the same stool (n = {len(P)} pairs)", loc="left")
+        ax.legend(loc="upper right"); ax.margins(x=0.05)
 
     fig, ax = plt.subplots(figsize=(4.2, 2.8))
-    for ref, col, mk in [("primary", "#1f78b4", "o"), ("noabx", "#e66101", "s")]:
-        g = agree[agree["reference"] == ref]
-        ax.plot(g["K"], 100 * g["percent_agreement"], color=col, marker=mk, ms=4, lw=1, label=f"{ref} fit: % agreement")
-        ax.plot(g["K"], 100 * g["expected_agreement"], color=col, marker=mk, ms=3, lw=0.8, ls=":", mfc="white", label=f"{ref} fit: expected by chance")
-    ax.set_xticks(KS); ax.set_xlabel("number of DMM components K"); ax.set_ylabel("% of pairs with the same component"); ax.set_ylim(0, 100)
-    ax.set_title(f"Agreement of 16S and WGS assignments of the same stool (n = {len(P)} pairs)", loc="left")
-    ax.legend(loc="upper right"); ax.margins(x=0.05)
+    agreement_panel(ax, ["primary", "noabx"])
     save_figure(fig, f"{OUT}/fig_agreement", dpi=300); plt.close(fig)
+    if panels:   # 2026-12-14: per-metric panels - % agreement per reference fit, and Cohen's kappa (both fits) from the same agreement_by_K.csv
+        for ref in ["primary", "noabx"]:
+            fig, ax = panel_figure((4.2, 3.0))
+            agreement_panel(ax, [ref])
+            ax.set_title(f"Agreement of 16S and WGS assignments of the same stool, {ref} DMM fit\nn = {len(P)} pairs; dotted = agreement expected by chance", loc="left")
+            save_panel(fig, OUT, "fig_agreement", f"percent_agreement_{ref}")
+        fig, ax = panel_figure((4.2, 3.0))
+        for ref, col, mk in AGREE_STYLE:
+            g = agree[agree["reference"] == ref]
+            ax.plot(g["K"], g["kappa"], color=col, marker=mk, ms=4, lw=1, label=f"{ref} fit")
+        ax.axhline(0, color="#999999", lw=0.6, ls="--")
+        ax.set_xticks(KS); ax.set_xlabel("number of DMM components K"); ax.set_ylabel("Cohen's kappa (16S vs WGS component)"); ax.set_ylim(-0.05, 1)
+        ax.set_title(f"Chance-corrected agreement (Cohen's kappa) of 16S and WGS assignments of the same stool\nn = {len(P)} pairs; from agreement_by_K.csv", loc="left")
+        ax.legend(loc="upper right"); ax.margins(x=0.05)
+        save_panel(fig, OUT, "fig_agreement", "kappa")
+        readme = write_panels_readme(OUT, STEP, note="fig_pairs_tumap, fig_pairs_tumap_16s, fig_pairs_tumap_wgs and fig_pairs_tumap_pairs are single-panel figures already and are not repeated here.")
+        print(f"panels: {panel_count(OUT)} written under {os.path.dirname(readme)}")
 
 
 def main():
     os.makedirs(OUT, exist_ok=True); style()
-    if "--figures-only" in sys.argv[1:]:   # 2026-12-14: redraw every figure (png/svg/pdf) from the saved tables; statistics, tables and report untouched
+    if "--figures-only" in sys.argv[1:] or "--panels" in sys.argv[1:]:   # 2026-12-14: redraw every figure (png/svg/pdf) from the saved tables; statistics, tables and report untouched; --panels adds the single panels
         P = pd.read_csv(f"{OUT}/pairs_assignments.csv", dtype={"responder": str, "patient_id": str})
         XY = pd.read_csv(AGP_XY)[["tumap1", "tumap2"]].values
         disp = pd.read_csv(f"{OUT}/tumap_displacement.csv"); d_rand_med = float(disp.loc[disp["quantity"] == "random AGP-AGP pair distance", "median"].iloc[0])
         S = pd.read_csv(f"{OUT}/component_shares_by_assay.csv"); V = pd.read_csv(f"{OUT}/verdict_by_K.csv"); agree = pd.read_csv(f"{OUT}/agreement_by_K.csv")
         V["edge_components"] = V["edge_components"].fillna("").astype(str)
         edge_def = {(r.reference, int(r.K)): [c for c in r.edge_components.split("+") if c] for r in V.itertuples()}
-        draw_figures(P, XY, d_rand_med, S, edge_def, V, agree)
+        draw_figures(P, XY, d_rand_med, S, edge_def, V, agree, panels="--panels" in sys.argv[1:])
         print(f"--figures-only: redrew fig_pairs_tumap (+ _16s, _wgs, _pairs), fig_shares_by_assay and fig_agreement as png/svg/pdf in {OUT}; tables and report untouched"); return
     A = pd.read_csv(f"{STEP1}/assignments_all_cohorts.csv", dtype={"responder": str, "patient_id": str})
     shares1 = pd.read_csv(f"{STEP1}/component_shares.csv")
@@ -312,7 +347,7 @@ def main():
         if len(s0) and len(s1) and sig(s0.iloc[0]) != sig(s1.iloc[0]) and s1.iloc[0]["k"] >= 2:
             changes.append((gid, s0.iloc[0], s1.iloc[0]))
 
-    draw_figures(P, XY, float(np.median(d_rand)), S, edge_def, V, agree)
+    draw_figures(P, XY, float(np.median(d_rand)), S, edge_def, V, agree, panels=True)   # a full run writes the panels too (2026-12-14)
 
     # ---- report ----
     L = ["# Cohort comparison step 4 - assay calibration on same-stool 16S / WGS pairs (MD Anderson)", "",

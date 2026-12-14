@@ -43,7 +43,7 @@ import matplotlib.pyplot as plt
 STEP = os.path.basename(os.getcwd())
 sys.path.insert(0, "../lib")
 from codebook.main import write_variable_codebook  # noqa: E402
-from figio import save_figure  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure)
+from figio import save_figure, panel_figure, save_panel, write_panels_readme, panel_count  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure; panels)
 
 OUT = f"../../metadata/{STEP}"
 MM = f"{OUT}/mmuphin"
@@ -150,7 +150,7 @@ def roc_table(roc_store):
                          for (fs, held), (fpr, tpr, _) in roc_store.items() for f_, t_ in zip(fpr, tpr)])
 
 
-def figures_only(A, cohorts):
+def figures_only(A, cohorts, panels=False):
     """Redraw the three figures (png/svg/pdf) from saved tables. ROC curves come from loco_roc_curves.csv; when a run predates that
     file, the LOCO forest is recomputed (seeded; the AUCs are checked against loco_auc.csv) and the curves are saved - MMUPHin is never re-run."""
     perm = pd.read_csv(f"{MM}/permanova_cohort_response.csv"); ds = pd.read_csv(f"{MM}/discrete_structure.csv"); pco = pd.read_csv(f"{MM}/pcoa_before_after.csv")
@@ -170,14 +170,13 @@ def figures_only(A, cohorts):
         chk = pd.DataFrame(rows).merge(loco, on=["feature_set", "held_out_cohort"], suffixes=("_new", "_saved"))
         print(f"AUC check vs loco_auc.csv: max |difference| = {float((chk['auc_new'] - chk['auc_saved']).abs().max()):.2e} over {len(chk)} fits (loco_auc.csv not rewritten)")
         roc_table(roc_store).to_csv(rc, index=False)
-    draw_figures(cohorts, pco, perm, ds, roc_store, loco, fsets)
+    draw_figures(cohorts, pco, perm, ds, roc_store, loco, fsets, panels=panels)
     print(f"--figures-only: redrew fig_pcoa_before_after, fig_discrete_structure and fig_loco_roc as png/svg/pdf in {OUT}; tables and report untouched")
 
 
-def draw_figures(cohorts, pco, perm, ds, roc_store, loco, fsets):
+def draw_figures(cohorts, pco, perm, ds, roc_store, loco, fsets, panels=False):
     # ---- figures ----
-    fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.2))
-    for ax, stage in zip(axes, ["before", "after"]):
+    def pcoa_panel(ax, stage):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
         for co in cohorts:
             s = pco[pco["cohort"] == co]
             ax.scatter(s[f"pco1_{stage}"], s[f"pco2_{stage}"], s=9, color=PAL[co], label=f"{co} (n = {len(s)})", linewidths=0, alpha=0.85)
@@ -186,27 +185,48 @@ def draw_figures(cohorts, pco, perm, ds, roc_store, loco, fsets):
         ax.set_xlabel(f"PCo1 ({100 * pco[f'var1_{stage}'].iloc[0]:.1f}%)"); ax.set_ylabel(f"PCo2 ({100 * pco[f'var2_{stage}'].iloc[0]:.1f}%)")
         ax.set_xticks([]); ax.set_yticks([])
         ax.margins(0.05)
+
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.2))
+    for ax, stage in zip(axes, ["before", "after"]):
+        pcoa_panel(ax, stage)
     axes[0].legend(loc="best", markerscale=1.5, handletextpad=0.3)
     fig.suptitle("Bray-Curtis PCoA of genus profiles, one earliest stool per patient", x=0.01, ha="left", fontsize=8)
     fig.tight_layout(rect=(0, 0, 1, 0.95))
     save_figure(fig, f"{OUT}/fig_pcoa_before_after", dpi=300); plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone PCoA per stage (OUT/panels/fig_pcoa_before_after__<stage>)
+        for stage in ["before", "after"]:
+            fig, ax = panel_figure((4.2, 3.8))
+            pcoa_panel(ax, stage)
+            ax.set_title(f"Bray-Curtis PCoA of genus profiles, one earliest stool per patient\n" + ax.get_title(loc="left"), loc="left")
+            ax.legend(loc="best", markerscale=1.5, handletextpad=0.3)
+            save_panel(fig, OUT, "fig_pcoa_before_after", stage)
 
-    fig, axes = plt.subplots(1, len(cohorts), figsize=(2.4 * len(cohorts), 2.8), sharey=True, squeeze=False)
-    for ax, co in zip(axes[0], cohorts):
+    def discrete_panel(ax, co):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
         d = ds[ds["cohort"] == co]
         ax.errorbar(d["K"], d["internal_mean"], yerr=d["internal_se"], color="#333333", marker="o", ms=3, lw=1, label="internal (prediction strength)")
         ax.errorbar(d["K"], d["external_mean"], yerr=d["external_se"], color=PAL[co], marker="s", ms=3, lw=1, label="external (predicted from other cohorts)")
         ax.axhline(0.8, color="#999999", lw=0.6, ls="--")
         ax.set_title(f"{co}", loc="left"); ax.set_xlabel("number of clusters K"); ax.set_xticks(range(2, K_MAX + 1))
         ax.set_ylim(0, 1.05)
+
+    fig, axes = plt.subplots(1, len(cohorts), figsize=(2.4 * len(cohorts), 2.8), sharey=True, squeeze=False)
+    for ax, co in zip(axes[0], cohorts):
+        discrete_panel(ax, co)
     axes[0][0].set_ylabel("prediction strength / external validation")
     axes[0][0].legend(loc="upper right")
     fig.suptitle("MMUPHin discrete_discover on MMUPHin-adjusted Bray-Curtis distances (dashed: 0.8 = conventional support for K clusters)", x=0.01, ha="left", fontsize=8)
     fig.tight_layout(rect=(0, 0, 1, 0.94))
     save_figure(fig, f"{OUT}/fig_discrete_structure", dpi=300); plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone panel per cohort (OUT/panels/fig_discrete_structure__<cohort>)
+        for co in cohorts:
+            fig, ax = panel_figure((3.8, 3.2))
+            discrete_panel(ax, co)
+            ax.set_title(f"{co}: MMUPHin discrete_discover on MMUPHin-adjusted Bray-Curtis distances\ndashed 0.8 = conventional support for K clusters", loc="left")
+            ax.set_ylabel("prediction strength / external validation")
+            ax.legend(loc="lower left")
+            save_panel(fig, OUT, "fig_discrete_structure", co)
 
-    fig, axes = plt.subplots(1, len(fsets), figsize=(2.9 * len(fsets), 3.9), sharey=True, squeeze=False)
-    for ax, fs in zip(axes[0], fsets):
+    def roc_panel(ax, fs):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
         for co in cohorts:
             if (fs, co) not in roc_store:
                 continue
@@ -218,10 +238,23 @@ def draw_figures(cohorts, pco, perm, ds, roc_store, loco, fsets):
         ax.set_xlabel("false-positive rate")
         ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.22), title="held-out cohort: AUC (95% CI)", title_fontsize=7)
         ax.set_aspect("equal")
+
+    fig, axes = plt.subplots(1, len(fsets), figsize=(2.9 * len(fsets), 3.9), sharey=True, squeeze=False)
+    for ax, fs in zip(axes[0], fsets):
+        roc_panel(ax, fs)
     axes[0][0].set_ylabel("true-positive rate")
     fig.suptitle("Leave-one-cohort-out random forest: responder vs non-responder from genus profiles", x=0.01, ha="left", fontsize=8)
     fig.tight_layout(rect=(0, 0, 1, 0.94))
     save_figure(fig, f"{OUT}/fig_loco_roc", dpi=300); plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone ROC panel per feature set (OUT/panels/fig_loco_roc__<feature_set>); every held-out cohort is a curve in it
+        for fs in fsets:
+            fig, ax = panel_figure((3.8, 4.4))
+            roc_panel(ax, fs)
+            ax.set_title("Leave-one-cohort-out random forest, responder vs non-responder\n" + ax.get_title(loc="left"), loc="left")
+            ax.set_ylabel("true-positive rate")
+            save_panel(fig, OUT, "fig_loco_roc", fs)
+        readme = write_panels_readme(OUT, STEP)
+        print(f"panels: {panel_count(OUT)} written under {os.path.dirname(readme)}")
 
 
 def main():
@@ -230,8 +263,8 @@ def main():
     A = pd.read_csv(f"{STEP1}/assignments_all_cohorts.csv", index_col=0, dtype={"responder": str})
     A["responder"] = A["responder"].fillna("").astype(str).str.replace(".0", "", regex=False)
     cohorts = list(dict.fromkeys(A["cohort"]))
-    if "--figures-only" in sys.argv[1:]:   # 2026-12-14
-        figures_only(A, cohorts); return
+    if "--figures-only" in sys.argv[1:] or "--panels" in sys.argv[1:]:   # 2026-12-14; --panels adds the single panels
+        figures_only(A, cohorts, panels="--panels" in sys.argv[1:]); return
     # merged genus table (one sample per patient)
     X, R, keep, Rk = merged_table(A, cohorts)
     print(f"merged genus table: {X.shape[0]} genera x {X.shape[1]} samples; {int(keep.sum())} genera with prevalence >= {MIN_PREV:.0%}; "
@@ -298,7 +331,7 @@ def main():
                         "median_rel_abundance_when_present": [float(Rl[g][Rl[g] > 0].median()) for g in top]})
     imp.to_csv(f"{OUT}/rf_importance_top.csv", index=False)
 
-    draw_figures(cohorts, pco, perm, ds, roc_store, loco, list(feature_sets))
+    draw_figures(cohorts, pco, perm, ds, roc_store, loco, list(feature_sets), panels=True)   # a full run writes the panels too (2026-12-14)
 
     # ---- report ----
     L = ["# Cohort comparison step 3 - MMUPHin batch check and leave-one-cohort-out classifier", "",

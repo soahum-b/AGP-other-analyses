@@ -29,7 +29,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 sys.path.insert(0, "../lib")
-from figio import save_figure  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure)
+from figio import save_figure, panel_figure, save_panel, write_panels_readme, panel_count  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure; panels)
 import numpy as np
 import pandas as pd
 from scipy.stats import kruskal
@@ -67,7 +67,9 @@ def boxpanel(ax, groups, labels, colors, ylabel, title, p):
 
 
 def main():
-    figures_only = "--figures-only" in sys.argv[1:]   # 2026-12-14: redraw the figures (png/svg/pdf) only; diet_by_component.csv and report untouched
+    panels = "--panels" in sys.argv[1:]   # 2026-12-14: also write every panel as a stand-alone figure under OUT_DIR/panels/ (implies --figures-only)
+    figures_only = "--figures-only" in sys.argv[1:] or panels   # 2026-12-14: redraw the figures (png/svg/pdf) only; diet_by_component.csv and report untouched
+    draw_panels = panels or not figures_only   # a full run writes the panels too; plain --figures-only redraws the combined figures only
     for p in (ASSIGN, META, BOUNDS):
         if not os.path.exists(p):
             sys.exit(f"{p} not found - run steps 24 and 25 first")
@@ -125,6 +127,25 @@ def main():
         n_resp = int(df.loc[df["hei_total"].notna(), col].notna().sum())
         fig.suptitle(f"Diet by DMM component, K = {k} (FFQ respondents: UPF % energy n = {int(df['upf_pct_energy'].notna().sum()):,}, UPF % weight n = {int(df['upf_pct_grams'].notna().sum()):,}, HEI n = {n_resp:,})", x=0.01, ha="left")
         out = os.path.join(OUT_DIR, f"diet_by_component_K{k}.png"); save_figure(fig, out[:-4], dpi=200); plt.close(fig); figs.append(out)
+        if draw_panels:   # 2026-12-14: the five panels one by one (OUT_DIR/panels/diet_by_component_K{k}__<panel>); nothing recomputed
+            comb = f"diet_by_component_K{k}"
+            for pname, groups, ylab, ttl, pv in [("upf_energy", upf, "UPF, % of energy", f"Ultra-processed food, energy share, by DMM component (K = {k})", p_upf),
+                                                  ("upf_weight", upf_g, "UPF, % of food weight", f"UPF, weight share (all foods and drinks), by DMM component (K = {k})", p_upf_g),
+                                                  ("upf_weight_excl_beverages", upf_gx, "UPF, % of food weight excl. beverages", f"UPF, weight share without beverages, by DMM component (K = {k})", p_upf_gx),
+                                                  ("hei_total", hei, "HEI-2010 total (0-100)", f"Diet quality (HEI-2010) by DMM component (K = {k})", p_hei)]:
+                fig, ax = panel_figure((max(3.6, 0.55 * len(comps) + 1.6), 3.6))
+                boxpanel(ax, groups, labels, colors, ylab, ttl, pv)
+                save_panel(fig, OUT_DIR, comb, pname)
+            fig, ax = panel_figure((max(5.0, 0.6 * len(comps) + 3.2), 4.6))
+            im = ax.imshow(H, cmap="YlGnBu", vmin=0, vmax=100, aspect="auto")
+            ax.set_xticks(range(len(comps))); ax.set_xticklabels(labels); ax.set_xlabel("DMM component")
+            ax.set_yticks(range(len(comp_cols))); ax.set_yticklabels([f"{PRETTY[COMPONENTS[[snake(x) for x in COMPONENTS].index(c[4:])]]}  (p={p_comp[c]:.1g})" for c in comp_cols])
+            for i in range(H.shape[0]):
+                for j in range(H.shape[1]):
+                    ax.text(j, i, f"{H[i, j]:.0f}", ha="center", va="center", fontsize=6, color="white" if H[i, j] > 60 else "black")
+            ax.set_title(f"HEI-2010 components by DMM component (K = {k}): mean score as % of maximum\nHEI respondents n = {int(df.loc[df['hei_total'].notna(), col].notna().sum()):,}; p = Kruskal-Wallis across components", loc="left")
+            cb = fig.colorbar(im, ax=ax, fraction=0.04, pad=0.02); cb.set_label("% of maximum score")
+            save_panel(fig, OUT_DIR, comb, "hei_components_heatmap")
         for j, m in enumerate(comps):
             row = {"K": k, "component": m, "n": int((df[col] == m).sum()), "n_upf": len(upf[j]), "upf_median": np.median(upf[j]), "upf_q25": np.percentile(upf[j], 25), "upf_q75": np.percentile(upf[j], 75),
                    "n_upf_grams": len(upf_g[j]), "upf_grams_median": np.median(upf_g[j]), "upf_grams_q25": np.percentile(upf_g[j], 25), "upf_grams_q75": np.percentile(upf_g[j], 75),
@@ -133,6 +154,9 @@ def main():
                    "p_upf_K": p_upf, "p_upf_grams_K": p_upf_g, "p_upf_grams_excl_bev_K": p_upf_gx, "p_hei_K": p_hei}
             row.update({f"pct_max_{cc[4:]}": H[i, j] for i, cc in enumerate(comp_cols)})
             rows.append(row)
+    if draw_panels:
+        readme = write_panels_readme(OUT_DIR, STEP)
+        print(f"panels: {panel_count(OUT_DIR)} written under {os.path.dirname(readme)}")
     if figures_only:
         print(f"--figures-only: redrew {len(figs)} figures as png/svg/pdf in {OUT_DIR}; table and report untouched")
         return

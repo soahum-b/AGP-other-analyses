@@ -46,7 +46,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 sys.path.insert(0, "../lib")
-from figio import save_figure  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure)
+from figio import save_figure, panel_figure, save_panel, write_panels_readme, panel_count  # noqa: E402  (2026-12-14: PNG + SVG + PDF per figure; panels)
 import numpy as np
 import pandas as pd
 import statsmodels.formula.api as smf
@@ -96,7 +96,7 @@ def short(g):
     return "_".join(p for p in parts if not p.isdigit())
 
 
-def draw_figures(sw, names, published, topdf, dd, dmm):
+def draw_figures(sw, names, published, topdf, dd, dmm, panels=False):
     # ---- figures ----
     plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "legend.fontsize": 7, "xtick.labelsize": 6, "ytick.labelsize": 6})
     coords = pd.read_csv(COORDS, dtype={"sample_name": str}).set_index("sample_name")[["tumap1", "tumap2"]]
@@ -115,6 +115,21 @@ def draw_figures(sw, names, published, topdf, dd, dmm):
     cb = fig.colorbar(sc, ax=axes.tolist(), shrink=0.8, pad=0.01); cb.set_label("relative signature weight (sum 1 per sample)", fontsize=7); cb.ax.tick_params(labelsize=6)
     fig.suptitle(f"Enterosignature weights (NMF, k = {K}) on the step-26 t-UMAP, {len(emb):,} samples ({COHORT}); every sample carries all five weights, which sum to 1", fontsize=8, x=0.01, ha="left")
     save_figure(fig, os.path.join(OUT_DIR, "tumap_signature_weights"), dpi=200); plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone map per signature (OUT_DIR/panels/tumap_signature_weights__<signature>), each with its own colour bar
+        for n in names:
+            fig, ax = panel_figure((4.6, 4.2))
+            o = np.argsort(emb[n].to_numpy())
+            sc = ax.scatter(emb["tumap1"].to_numpy()[o], emb["tumap2"].to_numpy()[o], c=emb[n].to_numpy()[o], s=1.2, cmap="viridis", vmin=0, vmax=1, linewidths=0, rasterized=True)
+            ax.set_title(f"Enterosignature {n} weight on the step-26 t-UMAP (NMF, k = {K}; {len(emb):,} samples, {COHORT})\n"
+                         f"median weight {emb[n].median():.2f}; dominant in {int((emb['dominant_signature'] == n).sum()):,} samples; weights of a sample sum to 1", loc="left")
+            ax.set_xticks([]); ax.set_yticks([])
+            for sp in ax.spines.values():
+                sp.set_linewidth(0.5)
+            ax.annotate("", xy=(0.18, 0.02), xytext=(0.02, 0.02), xycoords="axes fraction", arrowprops=dict(arrowstyle="->", lw=0.6))
+            ax.annotate("", xy=(0.02, 0.18), xytext=(0.02, 0.02), xycoords="axes fraction", arrowprops=dict(arrowstyle="->", lw=0.6))
+            ax.text(0.19, 0.02, "t-UMAP 1", fontsize=6, transform=ax.transAxes, va="center"); ax.text(0.02, 0.2, "t-UMAP 2", fontsize=6, transform=ax.transAxes, ha="left")
+            cb = fig.colorbar(sc, ax=ax, shrink=0.8, pad=0.02); cb.set_label("relative signature weight (sum 1 per sample)", fontsize=7); cb.ax.tick_params(labelsize=6)
+            save_panel(fig, OUT_DIR, "tumap_signature_weights", n)
 
     fig, axes = plt.subplots(1, K, figsize=(2.4 * K, 3.2), constrained_layout=True)
     for i, (ax, n) in enumerate(zip(axes, names)):
@@ -128,9 +143,20 @@ def draw_figures(sw, names, published, topdf, dd, dmm):
             ax.spines[s].set_visible(False)
     fig.suptitle("Top 10 genera of each enterosignature (second title line: the Frioux et al. 2023 signature matched by marker genus)", fontsize=8, x=0.01, ha="left")
     save_figure(fig, os.path.join(OUT_DIR, "signature_top_genera"), dpi=200); plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone bar chart per signature (OUT_DIR/panels/signature_top_genera__<signature>)
+        for i, n in enumerate(names):
+            t = topdf[topdf["signature"] == n]
+            fig, ax = panel_figure((3.8, 3.4))
+            y = np.arange(len(t))[::-1]
+            ax.barh(y, t["loading"], color=PALETTE[i % len(PALETTE)])
+            ax.set_yticks(y); ax.set_yticklabels([short(g) for g in t["genus"]], fontsize=6, fontstyle="italic")
+            ax.set_title(f"Top {len(t)} genera of enterosignature {n} (NMF, k = {K}; {COHORT})\n" + (f"matches {published[i]} of Frioux et al. 2023 by marker genus" if published[i] else "no published Frioux et al. 2023 match"), loc="left")
+            ax.set_xlabel("loading (share of signature)"); ax.margins(x=0.05)
+            for s in ("top", "right"):
+                ax.spines[s].set_visible(False)
+            save_panel(fig, OUT_DIR, "signature_top_genera", n)
 
-    fig, axes = plt.subplots(len(DMM_KS), 1, figsize=(8.0, 2.6 * len(DMM_KS)), constrained_layout=True)
-    for ax, k in zip(np.atleast_1d(axes), DMM_KS):
+    def dmm_panel(ax, k):   # 2026-12-14: the former loop body, shared by the combined figure and the stand-alone panel
         col = f"K{k}"; comps = sorted(dd[col].unique(), key=lambda s: (len(s), s)); x = np.arange(len(comps)); w = 0.8 / K
         for i, n in enumerate(names):
             med = [dd.loc[dd[col] == cpt, n].median() for cpt in comps]
@@ -144,9 +170,22 @@ def draw_figures(sw, names, published, topdf, dd, dmm):
                      f"epsilon-squared {kw['epsilon_squared'].min():.2f}-{kw['epsilon_squared'].max():.2f})", loc="left")
         for s in ("top", "right"):
             ax.spines[s].set_visible(False)
+
+    fig, axes = plt.subplots(len(DMM_KS), 1, figsize=(8.0, 2.6 * len(DMM_KS)), constrained_layout=True)
+    for ax, k in zip(np.atleast_1d(axes), DMM_KS):
+        dmm_panel(ax, k)
     np.atleast_1d(axes)[0].legend(frameon=False, ncol=K, fontsize=7, loc="upper right")
     fig.suptitle("Enterosignature weights across the DMM components (step 25 assignments)", fontsize=8, x=0.01, ha="left")
     save_figure(fig, os.path.join(OUT_DIR, "signature_weights_by_dmm"), dpi=200); plt.close(fig)
+    if panels:   # 2026-12-14: one stand-alone figure per K (OUT_DIR/panels/signature_weights_by_dmm__K<k>)
+        for k in DMM_KS:
+            fig, ax = panel_figure((max(5.0, 0.75 * k + 2.0), 3.2))
+            dmm_panel(ax, k)
+            ax.set_title(f"Enterosignature weights across the DMM components at K = {k} (step-25 assignments; {COHORT})\n" + ax.get_title(loc="left"), loc="left")
+            ax.legend(frameon=False, ncol=K, fontsize=7, loc="upper right", title="enterosignature (bar = median, line = IQR)", title_fontsize=7)
+            save_panel(fig, OUT_DIR, "signature_weights_by_dmm", f"K{k}")
+        readme = write_panels_readme(OUT_DIR, STEP)
+        print(f"panels: {panel_count(OUT_DIR)} written under {os.path.dirname(readme)}")
 
 
 def main():
@@ -154,13 +193,13 @@ def main():
         if not os.path.exists(p):
             sys.exit(f"{p} not found")
     os.makedirs(OUT_DIR, exist_ok=True)
-    if "--figures-only" in sys.argv[1:]:   # 2026-12-14: redraw the three figures (png/svg/pdf) from the saved tables; NMF and statistics untouched
+    if "--figures-only" in sys.argv[1:] or "--panels" in sys.argv[1:]:   # 2026-12-14: redraw the three figures (png/svg/pdf) from the saved tables; NMF and statistics untouched; --panels adds the single panels
         sw = pd.read_csv(os.path.join(OUT_DIR, "sample_signature_weights.csv"), dtype={"sample_name": str}).set_index("sample_name")
         topdf = pd.read_csv(os.path.join(OUT_DIR, "signature_top_genera.csv")); topdf["published_match"] = topdf["published_match"].fillna("").astype(str)
         names = list(dict.fromkeys(topdf["signature"])); published = [topdf.loc[topdf["signature"] == n, "published_match"].iloc[0] for n in names]
         dmm = pd.read_csv(os.path.join(OUT_DIR, "signature_vs_dmm.csv"))
         dd = sw.join(pd.read_csv(ASSIGN, dtype=str).set_index("sample_name"), how="inner")
-        draw_figures(sw, names, published, topdf, dd, dmm)
+        draw_figures(sw, names, published, topdf, dd, dmm, panels="--panels" in sys.argv[1:])
         print(f"--figures-only: redrew tumap_signature_weights, signature_top_genera and signature_weights_by_dmm as png/svg/pdf in {OUT_DIR}; tables, codebook and report untouched"); return
     open(os.path.join(OUT_DIR, "commands.sh"), "w").write(f"# commands run by scp/{STEP}/main.py (AGP_COHORT={COHORT})\ncd scp/{STEP} && MPLBACKEND=Agg python main.py\n")
 
@@ -271,7 +310,7 @@ def main():
             drows.append(row)
     dmm = pd.DataFrame(drows); dmm.to_csv(os.path.join(OUT_DIR, "signature_vs_dmm.csv"), index=False)
 
-    draw_figures(sw, names, published, topdf, dd, dmm)
+    draw_figures(sw, names, published, topdf, dd, dmm, panels=True)   # a full run writes the panels too (2026-12-14)
 
     # ---- codebook ----
     cb = [f"# Variable codebook - step {STEP}", "", "## sample_signature_weights.csv (one row per cohort sample)", "", "| column | meaning |", "|---|---|",
