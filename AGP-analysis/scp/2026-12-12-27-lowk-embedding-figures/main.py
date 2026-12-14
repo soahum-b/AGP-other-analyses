@@ -18,6 +18,7 @@ recorded in the README.
 Inputs   ../../metadata/2026-12-11-26-mcculloch-ordination/mcculloch/tumap_coordinates_clusters.csv
          ../../metadata/2026-12-11-25-diet-aligned-microbiotypes/resolve/assignments_all_K.csv
          ../../metadata/2026-12-11-25-diet-aligned-microbiotypes/agp_metadata_cohort_microbiotype_final.tsv.gz
+2026-12-14 (figure fix): boxed full component labels (MT#/PG#), framed axes with axis names, panel legends outside the axes; coincident labels pushed apart vertically.
 Outputs  ../../metadata/<step>/tumap_components_by_K.png          3 x 3 panels, K = 2..10
          ../../metadata/<step>/tumap_phenograph_upf_hei.png        Phenograph clusters, UPF % energy quartile, HEI quartile, UPF % energy continuous
          ../../metadata/<step>/tumap_upf_weight.png                UPF % weight and % weight excl. beverages: quartiles and continuous
@@ -66,22 +67,53 @@ def cramers_v(ct):
     return float(np.sqrt(chi2 / (ct.values.sum() * (min(ct.shape) - 1))))
 
 
-def scatter(ax, x, y, labels, palette, title, order=None, label_medians=True):
+def scatter(ax, x, y, labels, palette, title, order=None, label_medians=True, label_size=7):
+    """Background of all samples in grey, one colour per label, and (optionally) a boxed label at each group's median.
+
+    2026-12-14: labels carry the full name (MT3, PG7), bold, in a white box with the group's colour as edge; a thin frame
+    and axis names are kept so that the map reads as a plot (the earlier unboxed digits were illegible over the points).
+    """
     ax.scatter(x, y, s=1.2, c="#e6e6e6", linewidths=0, rasterized=True)   # all samples as background
     lv = order or sorted(pd.unique(labels[labels != ""]), key=lambda s: (len(s), s))
+    todo = []
     for i, l in enumerate(lv):
         m = labels == l
-        ax.scatter(x[m], y[m], s=1.2, c=palette[l] if isinstance(palette, dict) else palette[i % len(palette)], linewidths=0, rasterized=True, label=f"{l} ({m.sum():,})")
-        if not label_medians:
-            continue
-        cx, cy = np.median(x[m]), np.median(y[m])
-        ax.text(cx, cy, l.replace("MT", "").replace("PG", ""), fontsize=6, ha="center", va="center", color="black",
-                bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.7))
+        col = palette[l] if isinstance(palette, dict) else palette[i % len(palette)]
+        ax.scatter(x[m], y[m], s=1.2, c=col, linewidths=0, rasterized=True, label=f"{l} ({m.sum():,})")
+        if label_medians and m.sum() > 0:
+            todo.append((l, col, float(np.median(x[m])), float(np.median(y[m]))))
+    if todo:
+        # push apart labels whose medians (nearly) coincide: a box is about 9 % of the x-range wide and 5 % of the y-range tall
+        xr = float(np.ptp(x)) or 1.0; yr = float(np.ptp(y)) or 1.0
+        pos = np.array([[t[2] / xr, t[3] / yr] for t in todo])           # normalised coordinates
+        wx, wy = 0.14 * (label_size / 7.0), 0.09 * (label_size / 7.0)   # minimum separation (normalised units)
+        for _ in range(200):
+            moved = False
+            for a in range(len(pos)):
+                for b in range(a + 1, len(pos)):
+                    dx, dy = pos[b] - pos[a]
+                    if abs(dx) < wx and abs(dy) < wy:
+                        step = (wy - abs(dy)) / 2 + 0.002
+                        s = 1.0 if dy >= 0 else -1.0
+                        pos[a, 1] -= s * step; pos[b, 1] += s * step; moved = True
+            if not moved:
+                break
+        for (l, col, cx, cy), (px, py) in zip(todo, pos):
+            ax.text(px * xr, py * yr, l, fontsize=label_size, fontweight="bold", ha="center", va="center", color="black", zorder=5,
+                    bbox=dict(boxstyle="round,pad=0.25", fc="white", ec=col, lw=0.8, alpha=0.9))
     ax.set_title(title, loc="left")
+    ax.set_xlabel("t-UMAP 1"); ax.set_ylabel("t-UMAP 2")
     ax.set_xticks([]); ax.set_yticks([])
-    for sp in ax.spines.values():
-        sp.set_visible(False)
+    for sp in ("top", "right"):
+        ax.spines[sp].set_visible(False)
+    for sp in ("left", "bottom"):
+        ax.spines[sp].set_linewidth(0.6)
     ax.margins(0.04)
+
+
+def legend_outside(ax, title):
+    """Legend to the right of the axes (never over the points); constrained layout makes room for it."""
+    return ax.legend(frameon=False, markerscale=6, fontsize=6, title=title, title_fontsize=6, loc="upper left", bbox_to_anchor=(1.01, 1.0), borderaxespad=0)
 
 
 def main():
@@ -120,7 +152,7 @@ def main():
     kk = [k for k in ks if 2 <= k <= 10]
     fig, axes = plt.subplots(3, 3, figsize=(10, 10))
     for ax, k in zip(axes.ravel(), kk):
-        scatter(ax, x, y, df[f"K{k}"], PALETTE, f"K = {k}")
+        scatter(ax, x, y, df[f"K{k}"], PALETTE, f"K = {k}", label_size=6)
     for ax in axes.ravel()[len(kk):]:
         ax.axis("off")
     fig.suptitle(f"Dirichlet-multinomial components on the t-UMAP of log2 genus ppm (AGP, n = {len(df):,}); labels at component medians", x=0.01, ha="left")
@@ -142,7 +174,7 @@ def main():
     ax.set_title("UPF % energy, continuous", loc="left"); ax.set_xticks([]); ax.set_yticks([])
     for sp in ax.spines.values():
         sp.set_visible(False)
-    axes[1].legend(frameon=False, markerscale=6, loc="lower left", fontsize=6)
+    axes[1].legend(frameon=True, framealpha=0.9, edgecolor="none", markerscale=6, loc="lower left", fontsize=6)
     fig.tight_layout()
     f2 = os.path.join(OUT_DIR, "tumap_phenograph_upf_hei.png"); save_figure(fig, f2[:-4], dpi=200); plt.close(fig)
 
@@ -160,7 +192,7 @@ def main():
         ax.set_title(f"{label}, continuous", loc="left"); ax.set_xticks([]); ax.set_yticks([])
         for sp in ax.spines.values():
             sp.set_visible(False)
-    axes[0].legend(frameon=False, markerscale=6, loc="lower left", fontsize=6)
+    axes[0].legend(frameon=True, framealpha=0.9, edgecolor="none", markerscale=6, loc="lower left", fontsize=6)
     fig.tight_layout()
     f3 = os.path.join(OUT_DIR, "tumap_upf_weight.png"); save_figure(fig, f3[:-4], dpi=200); plt.close(fig)
 
@@ -178,21 +210,21 @@ def main():
                 sp.set_visible(False)
 
         for k in kk:   # tumap_components_by_K: one panel per K
-            fig, ax = panel_figure((4.6, 4.4))
+            fig, ax = panel_figure((5.6, 4.4))
             scatter(ax, x, y, df[f"K{k}"], PALETTE, f"DMM components at K = {k} on the t-UMAP of log2 genus ppm\nAGP, n = {n_all:,}; labels at component medians")
-            ax.legend(frameon=False, markerscale=6, fontsize=6, loc="lower left", title="component (n)", title_fontsize=6)
+            legend_outside(ax, "component (n)")
             save_panel(fig, OUT_DIR, "tumap_components_by_K", f"K{k}")
         # tumap_phenograph_upf_hei
-        fig, ax = panel_figure((4.6, 4.4))
+        fig, ax = panel_figure((5.6, 4.4))
         scatter(ax, x, y, df["phenograph"].astype(str), PALETTE, f"Phenograph clusters (k = 30) on the t-UMAP\nAGP, n = {n_all:,}; labels at cluster medians")
-        save_panel(fig, OUT_DIR, "tumap_phenograph_upf_hei", "phenograph")
-        fig, ax = panel_figure((4.6, 4.4))
+        legend_outside(ax, "cluster (n)"); save_panel(fig, OUT_DIR, "tumap_phenograph_upf_hei", "phenograph")
+        fig, ax = panel_figure((5.6, 4.4))
         scatter(ax, x, y, df["upf_quartile"].fillna(""), QUART, f"UPF % energy quartile (within FFQ protocol) on the t-UMAP\nFFQ respondents n = {int(has.sum()):,}; grey = no FFQ", order=["Q1", "Q2", "Q3", "Q4"], label_medians=False)
-        ax.legend(frameon=False, markerscale=6, loc="lower left", fontsize=6, title="UPF quartile (n)", title_fontsize=6)
+        legend_outside(ax, "UPF quartile (n)")
         save_panel(fig, OUT_DIR, "tumap_phenograph_upf_hei", "upf_energy_quartile")
-        fig, ax = panel_figure((4.6, 4.4))
+        fig, ax = panel_figure((5.6, 4.4))
         scatter(ax, x, y, df["hei_quartile"].fillna(""), QUART, f"HEI-2010 quartile on the t-UMAP\nrespondents n = {int(hh.sum()):,}; grey = no FFQ", order=["Q1", "Q2", "Q3", "Q4"], label_medians=False)
-        ax.legend(frameon=False, markerscale=6, loc="lower left", fontsize=6, title="HEI quartile (n)", title_fontsize=6)
+        legend_outside(ax, "HEI quartile (n)")
         save_panel(fig, OUT_DIR, "tumap_phenograph_upf_hei", "hei_quartile")
         fig, ax = panel_figure((5.0, 4.4))
         continuous_panel(ax, fig, "upf", "UPF, % energy", 60, f"UPF % energy, continuous, on the t-UMAP\nrespondents n = {int(df['upf'].notna().sum()):,}; grey = no FFQ")
@@ -201,9 +233,9 @@ def main():
         for name, label, vmax in [("weight", "UPF, % of food weight", 20), ("weight_excl_beverages", "UPF, % of food weight excl. beverages", 40)]:
             qcol, vcol = f"upfq_{name}", f"upf_{name}"
             hq = df[qcol] != ""
-            fig, ax = panel_figure((4.6, 4.4))
+            fig, ax = panel_figure((5.6, 4.4))
             scatter(ax, x, y, df[qcol], QUART, f"{label}: quartile (within FFQ protocol) on the t-UMAP\nrespondents n = {int(hq.sum()):,}; grey = no FFQ", order=["Q1", "Q2", "Q3", "Q4"], label_medians=False)
-            ax.legend(frameon=False, markerscale=6, loc="lower left", fontsize=6, title="quartile (n)", title_fontsize=6)
+            legend_outside(ax, "quartile (n)")
             save_panel(fig, OUT_DIR, "tumap_upf_weight", f"{name}_quartile")
             fig, ax = panel_figure((5.0, 4.4))
             continuous_panel(ax, fig, vcol, label, vmax, f"{label}, continuous, on the t-UMAP\nrespondents n = {int(df[vcol].notna().sum()):,}; grey = no FFQ")
