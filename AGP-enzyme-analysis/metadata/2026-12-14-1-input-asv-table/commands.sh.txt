@@ -1,0 +1,4 @@
+# commands run by step 1 (2026-12-14 18:27)
+cd /ix1/ddavar/AGP/AGP-enzyme-analysis/scp/2026-12-14-1-input-asv-table
+export AGP_COHORT=primary
+/ihome/ddavar/sba50/.conda/envs/redbiom_env/bin/python main.py

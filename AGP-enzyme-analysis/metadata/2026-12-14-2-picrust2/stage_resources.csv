@@ -1,0 +1,15 @@
+stage,wall_s,wall_hms,peak_rss_gib
+01_place_seqs,9809,02:43:29,28.27
+02_hsp_16S,41,00:00:41,1.33
+03_hsp_EC,2385,00:39:44,19.15
+04_hsp_KO,3349,00:55:49,70.0
+05_metagenome_EC,847,00:14:07,80.04
+06_metagenome_KO,1510,00:25:10,184.2
+07_pathways_metacyc,523,00:08:42,2.91
+08_pathways_kegg,557,00:09:17,1.84
+09_modules_kegg,155,00:02:34,1.7
+10a_descrip_EC,46,00:00:45,0.95
+10b_descrip_KO,144,00:02:23,2.53
+10c_descrip_metacyc,10,00:00:09,0.34
+10d_descrip_modules_kegg_out,8,00:00:08,0.26
+10d_descrip_pathways_kegg_out,6,00:00:06,0.23

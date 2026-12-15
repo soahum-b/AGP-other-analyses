@@ -1,0 +1,4 @@
+#!/bin/bash
+# Step 3 - enzyme reference sets
+cd /ix1/ddavar/AGP/AGP-enzyme-analysis/scp/2026-12-14-3-enzyme-reference-sets
+~/.conda/envs/redbiom_env/bin/python main.py

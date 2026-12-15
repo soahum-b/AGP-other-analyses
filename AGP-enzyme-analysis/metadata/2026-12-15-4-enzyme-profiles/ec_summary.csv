@@ -1,0 +1,40 @@
+ec,set_name,tier,gene,name,kegg_ko,total_copies,median_ppm,q1_ppm,q3_ppm,mean_ppm,prevalence,spearman_rho_nsti,spearman_p_nsti
+3.2.1.18,mucin,core,,Exo-alpha-sialidase,K01186;K12357,4.91896e+07,542.531,397.051,699.375,578.758,1,-0.0159812,0.126845
+3.2.1.50,mucin,core,,Alpha-N-acetylglucosaminidase,K01205,4.34839e+07,452.588,263.789,683.598,504.6,0.999562,-0.138935,1.4281e-40
+3.2.1.51,mucin,core,,Alpha-L-fucosidase,K01206;K15923,3.2215e+08,3610.18,2607.12,4762.96,3736.96,1,-0.210327,8.80506e-92
+3.2.1.52,mucin,core,,Beta-N-acetylhexosaminidase,K01207;K12373;K14459,2.90168e+08,3254.71,2541.53,4102.42,3404.3,1,-0.140463,1.93678e-41
+3.2.1.97,mucin,core,,Endo-alpha-N-acetylgalactosaminidase,K17624,2.05682e+06,5.62916,2.03412,15.7214,25.1619,0.962857,0.127458,2.28619e-34
+2.4.1.211,mucin,host_glycan,,"1,3-beta-galactosyl-N-acetylhexosamine phosphorylase",K15533,2.04242e+07,208.792,130.718,314.194,235.476,0.99989,-0.155829,1.04265e-50
+2.4.1.247,mucin,host_glycan,,Beta-D-galactosyl-(1->4)-L-rhamnose phosphorylase,K15534,612821,3.57112,1.50901,7.76694,6.67205,0.931741,-0.0393105,0.000172322
+3.2.1.113,mucin,host_glycan,,"Mannosyl-oligosaccharide 1,2-alpha-mannosidase",K01230,248660,0,0,0,1.60102,0.0505095,0.00353414,0.735672
+3.2.1.130,mucin,host_glycan,,"Glycoprotein endo-alpha-1,2-mannosidase",K15538,106,0,0,0,0.000595408,0.00065739,0.0143314,0.170988
+3.2.1.152,mucin,host_glycan,,Mannosylglycoprotein endo-beta-mannosidase,K18577,0,0,0,0,0,0,,
+3.2.1.166,mucin,host_glycan,,Heparanase,K07964,2,0,0,0,6.71806e-05,0.000109565,0.00589996,0.573039
+3.2.1.169,mucin,host_glycan,,Protein O-GlcNAcase,K15719,3.76897e+06,3.77591,0,27.3193,46.0872,0.746247,0.158997,9.61868e-53
+3.2.1.180,mucin,host_glycan,,Unsaturated chondroitin disaccharide hydrolase,K18581,1.81746e+07,196.856,133.886,274.623,215.868,0.99989,0.0734025,2.20216e-12
+3.2.1.22,mucin,host_glycan,,Alpha-galactosidase,K01189;K07406;K07407,1.8712e+08,2243.55,1966.96,2498.7,2177.32,1,-0.0551898,1.32125e-07
+3.2.1.24,mucin,host_glycan,,Alpha-mannosidase,K01191;K12311,2.5771e+07,277.886,191.368,378.488,296.552,0.99989,0.20047,2.19997e-83
+3.2.1.35,mucin,host_glycan,,Hyaluronoglucosaminidase,K01197;K19031,4.04633e+07,401.589,250.994,606.947,471.605,1,-0.164266,3.18831e-56
+3.2.1.45,mucin,host_glycan,,Glucosylceramidase,K01201;K17108,4.30892e+07,479.781,316.262,665.912,504.869,1,-0.209556,4.14548e-91
+3.2.1.76,mucin,host_glycan,,L-iduronidase,K01217,0,0,0,0,0,0,,
+3.2.1.96,mucin,host_glycan,,Mannosyl-glycoprotein endo-beta-N-acetylglucosaminidase,K01227;K13714,8.1011e+06,71.1239,38.5359,123.271,98.8378,0.999343,0.381952,0
+3.5.1.25,mucin,host_glycan,,N-acetylglucosamine-6-phosphate deacetylase,K01443;K02079,7.78686e+07,913.039,759.146,1061.54,908.497,1,-0.222902,3.9157e-103
+4.2.2.1,mucin,host_glycan,,Hyaluronate lyase,K01727,973004,4.09814,1.59598,9.92974,11.3029,0.95223,0.044352,2.24831e-05
+4.2.2.19,mucin,host_glycan,,Chondroitin B lyase,K19053,6.5,0,0,0,7.67368e-05,0.00021913,-0.0109871,0.293929
+4.2.2.20,mucin,host_glycan,,Chondroitin-sulfate-ABC endolyase,K08961,2.21857e+07,201.211,99.224,348.472,249.609,0.99748,-0.204401,1.11068e-86
+4.2.2.5,mucin,host_glycan,,Chondroitin AC lyase,K19049,3.40567e+07,328.069,186.981,528.758,384.767,0.998028,-0.215401,2.82298e-96
+4.2.2.7,mucin,host_glycan,,Heparin lyase,K19050;K19051,2.35322e+07,199.347,94.2783,355.605,262.029,0.996056,-0.179819,3.43549e-67
+4.2.2.8,mucin,host_glycan,,Heparin-sulfate lyase,K19051;K19052,3.39932e+07,271.195,130.075,497.354,377.502,0.996056,-0.182677,2.55289e-69
+3.1.6.1,mucin,optional_sulfatase,,Arylsulfatase,K01130,5.26896e+07,568.193,355.779,822.427,616.466,1,-0.231376,3.41617e-111
+3.1.6.14,mucin,optional_sulfatase,,N-acetylglucosamine-6-sulfatase,K01137,222257,0,0,0,2.75828,0.0923633,-0.000597209,0.954508
+3.1.6.4,mucin,optional_sulfatase,,N-acetylgalactosamine-6-sulfatase,K01132,1646,0,0,0,0.0126616,0.00482086,0.0443316,2.26788e-05
+2.3.1.129,lps,lps,LpxA,Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase,K00677,8.71929e+07,1007.06,747.244,1283.64,1017.92,1,-0.111053,1.9212e-26
+2.4.1.182,lps,lps,LpxB,Lipid-A-disaccharide synthase,K00748,5.33141e+07,626.398,467.384,783.042,623.108,1,-0.0294657,0.00487409
+3.5.1.108,lps,lps,LpxC,UDP-3-O-acyl-N-acetylglucosamine deacetylase,K02535;K16363,5.41586e+07,636.355,479.263,791.723,633.716,1,-0.0357317,0.000639541
+2.3.1.191,lps,lps,LpxD,UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase,K02536,5.38044e+07,631.566,471.219,788.386,628.396,1,-0.0302339,0.00386874
+3.6.1.54,lps,lps,LpxH,"UDP-2,3-diacylglucosamine diphosphatase",K03269,4.52253e+07,523.934,375.822,681.348,529.055,1,-0.105703,4.2659e-24
+2.7.1.130,lps,lps,LpxK,Tetraacyldisaccharide 4'-kinase,K00912,5.20068e+07,609.415,450.159,766.192,607.497,1,-0.0285564,0.0063657
+2.4.99.12,lps,lps,WaaA (KdtA),Lipid IV(A) 3-deoxy-D-manno-octulosonic acid transferase,K02527,5.33658e+07,622.372,462.335,778.937,622.136,1,-0.0371788,0.000381394
+2.3.1.241,lps,lps,LpxL (HtrB),Kdo(2)-lipid IV(A) lauroyltransferase,K02517,5.8598e+07,660.208,486.419,841.284,688.171,1,-0.0134742,0.198045
+2.3.1.243,lps,lps,LpxM (MsbB),Lauroyl-Kdo(2)-lipid IV(A) myristoyltransferase,K02560,2.34457e+06,10.561,4.91647,22.9024,29.8277,0.992002,-0.00655369,0.531295
+2.3.1.242,lps,lps,LpxP,Kdo(2)-lipid IV(A) palmitoleoyltransferase,K12974,2.09278e+06,0.974576,0.0575639,4.20473,28.4289,0.754246,0.200238,3.42688e-83

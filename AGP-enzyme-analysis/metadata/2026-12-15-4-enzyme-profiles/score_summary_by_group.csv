@@ -1,0 +1,89 @@
+score,grouping,grouping_label,group,n,median,q1,q3,mean,kruskal_p,n_groups
+mucin_core_score,ffq_protocol,FFQ protocol,V4,1583,7694.74,5870.36,9851.06,8044.29,3.91586e-62,4
+mucin_core_score,ffq_protocol,FFQ protocol,V5,687,10216.9,7769.01,12708.9,10317.9,3.91586e-62,4
+mucin_core_score,ffq_protocol,FFQ protocol,mexico-V5,185,6921.05,5414.98,8812.48,7265.49,3.91586e-62,4
+mucin_core_score,ffq_protocol,FFQ protocol,none,6672,7812.37,5863.44,10081.9,8112.89,3.91586e-62,4
+mucin_broad_score,ffq_protocol,FFQ protocol,V4,1583,13780.9,11183.3,16846.4,14190.3,1.75694e-58,4
+mucin_broad_score,ffq_protocol,FFQ protocol,V5,687,17190.8,13867.2,21221.7,17501.4,1.75694e-58,4
+mucin_broad_score,ffq_protocol,FFQ protocol,mexico-V5,185,12772.7,10528.5,15585.1,13410.2,1.75694e-58,4
+mucin_broad_score,ffq_protocol,FFQ protocol,none,6672,13988.7,11111.2,17207.4,14292.5,1.75694e-58,4
+mucin_sulfatase_score,ffq_protocol,FFQ protocol,V4,1583,538.742,348.384,775.589,587.531,9.53816e-56,4
+mucin_sulfatase_score,ffq_protocol,FFQ protocol,V5,687,819.912,543.596,1086.66,822.06,9.53816e-56,4
+mucin_sulfatase_score,ffq_protocol,FFQ protocol,mexico-V5,185,418.716,273.773,616.124,478.534,9.53816e-56,4
+mucin_sulfatase_score,ffq_protocol,FFQ protocol,none,6672,563.757,352.483,811.08,609.777,9.53816e-56,4
+lps_score,ffq_protocol,FFQ protocol,V4,1583,5129.08,3884.11,6439.82,5180.15,7.50253e-73,4
+lps_score,ffq_protocol,FFQ protocol,V5,687,7209.07,5306.55,8416.72,6776.78,7.50253e-73,4
+lps_score,ffq_protocol,FFQ protocol,mexico-V5,185,5687.75,4129.84,7355.17,5717.48,7.50253e-73,4
+lps_score,ffq_protocol,FFQ protocol,none,6672,5391.86,3967.29,6714.53,5312.89,7.50253e-73,4
+mucin_core_score,microbiotype,genus microbiotype (step 25),UPF-low,2179,7082.24,5398.01,8607.1,7221.87,1.28247e-66,2
+mucin_core_score,microbiotype,genus microbiotype (step 25),neutral,6948,8271.87,6203.17,10681.7,8572.16,1.28247e-66,2
+mucin_broad_score,microbiotype,genus microbiotype (step 25),UPF-low,2179,12867.5,10490.6,15125.4,12924.5,1.42162e-71,2
+mucin_broad_score,microbiotype,genus microbiotype (step 25),neutral,6948,14638.7,11587.6,18157.8,14992,1.42162e-71,2
+mucin_sulfatase_score,microbiotype,genus microbiotype (step 25),UPF-low,2179,457.719,291.955,655.494,504.427,1.51556e-78,2
+mucin_sulfatase_score,microbiotype,genus microbiotype (step 25),neutral,6948,616.788,391.977,877.929,655.244,1.51556e-78,2
+lps_score,microbiotype,genus microbiotype (step 25),UPF-low,2179,4959.46,3744.41,6388.6,5064.68,2.83628e-23,2
+lps_score,microbiotype,genus microbiotype (step 25),neutral,6948,5572.9,4155.52,6932.48,5516.01,2.83628e-23,2
+mucin_core_score,dmm_K2,DMM K = 2,MT1,4600,8700.19,6013.61,11440.2,8813.44,1.32594e-54,2
+mucin_core_score,dmm_K2,DMM K = 2,MT2,4527,7444.84,5920.97,9120.61,7677.05,1.32594e-54,2
+mucin_broad_score,dmm_K2,DMM K = 2,MT1,4600,15233.6,11319,19186.3,15262.5,2.53785e-55,2
+mucin_broad_score,dmm_K2,DMM K = 2,MT2,4527,13439.6,11217.9,15771.2,13721.9,2.53785e-55,2
+mucin_sulfatase_score,dmm_K2,DMM K = 2,MT1,4600,694.586,412.85,983.625,710.075,3.23943e-119,2
+mucin_sulfatase_score,dmm_K2,DMM K = 2,MT2,4527,496.332,332.815,685.431,526.935,3.23943e-119,2
+lps_score,dmm_K2,DMM K = 2,MT1,4600,6150.61,4418.28,7508.8,5865.04,4.18716e-128,2
+lps_score,dmm_K2,DMM K = 2,MT2,4527,4940.47,3799.75,6045.98,4944.11,4.18716e-128,2
+mucin_core_score,dmm_K4,DMM K = 4,MT1,3137,7404.73,5849.44,9047.39,7658.64,1.00083e-164,4
+mucin_core_score,dmm_K4,DMM K = 4,MT2,2928,9217.47,7350.42,11170,9325.23,1.00083e-164,4
+mucin_core_score,dmm_K4,DMM K = 4,MT3,2023,7831.83,4054,11928.4,8334.2,1.00083e-164,4
+mucin_core_score,dmm_K4,DMM K = 4,MT4,1039,6638.78,5504.46,7917.02,6839.56,1.00083e-164,4
+mucin_broad_score,dmm_K4,DMM K = 4,MT1,3137,13424.4,11268.7,15727.1,13703.5,7.39473e-226,4
+mucin_broad_score,dmm_K4,DMM K = 4,MT2,2928,16255,13644.1,18981.3,16346.4,7.39473e-226,4
+mucin_broad_score,dmm_K4,DMM K = 4,MT3,2023,13736.3,8538.78,19695,14319.1,7.39473e-226,4
+mucin_broad_score,dmm_K4,DMM K = 4,MT4,1039,11774.5,10292.1,13503,12039.6,7.39473e-226,4
+mucin_sulfatase_score,dmm_K4,DMM K = 4,MT1,3137,483.806,319.569,671.625,516.441,9.9098e-171,4
+mucin_sulfatase_score,dmm_K4,DMM K = 4,MT2,2928,709.604,502.665,920.488,722.044,9.9098e-171,4
+mucin_sulfatase_score,dmm_K4,DMM K = 4,MT3,2023,643.128,238.502,1064.22,695.013,9.9098e-171,4
+mucin_sulfatase_score,dmm_K4,DMM K = 4,MT4,1039,459.838,318.241,640.786,492.345,9.9098e-171,4
+lps_score,dmm_K4,DMM K = 4,MT1,3137,4776.7,3610.09,5923.13,4782.24,9.74278e-142,4
+lps_score,dmm_K4,DMM K = 4,MT2,2928,5526,4313.04,6711.76,5472.08,9.74278e-142,4
+lps_score,dmm_K4,DMM K = 4,MT3,2023,6629.52,4142.07,8048.57,6037.45,9.74278e-142,4
+lps_score,dmm_K4,DMM K = 4,MT4,1039,5835.18,4607.02,7172.85,5893.42,9.74278e-142,4
+mucin_core_score,dmm_K10,DMM K = 10,MT1,1265,10078.1,8754.83,11583.5,10259.7,0,10
+mucin_core_score,dmm_K10,DMM K = 10,MT10,495,7428.97,6095.8,8909.13,7577.59,0,10
+mucin_core_score,dmm_K10,DMM K = 10,MT2,1263,7157.78,5861.89,8366.38,7264.65,0,10
+mucin_core_score,dmm_K10,DMM K = 10,MT3,1168,10712.9,8522.26,12828.1,10762.6,0,10
+mucin_core_score,dmm_K10,DMM K = 10,MT4,1098,6526.4,5230.88,7763.9,6541.68,0,10
+mucin_core_score,dmm_K10,DMM K = 10,MT5,916,6727.82,4440.92,9241.86,7162.87,0,10
+mucin_core_score,dmm_K10,DMM K = 10,MT6,823,9391.73,7642.09,11401.8,9750.42,0,10
+mucin_core_score,dmm_K10,DMM K = 10,MT7,792,8001.72,5471.53,10738.5,8435.67,0,10
+mucin_core_score,dmm_K10,DMM K = 10,MT8,703,6242.15,5069.32,7397.49,6310.28,0,10
+mucin_core_score,dmm_K10,DMM K = 10,MT9,604,4952.45,2802.64,8957.71,6514.25,0,10
+mucin_broad_score,dmm_K10,DMM K = 10,MT1,1265,17361.3,15486,19529.3,17597.8,0,10
+mucin_broad_score,dmm_K10,DMM K = 10,MT10,495,12504.2,10778.9,14578.6,12854.6,0,10
+mucin_broad_score,dmm_K10,DMM K = 10,MT2,1263,13141.8,11237.8,14900.4,13236,0,10
+mucin_broad_score,dmm_K10,DMM K = 10,MT3,1168,18373.8,15334.9,21591.6,18437,0,10
+mucin_broad_score,dmm_K10,DMM K = 10,MT4,1098,12522.5,10832.9,14396.9,12624.7,0,10
+mucin_broad_score,dmm_K10,DMM K = 10,MT5,916,12044.6,8639.38,15633,12495,0,10
+mucin_broad_score,dmm_K10,DMM K = 10,MT6,823,15896.3,13583.6,18842.5,16324.6,0,10
+mucin_broad_score,dmm_K10,DMM K = 10,MT7,792,14377.8,10879.1,18180.3,14906.2,0,10
+mucin_broad_score,dmm_K10,DMM K = 10,MT8,703,11277.3,9875.45,12891.6,11467.5,0,10
+mucin_broad_score,dmm_K10,DMM K = 10,MT9,604,9434.83,5760.35,15084.9,11326.4,0,10
+mucin_sulfatase_score,dmm_K10,DMM K = 10,MT1,1265,780.973,636.059,961.134,807.751,0,10
+mucin_sulfatase_score,dmm_K10,DMM K = 10,MT10,495,609.98,466.058,780.676,633.254,0,10
+mucin_sulfatase_score,dmm_K10,DMM K = 10,MT2,1263,446.371,313.38,588.27,466.75,0,10
+mucin_sulfatase_score,dmm_K10,DMM K = 10,MT3,1168,881.182,642.727,1126.34,891.507,0,10
+mucin_sulfatase_score,dmm_K10,DMM K = 10,MT4,1098,407.301,274.449,539.445,421.545,0,10
+mucin_sulfatase_score,dmm_K10,DMM K = 10,MT5,916,485.669,244.775,766.7,556.377,0,10
+mucin_sulfatase_score,dmm_K10,DMM K = 10,MT6,823,689.561,490.119,893.949,715.417,0,10
+mucin_sulfatase_score,dmm_K10,DMM K = 10,MT7,792,563.817,316.168,903.469,630.697,0,10
+mucin_sulfatase_score,dmm_K10,DMM K = 10,MT8,703,370.608,260.432,499.114,393.177,0,10
+mucin_sulfatase_score,dmm_K10,DMM K = 10,MT9,604,431.361,128.123,918.73,577.033,0,10
+lps_score,dmm_K10,DMM K = 10,MT1,1265,6121.05,5238.23,7032.49,6149.94,0,10
+lps_score,dmm_K10,DMM K = 10,MT10,495,6937.82,5759.47,8187.17,6965.62,0,10
+lps_score,dmm_K10,DMM K = 10,MT2,1263,4441.07,3549.65,5409.55,4486.08,0,10
+lps_score,dmm_K10,DMM K = 10,MT3,1168,6428.21,5009.6,7570.13,6207.38,0,10
+lps_score,dmm_K10,DMM K = 10,MT4,1098,3770.7,2860.24,4704.5,3848.51,0,10
+lps_score,dmm_K10,DMM K = 10,MT5,916,6201.94,4534.38,7523.37,5862.47,0,10
+lps_score,dmm_K10,DMM K = 10,MT6,823,5643.84,4556.97,6665.89,5551.74,0,10
+lps_score,dmm_K10,DMM K = 10,MT7,792,4734.63,3080.28,6300.21,4666.68,0,10
+lps_score,dmm_K10,DMM K = 10,MT8,703,5123.05,3904.64,6195.59,5091.84,0,10
+lps_score,dmm_K10,DMM K = 10,MT9,604,7003.07,4142.31,8494.15,6253.34,0,10

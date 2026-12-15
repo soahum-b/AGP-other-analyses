@@ -1,0 +1,8 @@
+# commands run by scp/2026-12-15-7-upf-association/main.py on 2026-12-15 04:30 (AGP_COHORT=primary); step-29 / 29.2 helpers imported from ../../../AGP-analysis/scp/2026-12-13-29-cluster-upf-enrichment, 2026-12-14-29.2-cluster-upf-trend
+cd scp/2026-12-15-7-upf-association && MPLBACKEND=Agg /ihome/ddavar/sba50/.conda/envs/qiime2-amplicon-2024.10/bin/python main.py 
+# clusterings: core_K2, core_K3, core_K4, core_K5, core_K6, core_K7, core_K8, broad_K6, broad_K8, lps_K4, lps_K8; K* panels: core_K8 (four_quartile+q1_vs_q4), broad_K6 (four_quartile), broad_K8 (q1_vs_q4), lps_K4 (four_quartile), lps_K8 (q1_vs_q4)
+# statistics done: 244 enrichment rows, 244 trend rows, 44 global rows, 64 score models, 60 EC models; 5 s
+# finished in 136 s; panels 104
+# commands run by scp/2026-12-15-7-upf-association/main.py on 2026-12-15 04:33 (AGP_COHORT=primary); step-29 / 29.2 helpers imported from ../../../AGP-analysis/scp/2026-12-13-29-cluster-upf-enrichment, 2026-12-14-29.2-cluster-upf-trend
+cd scp/2026-12-15-7-upf-association && MPLBACKEND=Agg /ihome/ddavar/sba50/.conda/envs/qiime2-amplicon-2024.10/bin/python main.py --figures-only
+# clusterings: core_K2, core_K3, core_K4, core_K5, core_K6, core_K7, core_K8, broad_K6, broad_K8, lps_K4, lps_K8; K* panels: core_K8 (four_quartile+q1_vs_q4), broad_K6 (four_quartile), broad_K8 (q1_vs_q4), lps_K4 (four_quartile), lps_K8 (q1_vs_q4)

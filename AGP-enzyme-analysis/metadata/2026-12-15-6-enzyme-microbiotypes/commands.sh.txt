@@ -1,0 +1,25 @@
+# commands run by scp/2026-12-15-6-enzyme-microbiotypes/main.py on 2026-12-15 03:58 (AGP_COHORT=primary)
+# core: 5 ECs x 9,127 samples, rounded copies; samples with zero total: 0
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript dmm_enzyme.R ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_core/counts.tsv ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_core 8 8 20261211
+# R: matrix: 9127 samples x 5 features; seed 20261211; K = 1..8
+# R: done: laplace by K = 293307/283657/281581/280722/280175/279817/279772/279665; sizes at K=8: 2518/2356/1145/926/938/879/324/41
+# lps: 10 ECs x 9,127 samples, rounded copies; samples with zero total: 0
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript dmm_enzyme.R ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_lps/counts.tsv ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_lps 8 8 20261211
+# R: matrix: 9127 samples x 10 features; seed 20261211; K = 1..8
+# R: done: laplace by K = 584301/551376/544503/541174/539206/537692/534651/533547; sizes at K=8: 2124/2012/1449/1213/777/694/534/324
+# broad: 26 ECs x 9,127 samples, rounded copies; samples with zero total: 0
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript dmm_enzyme.R ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_broad/counts.tsv ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_broad 8 8 20261211
+# R: features with zero total dropped: 3.2.1.152, 3.2.1.76 
+# R: matrix: 9127 samples x 24 features; seed 20261211; K = 1..8
+# R: done: laplace by K = 1363971/1336963/1322061/1315468/1311031/1306958/1304384/1302688; sizes at K=8: 1773/1555/1441/1170/1138/846/622/582
+# UPF respondents 2,455 (upf_quartile Q1-Q4, known year bin): selection 1,183, hold-out 1,272; numpy default_rng(20261211)
+# core: K* four-quartile = 8, K* Q1-vs-Q4 = 8; respondents 2,455 (selection 1,183)
+# broad: K* four-quartile = 6, K* Q1-vs-Q4 = 8; respondents 2,455 (selection 1,183)
+# lps: K* four-quartile = 4, K* Q1-vs-Q4 = 8; respondents 2,455 (selection 1,183)
+# finished in 1199 s; panels 21
+# commands run by scp/2026-12-15-6-enzyme-microbiotypes/main.py on 2026-12-15 04:22 (AGP_COHORT=primary)
+# UPF respondents 2,455 (upf_quartile Q1-Q4, known year bin): selection 1,183, hold-out 1,272; numpy default_rng(20261211)
+# core: K* four-quartile = 8, K* Q1-vs-Q4 = 8; respondents 2,455 (selection 1,183)
+# broad: K* four-quartile = 6, K* Q1-vs-Q4 = 8; respondents 2,455 (selection 1,183)
+# lps: K* four-quartile = 4, K* Q1-vs-Q4 = 8; respondents 2,455 (selection 1,183)
+# finished in 164 s; panels 21

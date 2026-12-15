@@ -1,0 +1,31 @@
+table,pathway,description,sets,set_ecs,n,median_ppm,prevalence,spearman_rho_mucin_core_score,spearman_p_mucin_core_score,spearman_rho_mucin_broad_score,spearman_p_mucin_broad_score,spearman_rho_mucin_sulfatase_score,spearman_p_mucin_sulfatase_score,spearman_rho_lps_score,spearman_p_lps_score
+kegg_module,M00060,"Lipopolysaccharide biosynthesis, KDO2-lipid A",lps,2.3.1.129;2.3.1.191;2.3.1.241;2.3.1.243;2.4.1.182;2.4.99.12;2.7.1.130;3.5.1.108;3.6.1.54,9127,4626.11,1,0.614815,0,0.533094,0,0.669029,0,0.986665,0
+kegg_module,M00080,"Lipopolysaccharide biosynthesis, inner core => outer core => O-antigen",lps,2.4.99.12,9127,1143.08,1,0.465314,0,0.362853,4.24691e-282,0.516352,0,0.891437,0
+kegg_module,M00078,Heparan sulfate degradation,mucin,3.1.6.14;3.2.1.166;3.2.1.50;3.2.1.76,9127,891.974,0.999562,0.842598,0,0.843281,0,0.776627,0,0.386789,0
+kegg_module,M00079,Keratan sulfate degradation,mucin,3.1.6.14;3.1.6.4;3.2.1.52,9127,8347.92,1,0.97885,0,0.944741,0,0.903705,0,0.606212,0
+kegg_module,M00073,N-glycan precursor trimming,mucin,3.2.1.106;3.2.1.113,9127,0,0.0494138,-0.0861995,1.59283e-16,-0.0911087,2.75623e-18,-0.0124306,0.235054,0.0376681,0.00031893
+kegg_module,M00076,Dermatan sulfate degradation,mucin,3.2.1.35;3.2.1.76,9127,1407.84,1,0.771566,0,0.779863,0,0.628827,0,0.324417,1.14135e-222
+kegg_module,M00077,Chondroitin sulfate degradation,mucin,3.1.6.4;3.2.1.35,9127,2107.84,0.99989,0.776138,0,0.784883,0,0.631586,0,0.316219,4.62293e-211
+kegg_module,M00074,"N-glycan biosynthesis, high-mannose type",mucin,3.2.1.113,9127,0,0.00284869,-0.0504069,1.44975e-06,-0.0563006,7.35676e-08,-0.0156947,0.133799,0.0466471,8.26257e-06
+kegg_module,M00075,"N-glycan biosynthesis, complex type",mucin,3.2.1.114,9127,2.25899,0.847266,-0.0645032,6.91962e-10,-0.0294398,0.00491175,-0.135544,1.10889e-38,-0.307545,3.5707e-199
+kegg_pathway,ko00540,Lipopolysaccharide biosynthesis,lps,2.3.1.129;2.3.1.191;2.3.1.241;2.3.1.243;2.4.1.182;2.4.99.12;2.7.1.130;3.5.1.108;3.6.1.54,9127,8071.76,1,0.529292,0,0.438953,0,0.591292,0,0.983208,0
+kegg_pathway,ko04142,Lysosome,mucin,3.1.6.14;3.1.6.4;3.2.1.18;3.2.1.22;3.2.1.24;3.2.1.45;3.2.1.49;3.2.1.50;3.2.1.52;3.2.1.76,9127,0,0.0779007,-0.0671876,1.31718e-10,-0.0766182,2.30983e-13,-0.0339246,0.00118906,-0.0109334,0.296292
+kegg_pathway,ko00531,Glycosaminoglycan degradation,mucin,3.1.6.14;3.1.6.4;3.2.1.166;3.2.1.35;3.2.1.50;3.2.1.52;3.2.1.76,9127,8222.19,1,0.976924,0,0.952081,0,0.879937,0,0.550533,0
+kegg_pathway,ko00511,Other glycan degradation,mucin,3.2.1.18;3.2.1.24;3.2.1.45;3.2.1.51;3.2.1.52;3.2.1.96,9127,22186.7,1,0.983828,0,0.978761,0,0.878492,0,0.552051,0
+kegg_pathway,ko00600,Sphingolipid metabolism,mucin,3.1.6.1;3.2.1.18;3.2.1.22;3.2.1.45,9127,6995.32,1,0.943376,0,0.951539,0,0.8754,0,0.530975,0
+kegg_pathway,ko00513,Various types of N-glycan biosynthesis,mucin,3.2.1.113;3.2.1.114;3.2.1.52,9127,0,0.00284869,-0.0503864,1.46405e-06,-0.0562872,7.40937e-08,-0.0156902,0.133912,0.0466538,8.23792e-06
+kegg_pathway,ko00510,N-Glycan biosynthesis,mucin,3.2.1.106;3.2.1.113;3.2.1.114,9127,508.978,1,0.517308,0,0.475928,0,0.51715,0,0.52429,0
+kegg_pathway,ko04141,Protein processing in endoplasmic reticulum,mucin,3.2.1.106;3.2.1.113,9127,654.996,1,-0.211682,5.70634e-93,-0.176379,1.12698e-64,-0.253872,3.21807e-134,-0.346227,2.34212e-255
+kegg_pathway,ko00520,Amino sugar and nucleotide sugar metabolism,mucin,3.2.1.52;3.5.1.25,9127,11713.4,1,0.646307,0,0.713341,0,0.566308,0,0.254773,3.42732e-135
+kegg_pathway,ko00052,Galactose metabolism,mucin,3.2.1.22;3.5.1.25,9127,11939,1,0.845266,0,0.887881,0,0.769461,0,0.363366,6.00594e-283
+kegg_pathway,ko00561,Glycerolipid metabolism,mucin,3.2.1.22,9127,4652.99,1,-0.570956,0,-0.50636,0,-0.620203,0,-0.836556,0
+kegg_pathway,ko00140,Steroid hormone biosynthesis,mucin,3.1.6.1,9127,707.587,0.99989,0.874294,0,0.857108,0,0.942399,0,0.630217,0
+metacyc,KDO-NAGLIPASYN-PWY,superpathway of (Kdo)2-lipid A biosynthesis,lps,2.3.1.129;2.3.1.191;2.3.1.241;2.3.1.242;2.3.1.243;2.4.1.182;2.4.99.12;2.7.1.130;3.6.1.54,9127,379.784,0.992002,-0.166205,1.56013e-57,-0.16407,4.3119e-56,-0.131033,3.0553e-36,-0.0953395,6.98788e-20
+metacyc,LPSSYN-PWY,superpathway of lipopolysaccharide biosynthesis,lps,2.3.1.129;2.3.1.191;2.3.1.241;2.3.1.243;2.4.1.182;2.4.99.12;2.7.1.130;3.6.1.54,9127,0,0.0662868,0.106237,2.51718e-24,0.103319,4.34296e-23,0.0851043,3.82026e-16,0.0659251,2.8973e-10
+metacyc,NAGLIPASYN-PWY,lipid IVA biosynthesis,lps,2.3.1.129;2.3.1.191;2.4.1.182;2.7.1.130;3.6.1.54,9127,3389.98,1,0.665272,0,0.592132,0,0.697555,0,0.97187,0
+metacyc,PWY-6467,Kdo transfer to lipid IVA III (Chlamydia),lps,2.4.99.12,9127,3173.01,1,0.641101,0,0.569615,0,0.678806,0,0.963577,0
+metacyc,PWY0-1261,anhydromuropeptides recycling,mucin,3.2.1.52;3.5.1.25,9127,1872.81,1,0.296268,2.60448e-184,0.270636,5.8698e-153,0.364765,2.81456e-285,0.479348,0
+metacyc,PWY-7644,heparin degradation,mucin,4.2.2.7,9127,0,0.00558782,-0.0342424,0.00106837,-0.0359415,0.000594038,0.00230469,0.825755,0.0134346,0.199365
+metacyc,P441-PWY,superpathway of N-acetylneuraminate degradation,mucin,3.5.1.25,9127,30.1719,0.729922,-0.123791,1.68466e-32,-0.124687,5.96551e-33,-0.0824858,2.95765e-15,0.0241863,0.0208511
+metacyc,GLCMANNANAUT-PWY,"superpathway of N-acetylglucosamine, N-acetylmannosamine and N-acetylneuraminate degradation",mucin,3.5.1.25,9127,1355.74,1,-0.247215,3.72734e-127,-0.178318,4.37006e-66,-0.31228,1.30049e-205,-0.568179,0
+metacyc,PWY-6906,chitin derivatives degradation,mucin,3.5.1.25,9127,36.2768,0.847924,-0.178123,6.07058e-66,-0.196473,4.21105e-80,-0.120006,1.24758e-30,0.0124486,0.234376

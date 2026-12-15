@@ -1,0 +1,7 @@
+quantity,n_shared_samples,spearman_rho,median_new,median_old,ecs_new,ecs_old,ecs_shared,total_new_iqr,total_old_iqr
+total EC abundance (absolute),8742,0.1137,6143378.225000001,751891.5049999999,3027,3729,3027,"3,598,231-9,487,797","678,663-819,086"
+"EC 3.2.1.18 (exo-alpha-sialidase), absolute",8742,0.505,3084.9399999999996,391.98,3027,3729,3027,"3,598,231-9,487,797","678,663-819,086"
+"EC 3.2.1.18 (exo-alpha-sialidase), relative to total EC",8742,0.8794,0.0005435163187207707,0.0005368405521522434,3027,3729,3027,"3,598,231-9,487,797","678,663-819,086"
+"EC 2.3.1.129 (LpxA, acyl-[acp]-UDP-GlcNAc O-acyltransferase), absolute",8742,0.491,5675.205,640.585,3027,3729,3027,"3,598,231-9,487,797","678,663-819,086"
+"EC 2.3.1.129 (LpxA, acyl-[acp]-UDP-GlcNAc O-acyltransferase), relative to total EC",8742,0.9723,0.0010058839029105,0.0009048301487129273,3027,3729,3027,"3,598,231-9,487,797","678,663-819,086"
+"per-sample relative EC profile over the 3,027 shared ECs (median rho over samples; min in median_old column)",8742,0.9652,0.957107629594118,0.894829305199441,3027,3729,3027,"3,598,231-9,487,797","678,663-819,086"

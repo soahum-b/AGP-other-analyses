@@ -1,0 +1,53 @@
+
+# step 2 run started 2026-12-14 18:32 on htc-n34.crc.pitt.edu, AGP_COHORT=primary, job 12522879
+cd /ix1/ddavar/AGP/AGP-enzyme-analysis/metadata/2026-12-14-2-picrust2
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/01_place_seqs.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/place_seqs.py -s ../2026-12-14-1-input-asv-table/seqs.fna -o placed.tre -p 16 --intermediate place_int > logs/01_place_seqs.log 2>&1
+
+# step 2 run started 2026-12-14 18:33 on htc-1024-n3.crc.pitt.edu, AGP_COHORT=primary, job 12522882
+export PATH=/ihome/ddavar/sba50/.conda/envs/picrust2/bin:$PATH   # hmmalign, epa-ng, gappa
+cd /ix1/ddavar/AGP/AGP-enzyme-analysis/metadata/2026-12-14-2-picrust2
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/01_place_seqs.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/place_seqs.py -s ../2026-12-14-1-input-asv-table/seqs.fna -o placed.tre -p 16 --intermediate place_int > logs/01_place_seqs.log 2>&1
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/02_hsp_16S.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/hsp.py -i 16S -t placed.tre -o marker_nsti.tsv.gz -p 16 -n > logs/02_hsp_16S.log 2>&1
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/03_hsp_EC.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/hsp.py -i EC -t placed.tre -o EC_predicted.tsv.gz -p 16 > logs/03_hsp_EC.log 2>&1
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/04_hsp_KO.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/hsp.py -i KO -t placed.tre -o KO_predicted.tsv.gz -p 16 > logs/04_hsp_KO.log 2>&1
+
+# step 2 run started 2026-12-14 22:22 on htc-n65.crc.pitt.edu, AGP_COHORT=primary, job 12525997
+export PATH=/ihome/ddavar/sba50/.conda/envs/picrust2/bin:$PATH   # hmmalign, epa-ng, gappa
+cd /ix1/ddavar/AGP/AGP-enzyme-analysis/metadata/2026-12-14-2-picrust2
+# 01_place_seqs: skipped, placed.tre exists
+# 02_hsp_16S: skipped, marker_nsti.tsv.gz exists
+# 03_hsp_EC: skipped, EC_predicted.tsv.gz exists
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/04_hsp_KO.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/hsp.py -i KO -t placed.tre -o KO_predicted.tsv.gz -p 16 > logs/04_hsp_KO.log 2>&1
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/05_metagenome_EC.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/metagenome_pipeline.py -i ../2026-12-14-1-input-asv-table/table.biom -m marker_nsti.tsv.gz -f EC_predicted.tsv.gz -o EC_metagenome_out --max_nsti 2.0 > logs/05_metagenome_EC.log 2>&1
+
+# step 2 run started 2026-12-15 00:25 on htc-n50.crc.pitt.edu, AGP_COHORT=primary, job 12526778
+export PATH=/ihome/ddavar/sba50/.conda/envs/picrust2/bin:$PATH   # hmmalign, epa-ng, gappa
+cd /ix1/ddavar/AGP/AGP-enzyme-analysis/metadata/2026-12-14-2-picrust2
+# 01_place_seqs: skipped, placed.tre exists
+# 02_hsp_16S: skipped, marker_nsti.tsv.gz exists
+# 03_hsp_EC: skipped, EC_predicted.tsv.gz exists
+# 04_hsp_KO: skipped, KO_predicted.tsv.gz exists
+# 05_metagenome_EC: python main.py -> metagenome_tables('EC'): picrust2.metagenome_pipeline normalisation (drop_tips_by_nsti max_nsti=2, norm_by_marker_copies, calc_weighted_nsti) + sparse product; inputs ../2026-12-14-1-input-asv-table/table.biom, marker_nsti.tsv.gz, EC_predicted.tsv.gz
+# 06_metagenome_KO: python main.py -> metagenome_tables('KO'): picrust2.metagenome_pipeline normalisation (drop_tips_by_nsti max_nsti=2, norm_by_marker_copies, calc_weighted_nsti) + sparse product; inputs ../2026-12-14-1-input-asv-table/table.biom, marker_nsti.tsv.gz, KO_predicted.tsv.gz
+# python: KO_metagenome_out/pred_metagenome_unstrat_noprefix.tsv.gz = pred_metagenome_unstrat.tsv.gz with 'ko:' removed from 9,235 ids
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/07_pathways_metacyc.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/pathway_pipeline.py -i EC_metagenome_out/pred_metagenome_unstrat.tsv.gz -o pathways_out -p 16 > logs/07_pathways_metacyc.log 2>&1
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/08_pathways_kegg.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/pathway_pipeline.py -i KO_metagenome_out/pred_metagenome_unstrat_noprefix.tsv.gz -o pathways_kegg_out -p 16 --no_regroup --map /ihome/ddavar/sba50/.conda/envs/picrust2/lib/python3.12/site-packages/picrust2/default_files/pathway_mapfiles/KEGG_pathways_to_KO.tsv > logs/08_pathways_kegg.log 2>&1
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/09_modules_kegg.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/pathway_pipeline.py -i KO_metagenome_out/pred_metagenome_unstrat_noprefix.tsv.gz -o modules_kegg_out -p 16 --no_regroup --map /ihome/ddavar/sba50/.conda/envs/picrust2/lib/python3.12/site-packages/picrust2/default_files/pathway_mapfiles/KEGG_modules_to_KO.tsv > logs/09_modules_kegg.log 2>&1
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/10a_descrip_EC.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/add_descriptions.py -i EC_metagenome_out/pred_metagenome_unstrat.tsv.gz -m EC -o EC_metagenome_out/pred_metagenome_unstrat_descrip.tsv.gz > logs/10a_descrip_EC.log 2>&1
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/10b_descrip_KO.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/add_descriptions.py -i KO_metagenome_out/pred_metagenome_unstrat.tsv.gz -m KO -o KO_metagenome_out/pred_metagenome_unstrat_descrip.tsv.gz > logs/10b_descrip_KO.log 2>&1
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/10c_descrip_metacyc.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/add_descriptions.py -i pathways_out/path_abun_unstrat.tsv.gz -m METACYC -o pathways_out/path_abun_unstrat_descrip.tsv.gz > logs/10c_descrip_metacyc.log 2>&1
+# python: maps/KEGG_pathways_info.tsv = /ihome/ddavar/sba50/.conda/envs/picrust2/lib/python3.12/site-packages/picrust2/default_files/description_mapfiles/KEGG_pathways_info.tsv.gz with 0 duplicate-id lines removed
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/10d_descrip_pathways_kegg_out.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/add_descriptions.py -i pathways_kegg_out/path_abun_unstrat.tsv.gz --custom_map_table ../../metadata/2026-12-14-2-picrust2/maps/KEGG_pathways_info.tsv -o pathways_kegg_out/path_abun_unstrat_descrip.tsv.gz > logs/10d_descrip_pathways_kegg_out.log 2>&1
+# python: maps/KEGG_modules_info.tsv = /ihome/ddavar/sba50/.conda/envs/picrust2/lib/python3.12/site-packages/picrust2/default_files/description_mapfiles/KEGG_modules_info.tsv.gz with 82200 duplicate-id lines removed
+/usr/bin/time -v -o ../../metadata/2026-12-14-2-picrust2/logs/10d_descrip_modules_kegg_out.time /ihome/ddavar/sba50/.conda/envs/picrust2/bin/add_descriptions.py -i modules_kegg_out/path_abun_unstrat.tsv.gz --custom_map_table ../../metadata/2026-12-14-2-picrust2/maps/KEGG_modules_info.tsv -o modules_kegg_out/path_abun_unstrat_descrip.tsv.gz > logs/10d_descrip_modules_kegg_out.log 2>&1
+# convenience links: EC_unstrat.tsv.gz -> EC_metagenome_out/pred_metagenome_unstrat.tsv.gz, KO_unstrat.tsv.gz -> KO_metagenome_out/pred_metagenome_unstrat_noprefix.tsv.gz, path_abun_unstrat.tsv.gz -> pathways_out/
+
+
+# job history (see report.md):
+#   12522879: main run, FAILED after 11 s (exit 1) - place_seqs.py could not find `hmmalign`: the env's bin (hmmalign, epa-ng, gappa) was not on PATH in the batch shell; fix: PATH prefixed with the env's bin in run.sbatch and in the stage subprocess environment; resubmitted as 12522882; its logs are in logs/failed_12522879/
+#   12522880: smoke test (296 ASVs x 80 samples, smoke/), cancelled while pending - submitted with the same PATH defect; fix: resubmitted as 12522883
+#   12522882: main run, OUT_OF_MEMORY at stage 04 (hsp KO) after 3 h 45 min (16 CPU / 120 GiB; sacct MaxRSS 125,684,452 kB = 119.9 GiB, i.e. at the limit) - maximum-parsimony HSP of ~10,000 KOs over the 305,773-tip tree with 16 parallel R workers needs more than 120 GiB; fix: stages 01-03 (place_seqs 2 h 43 min / 28.3 GiB, hsp 16S, hsp EC) complete and kept; resubmitted with --mem=250G, which resumed at stage 04
+#   12525997: main run, resumed at stage 04 with 250 GiB; hsp KO completed (56 min, 70.0 GiB); cancelled by hand after 2 h 03 min inside metagenome_pipeline.py (EC); sacct MaxRSS 164.9 GiB - the package's unstratified product is a per-sample pandas loop over the dense 305,773 x 3,000 copy-number matrix (~4 s per sample, single-threaded): ~10 h for EC and ~30 h for KO projected; fix: stages 05-06 reimplemented in main.py with PICRUSt2's own normalisation functions and a sparse matrix product (metagenome_tables); the package's seqtab_norm / weighted_nsti were kept in EC_metagenome_out/from_metagenome_pipeline/ and compared
+#   12526778: main run - the run of record: resumed at stage 05, COMPLETED in 1 h 20 min (16 CPU / 250G; sacct MaxRSS 180.9 GiB, in the dense KO copy-number matrix of stage 06)
+#   report: report.md regenerated afterwards with `main.py --report-only` (small job) after the cross-check gained the relative-abundance rows; no pipeline stage re-run
+#   12522883: smoke test, FAILED at stage 08 (KEGG pathways: 'no pathways were identified') - KO ids carry the `ko:` prefix of the 2.6 database, the shipped KEGG mapfiles do not; afterwards add_descriptions.py failed on duplicate ids in KEGG_modules_info.tsv.gz; fix: KEGG runs read a KO table without the prefix (`KO_unstrat.tsv.gz`); description maps de-duplicated into maps/; the remaining smoke stages were re-run interactively on htc-n75 and completed

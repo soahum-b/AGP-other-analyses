@@ -1,0 +1,7 @@
+# commands run by scp/2026-12-15-5-pathways/main.py on 2026-12-15 04:00 (AGP_COHORT=primary)
+cd scp/2026-12-15-5-pathways && MPLBACKEND=Agg /ihome/ddavar/sba50/.conda/envs/qiime2-amplicon-2024.10/bin/python main.py
+# MetaCyc pathway: 555 x 9,127; per-sample total median 1,194,375
+# KEGG pathway: 211 x 9,127; per-sample total median 405,325
+# KEGG module: 320 x 9,127; per-sample total median 970,220
+# map files: 306 KEGG pathways, 370 KEGG modules, 575 MetaCyc pathways, 4607 ECs with reactions
+# finished in 11 s; panels 3

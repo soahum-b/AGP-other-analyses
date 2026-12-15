@@ -1,0 +1,13 @@
+#!/bin/bash
+#SBATCH --job-name=agp-enz2-report
+#SBATCH --cluster=htc
+#SBATCH --partition=htc
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=64G
+#SBATCH --time=02:00:00
+#SBATCH --output=/ix1/ddavar/AGP/AGP-enzyme-analysis/metadata/2026-12-14-2-picrust2/logs/report_%j.out
+set -euo pipefail
+cd /ix1/ddavar/AGP/AGP-enzyme-analysis/scp/2026-12-14-2-picrust2
+export AGP_COHORT=primary PATH=/ihome/ddavar/sba50/.conda/envs/picrust2/bin:$PATH
+/ihome/ddavar/sba50/.conda/envs/picrust2/bin/python main.py --report-only
+echo done

@@ -1,0 +1,34 @@
+table,pathway,description,in_predicted_table,sets,tiers,n_set_ecs,n_set_ecs_scoreable,set_ecs,set_genes,n_items_in_pathway,n_items_from_set,share_items_from_set,item_kind
+kegg_module,M00060,"Lipopolysaccharide biosynthesis, KDO2-lipid A",True,lps,lps,9,9,2.3.1.129;2.3.1.191;2.3.1.241;2.3.1.243;2.4.1.182;2.4.99.12;2.7.1.130;3.5.1.108;3.6.1.54,LpxA;LpxB;LpxC;LpxD;LpxH;LpxK;LpxL (HtrB);LpxM (MsbB);WaaA (KdtA),9,9,1,KO
+kegg_module,M00080,"Lipopolysaccharide biosynthesis, inner core => outer core => O-antigen",True,lps,lps,1,1,2.4.99.12,WaaA (KdtA),15,1,0.06667,KO
+kegg_module,M00078,Heparan sulfate degradation,True,mucin,core;host_glycan;optional_sulfatase,4,4,3.1.6.14;3.2.1.166;3.2.1.50;3.2.1.76,,9,4,0.4444,KO
+kegg_module,M00079,Keratan sulfate degradation,True,mucin,core;optional_sulfatase,3,3,3.1.6.14;3.1.6.4;3.2.1.52,,4,3,0.75,KO
+kegg_module,M00073,N-glycan precursor trimming,True,mucin,host_glycan,2,1,3.2.1.106;3.2.1.113,,3,2,0.6667,KO
+kegg_module,M00076,Dermatan sulfate degradation,True,mucin,host_glycan,2,2,3.2.1.35;3.2.1.76,,5,2,0.4,KO
+kegg_module,M00077,Chondroitin sulfate degradation,True,mucin,host_glycan;optional_sulfatase,2,2,3.1.6.4;3.2.1.35,,4,2,0.5,KO
+kegg_module,M00074,"N-glycan biosynthesis, high-mannose type",True,mucin,host_glycan,1,1,3.2.1.113,,13,1,0.07692,KO
+kegg_module,M00075,"N-glycan biosynthesis, complex type",True,mucin,host_glycan,1,0,3.2.1.114,,13,1,0.07692,KO
+kegg_pathway,ko00540,Lipopolysaccharide biosynthesis,True,lps,lps,9,9,2.3.1.129;2.3.1.191;2.3.1.241;2.3.1.243;2.4.1.182;2.4.99.12;2.7.1.130;3.5.1.108;3.6.1.54,LpxA;LpxB;LpxC;LpxD;LpxH;LpxK;LpxL (HtrB);LpxM (MsbB);WaaA (KdtA),30,9,0.3,KO
+kegg_pathway,ko04142,Lysosome,True,mucin,core;host_glycan;optional_sulfatase,10,9,3.1.6.14;3.1.6.4;3.2.1.18;3.2.1.22;3.2.1.24;3.2.1.45;3.2.1.49;3.2.1.50;3.2.1.52;3.2.1.76,,99,10,0.101,KO
+kegg_pathway,ko00531,Glycosaminoglycan degradation,True,mucin,core;host_glycan;optional_sulfatase,7,7,3.1.6.14;3.1.6.4;3.2.1.166;3.2.1.35;3.2.1.50;3.2.1.52;3.2.1.76,,14,7,0.5,KO
+kegg_pathway,ko00511,Other glycan degradation,True,mucin,core;host_glycan,6,6,3.2.1.18;3.2.1.24;3.2.1.45;3.2.1.51;3.2.1.52;3.2.1.96,,16,9,0.5625,KO
+kegg_pathway,ko00600,Sphingolipid metabolism,True,mucin,core;host_glycan;optional_sulfatase,4,4,3.1.6.1;3.2.1.18;3.2.1.22;3.2.1.45,,40,7,0.175,KO
+kegg_pathway,ko00513,Various types of N-glycan biosynthesis,True,mucin,core;host_glycan,3,2,3.2.1.113;3.2.1.114;3.2.1.52,,49,3,0.06122,KO
+kegg_pathway,ko00510,N-Glycan biosynthesis,True,mucin,host_glycan,3,1,3.2.1.106;3.2.1.113;3.2.1.114,,44,3,0.06818,KO
+kegg_pathway,ko00603,Glycosphingolipid biosynthesis - globo series,False,mucin,core;host_glycan,3,2,3.2.1.22;3.2.1.49;3.2.1.52,,14,5,0.3571,KO
+kegg_pathway,ko04141,Protein processing in endoplasmic reticulum,True,mucin,host_glycan,2,1,3.2.1.106;3.2.1.113,,137,2,0.0146,KO
+kegg_pathway,ko00520,Amino sugar and nucleotide sugar metabolism,True,mucin,core;host_glycan,2,2,3.2.1.52;3.5.1.25,,107,3,0.02804,KO
+kegg_pathway,ko00052,Galactose metabolism,True,mucin,host_glycan,2,2,3.2.1.22;3.5.1.25,,57,4,0.07018,KO
+kegg_pathway,ko00561,Glycerolipid metabolism,True,mucin,host_glycan,1,1,3.2.1.22,,63,3,0.04762,KO
+kegg_pathway,ko00604,Glycosphingolipid biosynthesis - ganglio series,False,mucin,core,1,1,3.2.1.52,,14,1,0.07143,KO
+kegg_pathway,ko00140,Steroid hormone biosynthesis,True,mucin,optional_sulfatase,1,1,3.1.6.1,,35,1,0.02857,KO
+metacyc,KDO-NAGLIPASYN-PWY,superpathway of (Kdo)2-lipid A biosynthesis,True,lps,lps,9,9,2.3.1.129;2.3.1.191;2.3.1.241;2.3.1.242;2.3.1.243;2.4.1.182;2.4.99.12;2.7.1.130;3.6.1.54,LpxA;LpxB;LpxD;LpxH;LpxK;LpxL (HtrB);LpxM (MsbB);LpxP;WaaA (KdtA),16,9,0.5625,MetaCyc reaction
+metacyc,LPSSYN-PWY,superpathway of lipopolysaccharide biosynthesis,True,lps,lps,8,8,2.3.1.129;2.3.1.191;2.3.1.241;2.3.1.243;2.4.1.182;2.4.99.12;2.7.1.130;3.6.1.54,LpxA;LpxB;LpxD;LpxH;LpxK;LpxL (HtrB);LpxM (MsbB);WaaA (KdtA),24,8,0.3333,MetaCyc reaction
+metacyc,NAGLIPASYN-PWY,lipid IVA biosynthesis,True,lps,lps,5,5,2.3.1.129;2.3.1.191;2.4.1.182;2.7.1.130;3.6.1.54,LpxA;LpxB;LpxD;LpxH;LpxK,6,5,0.8333,MetaCyc reaction
+metacyc,PWY-6467,Kdo transfer to lipid IVA III (Chlamydia),True,lps,lps,1,1,2.4.99.12,WaaA (KdtA),5,1,0.2,MetaCyc reaction
+metacyc,PWY-6572,chondroitin sulfate degradation I (bacterial),False,mucin,host_glycan,3,3,3.2.1.180;4.2.2.20;4.2.2.5,,8,3,0.375,MetaCyc reaction
+metacyc,PWY0-1261,anhydromuropeptides recycling,True,mucin,core;host_glycan,2,2,3.2.1.52;3.5.1.25,,10,2,0.2,MetaCyc reaction
+metacyc,PWY-7644,heparin degradation,True,mucin,host_glycan,1,1,4.2.2.7,,5,1,0.2,MetaCyc reaction
+metacyc,P441-PWY,superpathway of N-acetylneuraminate degradation,True,mucin,host_glycan,1,1,3.5.1.25,,21,1,0.04762,MetaCyc reaction
+metacyc,GLCMANNANAUT-PWY,"superpathway of N-acetylglucosamine, N-acetylmannosamine and N-acetylneuraminate degradation",True,mucin,host_glycan,1,1,3.5.1.25,,5,1,0.2,MetaCyc reaction
+metacyc,PWY-6906,chitin derivatives degradation,True,mucin,host_glycan,1,1,3.5.1.25,,7,1,0.1429,MetaCyc reaction
