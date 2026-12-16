@@ -1,0 +1,44 @@
+# commands run by scp/2026-12-15-5-assign-to-enzyme-microbiotypes/main.py on 2026-12-15 16:59
+cd scp/2026-12-15-5-assign-to-enzyme-microbiotypes && MPLBACKEND=Agg /ihome/ddavar/sba50/.conda/envs/qiime2-amplicon-2024.10/bin/python main.py 
+# AGP median set totals (fit features): core 45,869, broad 83,205, lps 30,521
+# normalised ASV table: 305,675 ASVs (NSTI <= 2) x 9,127 samples, 2,251,813 non-zero cells (7 s)
+# EC_predicted row sums (total EC copies per ASV genome): 305,773 ASVs (115 s)
+# genus EC copies: 2,925 genera (1,952 low-support: < 5 ASVs or < 100 summed normalised reads); ASVs without GG2 taxonomy carry 0.02 % of the normalised abundance (148 s)
+# lineage check: 2,925 of 2,925 learned genera are rows of the step-21 AGP genus table (3,002 rows); step-21 genera without a profile: 77
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript export_dmm_params.R /ix1/ddavar/AGP/AGP-enzyme-analysis/metadata/2026-12-15-6-enzyme-microbiotypes/dmm_core/dmm_fits_all_K.rds 2,4,8 ../../metadata/2026-12-15-5-assign-to-enzyme-microbiotypes/work/alpha_core_s6.csv ../../metadata/2026-12-15-5-assign-to-enzyme-microbiotypes/work/pi_core_s6.csv
+# R: K = 2: 5 features, pi = 0.7731/0.2269
+# R: K = 4: 5 features, pi = 0.3477/0.3097/0.3007/0.0419
+# R: K = 8: 5 features, pi = 0.2615/0.2400/0.1377/0.1163/0.1064/0.0959/0.0376/0.0046
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript export_dmm_params.R /ix1/ddavar/AGP/AGP-enzyme-analysis/metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/dmm_core/dmm_fits_all_K.rds 2,4,8,14 ../../metadata/2026-12-15-5-assign-to-enzyme-microbiotypes/work/alpha_core_s62.csv ../../metadata/2026-12-15-5-assign-to-enzyme-microbiotypes/work/pi_core_s62.csv
+# R: K = 2: 5 features, pi = 0.7731/0.2269
+# R: K = 4: 5 features, pi = 0.3477/0.3097/0.3007/0.0419
+# R: K = 8: 5 features, pi = 0.2615/0.2400/0.1377/0.1163/0.1064/0.0959/0.0376/0.0046
+# R: K = 14: 5 features, pi = 0.2318/0.1858/0.0981/0.0809/0.0648/0.0593/0.0593/0.0448/0.0433/0.0359/0.0351/0.0313/0.0253/0.0044
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript export_dmm_params.R /ix1/ddavar/AGP/AGP-enzyme-analysis/metadata/2026-12-15-6-enzyme-microbiotypes/dmm_broad/dmm_fits_all_K.rds 6,8 ../../metadata/2026-12-15-5-assign-to-enzyme-microbiotypes/work/alpha_broad_s6.csv ../../metadata/2026-12-15-5-assign-to-enzyme-microbiotypes/work/pi_broad_s6.csv
+# R: K = 6: 24 features, pi = 0.2576/0.2023/0.1945/0.1888/0.0841/0.0727
+# R: K = 8: 24 features, pi = 0.1919/0.1679/0.1606/0.1291/0.1241/0.0945/0.0681/0.0639
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript export_dmm_params.R /ix1/ddavar/AGP/AGP-enzyme-analysis/metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/dmm_broad/dmm_fits_all_K.rds 6,8,13 ../../metadata/2026-12-15-5-assign-to-enzyme-microbiotypes/work/alpha_broad_s62.csv ../../metadata/2026-12-15-5-assign-to-enzyme-microbiotypes/work/pi_broad_s62.csv
+# R: K = 6: 24 features, pi = 0.2576/0.2023/0.1945/0.1888/0.0841/0.0727
+# R: K = 8: 24 features, pi = 0.1919/0.1679/0.1606/0.1291/0.1241/0.0945/0.0681/0.0639
+# R: K = 13: 24 features, pi = 0.1719/0.1162/0.0980/0.0942/0.0873/0.0723/0.0663/0.0635/0.0551/0.0518/0.0513/0.0454/0.0266
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript export_dmm_params.R /ix1/ddavar/AGP/AGP-enzyme-analysis/metadata/2026-12-15-6-enzyme-microbiotypes/dmm_lps/dmm_fits_all_K.rds 4 ../../metadata/2026-12-15-5-assign-to-enzyme-microbiotypes/work/alpha_lps_s6.csv ../../metadata/2026-12-15-5-assign-to-enzyme-microbiotypes/work/pi_lps_s6.csv
+# R: K = 4: 10 features, pi = 0.3158/0.3090/0.2243/0.1509
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript export_dmm_params.R /ix1/ddavar/AGP/AGP-enzyme-analysis/metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/dmm_lps/dmm_fits_all_K.rds 4,14 ../../metadata/2026-12-15-5-assign-to-enzyme-microbiotypes/work/alpha_lps_s62.csv ../../metadata/2026-12-15-5-assign-to-enzyme-microbiotypes/work/pi_lps_s62.csv
+# R: K = 4: 10 features, pi = 0.3158/0.3090/0.2243/0.1509
+# R: K = 14: 10 features, pi = 0.1676/0.1550/0.1485/0.1112/0.1091/0.0651/0.0453/0.0393/0.0336/0.0313/0.0288/0.0253/0.0205/0.0194
+# step-6 vs step-6.2 exports at K <= 8: max |alpha difference| = 0
+# formula validation on AGP ASV-level counts: core_K2 100.00 %; core_K4 100.00 %; core_K8 99.74 %; core_K14 99.65 %; broad_K6 100.00 %; broad_K8 99.93 %; broad_K13 99.96 %; lps_K4 100.00 %; lps_K14 99.98 %
+# UPMC-adjuvant: 67 patients (one sample each) from /ix1/ddavar/AGP/AGP-other-cohort-comparison/UPMC-adjuvant-analysis/metadata/2026-12-13-6-baseline-sample/baseline_sample.tsv; genus table /ix1/ddavar/AGP/AGP-other-cohort-comparison/UPMC-adjuvant-analysis/metadata/2026-12-13-4-greengenes2-genus/genus_gg2.tsv
+# UPMC-adjuvant: 67 samples, coverage median 0.994; core K2 sizes 44/23 (197 s)
+# UPMC-advanced: 140 patients (one sample each) from /ix1/ddavar/AGP/AGP-other-cohort-comparison/UPMC-advanced-analysis/metadata/2026-12-13-6-baseline-sample/baseline_sample.tsv; genus table /ix1/ddavar/AGP/AGP-other-cohort-comparison/UPMC-advanced-analysis/metadata/2026-12-13-4-greengenes2-genus/genus_gg2.tsv
+# UPMC-advanced: 140 samples, coverage median 0.995; core K2 sizes 89/51 (198 s)
+# PRIMM: 161 patients (one sample each) from /ix1/ddavar/AGP/AGP-other-cohort-comparison/PRIMM-analysis/metadata/2026-12-13-6-baseline-sample/baseline_sample.tsv; genus table /ix1/ddavar/AGP/AGP-other-cohort-comparison/PRIMM-analysis/metadata/2026-12-10-4-greengenes2-genus/genus_gg2.tsv
+# PRIMM: 161 samples, coverage median 0.997; core K2 sizes 52/109 (199 s)
+# MDAnderson-16S: 481 patients (one sample each) from /ix1/ddavar/AGP/AGP-other-cohort-comparison/MDAnderson-16S-analysis/metadata/2026-12-13-6-baseline-sample/baseline_sample.tsv; genus table /ix1/ddavar/AGP/AGP-other-cohort-comparison/MDAnderson-16S-analysis/metadata/2026-12-13-4-greengenes2-genus/genus_gg2.tsv [baseline_strict not in the step-6 table: set to missing = not assessable]
+# MDAnderson-16S: 481 samples, coverage median 1.000; core K2 sizes 429/52 (199 s)
+# MDAnderson-WGS: 192 patients (one sample each) from /ix1/ddavar/AGP/AGP-other-cohort-comparison/MDAnderson-WGS-analysis/metadata/2026-12-13-6-baseline-sample/baseline_sample.tsv; genus table /ix1/ddavar/AGP/AGP-other-cohort-comparison/MDAnderson-WGS-analysis/metadata/2026-12-13-4-greengenes2-genus/genus_gg2.tsv [baseline_strict not in the step-6 table: set to missing = not assessable]
+# MDAnderson-WGS: 192 samples, coverage median 0.990; core K2 sizes 182/10 (200 s)
+# verdicts: core_K2 usable with caution; core_K4 usable with caution; core_K8 usable with caution; core_K14 needs calibration; broad_K6 usable with caution; broad_K8 usable with caution; broad_K13 usable with caution; lps_K4 trusted; lps_K14 usable with caution
+# finished in 313 s
+# commands run by scp/2026-12-15-5-assign-to-enzyme-microbiotypes/main.py on 2026-12-15 17:11
+cd scp/2026-12-15-5-assign-to-enzyme-microbiotypes && MPLBACKEND=Agg /ihome/ddavar/sba50/.conda/envs/qiime2-amplicon-2024.10/bin/python main.py --figures-only

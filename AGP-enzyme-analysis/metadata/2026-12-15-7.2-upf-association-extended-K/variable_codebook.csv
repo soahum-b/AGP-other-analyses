@@ -1,0 +1,77 @@
+variable,response,n
+contrast,hei,15
+contrast,upf_energy,15
+contrast,upf_weight,15
+contrast,upf_weight_excl_beverages,15
+clustering,core_K2,4
+clustering,core_K3,4
+clustering,core_K4,4
+clustering,core_K5,4
+clustering,core_K6,4
+clustering,core_K7,4
+clustering,core_K8,4
+clustering,core_K9,4
+clustering,core_K10,4
+clustering,core_K11,4
+clustering,core_K12,4
+clustering,core_K13,4
+clustering,core_K14,4
+clustering,core_K15,4
+clustering,core_K16,4
+K,2,4
+K,3,4
+K,4,4
+K,5,4
+K,6,4
+K,7,4
+K,8,4
+K,9,4
+K,10,4
+K,11,4
+K,12,4
+K,13,4
+K,14,4
+K,15,4
+K,16,4
+source,step 7.2,32
+source,step 7,28
+n_q1q4,1228,30
+n_q1q4,1229,15
+n_q1q4,1231,15
+n_four,2455,60
+n_clusters,14,8
+n_clusters,3,4
+n_clusters,2,4
+n_clusters,5,4
+n_clusters,6,4
+n_clusters,7,4
+n_clusters,4,4
+n_clusters,8,4
+n_clusters,9,4
+n_clusters,11,4
+n_clusters,10,4
+n_clusters,12,4
+n_clusters,13,4
+n_clusters,16,3
+n_clusters,15,1
+n_informative,10,12
+n_informative,11,10
+n_informative,5,8
+n_informative,4,4
+n_informative,3,4
+n_informative,2,4
+n_informative,6,4
+n_informative,8,4
+n_informative,7,4
+n_informative,9,4
+n_informative,12,2
+n_surviving_bh_cmh,0,58
+n_surviving_bh_cmh,2,1
+n_surviving_bh_cmh,1,1
+surviving_clusters,EM1 OR 0.73 q 0.025;EM2 OR 1.37 q 0.025,1
+surviving_clusters,EM9 OR 0.43 q 0.049,1
+n_trend_q_significant,0,58
+n_trend_q_significant,2,1
+n_trend_q_significant,1,1
+trend_clusters,EM1 z -2.33 q 0.02;EM2 z +2.33 q 0.02,1
+trend_clusters,EM1 z -2.41 q 0.048,1

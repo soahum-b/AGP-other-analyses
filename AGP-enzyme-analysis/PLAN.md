@@ -1,7 +1,7 @@
 # AGP-enzyme-analysis - plan and reference document
 
 Written 2026-12-14. Companion to `AGP-analysis` (genus microbiotypes vs ultra-processed food) and `AGP-other-cohort-comparison`.
-Status 2026-12-15: steps 1-7 complete for the primary cohort (see README.md step table and METHODS_AND_RESULTS.md); sensitivity branches pending a PICRUSt2 run each. Section 7 open questions: sulfatase tier implemented as 'optional_sulfatase' (3.1.6.14, 3.1.6.4, 3.1.6.1); LpxL / LpxP confirmed distinct ECs in PICRUSt2 and KEGG; shotgun validation still open. This document is updated as steps complete (each step adds a row to README.md and a section to METHODS_AND_RESULTS.md, as in the sister projects).
+Status 2026-12-15: steps 1-7 and 6.2 / 7.2 (K extended to 16) complete for the primary cohort (see README.md step table and METHODS_AND_RESULTS.md); sensitivity branches pending a PICRUSt2 run each. Section 7 open questions: sulfatase tier implemented as 'optional_sulfatase' (3.1.6.14, 3.1.6.4, 3.1.6.1); LpxL / LpxP confirmed distinct ECs in PICRUSt2 and KEGG; shotgun validation still open. This document is updated as steps complete (each step adds a row to README.md and a section to METHODS_AND_RESULTS.md, as in the sister projects).
 
 ## 1. Question
 

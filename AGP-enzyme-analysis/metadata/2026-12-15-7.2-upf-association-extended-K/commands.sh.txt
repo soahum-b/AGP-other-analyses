@@ -1,0 +1,5 @@
+# commands run by scp/2026-12-15-7.2-upf-association-extended-K/main.py on 2026-12-15 10:41 (AGP_COHORT=primary); step-7 / 29 / 29.2 helpers imported from ../2026-12-15-7-upf-association/main.py
+cd scp/2026-12-15-7.2-upf-association-extended-K && MPLBACKEND=Agg /ihome/ddavar/sba50/.conda/envs/qiime2-amplicon-2024.10/bin/python main.py
+# clusterings tested: core_K9, core_K10, core_K11, core_K12, core_K13, core_K14, core_K15, core_K16, broad_K13, broad_K15, lps_K14, lps_K15; K* unchanged from step 6 (already in step 7): none
+# statistics: 623 enrichment rows, 628 trend rows for 12 clusterings; survival table 60 rows; 9 s
+# finished in 420 s; panels 163

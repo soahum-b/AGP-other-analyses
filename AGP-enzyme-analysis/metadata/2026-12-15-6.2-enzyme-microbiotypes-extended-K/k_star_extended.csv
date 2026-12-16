@@ -1,0 +1,7 @@
+matrix,criterion,K_star,K_star_step6,changed_vs_step6,k_star_at_k_max,best_v_selection,v_selection,p_selection,p_adj_selection,v_holdout,p_holdout,p_adj_holdout,laplace,bic,laplace_best_K,n_selection,n_holdout
+core,four_quartile,14,8,True,False,0.106673,0.106673,0.408926,,0.103916,0.374249,,279628,279524,9,1183,1272
+core,q1_vs_q4,9,8,True,False,0.151644,0.145969,0.127485,0.0274409,0.0865885,0.780451,0.585727,279471,279410,9,1183,1272
+broad,four_quartile,13,6,True,False,0.109669,0.103816,0.367618,,0.103983,0.251469,,1.2955e+06,1.29562e+06,16,1183,1272
+broad,q1_vs_q4,15,8,True,False,0.171596,0.158661,0.388332,,0.189134,0.0632225,,1.29402e+06,1.29415e+06,16,1183,1272
+lps,four_quartile,14,4,True,False,0.112026,0.101473,0.58249,,0.0999429,0.510009,,528151,527867,15,1183,1272
+lps,q1_vs_q4,15,8,True,False,0.161891,0.161891,0.347242,0.208196,0.144992,0.494334,0.693801,527750,527442,15,1183,1272

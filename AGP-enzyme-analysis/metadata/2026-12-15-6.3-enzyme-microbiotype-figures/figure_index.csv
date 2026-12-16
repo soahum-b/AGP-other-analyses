@@ -1,0 +1,145 @@
+figure,kind,matrix,K,criteria,component,n,median_posterior,upf_test_source,n_respondents,top_genus,top_genus_share_pct
+tumap_core_K2,map,core,2,fixed K,,9127,,,,,
+card_core_K2_EM1,card,core,2,fixed K,EM1,7161,0.9938,step 7,1971,Bacteroides_H,46.87
+card_core_K2_EM2,card,core,2,fixed K,EM2,1966,0.9989,step 7,484,Bacteroides_H,17.63
+tumap_core_K4,map,core,4,fixed K,,9127,,,,,
+card_core_K4_EM1,card,core,4,fixed K,EM1,3290,0.8289,step 7,882,Bacteroides_H,40.17
+card_core_K4_EM2,card,core,4,fixed K,EM2,2604,0.9584,step 7,711,Bacteroides_H,23.64
+card_core_K4_EM3,card,core,4,fixed K,EM3,2881,0.9177,step 7,798,Bacteroides_H,59.98
+card_core_K4_EM4,card,core,4,fixed K,EM4,352,0.9994,step 7,64,Bacteroides_H,10.66
+tumap_core_K8,map,core,8,"step-6 K* four quartile, step-6 K* q1 vs q4",,9127,,,,,
+card_core_K8_EM1,card,core,8,"step-6 K* four quartile, step-6 K* q1 vs q4",EM1,2518,0.7539,step 7,665,Bacteroides_H,38.72
+card_core_K8_EM2,card,core,8,"step-6 K* four quartile, step-6 K* q1 vs q4",EM2,2356,0.7782,step 7,633,Bacteroides_H,53.38
+card_core_K8_EM3,card,core,8,"step-6 K* four quartile, step-6 K* q1 vs q4",EM3,1145,0.7415,step 7,290,Bacteroides_H,24.08
+card_core_K8_EM4,card,core,8,"step-6 K* four quartile, step-6 K* q1 vs q4",EM4,926,0.8236,step 7,250,Prevotella,24.61
+card_core_K8_EM5,card,core,8,"step-6 K* four quartile, step-6 K* q1 vs q4",EM5,938,0.8512,step 7,289,Bacteroides_H,36.54
+card_core_K8_EM6,card,core,8,"step-6 K* four quartile, step-6 K* q1 vs q4",EM6,879,0.8658,step 7,256,Bacteroides_H,72.78
+card_core_K8_EM7,card,core,8,"step-6 K* four quartile, step-6 K* q1 vs q4",EM7,324,0.9658,step 7,63,Bacteroides_H,13.92
+card_core_K8_EM8,card,core,8,"step-6 K* four quartile, step-6 K* q1 vs q4",EM8,41,0.9998,step 7,9,Stenotrophomonas_A,33.21
+tumap_core_K9,map,core,9,step-6.2 K* q1 vs q4,,9127,,,,,
+card_core_K9_EM1,card,core,9,step-6.2 K* q1 vs q4,EM1,2477,0.7841,step 7.2,660,Bacteroides_H,37.68
+card_core_K9_EM2,card,core,9,step-6.2 K* q1 vs q4,EM2,2379,0.7784,step 7.2,638,Bacteroides_H,52.52
+card_core_K9_EM3,card,core,9,step-6.2 K* q1 vs q4,EM3,1237,0.8155,step 7.2,329,Bacteroides_H,22.14
+card_core_K9_EM4,card,core,9,step-6.2 K* q1 vs q4,EM4,968,0.882,step 7.2,282,Bacteroides_H,71.94
+card_core_K9_EM5,card,core,9,step-6.2 K* q1 vs q4,EM5,904,0.7633,step 7.2,259,Bacteroides_H,39.4
+card_core_K9_EM6,card,core,9,step-6.2 K* q1 vs q4,EM6,423,0.9816,step 7.2,84,Bacteroides_H,12.75
+card_core_K9_EM7,card,core,9,step-6.2 K* q1 vs q4,EM7,439,0.8399,step 7.2,118,Prevotella,35.09
+card_core_K9_EM8,card,core,9,step-6.2 K* q1 vs q4,EM8,248,0.8621,step 7.2,76,Prevotella,23.78
+card_core_K9_EM9,card,core,9,step-6.2 K* q1 vs q4,EM9,52,0.9994,step 7.2,9,Stenotrophomonas_A,34.61
+tumap_core_K14,map,core,14,step-6.2 K* four quartile,,9127,,,,,
+card_core_K14_EM1,card,core,14,step-6.2 K* four quartile,EM1,2389,0.7663,step 7.2,638,Bacteroides_H,53.12
+card_core_K14_EM2,card,core,14,step-6.2 K* four quartile,EM2,1962,0.6721,step 7.2,515,Bacteroides_H,39.03
+card_core_K14_EM3,card,core,14,step-6.2 K* four quartile,EM3,908,0.873,step 7.2,264,Bacteroides_H,72.45
+card_core_K14_EM4,card,core,14,step-6.2 K* four quartile,EM4,735,0.5701,step 7.2,212,Bacteroides_H,37.17
+card_core_K14_EM5,card,core,14,step-6.2 K* four quartile,EM5,453,0.4824,step 7.2,124,Bacteroides_H,23.74
+card_core_K14_EM6,card,core,14,step-6.2 K* four quartile,EM6,454,0.683,step 7.2,115,Bacteroides_H,14.5
+card_core_K14_EM7,card,core,14,step-6.2 K* four quartile,EM7,439,0.5329,step 7.2,124,Bacteroides_H,29.07
+card_core_K14_EM8,card,core,14,step-6.2 K* four quartile,EM8,441,0.7088,step 7.2,100,Akkermansia,30.97
+card_core_K14_EM9,card,core,14,step-6.2 K* four quartile,EM9,435,0.8295,step 7.2,115,Prevotella,34.58
+card_core_K14_EM10,card,core,14,step-6.2 K* four quartile,EM10,297,0.9683,step 7.2,55,Bacteroides_H,12.46
+card_core_K14_EM11,card,core,14,step-6.2 K* four quartile,EM11,302,0.7093,step 7.2,96,Bacteroides_H,41.62
+card_core_K14_EM12,card,core,14,step-6.2 K* four quartile,EM12,77,0.3778,step 7.2,26,Bacteroides_H,50.33
+card_core_K14_EM13,card,core,14,step-6.2 K* four quartile,EM13,194,0.8995,step 7.2,62,Prevotella,25.99
+card_core_K14_EM14,card,core,14,step-6.2 K* four quartile,EM14,41,0.9992,step 7.2,9,Stenotrophomonas_A,33.21
+tumap_broad_K2,map,broad,2,fixed K,,9127,,,,,
+card_broad_K2_EM1,card,broad,2,fixed K,EM1,5994,1,sample labels (untested),1663,Bacteroides_H,47.16
+card_broad_K2_EM2,card,broad,2,fixed K,EM2,3133,1,sample labels (untested),792,Bacteroides_H,18.61
+tumap_broad_K4,map,broad,4,fixed K,,9127,,,,,
+card_broad_K4_EM1,card,broad,4,fixed K,EM1,3513,0.9972,sample labels (untested),916,Bacteroides_H,36.9
+card_broad_K4_EM2,card,broad,4,fixed K,EM2,2546,0.9998,sample labels (untested),761,Bacteroides_H,59.99
+card_broad_K4_EM3,card,broad,4,fixed K,EM3,1840,0.9994,sample labels (untested),491,Bacteroides_H,20.4
+card_broad_K4_EM4,card,broad,4,fixed K,EM4,1228,1,sample labels (untested),287,Bacteroides_H,17.17
+tumap_broad_K6,map,broad,6,step-6 K* four quartile,,9127,,,,,
+card_broad_K6_EM1,card,broad,6,step-6 K* four quartile,EM1,2358,0.9937,step 7,622,Bacteroides_H,41.2
+card_broad_K6_EM2,card,broad,6,step-6 K* four quartile,EM2,1838,0.9997,step 7,491,Bacteroides_H,20.34
+card_broad_K6_EM3,card,broad,6,step-6 K* four quartile,EM3,1778,0.9993,step 7,541,Bacteroides_H,61.71
+card_broad_K6_EM4,card,broad,6,step-6 K* four quartile,EM4,1729,0.9907,step 7,441,Bacteroides_H,27.74
+card_broad_K6_EM5,card,broad,6,step-6 K* four quartile,EM5,763,1,step 7,168,Bacteroides_H,11.17
+card_broad_K6_EM6,card,broad,6,step-6 K* four quartile,EM6,661,1,step 7,192,Bacteroides_H,60.88
+tumap_broad_K8,map,broad,8,step-6 K* q1 vs q4,,9127,,,,,
+card_broad_K8_EM1,card,broad,8,step-6 K* q1 vs q4,EM1,1773,0.9773,step 7,511,Bacteroides_H,46.55
+card_broad_K8_EM2,card,broad,8,step-6 K* q1 vs q4,EM2,1555,0.9759,step 7,410,Bacteroides_H,27.32
+card_broad_K8_EM3,card,broad,8,step-6 K* q1 vs q4,EM3,1441,0.9957,step 7,374,Bacteroides_H,26.56
+card_broad_K8_EM4,card,broad,8,step-6 K* q1 vs q4,EM4,1170,0.9994,step 7,311,Bacteroides_H,16.42
+card_broad_K8_EM5,card,broad,8,step-6 K* q1 vs q4,EM5,1138,0.9989,step 7,336,Bacteroides_H,66.98
+card_broad_K8_EM6,card,broad,8,step-6 K* q1 vs q4,EM6,846,0.9777,step 7,217,Bacteroides_H,44.71
+card_broad_K8_EM7,card,broad,8,step-6 K* q1 vs q4,EM7,622,1,step 7,180,Bacteroides_H,61.41
+card_broad_K8_EM8,card,broad,8,step-6 K* q1 vs q4,EM8,582,1,step 7,116,Bacteroides_H,10.72
+tumap_broad_K13,map,broad,13,step-6.2 K* four quartile,,9127,,,,,
+card_broad_K13_EM1,card,broad,13,step-6.2 K* four quartile,EM1,1601,0.9742,step 7.2,427,Bacteroides_H,34.57
+card_broad_K13_EM2,card,broad,13,step-6.2 K* four quartile,EM2,1064,0.9788,step 7.2,304,Bacteroides_H,56.38
+card_broad_K13_EM3,card,broad,13,step-6.2 K* four quartile,EM3,876,0.9839,step 7.2,251,Bacteroides_H,19.59
+card_broad_K13_EM4,card,broad,13,step-6.2 K* four quartile,EM4,852,0.9777,step 7.2,242,Bacteroides_H,19.92
+card_broad_K13_EM5,card,broad,13,step-6.2 K* four quartile,EM5,797,0.9686,step 7.2,221,Bacteroides_H,37.15
+card_broad_K13_EM6,card,broad,13,step-6.2 K* four quartile,EM6,659,0.9991,step 7.2,207,Bacteroides_H,71.95
+card_broad_K13_EM7,card,broad,13,step-6.2 K* four quartile,EM7,602,0.9788,step 7.2,153,Bacteroides_H,47.21
+card_broad_K13_EM8,card,broad,13,step-6.2 K* four quartile,EM8,576,0.9988,step 7.2,144,Bacteroides_H,11.34
+card_broad_K13_EM9,card,broad,13,step-6.2 K* four quartile,EM9,511,0.9741,step 7.2,112,Bacteroides_H,32.91
+card_broad_K13_EM10,card,broad,13,step-6.2 K* four quartile,EM10,465,0.9915,step 7.2,129,Bacteroides_H,59.92
+card_broad_K13_EM11,card,broad,13,step-6.2 K* four quartile,EM11,466,0.9997,step 7.2,103,Akkermansia,33.78
+card_broad_K13_EM12,card,broad,13,step-6.2 K* four quartile,EM12,412,1,step 7.2,82,Bacteroides_H,11.25
+card_broad_K13_EM13,card,broad,13,step-6.2 K* four quartile,EM13,246,1,step 7.2,80,Bacteroides_H,67.55
+tumap_broad_K15,map,broad,15,step-6.2 K* q1 vs q4,,9127,,,,,
+card_broad_K15_EM1,card,broad,15,step-6.2 K* q1 vs q4,EM1,1088,0.9553,step 7.2,313,Bacteroides_H,50.38
+card_broad_K15_EM2,card,broad,15,step-6.2 K* q1 vs q4,EM2,1045,0.9469,step 7.2,257,Bacteroides_H,28.85
+card_broad_K15_EM3,card,broad,15,step-6.2 K* q1 vs q4,EM3,872,0.9777,step 7.2,246,Bacteroides_H,20.88
+card_broad_K15_EM4,card,broad,15,step-6.2 K* q1 vs q4,EM4,854,0.9829,step 7.2,246,Bacteroides_H,19.98
+card_broad_K15_EM5,card,broad,15,step-6.2 K* q1 vs q4,EM5,866,0.9567,step 7.2,230,Bacteroides_H,40.67
+card_broad_K15_EM6,card,broad,15,step-6.2 K* q1 vs q4,EM6,723,0.9693,step 7.2,202,Bacteroides_H,38.67
+card_broad_K15_EM7,card,broad,15,step-6.2 K* q1 vs q4,EM7,503,0.9988,step 7.2,124,Blautia_A,9.966
+card_broad_K15_EM8,card,broad,15,step-6.2 K* q1 vs q4,EM8,499,0.9667,step 7.2,129,Bacteroides_H,67.74
+card_broad_K15_EM9,card,broad,15,step-6.2 K* q1 vs q4,EM9,460,0.9922,step 7.2,137,Bacteroides_H,60.24
+card_broad_K15_EM10,card,broad,15,step-6.2 K* q1 vs q4,EM10,426,0.9926,step 7.2,145,Bacteroides_H,72.91
+card_broad_K15_EM11,card,broad,15,step-6.2 K* q1 vs q4,EM11,400,0.9805,step 7.2,96,Bacteroides_H,26.56
+card_broad_K15_EM12,card,broad,15,step-6.2 K* q1 vs q4,EM12,403,0.9998,step 7.2,89,Akkermansia,36.66
+card_broad_K15_EM13,card,broad,15,step-6.2 K* q1 vs q4,EM13,399,0.9903,step 7.2,106,Bacteroides_H,49.69
+card_broad_K15_EM14,card,broad,15,step-6.2 K* q1 vs q4,EM14,388,1,step 7.2,75,Bacteroides_H,11.39
+card_broad_K15_EM15,card,broad,15,step-6.2 K* q1 vs q4,EM15,201,1,step 7.2,60,Bacteroides_H,69.54
+tumap_lps_K2,map,lps,2,fixed K,,9127,,,,,
+card_lps_K2_EM1,card,lps,2,fixed K,EM1,6478,1,sample labels (untested),1833,Bacteroides_H,39.92
+card_lps_K2_EM2,card,lps,2,fixed K,EM2,2649,1,sample labels (untested),622,Bacteroides_H,23.74
+tumap_lps_K4,map,lps,4,step-6 K* four quartile,,9127,,,,,
+card_lps_K4_EM1,card,lps,4,step-6 K* four quartile,EM1,2859,0.991,step 7,753,Bacteroides_H,30.74
+card_lps_K4_EM2,card,lps,4,step-6 K* four quartile,EM2,2839,0.9985,step 7,897,Bacteroides_H,44.69
+card_lps_K4_EM3,card,lps,4,step-6 K* four quartile,EM3,2065,0.9736,step 7,496,Bacteroides_H,39.66
+card_lps_K4_EM4,card,lps,4,step-6 K* four quartile,EM4,1364,1,step 7,309,Bacteroides_H,18.2
+tumap_lps_K8,map,lps,8,step-6 K* q1 vs q4,,9127,,,,,
+card_lps_K8_EM1,card,lps,8,step-6 K* q1 vs q4,EM1,2124,0.9965,step 7,685,Bacteroides_H,46.36
+card_lps_K8_EM2,card,lps,8,step-6 K* q1 vs q4,EM2,2012,0.9285,step 7,540,Bacteroides_H,33.68
+card_lps_K8_EM3,card,lps,8,step-6 K* q1 vs q4,EM3,1449,0.9654,step 7,331,Bacteroides_H,42.3
+card_lps_K8_EM4,card,lps,8,step-6 K* q1 vs q4,EM4,1213,0.9684,step 7,354,Bacteroides_H,26.09
+card_lps_K8_EM5,card,lps,8,step-6 K* q1 vs q4,EM5,777,1,step 7,182,Bacteroides_H,13.98
+card_lps_K8_EM6,card,lps,8,step-6 K* q1 vs q4,EM6,694,0.9924,step 7,181,Bacteroides_H,37.99
+card_lps_K8_EM7,card,lps,8,step-6 K* q1 vs q4,EM7,534,0.9981,step 7,111,Bacteroides_H,36.86
+card_lps_K8_EM8,card,lps,8,step-6 K* q1 vs q4,EM8,324,1,step 7,71,Bacteroides_H,16.72
+tumap_lps_K14,map,lps,14,step-6.2 K* four quartile,,9127,,,,,
+card_lps_K14_EM1,card,lps,14,step-6.2 K* four quartile,EM1,1538,0.9139,step 7.2,436,Bacteroides_H,34.8
+card_lps_K14_EM2,card,lps,14,step-6.2 K* four quartile,EM2,1446,0.9323,step 7.2,357,Bacteroides_H,44.13
+card_lps_K14_EM3,card,lps,14,step-6.2 K* four quartile,EM3,1342,0.9933,step 7.2,472,Bacteroides_H,47.78
+card_lps_K14_EM4,card,lps,14,step-6.2 K* four quartile,EM4,1026,0.9825,step 7.2,252,Bacteroides_H,39.37
+card_lps_K14_EM5,card,lps,14,step-6.2 K* four quartile,EM5,971,0.9519,step 7.2,218,Bacteroides_H,26.84
+card_lps_K14_EM6,card,lps,14,step-6.2 K* four quartile,EM6,605,0.9922,step 7.2,132,Bacteroides_H,37.75
+card_lps_K14_EM7,card,lps,14,step-6.2 K* four quartile,EM7,405,0.999,step 7.2,87,Bacteroides_H,35.37
+card_lps_K14_EM8,card,lps,14,step-6.2 K* four quartile,EM8,353,0.9962,step 7.2,184,Bacteroides_H,30.57
+card_lps_K14_EM9,card,lps,14,step-6.2 K* four quartile,EM9,295,0.9904,step 7.2,60,Akkermansia,22.74
+card_lps_K14_EM10,card,lps,14,step-6.2 K* four quartile,EM10,291,0.9995,step 7.2,61,Bacteroides_H,35.05
+card_lps_K14_EM11,card,lps,14,step-6.2 K* four quartile,EM11,258,1,step 7.2,82,Bacteroides_H,14.29
+card_lps_K14_EM12,card,lps,14,step-6.2 K* four quartile,EM12,230,1,step 7.2,54,Escherichia,19.89
+card_lps_K14_EM13,card,lps,14,step-6.2 K* four quartile,EM13,187,0.9987,step 7.2,35,Bacteroides_H,13.08
+card_lps_K14_EM14,card,lps,14,step-6.2 K* four quartile,EM14,180,0.9999,step 7.2,25,Acinetobacter,30.18
+tumap_lps_K15,map,lps,15,step-6.2 K* q1 vs q4,,9127,,,,,
+card_lps_K15_EM1,card,lps,15,step-6.2 K* q1 vs q4,EM1,1578,0.994,step 7.2,534,Bacteroides_H,47.28
+card_lps_K15_EM2,card,lps,15,step-6.2 K* q1 vs q4,EM2,1327,0.9183,step 7.2,386,Bacteroides_H,35.18
+card_lps_K15_EM3,card,lps,15,step-6.2 K* q1 vs q4,EM3,1326,0.9408,step 7.2,324,Bacteroides_H,43.05
+card_lps_K15_EM4,card,lps,15,step-6.2 K* q1 vs q4,EM4,910,0.9449,step 7.2,206,Bacteroides_H,27.56
+card_lps_K15_EM5,card,lps,15,step-6.2 K* q1 vs q4,EM5,808,0.9832,step 7.2,202,Bacteroides_H,39.68
+card_lps_K15_EM6,card,lps,15,step-6.2 K* q1 vs q4,EM6,662,0.9484,step 7.2,152,Bacteroides_H,39.85
+card_lps_K15_EM7,card,lps,15,step-6.2 K* q1 vs q4,EM7,353,0.9979,step 7.2,183,Bacteroides_H,30.12
+card_lps_K15_EM8,card,lps,15,step-6.2 K* q1 vs q4,EM8,349,0.9989,step 7.2,71,Bacteroides_H,34.5
+card_lps_K15_EM9,card,lps,15,step-6.2 K* q1 vs q4,EM9,337,0.9931,step 7.2,68,Akkermansia,21.1
+card_lps_K15_EM10,card,lps,15,step-6.2 K* q1 vs q4,EM10,327,0.999,step 7.2,67,Bacteroides_H,36.14
+card_lps_K15_EM11,card,lps,15,step-6.2 K* q1 vs q4,EM11,334,0.9995,step 7.2,61,Bacteroides_H,26.16
+card_lps_K15_EM12,card,lps,15,step-6.2 K* q1 vs q4,EM12,262,1,step 7.2,84,Bacteroides_H,12.1
+card_lps_K15_EM13,card,lps,15,step-6.2 K* q1 vs q4,EM13,227,0.9997,step 7.2,30,Acinetobacter,27.28
+card_lps_K15_EM14,card,lps,15,step-6.2 K* q1 vs q4,EM14,158,0.9916,step 7.2,47,Prevotella,25.94
+card_lps_K15_EM15,card,lps,15,step-6.2 K* q1 vs q4,EM15,169,1,step 7.2,40,Escherichia,22.83

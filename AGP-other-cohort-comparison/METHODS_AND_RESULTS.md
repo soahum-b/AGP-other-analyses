@@ -145,6 +145,14 @@ edge share is <= 1.5x AGP's and the paired-WGS edge share > 2x; COHORT property 
 carrying the information. The step also pools the step-2 odds ratios by cohort set (S0 three shotgun cohorts; S1 = S0 + MDAnderson-16S;
 S2 = S0 + MDAnderson-WGS; S3 all five), including the continuous pole score.
 
+### Cohort comparison, step 5: assignment to the enzyme microbiotypes [cc 5]
+
+Because the enzyme microbiotypes were fitted on PICRUSt2 EC counts of AGP 16S ASVs, the cohorts were placed through genus-level EC copy numbers: for each of 2,925 Greengenes2 genera the abundance-weighted mean copy number per genome of every scoreable mucin-core, host-glycan and LPS EC was computed over AGP's normalised ASV abundances (ASV count / predicted 16S copies, NSTI <= 2) and EC_predicted, together with the genus's effective 16S copy number and total EC copies. A cohort sample's EC vector was its genus composition (read shares for the shotgun cohorts; 16S reads divided by the genus copy number for MD Anderson 16S) times these copy numbers (median coverage UPMC-adjuvant 99.4 %, UPMC-advanced 99.5 %, PRIMM 99.7 %, MDAnderson-16S 100.0 %, MDAnderson-WGS 99.0 %), scaled to the AGP median set total and assigned to the saved Dirichlet-multinomial fits by the posterior P(k | x) proportional to pi_k Gamma(A_k) / Gamma(n + A_k) prod_j Gamma(x_j + alpha_kj) / Gamma(alpha_kj), which reproduced the AGP samples' own labels from their ASV-level counts (99.6-100.0 %). The genus-level shortcut was calibrated on AGP itself (ASV table aggregated to genus: agreement core_K2 94 %, core_K4 82 %, core_K8 72 %, core_K14 66 %, broad_K6 78 %, broad_K8 74 %, broad_K13 68 %, lps_K4 96 %, lps_K14 93 %; step-21 genus reads / copy number: 93 %, 78 %, 67 %, 62 %, 74 %, 70 %, 62 %, 89 %, 82 %) and on the 191 MD Anderson stools sequenced by both assays (91 %, 80 %, 61 %, 59 %, 72 %, 77 %, 61 %, 75 %, 62 %).
+
+### Cohort comparison, step 6: response by enzyme microbiotype [cc 6]
+
+Responders and non-responders (the step-2 labels and sample selection: one earliest stool per patient, adjudicated UPMC labels, all labelled patients; strict pre-treatment stools as sensitivity) were compared across the enzyme microbiotypes of step 5 (core K = 2 / 4 / 8 / 14, broad K = 6 / 13, LPS K = 4 / 14): per cohort Fisher exact tests with Woolf odds ratios and Benjamini-Hochberg within clustering; pooled logistic regression with cohort as a fixed effect on set S1 (three shotgun cohorts + MD Anderson 16S; ALL5 for completeness); DerSimonian-Laird meta-analysis of the per-cohort log odds ratios for components informative in >= 3 cohorts (checked against metafor); the UPF-enriched enzyme clusters of the AGP analysis (broad K6 EM6, broad K8 EM7) versus the rest; and the inferred mucin-core, mucin-broad and LPS scores by response (Mann-Whitney per cohort; pooled logistic odds per within-cohort SD). The step-5 calibration verdict is carried on every row.
+
 ### Software
 
 bowtie2 2.4.5 (HTC module), Woltka 0.1.7 and pandas in `redbiom_env`; QIIME 2 2024.10.1 with q2-greengenes2 2024.1 and q2-deblur
@@ -273,6 +281,14 @@ versus UPF-high-like by the dichotomised pole score 1.36 (0.95-1.95). The contin
 component whose pooled CI moved across 1 between S0 and S1 was `noabx` K = 8 MT6 (0.31, 0.10-0.90 -> 0.54, 0.26-1.11) [cc 4].
 
 ---
+
+### Assignment to the enzyme microbiotypes [cc 5]
+
+The genus-level inference covered a median 99.0-100.0 % of each cohort's genus abundance. Agreement between genus-based and ASV-based assignment on AGP itself was 94 % at core K = 2, 82 % at core K = 4, 72 % at core K = 8, 66 % at core K = 14, 78 / 74 / 68 % at broad K = 6 / 8 / 13 and 96 / 93 % at LPS K = 4 / 14 (genome path; the 16S path 2-7 points lower), and on the 191 MD Anderson same-stool pairs 91 / 80 / 61 / 59 % (core K = 2 / 4 / 8 / 14), 72 / 77 / 61 % (broad) and 75 / 62 % (LPS); the inferred set profiles lay far closer to the same sample's ASV-level profile than random pairs (Bray-Curtis median core 0.015 vs 0.068). Under the stated verdict rule LPS K = 4 is trusted, core K = 2 / 4 / 8 and broad K = 6 / 8 / 13 usable with caution, core K = 14 needs calibration. Component shares differ from AGP: at core K = 2 (EM1 / EM2) AGP 78 / 22 %, UPMC adjuvant 66 / 34, UPMC advanced 64 / 36, PRIMM 32 / 68, MD Anderson 16S 89 / 11, WGS 95 / 5; at LPS K = 4 the shotgun cohorts sit in EM4 (39-55 % vs 15 % in AGP). No labelled melanoma patient falls in the UPF-enriched enzyme clusters broad K6 EM6 or K8 EM7.
+
+### Response by enzyme microbiotype [cc 6]
+
+In the S1 pooled logistic models (65 component-vs-rest tests across the eight clusterings), 2 reached nominal p < 0.05 and 0 survived BH within its clustering. UPF-enriched enzyme clusters vs rest (S1 pooled): UPF-enriched enzyme cluster broad_K6 EM6 not estimable (n in = 0); UPF-enriched enzyme cluster broad_K8 EM7 not estimable (n in = 0); UPF-enriched enzyme clusters not estimable (n in = 0). Inferred scores (S1 pooled OR per within-cohort SD): mucin_core_score 1.07 (0.91-1.25), p = 0.44; mucin_broad_score 1.08 (0.92-1.27), p = 0.35; lps_score 0.89 (0.75-1.05), p = 0.15. Of 286 informative per-cohort Fisher tables 16 had p < 0.05 and five passed BH within their clustering, each in a single cohort and none replicated in another (e.g. UPMC advanced core K2 EM2 OR 2.33, 1.07-5.07, q = 0.041); the strict pre-treatment set (18 patients) showed nothing. The random-effects meta-analyses agreed with the pooled models. No enzyme microbiotype or inferred enzyme score predicts immunotherapy response in these cohorts.
 
 ## Notes for the manuscript
 

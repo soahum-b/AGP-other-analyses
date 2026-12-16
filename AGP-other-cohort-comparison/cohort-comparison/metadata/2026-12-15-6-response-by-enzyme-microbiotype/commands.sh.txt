@@ -1,0 +1,7 @@
+# commands run by scp/2026-12-15-6-response-by-enzyme-microbiotype/main.py on 2026-12-15 17:15
+cd scp/2026-12-15-6-response-by-enzyme-microbiotype && MPLBACKEND=Agg /ihome/ddavar/sba50/.conda/envs/qiime2-amplicon-2024.10/bin/python main.py 
+# labelled patients per cohort (n, R): UPMC-adjuvant 62 (48 R); UPMC-advanced 135 (86 R); PRIMM 161 (91 R); MDAnderson-16S 293 (193 R); MDAnderson-WGS 167 (106 R)
+# step-7 UPF-enriched enzyme clusters (q_BH < 0.05, OR > 1): [('broad_K6', 'EM6'), ('broad_K8', 'EM7')]; hard-coded: [('broad_K6', 'EM6'), ('broad_K8', 'EM7')]; identical: True
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript ../2026-12-14-2-response-by-microbiotype/meta_check.R ../../metadata/2026-12-15-6-response-by-enzyme-microbiotype/work_meta_check_input.csv ../../metadata/2026-12-15-6-response-by-enzyme-microbiotype/work_meta_check_output.csv
+# metafor cross-check: max |pooled logOR hand-coded - metafor| = 3.33e-15
+# finished in 112 s; 86 panels

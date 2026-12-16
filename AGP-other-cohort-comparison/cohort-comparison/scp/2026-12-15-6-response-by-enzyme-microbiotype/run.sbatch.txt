@@ -1,0 +1,15 @@
+#!/bin/bash
+#SBATCH --job-name=cc6-enzresp
+#SBATCH --cluster=htc
+#SBATCH --partition=htc
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=8000
+#SBATCH --time=01:00:00
+#SBATCH --mail-user=sba50@pitt.edu
+#SBATCH --mail-type=END,FAIL
+#SBATCH --output=/ix1/ddavar/AGP/AGP-other-cohort-comparison/cohort-comparison/scp/2026-12-15-6-response-by-enzyme-microbiotype/cc6-enzresp_%j.out
+#SBATCH --error=/ix1/ddavar/AGP/AGP-other-cohort-comparison/cohort-comparison/scp/2026-12-15-6-response-by-enzyme-microbiotype/cc6-enzresp_%j.err
+# written by main.py --write-sbatch on 2026-12-15
+cd /ix1/ddavar/AGP/AGP-other-cohort-comparison/cohort-comparison/scp/2026-12-15-6-response-by-enzyme-microbiotype || exit 1
+export MPLBACKEND=Agg OMP_NUM_THREADS=1 TMPDIR="${SLURM_SCRATCH:-/tmp}"
+/ihome/ddavar/sba50/.conda/envs/qiime2-amplicon-2024.10/bin/python main.py

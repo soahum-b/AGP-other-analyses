@@ -1,0 +1,21 @@
+# commands run by scp/2026-12-15-6.3-enzyme-microbiotype-figures/main.py on 2026-12-15 12:28 (AGP_COHORT=primary); figure-only step, no statistic computed
+cd scp/2026-12-15-6.3-enzyme-microbiotype-figures && MPLBACKEND=Agg /ihome/ddavar/sba50/.conda/envs/qiime2-amplicon-2024.10/bin/python main.py 
+# 9,127 samples with profiles; 2,455 UPF respondents (within-protocol quartile + collection year); UPF % energy tests exist (steps 7 / 7.2) for: broad_K6, broad_K8, broad_K13, broad_K15, core_K2, core_K3, core_K4, core_K5, core_K6, core_K7, core_K8, core_K9, core_K10, core_K11, core_K12, core_K13, core_K14, core_K15, core_K16, lps_K4, lps_K8, lps_K14, lps_K15
+# K per matrix: core [2, 4, 8, 9, 14]; broad [2, 4, 6, 8, 13, 15]; lps [2, 4, 8, 14, 15]
+# core_K2: map + 2 cards written (26 s)
+# core_K4: map + 4 cards written (48 s)
+# core_K8: map + 8 cards written (90 s)
+# core_K9: map + 9 cards written (135 s)
+# core_K14: map + 14 cards written (208 s)
+# broad_K2: map + 2 cards written (222 s)
+# broad_K4: map + 4 cards written (248 s)
+# broad_K6: map + 6 cards written (287 s)
+# broad_K8: map + 8 cards written (340 s)
+# broad_K13: map + 13 cards written (426 s)
+# broad_K15: map + 15 cards written (524 s)
+# lps_K2: map + 2 cards written (536 s)
+# lps_K4: map + 4 cards written (560 s)
+# lps_K8: map + 8 cards written (606 s)
+# lps_K14: map + 14 cards written (692 s)
+# lps_K15: map + 15 cards written (793 s)
+# finished in 806 s; 16 maps, 128 cards, 512 panels

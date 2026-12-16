@@ -1,0 +1,46 @@
+variable,response,n
+matrix,broad,48
+matrix,lps,43
+matrix,core,37
+K,15,30
+K,14,28
+K,8,24
+K,13,13
+K,4,12
+K,9,9
+K,2,6
+K,6,6
+clustering,lps_K15,15
+clustering,broad_K15,15
+clustering,core_K14,14
+clustering,lps_K14,14
+clustering,broad_K13,13
+clustering,core_K9,9
+clustering,core_K8,8
+clustering,lps_K8,8
+clustering,broad_K8,8
+clustering,broad_K6,6
+clustering,core_K4,4
+clustering,broad_K4,4
+clustering,lps_K4,4
+clustering,core_K2,2
+clustering,broad_K2,2
+clustering,lps_K2,2
+component,EM1,16
+component,EM2,16
+component,EM3,13
+component,EM4,13
+component,EM5,10
+component,EM6,10
+component,EM7,9
+component,EM8,9
+component,EM9,6
+component,EM10,5
+component,EM11,5
+component,EM12,5
+component,EM13,5
+component,EM14,4
+component,EM15,2
+test_source,step 7.2,80
+test_source,step 7,40
+test_source,not tested (composition only),8

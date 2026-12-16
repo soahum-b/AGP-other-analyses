@@ -1,0 +1,21 @@
+# commands run by scp/2026-12-15-8-upf-extremes-on-enzyme-maps/main.py on 2026-12-15 17:04 (AGP_COHORT=primary); figure-only step + counts table, no new test
+cd scp/2026-12-15-8-upf-extremes-on-enzyme-maps && MPLBACKEND=Agg /ihome/ddavar/sba50/.conda/envs/qiime2-amplicon-2024.10/bin/python main.py 
+# 9,127 samples; 2,455 UPF % energy respondents (within-protocol quartiles): Q1 617, Q2 616, Q3 611, Q4 611
+# core_K2: figure + 2 panels (5 s)
+# core_K4: figure + 2 panels (9 s)
+# core_K8: figure + 2 panels (12 s)
+# core_K9: figure + 2 panels (16 s)
+# core_K14: figure + 2 panels (21 s)
+# broad_K2: figure + 2 panels (24 s)
+# broad_K4: figure + 2 panels (27 s)
+# broad_K6: figure + 2 panels (30 s)
+# broad_K8: figure + 2 panels (34 s)
+# broad_K13: figure + 2 panels (38 s)
+# broad_K15: figure + 2 panels (43 s)
+# lps_K2: figure + 2 panels (46 s)
+# lps_K4: figure + 2 panels (49 s)
+# lps_K8: figure + 2 panels (53 s)
+# lps_K14: figure + 2 panels (58 s)
+# lps_K15: figure + 2 panels (62 s)
+# count check against steps 7 / 7.2: 0 mismatches
+# finished in 62 s; 16 figures, 32 panels

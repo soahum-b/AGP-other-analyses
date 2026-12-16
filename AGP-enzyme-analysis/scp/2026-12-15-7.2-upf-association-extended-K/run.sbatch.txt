@@ -1,0 +1,13 @@
+#!/bin/bash
+#SBATCH --job-name=enz62-72
+#SBATCH --cluster=htc
+#SBATCH --partition=htc
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=32000
+#SBATCH --time=02:00:00
+#SBATCH --output=/ix1/ddavar/AGP/AGP-enzyme-analysis/scp/2026-12-15-7.2-upf-association-extended-K/enz62-72_%j.out
+#SBATCH --error=/ix1/ddavar/AGP/AGP-enzyme-analysis/scp/2026-12-15-7.2-upf-association-extended-K/enz62-72_%j.err
+# step 6.2 python part (fits reused; figure titles corrected) then step 7.2
+cd /ix1/ddavar/AGP/AGP-enzyme-analysis && source env.sh
+export MPLBACKEND=Agg OMP_NUM_THREADS=4
+(cd scp/2026-12-15-6.2-enzyme-microbiotypes-extended-K && rm -rf ../../metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/panels && /ihome/ddavar/sba50/.conda/envs/qiime2-amplicon-2024.10/bin/python main.py) && (cd scp/2026-12-15-7.2-upf-association-extended-K && /ihome/ddavar/sba50/.conda/envs/qiime2-amplicon-2024.10/bin/python main.py)

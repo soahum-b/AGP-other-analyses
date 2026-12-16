@@ -1,0 +1,17 @@
+figure,matrix,K,n_assigned,n_respondents_assigned,n_Q1,n_Q4,upf_test_source,max_q4_share_component,max_q4_share,min_q4_share_component,min_q4_share
+upf_extremes_core_K2,core,2,9127,2455,617,611,step 7,EM1,0.251649,EM2,0.237603
+upf_extremes_core_K4,core,4,9127,2455,617,611,step 7,EM3,0.26817,EM4,0.21875
+upf_extremes_core_K8,core,8,9127,2455,617,611,step 7,EM8,0.444444,EM7,0.190476
+upf_extremes_core_K9,core,9,9127,2455,617,611,step 7.2,EM9,0.444444,EM7,0.152542
+upf_extremes_core_K14,core,14,9127,2455,617,611,step 7.2,EM14,0.444444,EM9,0.165217
+upf_extremes_broad_K2,broad,2,9127,2455,617,611,not tested (composition only),EM1,0.253758,EM2,0.238636
+upf_extremes_broad_K4,broad,4,9127,2455,617,611,not tested (composition only),EM4,0.268293,EM3,0.228106
+upf_extremes_broad_K6,broad,6,9127,2455,617,611,step 7,EM6,0.333333,EM2,0.221996
+upf_extremes_broad_K8,broad,8,9127,2455,617,611,step 7,EM7,0.316667,EM2,0.214634
+upf_extremes_broad_K13,broad,13,9127,2455,617,611,step 7.2,EM11,0.339806,EM4,0.194215
+upf_extremes_broad_K15,broad,15,9127,2455,617,611,step 7.2,EM15,0.35,EM3,0.203252
+upf_extremes_lps_K2,lps,2,9127,2455,617,611,not tested (composition only),EM1,0.250955,EM2,0.242765
+upf_extremes_lps_K4,lps,4,9127,2455,617,611,step 7,EM3,0.272177,EM2,0.239688
+upf_extremes_lps_K8,lps,8,9127,2455,617,611,step 7,EM6,0.303867,EM8,0.169014
+upf_extremes_lps_K14,lps,14,9127,2455,617,611,step 7.2,EM7,0.298851,EM13,0.114286
+upf_extremes_lps_K15,lps,15,9127,2455,617,611,step 7.2,EM5,0.331683,EM11,0.163934

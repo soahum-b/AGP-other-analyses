@@ -1,0 +1,94 @@
+# Panels of step 2026-12-15-6-response-by-enzyme-microbiotype
+
+Every multi-panel figure of this step is also written panel by panel (2026-12-14, `main.py --panels`): one stand-alone figure per panel, with its own title, axis labels, legend and colour bar, redrawn from the step's saved tables - no statistic is recomputed. Each panel exists as `.png`, `.svg` and `.pdf` (same base name). The combined figures in the parent folder are unchanged.
+
+86 panels from 13 combined figures.
+
+| combined figure | panel | file |
+|---|---|---|
+| fig_forest_enzyme_core_K2.png | EM1 | fig_forest_enzyme_core_K2__EM1.png |
+| fig_forest_enzyme_core_K2.png | EM2 | fig_forest_enzyme_core_K2__EM2.png |
+| fig_forest_enzyme_core_K4.png | EM1 | fig_forest_enzyme_core_K4__EM1.png |
+| fig_forest_enzyme_core_K4.png | EM2 | fig_forest_enzyme_core_K4__EM2.png |
+| fig_forest_enzyme_core_K4.png | EM3 | fig_forest_enzyme_core_K4__EM3.png |
+| fig_forest_enzyme_core_K4.png | EM4 | fig_forest_enzyme_core_K4__EM4.png |
+| fig_forest_enzyme_core_K8.png | EM1 | fig_forest_enzyme_core_K8__EM1.png |
+| fig_forest_enzyme_core_K8.png | EM2 | fig_forest_enzyme_core_K8__EM2.png |
+| fig_forest_enzyme_core_K8.png | EM3 | fig_forest_enzyme_core_K8__EM3.png |
+| fig_forest_enzyme_core_K8.png | EM4 | fig_forest_enzyme_core_K8__EM4.png |
+| fig_forest_enzyme_core_K8.png | EM5 | fig_forest_enzyme_core_K8__EM5.png |
+| fig_forest_enzyme_core_K8.png | EM6 | fig_forest_enzyme_core_K8__EM6.png |
+| fig_forest_enzyme_core_K8.png | EM7 | fig_forest_enzyme_core_K8__EM7.png |
+| fig_forest_enzyme_core_K8.png | EM8 | fig_forest_enzyme_core_K8__EM8.png |
+| fig_forest_enzyme_core_K14.png | EM1 | fig_forest_enzyme_core_K14__EM1.png |
+| fig_forest_enzyme_core_K14.png | EM2 | fig_forest_enzyme_core_K14__EM2.png |
+| fig_forest_enzyme_core_K14.png | EM3 | fig_forest_enzyme_core_K14__EM3.png |
+| fig_forest_enzyme_core_K14.png | EM4 | fig_forest_enzyme_core_K14__EM4.png |
+| fig_forest_enzyme_core_K14.png | EM5 | fig_forest_enzyme_core_K14__EM5.png |
+| fig_forest_enzyme_core_K14.png | EM6 | fig_forest_enzyme_core_K14__EM6.png |
+| fig_forest_enzyme_core_K14.png | EM7 | fig_forest_enzyme_core_K14__EM7.png |
+| fig_forest_enzyme_core_K14.png | EM8 | fig_forest_enzyme_core_K14__EM8.png |
+| fig_forest_enzyme_core_K14.png | EM9 | fig_forest_enzyme_core_K14__EM9.png |
+| fig_forest_enzyme_core_K14.png | EM10 | fig_forest_enzyme_core_K14__EM10.png |
+| fig_forest_enzyme_core_K14.png | EM11 | fig_forest_enzyme_core_K14__EM11.png |
+| fig_forest_enzyme_core_K14.png | EM12 | fig_forest_enzyme_core_K14__EM12.png |
+| fig_forest_enzyme_core_K14.png | EM13 | fig_forest_enzyme_core_K14__EM13.png |
+| fig_forest_enzyme_core_K14.png | EM14 | fig_forest_enzyme_core_K14__EM14.png |
+| fig_forest_enzyme_broad_K6.png | EM1 | fig_forest_enzyme_broad_K6__EM1.png |
+| fig_forest_enzyme_broad_K6.png | EM2 | fig_forest_enzyme_broad_K6__EM2.png |
+| fig_forest_enzyme_broad_K6.png | EM3 | fig_forest_enzyme_broad_K6__EM3.png |
+| fig_forest_enzyme_broad_K6.png | EM4 | fig_forest_enzyme_broad_K6__EM4.png |
+| fig_forest_enzyme_broad_K6.png | EM5 | fig_forest_enzyme_broad_K6__EM5.png |
+| fig_forest_enzyme_broad_K6.png | EM6 | fig_forest_enzyme_broad_K6__EM6.png |
+| fig_forest_enzyme_broad_K13.png | EM1 | fig_forest_enzyme_broad_K13__EM1.png |
+| fig_forest_enzyme_broad_K13.png | EM2 | fig_forest_enzyme_broad_K13__EM2.png |
+| fig_forest_enzyme_broad_K13.png | EM3 | fig_forest_enzyme_broad_K13__EM3.png |
+| fig_forest_enzyme_broad_K13.png | EM4 | fig_forest_enzyme_broad_K13__EM4.png |
+| fig_forest_enzyme_broad_K13.png | EM5 | fig_forest_enzyme_broad_K13__EM5.png |
+| fig_forest_enzyme_broad_K13.png | EM6 | fig_forest_enzyme_broad_K13__EM6.png |
+| fig_forest_enzyme_broad_K13.png | EM7 | fig_forest_enzyme_broad_K13__EM7.png |
+| fig_forest_enzyme_broad_K13.png | EM8 | fig_forest_enzyme_broad_K13__EM8.png |
+| fig_forest_enzyme_broad_K13.png | EM9 | fig_forest_enzyme_broad_K13__EM9.png |
+| fig_forest_enzyme_broad_K13.png | EM10 | fig_forest_enzyme_broad_K13__EM10.png |
+| fig_forest_enzyme_broad_K13.png | EM11 | fig_forest_enzyme_broad_K13__EM11.png |
+| fig_forest_enzyme_broad_K13.png | EM12 | fig_forest_enzyme_broad_K13__EM12.png |
+| fig_forest_enzyme_broad_K13.png | EM13 | fig_forest_enzyme_broad_K13__EM13.png |
+| fig_forest_enzyme_lps_K4.png | EM1 | fig_forest_enzyme_lps_K4__EM1.png |
+| fig_forest_enzyme_lps_K4.png | EM2 | fig_forest_enzyme_lps_K4__EM2.png |
+| fig_forest_enzyme_lps_K4.png | EM3 | fig_forest_enzyme_lps_K4__EM3.png |
+| fig_forest_enzyme_lps_K4.png | EM4 | fig_forest_enzyme_lps_K4__EM4.png |
+| fig_forest_enzyme_lps_K14.png | EM1 | fig_forest_enzyme_lps_K14__EM1.png |
+| fig_forest_enzyme_lps_K14.png | EM2 | fig_forest_enzyme_lps_K14__EM2.png |
+| fig_forest_enzyme_lps_K14.png | EM3 | fig_forest_enzyme_lps_K14__EM3.png |
+| fig_forest_enzyme_lps_K14.png | EM4 | fig_forest_enzyme_lps_K14__EM4.png |
+| fig_forest_enzyme_lps_K14.png | EM5 | fig_forest_enzyme_lps_K14__EM5.png |
+| fig_forest_enzyme_lps_K14.png | EM6 | fig_forest_enzyme_lps_K14__EM6.png |
+| fig_forest_enzyme_lps_K14.png | EM7 | fig_forest_enzyme_lps_K14__EM7.png |
+| fig_forest_enzyme_lps_K14.png | EM8 | fig_forest_enzyme_lps_K14__EM8.png |
+| fig_forest_enzyme_lps_K14.png | EM9 | fig_forest_enzyme_lps_K14__EM9.png |
+| fig_forest_enzyme_lps_K14.png | EM10 | fig_forest_enzyme_lps_K14__EM10.png |
+| fig_forest_enzyme_lps_K14.png | EM11 | fig_forest_enzyme_lps_K14__EM11.png |
+| fig_forest_enzyme_lps_K14.png | EM12 | fig_forest_enzyme_lps_K14__EM12.png |
+| fig_forest_enzyme_lps_K14.png | EM13 | fig_forest_enzyme_lps_K14__EM13.png |
+| fig_forest_enzyme_lps_K14.png | EM14 | fig_forest_enzyme_lps_K14__EM14.png |
+| fig_forest_upf_enriched_enzyme.png | upf_enriched_broad_K6_EM6 | fig_forest_upf_enriched_enzyme__upf_enriched_broad_K6_EM6.png |
+| fig_forest_upf_enriched_enzyme.png | upf_enriched_broad_K8_EM7 | fig_forest_upf_enriched_enzyme__upf_enriched_broad_K8_EM7.png |
+| fig_forest_upf_enriched_enzyme.png | upf_enriched_union | fig_forest_upf_enriched_enzyme__upf_enriched_union.png |
+| fig_score_by_response.png | mucin_core_score | fig_score_by_response__mucin_core_score.png |
+| fig_score_by_response.png | mucin_broad_score | fig_score_by_response__mucin_broad_score.png |
+| fig_score_by_response.png | lps_score | fig_score_by_response__lps_score.png |
+| fig_tumap_response_enzyme_core_K8.png | UPMC-adjuvant | fig_tumap_response_enzyme_core_K8__UPMC-adjuvant.png |
+| fig_tumap_response_enzyme_core_K8.png | UPMC-advanced | fig_tumap_response_enzyme_core_K8__UPMC-advanced.png |
+| fig_tumap_response_enzyme_core_K8.png | PRIMM | fig_tumap_response_enzyme_core_K8__PRIMM.png |
+| fig_tumap_response_enzyme_core_K8.png | MDAnderson-16S | fig_tumap_response_enzyme_core_K8__MDAnderson-16S.png |
+| fig_tumap_response_enzyme_core_K8.png | MDAnderson-WGS | fig_tumap_response_enzyme_core_K8__MDAnderson-WGS.png |
+| fig_tumap_response_enzyme_broad_K6.png | UPMC-adjuvant | fig_tumap_response_enzyme_broad_K6__UPMC-adjuvant.png |
+| fig_tumap_response_enzyme_broad_K6.png | UPMC-advanced | fig_tumap_response_enzyme_broad_K6__UPMC-advanced.png |
+| fig_tumap_response_enzyme_broad_K6.png | PRIMM | fig_tumap_response_enzyme_broad_K6__PRIMM.png |
+| fig_tumap_response_enzyme_broad_K6.png | MDAnderson-16S | fig_tumap_response_enzyme_broad_K6__MDAnderson-16S.png |
+| fig_tumap_response_enzyme_broad_K6.png | MDAnderson-WGS | fig_tumap_response_enzyme_broad_K6__MDAnderson-WGS.png |
+| fig_tumap_response_enzyme_lps_K4.png | UPMC-adjuvant | fig_tumap_response_enzyme_lps_K4__UPMC-adjuvant.png |
+| fig_tumap_response_enzyme_lps_K4.png | UPMC-advanced | fig_tumap_response_enzyme_lps_K4__UPMC-advanced.png |
+| fig_tumap_response_enzyme_lps_K4.png | PRIMM | fig_tumap_response_enzyme_lps_K4__PRIMM.png |
+| fig_tumap_response_enzyme_lps_K4.png | MDAnderson-16S | fig_tumap_response_enzyme_lps_K4__MDAnderson-16S.png |
+| fig_tumap_response_enzyme_lps_K4.png | MDAnderson-WGS | fig_tumap_response_enzyme_lps_K4__MDAnderson-WGS.png |

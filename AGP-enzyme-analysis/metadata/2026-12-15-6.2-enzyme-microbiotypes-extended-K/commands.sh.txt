@@ -1,0 +1,53 @@
+# commands run by scp/2026-12-15-6.2-enzyme-microbiotypes-extended-K/main.py on 2026-12-15 09:32 (AGP_COHORT=primary) --fits-only; helpers imported from ../2026-12-15-6-enzyme-microbiotypes/main.py
+cp ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_core/counts.tsv ../../metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/dmm_core/counts.tsv
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript dmm_enzyme.R ../../metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/dmm_core/counts.tsv ../../metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/dmm_core 16 16 20261211 ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_core/dmm_fits_all_K.rds
+# R: matrix: 9127 samples x 5 features; seed 20261211; K = 1..16
+# R: reusing 8 prior fits (K = 1..8) from ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_core/dmm_fits_all_K.rds
+# R: done: laplace by K = 293307/283657/281581/280722/280175/279817/279772/279665/279471/279495/279518/279481/279588/279628/279611/279680; sizes at K=16: 2347/392/274/276/132/173/8/39/1334/759/894/366/527/654/481/471
+cp ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_broad/counts.tsv ../../metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/dmm_broad/counts.tsv
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript dmm_enzyme.R ../../metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/dmm_broad/counts.tsv ../../metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/dmm_broad 16 16 20261211 ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_broad/dmm_fits_all_K.rds
+# R: features with zero total dropped: 3.2.1.152, 3.2.1.76 
+# R: matrix: 9127 samples x 24 features; seed 20261211; K = 1..16
+# R: reusing 8 prior fits (K = 1..8) from ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_broad/dmm_fits_all_K.rds
+# R: done: laplace by K = 1363971/1336963/1322061/1315468/1311031/1306958/1304384/1302688/1301594/1299711/1298653/1296373/1295503/1294797/1294024/1293085; sizes at K=16: 1119/461/414/412/381/372/240/197/975/821/778/687/591/606/588/485
+cp ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_lps/counts.tsv ../../metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/dmm_lps/counts.tsv
+/software/rhel9/manual/install/r/4.5.0/bin/Rscript dmm_enzyme.R ../../metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/dmm_lps/counts.tsv ../../metadata/2026-12-15-6.2-enzyme-microbiotypes-extended-K/dmm_lps 16 16 20261211 ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_lps/dmm_fits_all_K.rds
+# R: matrix: 9127 samples x 10 features; seed 20261211; K = 1..16
+# R: reusing 8 prior fits (K = 1..8) from ../../metadata/2026-12-15-6-enzyme-microbiotypes/dmm_lps/dmm_fits_all_K.rds
+# R: done: laplace by K = 584301/551376/544503/541174/539206/537692/534651/533547/532049/531035/530065/529257/529016/528151/527750/527807; sizes at K=16: 1531/331/321/235/213/199/196/138/1144/1116/881/768/758/504/440/352
+# commands run by scp/2026-12-15-6.2-enzyme-microbiotypes-extended-K/main.py on 2026-12-15 10:17 (AGP_COHORT=primary) ; helpers imported from ../2026-12-15-6-enzyme-microbiotypes/main.py
+# core: fits present, skipped
+# broad: fits present, skipped
+# lps: fits present, skipped
+# core: K = 1..8 labels identical to step 6: True
+# broad: K = 1..8 labels identical to step 6: True
+# lps: K = 1..8 labels identical to step 6: True
+# K selection on the step-6 split: 2,455 UPF respondents, selection 1,183, hold-out 1,272
+# core: K* four-quartile = 14, K* Q1-vs-Q4 = 9; respondents 2,455 (selection 1,183)
+# broad: K* four-quartile = 13, K* Q1-vs-Q4 = 15; respondents 2,455 (selection 1,183)
+# lps: K* four-quartile = 14, K* Q1-vs-Q4 = 15; respondents 2,455 (selection 1,183)
+# finished in 483 s; panels 18
+# commands run by scp/2026-12-15-6.2-enzyme-microbiotypes-extended-K/main.py on 2026-12-15 10:37 (AGP_COHORT=primary) ; helpers imported from ../2026-12-15-6-enzyme-microbiotypes/main.py
+# core: fits present, skipped
+# broad: fits present, skipped
+# lps: fits present, skipped
+# core: K = 1..8 labels identical to step 6: True
+# broad: K = 1..8 labels identical to step 6: True
+# lps: K = 1..8 labels identical to step 6: True
+# K selection on the step-6 split: 2,455 UPF respondents, selection 1,183, hold-out 1,272
+# core: K* four-quartile = 14, K* Q1-vs-Q4 = 9; respondents 2,455 (selection 1,183)
+# broad: K* four-quartile = 13, K* Q1-vs-Q4 = 15; respondents 2,455 (selection 1,183)
+# lps: K* four-quartile = 14, K* Q1-vs-Q4 = 15; respondents 2,455 (selection 1,183)
+# finished in 214 s; panels 18
+# commands run by scp/2026-12-15-6.2-enzyme-microbiotypes-extended-K/main.py on 2026-12-15 10:55 (AGP_COHORT=primary) ; helpers imported from ../2026-12-15-6-enzyme-microbiotypes/main.py
+# core: fits present, skipped
+# broad: fits present, skipped
+# lps: fits present, skipped
+# core: K = 1..8 labels identical to step 6: True
+# broad: K = 1..8 labels identical to step 6: True
+# lps: K = 1..8 labels identical to step 6: True
+# K selection on the step-6 split: 2,455 UPF respondents, selection 1,183, hold-out 1,272
+# core: K* four-quartile = 14, K* Q1-vs-Q4 = 9; respondents 2,455 (selection 1,183)
+# broad: K* four-quartile = 13, K* Q1-vs-Q4 = 15; respondents 2,455 (selection 1,183)
+# lps: K* four-quartile = 14, K* Q1-vs-Q4 = 15; respondents 2,455 (selection 1,183)
+# finished in 602 s; panels 18
